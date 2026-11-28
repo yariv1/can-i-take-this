@@ -1,7 +1,7 @@
 // DS 8.21 + 8.28 + 8.30: every airline / plane card names WHERE the facts come from EXACTLY like the country pages:
 //   source block  -> <div class="help"><div class="help-h">Helpful sources</div> ... links labelled "Official guidance" ... hnote</div>
 //   footer        -> <div class="src"><b class="src-ok">✓ OFFICIAL SOURCE</b> sentence + the category's original text</div>
-//                    or <b class="src-un">⚠ UNOFFICIAL SOURCE</b> reason + original text, or <b class="src-no">BASED ON GLOBAL RULES</b> (no link)
+//                    or <b class="src-un">⚠ UNOFFICIAL SOURCE</b> reason + original text, or <b class="src-no">BASED ON GLOBAL RULES</b> (no link; a medication card may keep links when its footer says they do not state a rule)
 // Medication cards keep the medication original text (never replaced).
 // Fails on the old airline style: "✓ Official source" / "⚠ Unofficial source" headings, .src-warn paragraphs, source links with section labels, footers without a state label.
 const fs = require('fs'), path = require('path');
