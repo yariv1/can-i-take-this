@@ -1103,6 +1103,16 @@
  "IS": {
   "sections": [
    {
+    "h": "🏔️ Where Iceland’s law forbids using an e-cigarette",
+    "p": "Official source read 28 November 2026: Act No. 87/2018 on nicotine products and electronic cigarettes, English translation published by the Icelandic government, articles 8 and 12.",
+    "list": [
+     "No use in the service areas of public institutions and non-governmental organisations.",
+     "No use in nursery, junior and senior schools, other places of education, or premises for the care, sport and leisure of children and young people.",
+     "No use in healthcare facilities, apart from residents’ rooms in nursing homes and homes for the elderly, or in public transport vehicles.",
+     "Nicotine liquid may be sold only at up to 20 mg/ml."
+    ]
+   },
+   {
     "h": "🛃 What Iceland's government says about e-cigarettes in luggage",
     "p": "The government portal island.is, in its guide to what you can bring or order to Iceland, says the following about nicotine products.",
     "table": {
@@ -1150,9 +1160,17 @@
    [
     "Can I pay import charges on vapes before arriving in Iceland?",
     "Yes, for luggage the page says charges can be paid before arrival at rautthlid.is."
+   ],
+   [
+    "Can I vape on an Icelandic bus?",
+    "No. The act bans using e-cigarettes in public transport vehicles."
    ]
   ],
   "src": [
+   [
+    "https://www.ministryoffinance.is/library/04-Legislation/Act%20on%20electronic%20cigarettes%20and%20refill%20containers%20for%20electronic%20cigarettes%20No%2087%202018%20-%20Copy%20(1).pdf",
+    "Government of Iceland: Act No. 87/2018 (English translation, PDF)"
+   ],
    [
     "https://island.is/en/what-you-can-bring-or-order-to-iceland",
     "island.is (Iceland government) &mdash; What you can bring or order to Iceland"
@@ -2676,6 +2694,17 @@
  "CN": {
   "sections": [
    {
+    "h": "🧳 Carrying vapes between places inside China",
+    "p": "Unofficial source (news report): China News Service, 23 November 2022, on a State Tobacco Monopoly Administration notice, in Chinese, translated by us; read 28 November 2026.",
+    "list": [
+     "Each person may carry at most 6 vaping devices on one trip between places.",
+     "Cartridges are limited to 90, and so are combined cartridge-and-device products, disposables included.",
+     "E-liquid and nicotine are limited to 180 ml.",
+     "These are the limits for domestic travel: the much lower declaration figures for arriving from abroad are set out below.",
+     "Source: <a href=\"http://www.chinanews.com.cn/cj/2022/11-23/9900648.shtml\" target=\"_blank\" rel=\"noopener\">China News Service: limits on carrying e-cigarettes (in Chinese)</a>"
+    ]
+   },
+   {
     "h": "🏙️ Shenzhen counts vaping as smoking",
     "p": "From the Shenzhen Special Economic Zone Smoking Control Regulation as published in the city government gazette, read 27 November 2026 (in Chinese, translated by us). It is a city rule; other Chinese cities set their own.",
     "table": {
@@ -2790,6 +2819,10 @@
    [
     "What does WHO list for e-cigarette use in China?",
     "0.7% of adults currently use e-cigarettes (men 1.2%, women 0.1%) in the survey \"Global Adult Tobacco Survey (GATS), 2020\" (national, ages 15+)."
+   ],
+   [
+    "How many pods can I take on a domestic trip in China?",
+    "A 2022 report of the tobacco administration’s notice gives 90 per person per trip, within limits of 6 devices and 180 ml of liquid."
    ]
   ],
   "src": [
@@ -3070,6 +3103,15 @@
  "CY": {
   "sections": [
    {
+    "h": "🚌 Cyprus counts vaping under its smoking ban",
+    "p": "Official source read 28 November 2026: the Cyprus National Addictions Authority’s questions and answers on the 2017 smoking control law.",
+    "list": [
+     "The ban expressly covers e-cigarette use, so it applies in workplaces, shops, cafés, bars, restaurants, cinemas, museums, airports and ports.",
+     "Specialist vape shops may let customers test devices.",
+     "Supplying an e-cigarette to a minor is prohibited, as is advertising them."
+    ]
+   },
+   {
     "h": "🚫 Where you may not vape in Cyprus",
     "p": "Unofficial source: the Law Commissioner’s English translation of the Protection of Health (Control of Smoking) Law 2017, amendments to 2020 included, in a copy on the Tobacco Control Laws website, read 27 November 2026. The ban on e-cigarettes covers nicotine-free ones too.",
     "table": {
@@ -3184,9 +3226,17 @@
    [
     "What does WHO list for e-cigarette use in Cyprus?",
     "10.0% of adolescents currently use e-cigarettes (boys 14.0%, girls 7.5%) in the survey \"European School Survey Project on Alcohol and Other Drugs, 2019\" (national, ages 15 -16)."
+   ],
+   [
+    "Can I vape in a café in Cyprus?",
+    "No. The addictions authority says the ban includes e-cigarette use, and cafés are among the non-smoking areas."
    ]
   ],
   "src": [
+   [
+    "https://www.naac.org.cy/el/faq-en",
+    "Cyprus National Addictions Authority: smoking law FAQ"
+   ],
    [
     "https://assets.tobaccocontrollaws.org/uploads/legislation/Cyprus/Cyprus-TC-Law-2017.pdf",
     "Unofficial source: Tobacco Control Laws, copy of Cyprus Law 24(I)/2017 in English (PDF)"
@@ -3981,6 +4031,15 @@
  "IT": {
   "sections": [
    {
+    "h": "🪪 Buying vapes in Italy: age checks and fines",
+    "p": "Official text read 28 November 2026: Legislative Decree No. 6 of 12 January 2016, in a copy of the Health Ministry database printout hosted by the University of Florence, in Italian, translated by us.",
+    "list": [
+     "Sellers of e-cigarettes or nicotine refills must ask for identity papers unless the buyer is obviously an adult.",
+     "Selling or supplying them to anyone under 18 carries a fine of €500 to €3,000 and a 15-day suspension of the trading licence.",
+     "A repeat offence raises the fine to €1,000 to €8,000 and costs the licence."
+    ]
+   },
+   {
     "h": "💶 What the Italian customs agency says about tax on vape liquid",
     "p": "From the Agenzia delle Dogane e dei Monopoli (ADM) directorial determination Prot. 74240 of 29 January 2026 (in Italian), read on 24 November 2026. It sets the consumption tax on inhalation liquids; it is not a traveller allowance.",
     "table": {
@@ -4102,9 +4161,17 @@
    [
     "What does WHO list for e-cigarette use in Italy?",
     "1.7% of adults currently use e-cigarettes in the survey \"Survey by DOXA/ISS, 2022\" (national, ages 15+)."
+   ],
+   [
+    "Will an Italian shop ask for ID before selling a vape?",
+    "Yes, unless you are obviously an adult: the decree requires an identity document."
    ]
   ],
   "src": [
+   [
+    "https://www.ateneosicuro.unifi.it/upload/sub/pdf/divieto_fumo_normativa/d--lgs--12-gennaio-2016-n--6.pdf",
+    "Legislative Decree 6/2016 (copy, in Italian)"
+   ],
    [
     "https://www.adm.gov.it/portale/documents/20182/242317381/DET+%E2%80%93+74240-2026.pdf/92ecf170-16f0-d012-d0b6-f4630f192dca?t=1769851126925",
     "ADM: directorial determination 74240 of 29 January 2026 on consumption tax for inhalation liquids"
@@ -4258,6 +4325,16 @@
  },
  "KH": {
   "sections": [
+   {
+    "h": "📢 October 2026: Cambodia orders stricter enforcement",
+    "p": "Unofficial source (news agency): Xinhua, 7 October 2026, read 28 November 2026.",
+    "list": [
+     "Prime Minister Hun Manet said vaping was rising, especially among teenagers, and told authorities to enforce the import ban strictly.",
+     "The report says Cambodia has prohibited importing, selling and using e-cigarettes and shisha since 2014.",
+     "He also directed a complete ban on vaping in and around public and private schools, teacher training institutions, dormitories, community learning centres, gyms and sports facilities.",
+     "Source: <a href=\"https://english.news.cn/20261007/0249d4846a854f2f9fc581934251fe36/c.html\" target=\"_blank\" rel=\"noopener\">Xinhua: Cambodian PM raises concerns over e-cigarette use</a>"
+    ]
+   },
    {
     "h": "⚖️ What the Royal Government decision of 21 October 2025 says",
     "p": "From the Royal Government's Decision on measures to ban electronic smoking devices, substances and shisha, dated Phnom Penh, 21 October 2025, read on 24 November 2026 as an English translation hosted by Tobacco Control Laws (the translation is not an official government text).",
@@ -7462,6 +7539,17 @@
  "DO": {
   "sections": [
    {
+    "h": "⚖️ Law 30-26: who may bring vapes into the Dominican Republic",
+    "p": "Official source read 28 November 2026: Law 30-26, articles 43 and 44, on the tax directorate’s site (in Spanish, translated by us). The news report cited is unofficial and was written about the bill.",
+    "list": [
+     "The law adds e-cigarettes, vaporisers and their liquids to the goods that may not be imported unless the importer has registered with the tax administration and posted a bond.",
+     "The wording we read names no exception for travellers.",
+     "It also sets a 55% excise tax on the retail price of devices and liquids, with or without nicotine.",
+     "El Dinero reported on 15 June 2026, while it was still a bill, that personal vapes travellers could until then bring freely would be held at ports and airports.",
+     "Source for the report: <a href=\"https://eldinero.com.do/368352/vapes-y-hookahs-solo-podran-ser-traidos-por-importadores-autorizados/\" target=\"_blank\" rel=\"noopener\">El Dinero: vapes only through authorised importers</a>"
+    ]
+   },
+   {
     "h": "🚭 Where vaping is banned in Dominican health sites",
     "p": "Unofficial source: Resolution 000066 of the Ministry of Public Health, signed 16 December 2021, read 27 November 2026 in a copy on the Tobacco Control Laws website (in Spanish, translated by us).",
     "table": {
@@ -7540,9 +7628,17 @@
    [
     "Is there a limit for vape liquid in the Dominican Republic?",
     "The DGA traveller FAQ lists 20 packs of cigarettes, 25 cigars, 200 g of tobacco and 5 litres of alcohol, and does not name e-cigarettes or liquid. Check with Dominican customs."
+   ],
+   [
+    "Can a tourist bring a personal vape to the Dominican Republic now?",
+    "Law 30-26 lets only registered importers bring vapes in, and the text we read names no traveller exception, so ask Dominican customs before you pack one."
    ]
   ],
   "src": [
+   [
+    "https://dgii.gov.do/legislacion/leyesTributarias/Documents/Codigo%20Tributario%20y%20Leyes%20que%20lo%20modifican%20y%20complementan/30-26.pdf",
+    "DGII: Law 30-26 (in Spanish, PDF)"
+   ],
    [
     "https://assets.tobaccocontrollaws.org/uploads/legislation/Dominican%20Republic/Dominican-Republic-Res.-No.-66-2021-native.pdf",
     "Unofficial source: Tobacco Control Laws, copy of Resolution 000066 (PDF, Spanish)"
@@ -7552,7 +7648,19 @@
     "Dirección General de Aduanas - Manual del Viajero"
    ]
   ],
-  "keepSchema": true
+  "keepSchema": true,
+  "travel": "A 2026 law lets only registered importers bring vapes into the Dominican Republic, and the text we read names no traveller exception. Ask Dominican customs before you pack one.",
+  "card": {
+   "status": "warn",
+   "head": "Import rules changed in 2026: check customs.",
+   "lines": [
+    "A 2026 law lets only registered importers bring vapes into the Dominican Republic, and the text we read names no traveller exception.",
+    "Ask Dominican customs before you pack one."
+   ]
+  },
+  "lead": "WHO’s profile lists no general ban on e-cigarettes in the Dominican Republic, but Law 30-26 of 2026 lets only registered importers bring them in.",
+  "ttl": "Vaping in Dominican Republic 2026: Import Rules",
+  "desc": "Vaping in the Dominican Republic: a 2026 law lets only registered importers bring vapes in and names no traveller exception. Ask customs first."
  },
  "LK": {
   "sections": [
@@ -8182,6 +8290,16 @@
  },
  "BG": {
   "sections": [
+   {
+    "h": "🔋 Bulgaria’s ban on disposable vapes",
+    "p": "Unofficial source (news from the French anti-tobacco committee’s site, Génération Sans Tabac), read 28 November 2026.",
+    "list": [
+     "Bulgaria adopted a ban on selling and distributing disposable e-cigarettes at the end of June 2025; it was published on 4 July 2025.",
+     "Its start depended on the European Commission’s review, and the report says the Commission found the ban justified, necessary and proportionate.",
+     "The measure concerns sale and distribution; the report gives no rule for a device a visitor already carries.",
+     "Source: <a href=\"https://www.generationsanstabac.org/en/actualites/la-bulgarie-interdira-les-cigarettes-electroniques-jetables/\" target=\"_blank\" rel=\"noopener\">Génération Sans Tabac: Bulgaria will ban disposable e-cigarettes</a>"
+    ]
+   },
    {
     "h": "🛃 What the Bulgarian Customs Agency says",
     "p": "From the Customs Agency (Agentsiya Mitnitsi) traveller page \"Goods in personal luggage\" (customs.bg, last updated 21 November 2022, read from an archived copy on 24 November 2026) and an Agency press release of 8 September 2026 reported by the Bulgarian news agency BTA.",

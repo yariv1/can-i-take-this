@@ -156,12 +156,12 @@ module.exports = {
       ["Switched off and protected", "Must be switched off and protected from short-circuit and unintentional activation"],
       ["Which devices count", "Power bank, portable charger, battery pack, pocket charger or power station: if its main function is to provide portable power, the rules apply"]
     ],
-    list: ["<strong>Tip from Etihad:</strong> keep the power bank easily accessible.", "<strong>Drone and spare batteries:</strong> up to 100 Wh without approval, 100 to 160 Wh with prior approval, a maximum of two spare batteries, in cabin baggage only."],
+    list: ["<strong>Tip from Etihad:</strong> keep the power bank easily accessible.", "<strong>Drone and spare batteries:</strong> up to 100 Wh without approval, 100 to 160 Wh with prior approval, a maximum of two spare batteries, in cabin baggage only.", "<strong>Where it goes</strong> (Australian edition of the page, Internet Archive copy of March 2026): in economy, in a cabin bag under the seat or in the seat pocket; in First and Business, in the seat storage compartment, not the overhead locker.", "<strong>Smart bags:</strong> allowed only with one removable lithium battery up to 100 Wh, taken out and carried in the cabin; 100 to 160 Wh needs approval, asked at least seven days ahead. Fixed batteries are not allowed.", "<a href=\"https://www.etihad.com/en-au/help/baggage-information/prohibited-items\" target=\"_blank\" rel=\"noopener\">Etihad: Prohibited items (Australian edition)</a>"],
     faq: [
       ["Can I use a power bank on Etihad?", "No. Use of power banks on board is strictly prohibited, including charging devices or the power bank itself from aircraft sockets."],
       ["How many power banks can I take on Etihad?", "Only one per passenger, 100 Wh or less, with the Wh rating clearly marked."]
     ],
-    miss: "where on board the power bank must be stored and the rule for checked baggage."
+    miss: "a rule for checked baggage on the general page."
   }),
   "Wizz Air": build("Wizz Air", {
     short: "Max 1 Power Bank, 100 Wh, No Use in Any Phase of Flight", url: "https://www.wizzair.com/en-gb/help-centre/restricted-items", page: "Restricted items: lithium batteries",

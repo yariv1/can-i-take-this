@@ -142,7 +142,7 @@ module.exports = function (X) {
         ['Airline approval needed?', 'No, according to the list'],
         ['Other medicines, liquids, cold storage?', NP]
       ],
-      extra: steps(['Keep insulin and syringes with you in the cabin.', 'Ask EL AL about other medicines, because its list is silent on them.'])
+      extra: steps(['Keep insulin and syringes with you in the cabin.', 'Ask EL AL about other medicines, because its list is silent on them.']) + "<section class=\"bd-sec\"><h2>Pregnancy and oxygen in El Al’s medical form</h2><p>From the medical clearance form and notes on elal.com (an undated PDF), read 28 November 2026.</p><ul><li>A healthy pregnancy without complications is normally accepted without clearance.</li><li>Clearance, issued within 7 days before travel, is needed if the birth may be less than 4 weeks away, its timing or progress is uncertain, or earlier multiple births or complicated deliveries apply.</li><li>Flying is not recommended in the last month of pregnancy, in the first 7 days after delivery, or for babies under 7 days old; premature babies need medical clearance.</li><li>Passengers needing a regular extra supply of oxygen can have bottles at 2 or 4 litres a minute from El Al, for a charge.</li></ul><p class=\"bd-chk\">Source: <a href=\"https://www.elal.com/media/uyyfge2m/meda-form.pdf\" target=\"_blank\" rel=\"noopener\">EL AL: medical form (PDF)</a></p></section>"
     });
   }
 

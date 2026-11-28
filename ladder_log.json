@@ -345,7 +345,8 @@
  "airline/el-al/medication": {
   "official": [
    "tried 2026-11-16: elal.com dangerous-goods PDF (insulin and syringes YES carry-on and checked, already on page); Children FAQ page (cooler and ice-pack answer) returned HTTP 492 / empty, not read",
-   "read 2026-11-24: Israel Ministry of Health carrying-medication page, read in browser pane"
+   "read 2026-11-24: Israel Ministry of Health carrying-medication page, read in browser pane",
+   "read 28 November 2026: https://www.elal.com/media/uyyfge2m/meda-form.pdf"
   ],
   "reliable": [
    "read: CDC Yellow Book: Travelers with chronic illnesses; Diabetes UK: Travelling with diabetes"
@@ -354,7 +355,7 @@
    "none needed: the destination country sets the medicine rules, not the airline; covered by our per-country pages /medication/into/<country>/ (each read from that country authority or INCB filing) plus INCB travellers guidance",
    "tried 2026-11-17: no readable Israel Ministry of Health or Tax Authority medication page found; search returned third-party guides only"
   ],
-  "date": "2026-11-24"
+  "date": "2026-11-28"
  },
  "airline/emirates/medication": {
   "official": [
@@ -558,7 +559,8 @@
  },
  "airline/jetblue/medication": {
   "official": [
-   "read: JetBlue: Medication; TSA: Medications (pills); TSA: Medications (liquid); TSA: Unused syringes; TSA: Insulin; TSA: Gel ice packs; TSA: Insulin supplies"
+   "read: JetBlue: Medication; TSA: Medications (pills); TSA: Medications (liquid); TSA: Unused syringes; TSA: Insulin; TSA: Gel ice packs; TSA: Insulin supplies",
+   "read 28 November 2026: https://www.jetblue.com/help/medical-devices"
   ],
   "reliable": [
    "regulator/airport/health body of the airline home regime (see air_med_fill.js REG) and Diabetes UK, CDC Yellow Book: read 2026-10-20"
@@ -566,7 +568,7 @@
   "other": [
    "none needed: the destination country sets the medicine rules, not the airline; covered by our per-country pages /medication/into/<country>/ (each read from that country authority or INCB filing) plus INCB travellers guidance"
   ],
-  "date": "2026-11-16"
+  "date": "2026-11-28"
  },
  "airline/kenya-airways/medication": {
   "official": [
@@ -1249,13 +1251,14 @@
  },
  "airline/norwegian/liquids": {
   "official": [
-   "tried 2026-11-19: norwegian.com restricted items in baggage page HTTP 403"
+   "tried 2026-11-19: norwegian.com restricted items in baggage page HTTP 403",
+   "read 28 November 2026: archived https://www.norwegian.com/uk/travel-info/baggage/restricted-items/"
   ],
   "reliable": [
    "read 2026-11-19: Avinor baggage rules page (100 ml, 1 L bag, exemptions, duty-free bag)"
   ],
   "other": [],
-  "date": "2026-11-19"
+  "date": "2026-11-28"
  },
  "food/bahrain": {
   "official": [
@@ -13776,11 +13779,12 @@
  },
  "airline/air-canada/vape-e-cigarette": {
   "official": [
-   "https://www.aircanada.com/us/en/aco/home/plan/baggage/carry-on.html (Additional items tab, full page pasted by user 2026-11-17)"
+   "https://www.aircanada.com/us/en/aco/home/plan/baggage/carry-on.html (Additional items tab, full page pasted by user 2026-11-17)",
+   "read 28 November 2026: Transport Canada advisory https://tc.canada.ca/en/dangerous-goods/safety-advisories/fire-risk-electronic-cigarettes-checked-baggage-board-aircraft"
   ],
   "reliable": [],
   "other": [],
-  "date": "2026-11-17"
+  "date": "2026-11-28"
  },
  "airline/japan-airlines/vape-e-cigarette": {
   "other": [
@@ -14333,13 +14337,15 @@
  },
  "airline/aeromexico/power-bank": {
   "official": [
-   "tried 2026-11-19: world.aeromexico.com lithium batteries page: DNS error (ENOTFOUND); beta.aeromexico.com guide PDF: site error page"
+   "tried 2026-11-19: world.aeromexico.com lithium batteries page: DNS error (ENOTFOUND); beta.aeromexico.com guide PDF: site error page",
+   "read 28 November 2026: airport guide of 2014 already quoted; no AFAC circular found"
   ],
   "reliable": [
-   "read 2026-11-19: AICM passenger guide PDF (2014): lithium batteries banned in checked baggage to the USA; no Wh limit"
+   "read 2026-11-19: AICM passenger guide PDF (2014): lithium batteries banned in checked baggage to the USA; no Wh limit",
+   "read 28 November 2026: https://www.cronica.com.mx/tendencias/2026/10/22/viajas-con-tu-power-bank-en-el-aicm-estas-son-las-reglas-que-debes-cumplir-para-poder-llevar-una-bateria-externa-en-el-aeropuerto/"
   ],
   "other": [],
-  "date": "2026-11-19"
+  "date": "2026-11-28"
  },
  "airline/aer-lingus/power-bank": {
   "official": [
@@ -14734,15 +14740,17 @@
  "country/china/vaping": {
   "official": [
    "read 2026-11-21: Shanghai government English guide, source General Administration of Customs, updated 2025-10-13: over 2 devices, over 6 cartridges or 12 ml liquid, halved from HK/Macao",
-   "read 2026-11-27: Shenzhen smoking control regulation, https://www.sz.gov.cn/zfgb/2019/gb1108/content/post_4963996.html"
+   "read 2026-11-27: Shenzhen smoking control regulation, https://www.sz.gov.cn/zfgb/2019/gb1108/content/post_4963996.html",
+   "read 28 November 2026: no readable official copy of the carrying notice found by search"
   ],
   "reliable": [
-   "WHO country profile read 2026-10-08 (base card)"
+   "WHO country profile read 2026-10-08 (base card)",
+   "read 28 November 2026: http://www.chinanews.com.cn/cj/2022/11-23/9900648.shtml"
   ],
   "other": [
    "Shantou customs guide PDF: certificate error 2026-11-21, not bypassed"
   ],
-  "date": "2026-11-27"
+  "date": "2026-11-28"
  },
  "country/colombia/vaping": {
   "official": [
@@ -14773,7 +14781,8 @@
  },
  "country/cyprus/vaping": {
   "official": [
-   "read 2026-11-21: Cyprus customs traveller allowances page (updated 2020-02-05) and excise general information page: e-liquid EUR 0.12/ml, no traveller ml figure"
+   "read 2026-11-21: Cyprus customs traveller allowances page (updated 2020-02-05) and excise general information page: e-liquid EUR 0.12/ml, no traveller ml figure",
+   "read 28 November 2026: https://www.naac.org.cy/el/faq-en"
   ],
   "reliable": [
    "WHO country profile read 2026-10-08 (base card)",
@@ -14782,7 +14791,7 @@
   "other": [
    "none needed: national customs pages read"
   ],
-  "date": "2026-11-27"
+  "date": "2026-11-28"
  },
  "country/denmark/vaping": {
   "official": [
@@ -14865,7 +14874,8 @@
  "country/italy/vaping": {
   "official": [
    "read 2026-11-22: ADM Carta doganale del viaggiatore July 2025 (pdftotext, full): tobacco and alcohol limits, no vape or nicotine word",
-   "2026-11-24: ADM determination 74240 of 29 Jan 2026 on inhalation liquid tax read"
+   "2026-11-24: ADM determination 74240 of 29 Jan 2026 on inhalation liquid tax read",
+   "read 28 November 2026: https://www.ateneosicuro.unifi.it/upload/sub/pdf/divieto_fumo_normativa/d--lgs--12-gennaio-2016-n--6.pdf"
   ],
   "reliable": [
    "WHO country profile read 2026-10-08 (base card)"
@@ -14873,7 +14883,7 @@
   "other": [
    "none needed: national customs card read"
   ],
-  "date": "2026-11-24"
+  "date": "2026-11-28"
  },
  "country/jamaica/vaping": {
   "official": [
@@ -14892,15 +14902,17 @@
  "country/cambodia/vaping": {
   "official": [
    "Cambodia General Department of Customs and Excise traveller page: not found by search, not read",
-   "read 2026-11-24: Royal Government decision 21 Oct 2025 on electronic smoking devices, English translation PDF hosted by Tobacco Control Laws, via curl"
+   "read 2026-11-24: Royal Government decision 21 Oct 2025 on electronic smoking devices, English translation PDF hosted by Tobacco Control Laws, via curl",
+   "read 28 November 2026: government decision already quoted on the page"
   ],
   "reliable": [
-   "WHO country profile read 2026-10-08 (base card)"
+   "WHO country profile read 2026-10-08 (base card)",
+   "read 28 November 2026: https://english.news.cn/20261007/0249d4846a854f2f9fc581934251fe36/c.html"
   ],
   "other": [
    "read 2026-11-22: GSTHR e-cigarette profile for Cambodia (page updated 2026-11-16, secondary compilation, lower reliability)"
   ],
-  "date": "2026-11-24"
+  "date": "2026-11-28"
  },
  "country/south-korea/vaping": {
   "official": [
@@ -15309,15 +15321,17 @@
  "country/bulgaria/vaping": {
   "official": [
    "customs.bg traveller pages and 2026-01-13 Sofia airport seizure news: connection timeout 2026-11-22",
-   "read 2026-11-24: customs.bg Goods in personal luggage (Wayback) + Customs Agency press release via BTA 8 Sep 2026"
+   "read 2026-11-24: customs.bg Goods in personal luggage (Wayback) + Customs Agency press release via BTA 8 Sep 2026",
+   "read 28 November 2026: customs.bg page already quoted; no readable text of the 2025 amendment found"
   ],
   "reliable": [
-   "WHO country profile read 2026-10-08 (base card)"
+   "WHO country profile read 2026-10-08 (base card)",
+   "read 28 November 2026: https://www.generationsanstabac.org/en/actualites/la-bulgarie-interdira-les-cigarettes-electroniques-jetables/"
   ],
   "other": [
    "read 2026-11-22: GSTHR e-cigarette profile for Bulgaria (page updated 2026-11-16, secondary compilation, lower reliability)"
   ],
-  "date": "2026-11-24"
+  "date": "2026-11-28"
  },
  "country/south-africa/vaping": {
   "official": [
@@ -15350,16 +15364,18 @@
   "official": [
    "read 2026-11-22: DGA Manual del Viajero page FAQ: 20 packs, 25 cigars, 200 g tobacco, 5 l alcohol, restricted list drugs/firearms, no vape word",
    "tried 2026-11-24: WebSearch: no Dominican law on e-cigarettes found; only pending bills (Senate documents), nothing enacted to quote",
-   "tried 2026-11-27: Poder Judicial PDF of Law 16-19 HTTP 403, no Wayback copy"
+   "tried 2026-11-27: Poder Judicial PDF of Law 16-19 HTTP 403, no Wayback copy",
+   "read 28 November 2026: https://dgii.gov.do/legislacion/leyesTributarias/Documents/Codigo%20Tributario%20y%20Leyes%20que%20lo%20modifican%20y%20complementan/30-26.pdf"
   ],
   "reliable": [
    "WHO country profile read 2026-10-08 (base card)",
-   "read 2026-11-27: Tobacco Control Laws copy of Resolution 000066 of 2021, https://assets.tobaccocontrollaws.org/uploads/legislation/Dominican%20Republic/Dominican-Republic-Res.-No.-66-2021-native.pdf"
+   "read 2026-11-27: Tobacco Control Laws copy of Resolution 000066 of 2021, https://assets.tobaccocontrollaws.org/uploads/legislation/Dominican%20Republic/Dominican-Republic-Res.-No.-66-2021-native.pdf",
+   "read 28 November 2026: https://eldinero.com.do/368352/vapes-y-hookahs-solo-podran-ser-traidos-por-importadores-autorizados/"
   ],
   "other": [
    "none needed: national customs page read"
   ],
-  "date": "2026-11-27"
+  "date": "2026-11-28"
  },
  "country/sri-lanka/vaping": {
   "official": [
@@ -15777,13 +15793,14 @@
  },
  "country/austria/plants-seeds": {
   "official": [
-   "read 2026-11-23: Austrian Federal Ministry of Finance, travelling with plants (bmf.gv.at/en) in the browser pane"
+   "read 2026-11-23: Austrian Federal Ministry of Finance, travelling with plants (bmf.gv.at/en) in the browser pane",
+   "read 28 November 2026: https://www.bmf.gv.at/themen/zoll/reise/einfuhrverbote-einfuhrbeschraenkungen/artenschutzrechtliche-beschraenkungen-tiere-pflanzen.html"
   ],
   "reliable": [],
   "other": [
    "none needed"
   ],
-  "date": "2026-11-23"
+  "date": "2026-11-28"
  },
  "airline/etihad-airways/liquids": {
   "official": [
@@ -15817,9 +15834,10 @@
    "none needed"
   ],
   "official": [
-   "read 2026-11-23: MAPA travellers plant page (mapa.gob.es) via curl"
+   "read 2026-11-23: MAPA travellers plant page (mapa.gob.es) via curl",
+   "read 28 November 2026: archived https://sede.agenciatributaria.gob.es/Sede/en_gb/viajeros-trabajadores-desplazados-fronterizos/viajeros/especies-amenazadas-flora-fauna-cites.html"
   ],
-  "date": "2026-11-23"
+  "date": "2026-11-28"
  },
  "country/latvia/plants-seeds": {
   "reliable": [],
@@ -16340,5 +16358,59 @@
   "reliable": [
    "read 28 November 2026: https://www.euronews.com/2026/01/30/liquid-anxiety-which-european-airports-have-scrapped-the-100ml-limit"
   ]
+ },
+ "country/iceland/vaping": {
+  "official": [
+   "read 28 November 2026: https://www.ministryoffinance.is/library/04-Legislation/Act%20on%20electronic%20cigarettes%20and%20refill%20containers%20for%20electronic%20cigarettes%20No%2087%202018%20-%20Copy%20(1).pdf"
+  ],
+  "date": "2026-11-28"
+ },
+ "country/cyprus/tobacco": {
+  "official": [
+   "read 28 November 2026: https://www.naac.org.cy/el/faq-en (cylaw.org refused our reader, not bypassed)"
+  ],
+  "date": "2026-11-28"
+ },
+ "country/slovenia/alcohol": {
+  "official": [
+   "read 28 November 2026: archived https://www.uradni-list.si/glasilo-uradni-list-rs/vsebina/2003-01-0589"
+  ],
+  "date": "2026-11-28"
+ },
+ "airline/eurowings/alcohol": {
+  "official": [
+   "read 28 November 2026: archived https://www.eurowings.com/en/legal-information/general-conditions-of-carriage.html"
+  ],
+  "date": "2026-11-28"
+ },
+ "airline/qatar-airways/alcohol": {
+  "official": [
+   "read 28 November 2026: archived https://www.qatarairways.com/en-qa/legal/conditions-of-carriage.html"
+  ],
+  "date": "2026-11-28"
+ },
+ "airline/philippine-airlines/liquids": {
+  "official": [
+   "read 28 November 2026: PAL page already quoted"
+  ],
+  "date": "2026-11-28",
+  "reliable": [
+   "read 28 November 2026: https://newswav.com/article/strict-compliance-with-liquid-limits-required-A2605_7dkm67"
+  ]
+ },
+ "airline/hawaiian-airlines/liquids": {
+  "official": [
+   "read 28 November 2026: airline carry-on page did not load earlier"
+  ],
+  "date": "2026-11-28",
+  "reliable": [
+   "read 28 November 2026: https://tsa.gov/travel/security-screening/liquids-rule"
+  ]
+ },
+ "airline/etihad-airways/power-bank": {
+  "official": [
+   "read 28 November 2026: archived https://www.etihad.com/en-au/help/baggage-information/prohibited-items"
+  ],
+  "date": "2026-11-28"
  }
 }

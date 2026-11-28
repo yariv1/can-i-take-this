@@ -835,6 +835,15 @@
      "list": [
       "<strong>Not on the page:</strong> the page does not say whether e-cigarettes may go in checked baggage, and it gives no battery size or e-liquid limit."
      ]
+    },
+    {
+     "h": "🍁 Transport Canada’s rule for vapes and spare batteries",
+     "p": "Not from Air Canada: Transport Canada’s safety advisory on e-cigarettes in checked baggage, read 28 November 2026.",
+     "list": [
+      "E-cigarettes must be carried in the cabin, not in checked baggage, because several have started fires by switching on by accident.",
+      "Spare batteries are allowed, in carry-on only, each protected against short circuit, for instance in the original packaging.",
+      "<a href=\"https://tc.canada.ca/en/dangerous-goods/safety-advisories/fire-risk-electronic-cigarettes-checked-baggage-board-aircraft\" target=\"_blank\" rel=\"noopener\">Transport Canada: fire risk of e-cigarettes in checked baggage</a>"
+     ]
     }
    ],
    "faq": [
@@ -845,6 +854,10 @@
     [
      "Can I use my vape on an Air Canada flight?",
      "No. Air Canada allows e-cigarettes only while they remain stowed and unused in the carry-on bag."
+    ],
+    [
+     "Can I check a vape on a flight from Canada?",
+     "No. Transport Canada requires e-cigarettes to travel in the cabin."
     ]
    ],
    "sources": [
@@ -2254,7 +2267,17 @@
       ]
      },
      "list": [
-      "<strong>Not on the page:</strong> Qatar does not say what happens above 70% in this section or whether you can drink your own alcohol on board."
+      "<strong>Not in this section:</strong> a rule above 70%; drinking on board is covered by the conditions below."
+     ]
+    },
+    {
+     "h": "📜 Drinking on board in Qatar Airways’ conditions",
+     "p": "From Qatar Airways’ Conditions of Carriage, in the Internet Archive copy of September 2026; read 28 November 2026.",
+     "list": [
+      "The rules on drinking alcohol on board are kept in separate regulations the airline gives on request.",
+      "Carriage may be refused where impairment from alcohol or drugs causes discomfort to others or a hazard.",
+      "A passenger who ignores crew instructions on alcohol may be restrained, put off the aircraft and prosecuted.",
+      "<a href=\"https://www.qatarairways.com/en-qa/legal/conditions-of-carriage.html\" target=\"_blank\" rel=\"noopener\">Qatar Airways: Conditions of carriage</a>"
      ]
     }
    ],
@@ -6600,6 +6623,16 @@
      "list": [
       "<strong>Not on the page:</strong> Eurowings does not say anything about drinks of 24% or less on this page."
      ]
+    },
+    {
+     "h": "🥂 Your own bottle stays closed on Eurowings",
+     "p": "From Eurowings’ General Conditions of Carriage, articles 7.1 and 11, in the Internet Archive copy of July 2026; read 28 November 2026.",
+     "list": [
+      "Passengers may not consume alcoholic drinks they brought on board themselves (article 11.3).",
+      "Carriage can be refused if drink or drugs make a passenger a risk to themselves, others or property.",
+      "Ignoring crew instructions about alcohol can lead to restraint, removal from the aircraft and prosecution.",
+      "<a href=\"https://www.eurowings.com/en/legal-information/general-conditions-of-carriage.html\" target=\"_blank\" rel=\"noopener\">Eurowings: General Conditions of Carriage</a>"
+     ]
     }
    ],
    "faq": [
@@ -6610,6 +6643,10 @@
     [
      "Can I take strong spirits on Eurowings?",
      "Alcoholic beverages exceeding 70% by volume are prohibited in hand and checked baggage."
+    ],
+    [
+     "Can I drink my own alcohol on Eurowings?",
+     "No. The conditions do not allow passengers to consume drinks they brought on board."
     ]
    ],
    "sources": [
@@ -7464,6 +7501,17 @@
      },
      "list": [
       "<strong>Not on the page:</strong> Norwegian&rsquo;s own wording and its tax-free rules by destination. Ask Norwegian if you transfer."
+     ]
+    },
+    {
+     "h": "✈️ What Norwegian itself says on liquids",
+     "p": "From Norwegian’s “Restricted items in baggage” page (UK edition), in the Internet Archive copy of January 2026; read 28 November 2026.",
+     "list": [
+      "Restrictions can differ with the airport you fly from, so check that airport’s site too.",
+      "Baby food and formula needed on the flight, and medicine needed for the trip, may go over the limits.",
+      "Label the medicine and keep a prescription or medical certificate in your hand baggage.",
+      "With tax-free liquids, check the rules of your destination and of any transit stop.",
+      "<a href=\"https://www.norwegian.com/uk/travel-info/baggage/restricted-items/\" target=\"_blank\" rel=\"noopener\">Norwegian: Restricted items</a>"
      ]
     }
    ],
@@ -18643,6 +18691,16 @@
      "list": [
       "<strong>Not in the guide:</strong> a Wh limit, a number of power banks, and Aeromexico&rsquo;s own rule. Use the TSA rule for US flights and ask Aeromexico for the rest."
      ]
+    },
+    {
+     "h": "🔋 Power banks through Mexico City airport in 2026",
+     "p": "Not from Aeromexico: La Crónica de Hoy (22 October 2026, in Spanish), a news report, read 28 November 2026. It is newer than the airport guide above.",
+     "list": [
+      "Power banks travel only in the cabin and never in checked baggage, kept within reach under the seat, not in the overhead bin.",
+      "They may not be recharged on board or used to charge other devices.",
+      "Up to 100 Wh the report gives two per person; from 100 to 160 Wh two with the airline’s prior approval.",
+      "<a href=\"https://www.cronica.com.mx/tendencias/2026/10/22/viajas-con-tu-power-bank-en-el-aicm-estas-son-las-reglas-que-debes-cumplir-para-poder-llevar-una-bateria-externa-en-el-aeropuerto/\" target=\"_blank\" rel=\"noopener\">La Crónica: power bank rules at Mexico City airport</a>"
+     ]
     }
    ],
    "faq": [
@@ -18653,6 +18711,10 @@
     [
      "Can I use my power bank on a Aeromexico flight?",
      "IATA says power banks must not be recharged from the aircraft power and should not power other devices during taxi, take-off and landing; many airlines ban use entirely, so confirm with Aeromexico."
+    ],
+    [
+     "Can I use a power bank on a flight from Mexico City?",
+     "A 2026 news report says no: neither recharging it nor charging devices from it is allowed on board."
     ]
    ],
    "sources": [
@@ -22925,6 +22987,15 @@
      "list": [
       "<strong>Not on the page:</strong> the section does not give duty-free rules, exemptions for medicine or baby items, or the rule for checked baggage."
      ]
+    },
+    {
+     "h": "🇵🇭 A reminder from Philippine airport security",
+     "p": "Not from PAL: a Newswav news report of a reminder by the Office for Transportation Security (OTS) and the police aviation security group; read 28 November 2026.",
+     "list": [
+      "The officers named perfumes, sprays, deodorant, shaving cream, hair gel, lotion and toothpaste as items stopped when not packed to the rule.",
+      "Baby formula or breast milk above 100 ml for a bottle-fed child must be declared at the checkpoint for inspection.",
+      "<a href=\"https://newswav.com/article/strict-compliance-with-liquid-limits-required-A2605_7dkm67\" target=\"_blank\" rel=\"noopener\">Newswav: strict compliance with liquid limits</a>"
+     ]
     }
    ],
    "faq": [
@@ -23708,6 +23779,16 @@
      "list": [
       "<strong>Not on the page:</strong> Hawaiian Airlines's own rule. Hawaiian Airlines and the airports you use can add stricter limits, so confirm with Hawaiian Airlines before you fly."
      ]
+    },
+    {
+     "h": "🛍️ Duty-free bottles on a connection into the US",
+     "p": "Not from Hawaiian Airlines: the US Transportation Security Administration’s liquids page, read 28 November 2026.",
+     "list": [
+      "Larger duty-free liquids may stay in your carry-on when bought abroad and you are connecting onward in the United States.",
+      "The shop must seal them in a transparent tamper-evident bag that arrives unopened, with the original receipt, bought within the last 48 hours.",
+      "They are screened, and anything that cannot be cleared is refused; the TSA still recommends checking big bottles.",
+      "<a href=\"https://tsa.gov/travel/security-screening/liquids-rule\" target=\"_blank\" rel=\"noopener\">TSA: Liquids, aerosols and gels rule</a>"
+     ]
     }
    ],
    "faq": [
@@ -23718,6 +23799,10 @@
     [
      "Does Hawaiian Airlines allow liquid medicine and baby food over the limit?",
      "The source says the TSA allows exceptions for medically necessary liquids and infant items under its own rules; confirm with Hawaiian Airlines."
+    ],
+    [
+     "Can I keep a duty-free bottle through a US connection?",
+     "Yes, if it is in a sealed tamper-evident bag with the receipt, bought abroad within 48 hours, and it clears screening."
     ]
    ],
    "sources": [
