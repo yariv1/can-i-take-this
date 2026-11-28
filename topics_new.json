@@ -16044,7 +16044,7 @@
    ],
    "keepSchema": true,
    "checked": "22 November 2026",
-   "unofficial": false
+   "unofficial": true
   }
  },
  "Royal Air Maroc": {
@@ -18663,7 +18663,7 @@
    "unofficial": true
   },
   "power": {
-   "answer": "Aeromexico's pages did not load, so this page uses the Mexico City airport (AICM) passenger guide, which tells travellers to the United States that lithium batteries are banned from checked baggage under US rules. The guide is a 2014 file and gives no Wh limits or power bank count.",
+   "answer": "Aeromexico's pages did not load. A news report of 22 October 2026 on Mexico City airport says power banks go in the cabin only, two per person up to 100 Wh and two from 100 to 160 Wh with the airline's approval, with no recharging on board. An older airport guide adds that lithium batteries are banned from checked baggage on flights to the United States.",
    "sections": [
     {
      "h": "🔋 What the Mexico City airport guide says about lithium batteries",
@@ -18719,12 +18719,16 @@
    ],
    "sources": [
     [
+     "https://www.cronica.com.mx/tendencias/2026/10/22/viajas-con-tu-power-bank-en-el-aicm-estas-son-las-reglas-que-debes-cumplir-para-poder-llevar-una-bateria-externa-en-el-aeropuerto/",
+     "Unofficial source: La Crónica de Hoy &mdash; power bank rules at Mexico City airport (22 October 2026)"
+    ],
+    [
      "https://www.aicm.com.mx/informacionalpasajero/Archivos/GuiaAICM2014.pdf",
      "Unofficial source (airport operator): Mexico City airport &mdash; Passenger guide (2014)"
     ]
    ],
    "keepSchema": true,
-   "checked": "19 November 2026",
+   "checked": "28 November 2026",
    "unofficial": true
   }
  },

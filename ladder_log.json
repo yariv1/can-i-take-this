@@ -1227,15 +1227,17 @@
  },
  "airline/kenya-airways/power-bank": {
   "official": [
-   "tried 2026-11-16: kenya-airways.com baggage-restrictions and electronic-devices pages read: no power-bank or lithium-battery rule (only cases with lithium batteries and spillable batteries)"
+   "tried 2026-11-16: kenya-airways.com baggage-restrictions and electronic-devices pages read: no power-bank or lithium-battery rule (only cases with lithium batteries and spillable batteries)",
+   "airline page states no rule or did not load"
   ],
   "reliable": [
-   "IATA passenger lithium-battery guidance (31 Mar 2026): read, already on the page"
+   "IATA passenger lithium-battery guidance (31 Mar 2026): read, already on the page",
+   "read 2026-11-28: card and page text aligned"
   ],
   "other": [
    "none needed: step 2a answered the question"
   ],
-  "date": "2026-11-16"
+  "date": "2026-11-28"
  },
  "airline/ethiopian-airlines/liquids": {
   "official": [
@@ -1800,7 +1802,8 @@
  },
  "country/romania/tobacco": {
   "official": [
-   "tried 2026-11-16: official customs page for Romania: HTTP 403 or connection refused, not read"
+   "tried 2026-11-16: official customs page for Romania: HTTP 403 or connection refused, not read",
+   "read 2026-11-28: card and page text aligned"
   ],
   "reliable": [
    "read: Travel Doc customs information page for Romania (infopages.traveldoc.aero)",
@@ -1809,7 +1812,7 @@
   "other": [
    "none needed: step 2a answered the question"
   ],
-  "date": "2026-11-24"
+  "date": "2026-11-28"
  },
  "country/bulgaria/alcohol": {
   "official": [
@@ -1868,7 +1871,8 @@
  "country/malta/alcohol": {
   "official": [
    "tried 2026-11-16: official customs page for Malta: HTTP 403 or connection refused, not read",
-   "read 2026-11-22: mtca.gov.mt travellers allowances page"
+   "read 2026-11-22: mtca.gov.mt travellers allowances page",
+   "read 2026-11-28: card and page text aligned"
   ],
   "reliable": [
    "read: Travel Doc customs information page for Malta (infopages.traveldoc.aero)"
@@ -1876,7 +1880,7 @@
   "other": [
    "none needed: step 2a answered the question"
   ],
-  "date": "2026-11-22"
+  "date": "2026-11-28"
  },
  "country/malta/tobacco": {
   "official": [
@@ -13063,14 +13067,15 @@
  },
  "airline/azul/alcohol": {
   "official": [
-   "https://voeazul.com.br/us/en/your-trip/plan/luggage/checked-luggage (full English page pasted by user 2026-11-17, section Alcoholic Beverages)"
+   "https://voeazul.com.br/us/en/your-trip/plan/luggage/checked-luggage (full English page pasted by user 2026-11-17, section Alcoholic Beverages)",
+   "read 2026-11-28: card and page text aligned"
   ],
   "reliable": [
    "IATA Dangerous Goods Regulations, Table 2.3.A: read, on the page",
    "read 2026-11-16: customs/authority source for Brazil as recorded in country_unique.json: Source read: Receita Federal, Cota de isenção, duty free e bagagem tributável (in Portuguese). The RTE regime and fines are not explained on the page."
   ],
   "other": [],
-  "date": "2026-11-17"
+  "date": "2026-11-28"
  },
  "airline/aeromexico/alcohol": {
   "reliable": [
@@ -13931,11 +13936,12 @@
  "airline/azul/power-bank": {
   "official": [
    "https://voeazul.com.br/us/en/your-trip/plan/luggage/carry-on-and-personal-luggage (full English page pasted by user 2026-11-17)",
-   "https://voeazul.com.br/us/en/your-trip/plan/luggage/checked-luggage (checked page, pasted 2026-11-17)"
+   "https://voeazul.com.br/us/en/your-trip/plan/luggage/checked-luggage (checked page, pasted 2026-11-17)",
+   "read 2026-11-28: card and page text aligned"
   ],
   "reliable": [],
   "other": [],
-  "date": "2026-11-17"
+  "date": "2026-11-28"
  },
  "airline/azul/liquids": {
   "official": [
@@ -14338,11 +14344,13 @@
  "airline/aeromexico/power-bank": {
   "official": [
    "tried 2026-11-19: world.aeromexico.com lithium batteries page: DNS error (ENOTFOUND); beta.aeromexico.com guide PDF: site error page",
-   "read 28 November 2026: airport guide of 2014 already quoted; no AFAC circular found"
+   "read 28 November 2026: airport guide of 2014 already quoted; no AFAC circular found",
+   "airline page states no rule or did not load"
   ],
   "reliable": [
    "read 2026-11-19: AICM passenger guide PDF (2014): lithium batteries banned in checked baggage to the USA; no Wh limit",
-   "read 28 November 2026: https://www.cronica.com.mx/tendencias/2026/10/22/viajas-con-tu-power-bank-en-el-aicm-estas-son-las-reglas-que-debes-cumplir-para-poder-llevar-una-bateria-externa-en-el-aeropuerto/"
+   "read 28 November 2026: https://www.cronica.com.mx/tendencias/2026/10/22/viajas-con-tu-power-bank-en-el-aicm-estas-son-las-reglas-que-debes-cumplir-para-poder-llevar-una-bateria-externa-en-el-aeropuerto/",
+   "read 2026-11-28: card and page text aligned"
   ],
   "other": [],
   "date": "2026-11-28"
@@ -14674,7 +14682,8 @@
  },
  "country/argentina/vaping": {
   "official": [
-   "read 2026-11-22: argentina.gob.ar news item on Ministry of Health Resolution 549/2026 (prohibition replaced by registry, disposables prohibited); ARCA traveller page not found by search"
+   "read 2026-11-22: argentina.gob.ar news item on Ministry of Health Resolution 549/2026 (prohibition replaced by registry, disposables prohibited); ARCA traveller page not found by search",
+   "read 2026-11-28: card and page text aligned"
   ],
   "reliable": [
    "WHO country profile read 2026-10-08 (base card)"
@@ -14682,7 +14691,7 @@
   "other": [
    "none needed: government page read"
   ],
-  "date": "2026-11-22"
+  "date": "2026-11-28"
  },
  "country/austria/vaping": {
   "official": [
@@ -14928,7 +14937,8 @@
   "official": [
    "read 2026-11-23: Lithuanian Customs \"Coming from third countries\" page (muitine.lrv.lt/en, via Wayback copy; live site 403)",
    "read 2026-11-23: ntakd.lrv.lt e-cigarettes page (archived copy)",
-   "read 28 November 2026: e-seimas consolidated tobacco law: refused our reader (Cloudflare), not bypassed"
+   "read 28 November 2026: e-seimas consolidated tobacco law: refused our reader (Cloudflare), not bypassed",
+   "read 2026-11-28: card and page text aligned"
   ],
   "reliable": [
    "WHO country profile read 2026-10-08 (base card)",
@@ -15012,7 +15022,8 @@
  },
  "country/new-zealand/vaping": {
   "official": [
-   "read 2026-11-22: NZ Customs equipment for smoking or taking drugs page (vaporisers and parts prohibited, medical-device exception) and duty-free shopping page (50 cigarettes / 50 g)"
+   "read 2026-11-22: NZ Customs equipment for smoking or taking drugs page (vaporisers and parts prohibited, medical-device exception) and duty-free shopping page (50 cigarettes / 50 g)",
+   "read 2026-11-28: card and page text aligned"
   ],
   "reliable": [
    "WHO country profile read 2026-10-08 (base card)"
@@ -15020,7 +15031,7 @@
   "other": [
    "none needed: national customs pages read"
   ],
-  "date": "2026-11-22"
+  "date": "2026-11-28"
  },
  "country/oman/vaping": {
   "official": [
@@ -15308,7 +15319,8 @@
  "country/bahrain/vaping": {
   "official": [
    "customs.gov.bh / bahraincustoms.gov.bh: HTTP 403 earlier, not bypassed",
-   "read 2026-11-27: Bahrain Customs duty free page, Wayback 20260208 (live site no answer), https://bahraincustoms.gov.bh/en/duty-free-purchases"
+   "read 2026-11-27: Bahrain Customs duty free page, Wayback 20260208 (live site no answer), https://bahraincustoms.gov.bh/en/duty-free-purchases",
+   "read 2026-11-28: card and page text aligned"
   ],
   "reliable": [
    "read 2026-11-22: Tobacco Control Laws entry for Ministry of Industry and Commerce Decision 38/2013 (title, date, in-effect date 2019-09-17); WHO country profile read 2026-10-08"
@@ -15316,7 +15328,7 @@
   "other": [
    "goodsacrossborders and expat forum seen in search, conflicting, not used"
   ],
-  "date": "2026-11-27"
+  "date": "2026-11-28"
  },
  "country/bulgaria/vaping": {
   "official": [
@@ -15365,7 +15377,8 @@
    "read 2026-11-22: DGA Manual del Viajero page FAQ: 20 packs, 25 cigars, 200 g tobacco, 5 l alcohol, restricted list drugs/firearms, no vape word",
    "tried 2026-11-24: WebSearch: no Dominican law on e-cigarettes found; only pending bills (Senate documents), nothing enacted to quote",
    "tried 2026-11-27: Poder Judicial PDF of Law 16-19 HTTP 403, no Wayback copy",
-   "read 28 November 2026: https://dgii.gov.do/legislacion/leyesTributarias/Documents/Codigo%20Tributario%20y%20Leyes%20que%20lo%20modifican%20y%20complementan/30-26.pdf"
+   "read 28 November 2026: https://dgii.gov.do/legislacion/leyesTributarias/Documents/Codigo%20Tributario%20y%20Leyes%20que%20lo%20modifican%20y%20complementan/30-26.pdf",
+   "read 2026-11-28: card and page text aligned"
   ],
   "reliable": [
    "WHO country profile read 2026-10-08 (base card)",
@@ -15633,19 +15646,21 @@
  },
  "country/malta/cash": {
   "official": [
-   "read 2026-11-22: mtca.gov.mt information to travellers on cash declaration"
+   "read 2026-11-22: mtca.gov.mt information to travellers on cash declaration",
+   "read 2026-11-28: card and page text aligned"
   ],
   "reliable": [],
   "other": [],
-  "date": "2026-11-22"
+  "date": "2026-11-28"
  },
  "country/greece/cash": {
   "official": [
-   "read 2026-11-22: aade.gr cash declaration page (browser pane)"
+   "read 2026-11-22: aade.gr cash declaration page (browser pane)",
+   "read 2026-11-28: card and page text aligned"
   ],
   "reliable": [],
   "other": [],
-  "date": "2026-11-22"
+  "date": "2026-11-28"
  },
  "airline/kenya-airways/perfume-aerosols": {
   "official": [
@@ -15822,11 +15837,12 @@
  },
  "airline/kuwait-airways/power-bank": {
   "official": [
-   "read 2026-11-23: Kuwait Airways baggage restrictions page and batteries FAQ PDF via Wayback copies (live site blocks this IP)"
+   "read 2026-11-23: Kuwait Airways baggage restrictions page and batteries FAQ PDF via Wayback copies (live site blocks this IP)",
+   "read 2026-11-28: card and page text aligned"
   ],
   "reliable": [],
   "other": [],
-  "date": "2026-11-23"
+  "date": "2026-11-28"
  },
  "country/spain/plants-seeds": {
   "reliable": [],
@@ -16361,7 +16377,8 @@
  },
  "country/iceland/vaping": {
   "official": [
-   "read 28 November 2026: https://www.ministryoffinance.is/library/04-Legislation/Act%20on%20electronic%20cigarettes%20and%20refill%20containers%20for%20electronic%20cigarettes%20No%2087%202018%20-%20Copy%20(1).pdf"
+   "read 28 November 2026: https://www.ministryoffinance.is/library/04-Legislation/Act%20on%20electronic%20cigarettes%20and%20refill%20containers%20for%20electronic%20cigarettes%20No%2087%202018%20-%20Copy%20(1).pdf",
+   "read 2026-11-28: card and page text aligned"
   ],
   "date": "2026-11-28"
  },
@@ -16410,6 +16427,180 @@
  "airline/etihad-airways/power-bank": {
   "official": [
    "read 28 November 2026: archived https://www.etihad.com/en-au/help/baggage-information/prohibited-items"
+  ],
+  "date": "2026-11-28"
+ },
+ "airline/royal-air-maroc/power-bank": {
+  "official": [
+   "read 2026-11-28: card and page text aligned"
+  ],
+  "date": "2026-11-28"
+ },
+ "airline/thai-airways/alcohol": {
+  "official": [
+   "read 2026-11-28: card and page text aligned"
+  ],
+  "date": "2026-11-28"
+ },
+ "airline/latam/alcohol": {
+  "official": [
+   "read 2026-11-28: card and page text aligned"
+  ],
+  "date": "2026-11-28"
+ },
+ "country/austria/cash": {
+  "official": [
+   "read 2026-11-28: card and page text aligned"
+  ],
+  "date": "2026-11-28"
+ },
+ "country/croatia/cash": {
+  "official": [
+   "read 2026-11-28: card and page text aligned"
+  ],
+  "date": "2026-11-28"
+ },
+ "country/cyprus/cash": {
+  "official": [
+   "read 2026-11-28: card and page text aligned"
+  ],
+  "date": "2026-11-28"
+ },
+ "country/czechia/cash": {
+  "official": [
+   "read 2026-11-28: card and page text aligned"
+  ],
+  "date": "2026-11-28"
+ },
+ "country/denmark/cash": {
+  "official": [
+   "read 2026-11-28: card and page text aligned"
+  ],
+  "date": "2026-11-28"
+ },
+ "country/estonia/cash": {
+  "official": [
+   "read 2026-11-28: card and page text aligned"
+  ],
+  "date": "2026-11-28"
+ },
+ "country/hungary/cash": {
+  "official": [
+   "read 2026-11-28: card and page text aligned"
+  ],
+  "date": "2026-11-28"
+ },
+ "country/ireland/cash": {
+  "official": [
+   "read 2026-11-28: card and page text aligned"
+  ],
+  "date": "2026-11-28"
+ },
+ "country/latvia/cash": {
+  "official": [
+   "read 2026-11-28: card and page text aligned"
+  ],
+  "date": "2026-11-28"
+ },
+ "country/luxembourg/cash": {
+  "official": [
+   "read 2026-11-28: card and page text aligned"
+  ],
+  "date": "2026-11-28"
+ },
+ "country/netherlands/cash": {
+  "official": [
+   "read 2026-11-28: card and page text aligned"
+  ],
+  "date": "2026-11-28"
+ },
+ "country/portugal/cash": {
+  "official": [
+   "read 2026-11-28: card and page text aligned"
+  ],
+  "date": "2026-11-28"
+ },
+ "country/slovakia/cash": {
+  "official": [
+   "read 2026-11-28: card and page text aligned"
+  ],
+  "date": "2026-11-28"
+ },
+ "country/slovenia/cash": {
+  "official": [
+   "read 2026-11-28: card and page text aligned"
+  ],
+  "date": "2026-11-28"
+ },
+ "country/sweden/cash": {
+  "official": [
+   "read 2026-11-28: card and page text aligned"
+  ],
+  "date": "2026-11-28"
+ },
+ "country/russia/cash": {
+  "official": [
+   "read 2026-11-28: card and page text aligned"
+  ],
+  "date": "2026-11-28"
+ },
+ "country/malaysia/cash": {
+  "official": [
+   "read 2026-11-28: card and page text aligned"
+  ],
+  "date": "2026-11-28"
+ },
+ "country/slovakia/alcohol": {
+  "official": [
+   "read 2026-11-28: card and page text aligned"
+  ],
+  "date": "2026-11-28"
+ },
+ "country/maldives/alcohol": {
+  "official": [
+   "read 2026-11-28: card and page text aligned"
+  ],
+  "date": "2026-11-28"
+ },
+ "country/saudi-arabia/alcohol": {
+  "official": [
+   "read 2026-11-28: card and page text aligned"
+  ],
+  "date": "2026-11-28"
+ },
+ "country/nigeria/alcohol": {
+  "official": [
+   "read 2026-11-28: card and page text aligned"
+  ],
+  "date": "2026-11-28"
+ },
+ "country/kuwait/tobacco": {
+  "official": [
+   "read 2026-11-28: card and page text aligned"
+  ],
+  "date": "2026-11-28"
+ },
+ "country/malaysia/tobacco": {
+  "official": [
+   "read 2026-11-28: card and page text aligned"
+  ],
+  "date": "2026-11-28"
+ },
+ "country/cuba/plants-seeds": {
+  "official": [
+   "read 2026-11-28: card and page text aligned"
+  ],
+  "date": "2026-11-28"
+ },
+ "country/australia/vaping": {
+  "official": [
+   "read 2026-11-28: card and page text aligned"
+  ],
+  "date": "2026-11-28"
+ },
+ "country/switzerland/vaping": {
+  "official": [
+   "read 2026-11-28: card and page text aligned"
   ],
   "date": "2026-11-28"
  }
