@@ -1579,3 +1579,54 @@ No GSC requests made yet.
 - https://canitakethis.co/country/spain/plants-seeds/
 
 No GSC requests made yet.
+
+## Deploy 6bd7ba3020 (2026-11-28)
+
+https://canitakethis.co/airline/aeromexico/power-bank/
+https://canitakethis.co/airline/azul/alcohol/
+https://canitakethis.co/airline/azul/power-bank/
+https://canitakethis.co/airline/kenya-airways/power-bank/
+https://canitakethis.co/airline/kuwait-airways/power-bank/
+https://canitakethis.co/airline/latam/alcohol/
+https://canitakethis.co/airline/royal-air-maroc/power-bank/
+https://canitakethis.co/airline/thai-airways/alcohol/
+https://canitakethis.co/app/
+https://canitakethis.co/country/argentina/vaping/
+https://canitakethis.co/country/australia/vaping/
+https://canitakethis.co/country/austria/cash/
+https://canitakethis.co/country/bahrain/vaping/
+https://canitakethis.co/country/croatia/cash/
+https://canitakethis.co/country/cuba/plants-seeds/
+https://canitakethis.co/country/cyprus/cash/
+https://canitakethis.co/country/czechia/cash/
+https://canitakethis.co/country/denmark/cash/
+https://canitakethis.co/country/dominican-republic/vaping/
+https://canitakethis.co/country/estonia/cash/
+https://canitakethis.co/country/greece/cash/
+https://canitakethis.co/country/hungary/cash/
+https://canitakethis.co/country/iceland/vaping/
+https://canitakethis.co/country/ireland/cash/
+https://canitakethis.co/country/kuwait/tobacco/
+https://canitakethis.co/country/latvia/cash/
+https://canitakethis.co/country/lithuania/vaping/
+https://canitakethis.co/country/luxembourg/cash/
+https://canitakethis.co/country/malaysia/cash/
+https://canitakethis.co/country/malaysia/tobacco/
+https://canitakethis.co/country/maldives/alcohol/
+https://canitakethis.co/country/malta/alcohol/
+https://canitakethis.co/country/malta/cash/
+https://canitakethis.co/country/netherlands/cash/
+https://canitakethis.co/country/new-zealand/vaping/
+https://canitakethis.co/country/nigeria/alcohol/
+https://canitakethis.co/country/portugal/cash/
+https://canitakethis.co/country/romania/tobacco/
+https://canitakethis.co/country/russia/cash/
+https://canitakethis.co/country/saudi-arabia/alcohol/
+https://canitakethis.co/country/slovakia/alcohol/
+https://canitakethis.co/country/slovakia/cash/
+https://canitakethis.co/country/slovenia/cash/
+https://canitakethis.co/country/sweden/cash/
+https://canitakethis.co/country/switzerland/vaping/
+https://canitakethis.co/
+
+No GSC requests made yet.
