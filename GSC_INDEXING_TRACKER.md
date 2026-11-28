@@ -1552,3 +1552,30 @@ No GSC requests made yet.
 - https://canitakethis.co/
 
 No GSC requests made yet.
+
+## Deploy 00e8ef02ea (2026-11-28)
+
+- https://canitakethis.co/airline/aeromexico/power-bank/
+- https://canitakethis.co/airline/air-canada/vape-e-cigarette/
+- https://canitakethis.co/airline/el-al/medication/
+- https://canitakethis.co/airline/etihad-airways/power-bank/
+- https://canitakethis.co/airline/eurowings/alcohol/
+- https://canitakethis.co/airline/hawaiian-airlines/liquids/
+- https://canitakethis.co/airline/jetblue/medication/
+- https://canitakethis.co/airline/norwegian/liquids/
+- https://canitakethis.co/airline/philippine-airlines/liquids/
+- https://canitakethis.co/airline/qatar-airways/alcohol/
+- https://canitakethis.co/country/austria/plants-seeds/
+- https://canitakethis.co/country/bulgaria/vaping/
+- https://canitakethis.co/country/cambodia/vaping/
+- https://canitakethis.co/country/china/vaping/
+- https://canitakethis.co/country/cyprus/tobacco/
+- https://canitakethis.co/country/cyprus/vaping/
+- https://canitakethis.co/country/dominican-republic/
+- https://canitakethis.co/country/dominican-republic/vaping/
+- https://canitakethis.co/country/iceland/vaping/
+- https://canitakethis.co/country/italy/vaping/
+- https://canitakethis.co/country/slovenia/alcohol/
+- https://canitakethis.co/country/spain/plants-seeds/
+
+No GSC requests made yet.
