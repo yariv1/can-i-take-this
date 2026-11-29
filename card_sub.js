@@ -75,6 +75,7 @@ const R = {
     [/permit/i, 'Permit needed'],
     [/licence/i, 'A licence may be needed'],
     [/strength/i, 'Depends on the strength'],
+    [/pages differ/i, 'Official pages differ'],
     [/who you are/i, 'Depends on who you are'],
     [/conditions/i, 'Conditions apply']
   ],

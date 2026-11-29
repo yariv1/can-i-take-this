@@ -79,7 +79,7 @@
  "/food/iceland/": "2026-10-13",
  "/food/argentina/": "2026-11-09",
  "/food/serbia/": "2026-10-13",
- "/": "2026-10-13",
+ "/": "2026-11-29",
  "/airline/austrian/alcohol/": "2026-11-25",
  "/airline/indigo/medication/": "2026-11-28",
  "/airline/swiss/perfume-aerosols/": "2026-11-25",
@@ -1629,7 +1629,7 @@
  "/country/nigeria/alcohol/": "2026-11-28",
  "/medication/cbd-oil/japan/": "2026-11-28",
  "/medication/vicks-inhaler/japan/": "2026-11-28",
- "/medication/into/japan/": "2026-11-28",
+ "/medication/into/japan/": "2026-11-29",
  "/medication/benadryl/bahrain/": "2026-11-28",
  "/medication/into/bahrain/": "2026-11-28",
  "/medication/benadryl/belgium/": "2026-11-28",
@@ -1797,5 +1797,7 @@
  "/medication/vicks-inhaler/thailand/": "2026-11-28",
  "/medication/vicks-inhaler/ukraine/": "2026-11-28",
  "/medication/vicks-inhaler/united-kingdom/": "2026-11-28",
- "/medication/vicks-inhaler/vietnam/": "2026-11-28"
+ "/medication/vicks-inhaler/vietnam/": "2026-11-28",
+ "/medication/sudafed/japan/": "2026-11-29",
+ "/blog/banned-medications-by-country-2026/": "2026-11-29"
 }
