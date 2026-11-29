@@ -1,12 +1,12 @@
 ## SESSION 64 HANDOFF (2026-11-29, end of session 63) - READ FIRST, OVERRIDES EVERY OLDER BLOCK
 
 ### 0. FIRST REPLY OF THE NEXT SESSION
-One rules line + the 3 Synced bullets below, max 120 words, NO question, then start NEXT STEP 1 at once. Never ask "what are we working on". First tool call of any work = `update_plan` in the same message.
+One rules line + the 3 Synced bullets below (bullets max 120 words), NO question, then start NEXT STEP 1 at once. Never ask "what are we working on". First tool call of any work = `update_plan` in the same message.
 
 Rules line: "I read: zero narration, short bullets; official -> unofficial (named, labelled) -> global on every page, never stop at 'blocked'; no duplicated pages and users keep every answer; never change a layout without asking; no JavaScript in the pane; no noindex, no raised limits, no hooks, one session; deploy and GSC requests only on your word."
 
 **Synced bullets**
-1. **State:** all deployed. Content commit `5d5a156b09`, tracker `d9bfbed011`, plus this docs-only handoff commit. QA gate 39/39. 0 pages at 60%+ duplicate (7 at 55-58%).
+1. **State:** all deployed. Content commit `5d5a156b09`, tracker `d9bfbed011`, docs-only handoff commit `7c4a80ec6d` plus one small docs fix on top (local = origin/main). QA gate 39/39. 0 pages at 60%+ duplicate (7 at 55-58%).
 2. **Last work:** pets pages: dog-only and cat-only rules now sit on their own card (23 pages). Before that: wrong answer cards fixed, medication buttons restored.
 3. **Now:** wrong facts first (Japan Sudafed, Nepal vaping, food cards, shared pet cards). Open for your yes: Maldives dog card "not allowed". Cork liquid limit re-check early December. AdSense re-request not before 2026-12-08.
 
@@ -31,7 +31,7 @@ Rules line: "I read: zero narration, short bullets; official -> unofficial (name
 
 ### 4. NEXT STEPS, IN ORDER (start at 1 without asking)
 1. **Wrong or doubtful facts (read the sources, fix locally, no deploy):**
-   a. Japan Sudafed: Japan's Miami consulate page lists it as prohibited; our card gives the NCD "10% or less" permission. Check and correct.
+   a. Japan Sudafed: Japan's Miami consulate page (https://www.miami.us.emb-japan.go.jp/itpr_en/medication.html) lists it as prohibited; our card says only products over 10% pseudoephedrine need permission (the Narcotics Control Department list excludes 10% or less). Read both, then correct or state the conflict.
    b. Nepal vaping card against a 2025 court ruling (noted, never resolved).
    c. Food cards (`FOODD` / `foodCountryVerdict`): on 11-28 compared only on sources and quantities, not against full page text.
    d. Pets: 54 of 85 pages still show the same text on dog and cat cards. Text names no single animal; sources were NOT re-read to confirm the rule covers both.
