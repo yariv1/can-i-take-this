@@ -6,28 +6,28 @@ One rules line + the 3 Synced bullets below (bullets max 120 words), NO question
 Rules line: "I read: zero narration, short bullets; official -> unofficial (named, labelled) -> global on every page, never stop at 'blocked'; no duplicated pages and users keep every answer; never change a layout without asking; no JavaScript in the pane; no noindex, no raised limits, no hooks, one session; deploy and GSC requests only on your word."
 
 **Synced bullets**
-1. **State:** all deployed. Content commit `5d5a156b09`, tracker `d9bfbed011`, docs-only handoff commit `7c4a80ec6d` plus one small docs fix on top (local = origin/main). QA gate 39/39. 0 pages at 60%+ duplicate (7 at 55-58%).
+1. **State:** all deployed. Content commit `5d5a156b09`, tracker `d9bfbed011`, docs-only handoff commit `7c4a80ec6d` plus small docs fixes on top (local = origin/main). QA gate 39/39. 0 pages at 60%+ duplicate (7 at 55-58%).
 2. **Last work:** pets pages: dog-only and cat-only rules now sit on their own card (23 pages). Before that: wrong answer cards fixed, medication buttons restored.
 3. **Now:** wrong facts first (Japan Sudafed, Nepal vaping, food cards, shared pet cards). Open for your yes: Maldives dog card "not allowed". Cork liquid limit re-check early December. AdSense re-request not before 2026-12-08.
 
-### 1. HIS RULES, VERBATIM (pasted twice in session 63; also in parent folder `no naarations.txt`)
+### 1. THE USER'S RULES, VERBATIM (pasted twice in session 63; also in parent folder `no naarations.txt`)
 > "reminding you - NO NARRATIONS, NO DESCRIPTIONS WHEN WRITING CODE OR "THINKING", DO NOT DESCRIBE EVERY MOVE YOU MAKE, AVOID UNNESSESARY TEXT - all happening in the background. you write ONLY if you have a question or something to clear with me. ignore the app if its telling you that the user (me) didnt hear from you while you are working (!!) DO NOT VIOLATE THIS RULE! keep your answers SHORT, PRECISE and TO THE POINT (!) ... better to point out in short bullets, and only the ones that really matter! be economic on tokens! work fast and efficient! reminding you - the source fallback workflow: official -> unofficial -> based on global rules; lock these rules for this session and do not let have to remind this again (!) continue with the worst pages. no working in parallel sessions/chats."
 
 ### 2. HARD RULES (all still in force)
-- **Silence:** NOTHING between tool calls, also when the app says "the user hasn't heard from you". Violated again 2026-11-28; he interrupted: "stop violating it!!". One final message only.
-- **Ladder** on every page: official -> unofficial (reliable named third party, labelled) -> global. Never end at "blocked" / "stuck on sources" (he corrected this twice on 11-24). curl -> pane -> Wayback -> unofficial -> global; log each step in `ladder_log.json`.
-- **Never change a layout or designed element without asking.** 2026-11-28 disaster: our 11-15 commit had turned medication country pages from one BUTTON per medicine into stacked cards; he was furious. Restored. Medication hubs are BUTTONS. A content or duplicate task never justifies a layout change.
+- **Silence:** NOTHING between tool calls, also when the app says "the user hasn't heard from you". Violated again 2026-11-28; the user interrupted: "stop violating it!!". One final message only.
+- **Ladder** on every page: official -> unofficial (reliable named third party, labelled) -> global. Never end at "blocked" / "stuck on sources" (the user corrected this twice on 11-24). curl -> pane -> Wayback -> unofficial -> global; log each step in `ladder_log.json`.
+- **Never change a layout or designed element without asking.** 2026-11-28 disaster: our 11-15 commit had turned medication country pages from one BUTTON per medicine into stacked cards; the user was furious. Restored. Medication hubs are BUTTONS. A content or duplicate task never justifies a layout change.
 - No duplicated pages AND the user still gets every answer; cut repeated wording, never needed information; say what was removed. Never delete pages. No noindex. Never raise duplicate limits. Worst first: wrong fact > duplicate share > generic text.
 - NO JavaScript in the browser pane. Never bypass CAPTCHA / Cloudflare / region ban / bot check. If a pane navigation to an external site is denied, do not retry that site in the pane.
 - Search snippets are not sources; read the page. OFFICIAL label only if the page read states the rule. Same mistake -> fix everywhere.
 - NO HOOKS EVER (`.claude/settings.json` is `{"hooks": {}}`; leave it). ONE session, no child agents.
-- Deploy only on "deploy". GSC requests only on his word. >40 pages changing SEO fields needs written approval. AdSense re-request NOT before 2026-12-08.
+- Deploy only on "deploy". GSC requests only on their word. >40 pages changing SEO fields needs written approval. AdSense re-request NOT before 2026-12-08.
 - Never report a number from a check that normalises away the difference being measured (session 63: said 5 identical pet pages, the truth was 74).
-- Card subtitles must say something (he rejected "Read the rule below."). Rules in `card_sub.js`; a card headline decides the subtitle, so check the subtitle after changing a headline.
-- Every reply that changed files: preview links (live links after deploy), a `QA:` line and one `ADSENSE:` line. He/they review previews. Use they/them for the user. User email private.
+- Card subtitles must say something (the user rejected "Read the rule below."). Rules in `card_sub.js`; a card headline decides the subtitle, so check the subtitle after changing a headline.
+- Every reply that changed files: preview links (live links after deploy), a `QA:` line and one `ADSENSE:` line. The user reviews previews themselves. Use they/them for the user. User email private.
 
-### 3. HOW HE WORKS (rhythm that worked)
-"next pages" / "continue" = research + patch script `dup_work/bNN.py` (next = **b89.py**) -> build -> audits -> QA gate -> preview links -> ask to deploy. "Deploy" = full sequence (section 8) -> report. Work in big batches ("bigger bulks", "why did you do only one page?"). When he asks "what did you do / yes or no", answer short and direct first.
+### 3. HOW THE USER WORKS (rhythm that worked)
+"next pages" / "continue" = research + patch script `dup_work/bNN.py` (next = **b89.py**) -> build -> audits -> QA gate -> preview links -> ask to deploy. "Deploy" = full sequence (section 8) -> report. Work in big batches ("bigger bulks", "why did you do only one page?"). When they ask "what did you do / yes or no", answer short and direct first.
 
 ### 4. NEXT STEPS, IN ORDER (start at 1 without asking)
 1. **Wrong or doubtful facts (read the sources, fix locally, no deploy):**
@@ -40,12 +40,12 @@ Rules line: "I read: zero narration, short bullets; official -> unofficial (name
 2. **Cork Airport liquid limit:** re-check early December (new security area; affects Aer Lingus and Ryanair pages + home app).
 3. **Duplicate tier 55-58% (all country main pages):** Latvia 58, Czechia 58, Greece 57, Cyprus 57, Finland 56, Estonia 55, Lithuania 55. Then 50-54%: Bulgaria 54, Denmark 54, Germany 52, Copa perfume 51, Belgium 50, Icelandair power-bank 50, Denmark tobacco 50, Costa Rica vaping 50, Cambodia pets 50.
 
-### 5. OPEN, NEEDS HIS YES (do not do without it)
-- **Maldives dog card** says "Some rules apply / Animal or breed bans apply" while dogs are strictly prohibited; proposed: show "not allowed" on that card. This was my last question; he asked for the handoff instead, so it is UNANSWERED.
+### 5. OPEN, NEEDS THE USER'S YES (do not do without it)
+- **Maldives dog card** says "Some rules apply / Animal or breed bans apply" while dogs are strictly prohibited; proposed: show "not allowed" on that card. This was my last question; the user asked for the handoff instead, so it is UNANSWERED.
 - GSC recrawl requests: none made for any session 63 deploy (URLs listed per deploy in `GSC_INDEXING_TRACKER.md`). Recommended before the AdSense re-request.
 - Power-bank pages share meta descriptions (21 + 12 + 8 + 7 pages with the same text); recommended 11-27, not done (SEO field change).
-- `assets/og-default.png` does not exist (pages without own image get no og:image); needs a designed image from him.
-- Merging identical dog/cat cards into one card = layout change; not proposed to do without his order.
+- `assets/og-default.png` does not exist (pages without own image get no og:image); needs a designed image from the user.
+- Merging identical dog/cat cards into one card = layout change; not proposed to do without their order.
 
 ### 6. NOT IMPORTANT NOW
 New features, UI/design changes, blog articles, translation, TradingView/other topics, lowering pages already under 50%. Unsourced gaps with no new source found (Jordan vaping, Bulgaria plants, Oman Air and Arkia own pages, Cambodia pets: pet cards allow official sources only). Later amendments of Danish, Indian, Bulgarian texts and Polish regulation after 2014 unchecked.
