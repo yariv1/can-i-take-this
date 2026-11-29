@@ -165,8 +165,8 @@ body{margin:0;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,
 .hdr-blog-link{font-family:Inter,sans-serif;font-size:14px;font-weight:600;color:var(--muted);text-decoration:none;padding:6px 10px;border:1px solid var(--line);border-radius:999px;background:var(--surface);transition:color .18s,border-color .18s}.hdr-blog-link:hover{color:var(--accent);border-color:var(--accent)}.topbar-right{display:flex;align-items:center;gap:6px}
 /* first-visit screen (home page only, DS 8.63) */
 .intro{display:none}html.intro-on .intro{display:block}html.intro-on .wrap{min-height:100vh}
-html.intro-on :is(#seg,#bagBlock,#catLabel,#cats,#subArea,#itemBlock,#animalBlock,#passWrap){display:none!important}
-html.intro-on #introHow,html:not(.is-home) #introHow{display:none}#introHow{float:right;padding:5px 0}
+html.intro-on :is(#seg,#bagBlock,#catLabel,#cats,#subArea,#itemBlock,#animalBlock,#passWrap,.hguides,.seo>:not(footer)){display:none!important}
+html.intro-on #introHow,html:not(.is-home) #introHow{display:none}.via{display:flex;flex-wrap:wrap;align-items:center}.via .via-row{order:3;width:100%}#introHow{order:2;margin-left:auto;padding:6px 2px}
 .intro-h{font-size:42px;line-height:1.2;font-weight:700;letter-spacing:-.5px;margin:50px 0 16px;color:var(--text)}
 .intro-sub{font-size:21px;line-height:1.25;color:var(--muted);margin:0 0 24px}.intro-sub b{color:var(--text);font-weight:400}
 .isteps{list-style:none;margin:0;padding:0 0 40px;display:flex;border-bottom:1px solid var(--line)}
@@ -177,7 +177,9 @@ html.intro-on #introHow,html:not(.is-home) #introHow{display:none}#introHow{floa
 .intro-link{background:none;border:0;padding:0;color:var(--accent);font:600 14px 'Inter',sans-serif;cursor:pointer}.intro-link:hover{text-decoration:underline}
 .name.ph{color:var(--muted)}#countryTrigger.ph{padding:32px 7px 7px}#countryTrigger.ph+.chev{display:none}
 .phin{display:block;width:100%;border:1px solid var(--line);background:var(--bg);border-radius:9px;padding:8px 12px;font-size:14px;color:var(--muted)}
-@media(max-width:640px){.intro-h{font-size:28px;margin:22px 0 10px}.intro-sub{font-size:16px;line-height:1.35;margin-bottom:14px}.isteps{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding-bottom:20px}.isteps li{width:auto;min-height:0;margin:0}.isteps li+li::before{content:none}.intro-start{margin:16px 0 10px}}
+@media(max-width:640px){.intro-h{font-size:28px;margin:22px 0 10px}.intro-sub{font-size:16px;line-height:1.35;margin-bottom:14px}.isteps{overflow-x:auto;overscroll-behavior-x:contain;margin:0 -18px;padding:0 18px;border:0}.isteps li{flex:none;width:116px;min-height:98px;margin-right:19px}.isteps li+li::before{content:"\2794";width:19px;font-size:18px}.intro-start{margin:40px 0 10px;padding-top:36px;border-top:1px solid var(--line)}}
+@media(max-width:640px) and (hover:none){.isteps{scrollbar-width:none}.isteps::-webkit-scrollbar{display:none}}
+@media(max-width:640px) and (hover:hover){.isteps::-webkit-scrollbar{height:16px}.isteps::-webkit-scrollbar-track{background:var(--surface);border-radius:999px}.isteps::-webkit-scrollbar-thumb{background:#2F416A;border:4px solid transparent;background-clip:padding-box;border-radius:999px}.isteps::-webkit-scrollbar-thumb:hover{background:var(--accent);background-clip:padding-box}.isteps::-webkit-scrollbar-button{display:none}@supports not selector(::-webkit-scrollbar){.isteps{scrollbar-width:thin;scrollbar-color:#2F416A var(--surface)}}}
 </style></head><body>
 <script>(function(){try{var p=location.pathname;if((p!=='/'&&p!=='/index.html')||/jsdom/i.test(navigator.userAgent))return;var d=document.documentElement,q=location.search,s=localStorage;d.classList.add('is-home');if(/[?&]intro=0/.test(q))return;if(/[?&]intro=1/.test(q)||(!location.hash&&!s.getItem('citt_seen')&&(s.getItem('citt_intro')||!s.getItem('citt-theme')))){s.setItem('citt_intro','1');d.classList.add('intro-on');}}catch(e){}})();</script>
 <div class="wrap">
@@ -190,7 +192,7 @@ html.intro-on #introHow,html:not(.is-home) #introHow{display:none}#introHow{floa
   <div class="intro" id="intro">
     <h2 class="intro-h">Hi. This is not another flight search engine :)</h2>
     <p class="intro-sub"><b>4 easy steps</b> will give you the answer on <b>what you can or can&rsquo;t take with you</b>, on the plane or into a country.</p>
-    <ol class="isteps"><li><span>1</span>Which airline, from where, where to</li><li><span>2</span>On the plane OR into a country?</li><li><span>3</span>Carry-on or checked bag? (on the plane)</li><li><span>4</span>Which item?</li></ol>
+    <ol class="isteps"><li><span>1</span>Which airline, from where, where to</li><li><span>2</span>On the plane OR into a country?</li><li><span>3</span>Carry-on OR checked-in bag?</li><li><span>4</span>Which item?</li></ol>
     <div class="intro-start"><b>Start here &darr;</b><button type="button" class="intro-link" id="introSkip">Show everything</button></div>
   </div>
 
