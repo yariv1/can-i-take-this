@@ -2586,3 +2586,8 @@ No GSC requests made yet.
 - https://canitakethis.co/
 - https://canitakethis.co/app/
 No GSC requests made yet.
+
+## Deploy 8272173286 (2026-11-29)
+- https://canitakethis.co/
+- https://canitakethis.co/app/
+No GSC requests made yet.
