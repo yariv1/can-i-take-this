@@ -2581,3 +2581,8 @@ No GSC requests made yet.
 - https://canitakethis.co/medication/wegovy/japan/
 - https://canitakethis.co/medication/xanax/japan/
 No GSC requests made yet.
+
+## Deploy 67efce4ebe (2026-11-29)
+- https://canitakethis.co/
+- https://canitakethis.co/app/
+No GSC requests made yet.
