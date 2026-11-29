@@ -2552,3 +2552,32 @@ No GSC requests made yet.
 - https://canitakethis.co/pets/thailand/
 
 No GSC requests made yet.
+
+## Deploy cf1c836670 (2026-11-29)
+- https://canitakethis.co/app/
+- https://canitakethis.co/blog/banned-medications-by-country-2026/
+- https://canitakethis.co/
+- https://canitakethis.co/medication/adderall/japan/
+- https://canitakethis.co/medication/ambien/japan/
+- https://canitakethis.co/medication/ativan/japan/
+- https://canitakethis.co/medication/benadryl/japan/
+- https://canitakethis.co/medication/cbd-oil/japan/
+- https://canitakethis.co/medication/codeine/japan/
+- https://canitakethis.co/medication/insulin/japan/
+- https://canitakethis.co/medication/into/japan/
+- https://canitakethis.co/medication/klonopin/japan/
+- https://canitakethis.co/medication/morphine/japan/
+- https://canitakethis.co/medication/mounjaro/japan/
+- https://canitakethis.co/medication/oxycontin/japan/
+- https://canitakethis.co/medication/ozempic/japan/
+- https://canitakethis.co/medication/provigil/japan/
+- https://canitakethis.co/medication/ritalin/japan/
+- https://canitakethis.co/medication/suboxone/japan/
+- https://canitakethis.co/medication/sudafed/japan/
+- https://canitakethis.co/medication/tramadol/japan/
+- https://canitakethis.co/medication/valium/japan/
+- https://canitakethis.co/medication/vicks-inhaler/japan/
+- https://canitakethis.co/medication/vyvanse/japan/
+- https://canitakethis.co/medication/wegovy/japan/
+- https://canitakethis.co/medication/xanax/japan/
+No GSC requests made yet.
