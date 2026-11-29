@@ -5,7 +5,8 @@ var fail=[];function bad(m){fail.push(m);}
 ['canitakethis.html','index.html','app/index.html'].forEach(function(f){
   var s=fs.readFileSync(path.join(__dirname,f),'utf8');
   ['id="fromCombo"','id="fromTrigger"','id="fromSearch"','id="fromList"','Type a country name','var TZC=','function initFrom','function isDomestic','function pickFrom','from:initFrom()'].forEach(function(k){if(s.indexOf(k)<0)bad(f+' missing '+k);});
-  if(/localStorage\.(get|set)Item\('citt_from'/.test(s)){var re=/try\{[^}]*localStorage\.(get|set)Item\('citt_from'/g;var n=(s.match(/localStorage\.(get|set)Item\('citt_from'/g)||[]).length,t=(s.match(re)||[]).length;if(n!==t)bad(f+' citt_from storage outside try/catch');}else bad(f+' no persistence');
+  if(/localStorage\.(get|set)Item\('citt_from'/.test(s))bad(f+' departure pick must not outlive the tab');
+  if(/sessionStorage\.(get|set)Item\('citt_from'/.test(s)){var re=/try\{[^}]*sessionStorage\.(get|set)Item\('citt_from'/g;var n=(s.match(/sessionStorage\.(get|set)Item\('citt_from'/g)||[]).length,t=(s.match(re)||[]).length;if(n!==t)bad(f+' citt_from storage outside try/catch');}else bad(f+' no persistence');
 });
 var s=fs.readFileSync(path.join(__dirname,'canitakethis.html'),'utf8');
 var tzc=s.match(/var TZC='([^']+)'/);if(!tzc)bad('TZC not found');else{
