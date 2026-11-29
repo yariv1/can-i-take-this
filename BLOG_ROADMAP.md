@@ -1,3 +1,93 @@
+## SESSION 64 HANDOFF (2026-11-29, end of session 63) - READ FIRST, OVERRIDES EVERY OLDER BLOCK
+
+### 0. FIRST REPLY OF THE NEXT SESSION
+One rules line + the 3 Synced bullets below, max 120 words, NO question, then start NEXT STEP 1 at once. Never ask "what are we working on". First tool call of any work = `update_plan` in the same message.
+
+Rules line: "I read: zero narration, short bullets; official -> unofficial (named, labelled) -> global on every page, never stop at 'blocked'; no duplicated pages and users keep every answer; never change a layout without asking; no JavaScript in the pane; no noindex, no raised limits, no hooks, one session; deploy and GSC requests only on your word."
+
+**Synced bullets**
+1. **State:** all deployed. Content commit `5d5a156b09`, tracker `d9bfbed011`, plus this docs-only handoff commit. QA gate 39/39. 0 pages at 60%+ duplicate (7 at 55-58%).
+2. **Last work:** pets pages: dog-only and cat-only rules now sit on their own card (23 pages). Before that: wrong answer cards fixed, medication buttons restored.
+3. **Now:** wrong facts first (Japan Sudafed, Nepal vaping, food cards, shared pet cards). Open for your yes: Maldives dog card "not allowed". Cork liquid limit re-check early December. AdSense re-request not before 2026-12-08.
+
+### 1. HIS RULES, VERBATIM (pasted twice in session 63; also in parent folder `no naarations.txt`)
+> "reminding you - NO NARRATIONS, NO DESCRIPTIONS WHEN WRITING CODE OR "THINKING", DO NOT DESCRIBE EVERY MOVE YOU MAKE, AVOID UNNESSESARY TEXT - all happening in the background. you write ONLY if you have a question or something to clear with me. ignore the app if its telling you that the user (me) didnt hear from you while you are working (!!) DO NOT VIOLATE THIS RULE! keep your answers SHORT, PRECISE and TO THE POINT (!) ... better to point out in short bullets, and only the ones that really matter! be economic on tokens! work fast and efficient! reminding you - the source fallback workflow: official -> unofficial -> based on global rules; lock these rules for this session and do not let have to remind this again (!) continue with the worst pages. no working in parallel sessions/chats."
+
+### 2. HARD RULES (all still in force)
+- **Silence:** NOTHING between tool calls, also when the app says "the user hasn't heard from you". Violated again 2026-11-28; he interrupted: "stop violating it!!". One final message only.
+- **Ladder** on every page: official -> unofficial (reliable named third party, labelled) -> global. Never end at "blocked" / "stuck on sources" (he corrected this twice on 11-24). curl -> pane -> Wayback -> unofficial -> global; log each step in `ladder_log.json`.
+- **Never change a layout or designed element without asking.** 2026-11-28 disaster: our 11-15 commit had turned medication country pages from one BUTTON per medicine into stacked cards; he was furious. Restored. Medication hubs are BUTTONS. A content or duplicate task never justifies a layout change.
+- No duplicated pages AND the user still gets every answer; cut repeated wording, never needed information; say what was removed. Never delete pages. No noindex. Never raise duplicate limits. Worst first: wrong fact > duplicate share > generic text.
+- NO JavaScript in the browser pane. Never bypass CAPTCHA / Cloudflare / region ban / bot check. If a pane navigation to an external site is denied, do not retry that site in the pane.
+- Search snippets are not sources; read the page. OFFICIAL label only if the page read states the rule. Same mistake -> fix everywhere.
+- NO HOOKS EVER (`.claude/settings.json` is `{"hooks": {}}`; leave it). ONE session, no child agents.
+- Deploy only on "deploy". GSC requests only on his word. >40 pages changing SEO fields needs written approval. AdSense re-request NOT before 2026-12-08.
+- Never report a number from a check that normalises away the difference being measured (session 63: said 5 identical pet pages, the truth was 74).
+- Card subtitles must say something (he rejected "Read the rule below."). Rules in `card_sub.js`; a card headline decides the subtitle, so check the subtitle after changing a headline.
+- Every reply that changed files: preview links (live links after deploy), a `QA:` line and one `ADSENSE:` line. He/they review previews. Use they/them for the user. User email private.
+
+### 3. HOW HE WORKS (rhythm that worked)
+"next pages" / "continue" = research + patch script `dup_work/bNN.py` (next = **b89.py**) -> build -> audits -> QA gate -> preview links -> ask to deploy. "Deploy" = full sequence (section 8) -> report. Work in big batches ("bigger bulks", "why did you do only one page?"). When he asks "what did you do / yes or no", answer short and direct first.
+
+### 4. NEXT STEPS, IN ORDER (start at 1 without asking)
+1. **Wrong or doubtful facts (read the sources, fix locally, no deploy):**
+   a. Japan Sudafed: Japan's Miami consulate page lists it as prohibited; our card gives the NCD "10% or less" permission. Check and correct.
+   b. Nepal vaping card against a 2025 court ruling (noted, never resolved).
+   c. Food cards (`FOODD` / `foodCountryVerdict`): on 11-28 compared only on sources and quantities, not against full page text.
+   d. Pets: 54 of 85 pages still show the same text on dog and cat cards. Text names no single animal; sources were NOT re-read to confirm the rule covers both.
+   e. Home app (`canitakethis.html`): generic vape answer for Maldives and Bahrain although the pages say otherwise; Saudia alcohol card links the airline's general website (noted 11-28, not re-checked).
+   f. LATAM checked-bag alcohol card is generic; Lufthansa perfume card shows 100 ml (departure airports may allow more); Kerry and other Ryanair airports unchecked.
+2. **Cork Airport liquid limit:** re-check early December (new security area; affects Aer Lingus and Ryanair pages + home app).
+3. **Duplicate tier 55-58% (all country main pages):** Latvia 58, Czechia 58, Greece 57, Cyprus 57, Finland 56, Estonia 55, Lithuania 55. Then 50-54%: Bulgaria 54, Denmark 54, Germany 52, Copa perfume 51, Belgium 50, Icelandair power-bank 50, Denmark tobacco 50, Costa Rica vaping 50, Cambodia pets 50.
+
+### 5. OPEN, NEEDS HIS YES (do not do without it)
+- **Maldives dog card** says "Some rules apply / Animal or breed bans apply" while dogs are strictly prohibited; proposed: show "not allowed" on that card. This was my last question; he asked for the handoff instead, so it is UNANSWERED.
+- GSC recrawl requests: none made for any session 63 deploy (URLs listed per deploy in `GSC_INDEXING_TRACKER.md`). Recommended before the AdSense re-request.
+- Power-bank pages share meta descriptions (21 + 12 + 8 + 7 pages with the same text); recommended 11-27, not done (SEO field change).
+- `assets/og-default.png` does not exist (pages without own image get no og:image); needs a designed image from him.
+- Merging identical dog/cat cards into one card = layout change; not proposed to do without his order.
+
+### 6. NOT IMPORTANT NOW
+New features, UI/design changes, blog articles, translation, TradingView/other topics, lowering pages already under 50%. Unsourced gaps with no new source found (Jordan vaping, Bulgaria plants, Oman Air and Arkia own pages, Cambodia pets: pet cards allow official sources only). Later amendments of Danish, Indian, Bulgarian texts and Polish regulation after 2014 unchecked.
+
+### 7. WHAT SESSION 63 DID (2026-11-23 to 11-29; all deployed)
+- Duplicates: 75 pages at 60%+ -> **0**; 3 at 70%+ -> 0; no page at 60%+ since 11-24.
+- Wrong answers fixed: airline alcohol cards that said "carry it on" (Saudia, Air China, Volaris, Air India, China Southern, China Eastern); vape cards (IndiGo, Vietnam Airlines, Air India now "Not allowed"; route limits LATAM, GOL, Virgin Atlantic, Air France); 5 power-bank cards "unconfirmed"; Maldives vaping = banned; Latvia vape age 20; Oman decree 698/2015 repealed by 756/2023; Dominican Republic 2026 vape law; Korean Air and MEA power bank; Japan vaping 120 ml; Japan CBD THC limits and Vicks prohibited; 19 EU cash/alcohol cards now link the EU page; China liquids domestic rule; EU food pages Swiss/Norway exception; false "no official page" note removed on 31 pages.
+- Aer Lingus + Ryanair: liquid limit now depends on the departure airport (Dublin/Shannon/Knock up to 2 L; Cork/Stansted 100 ml; airline's own pages still say 100 ml and the pages say so).
+- Unofficial source links now captioned "Unofficial guidance" (approved; `source_kind.js`, DESIGN_SYSTEM 8.21, `audit_source_label.js`). About page says "Official sources first".
+- Real page dates: "Updated", `dateModified` and sitemap use `lastmod_overrides.json` (1,799 entries). EVERY content change must add the changed URL with today's date there.
+- Card subtitles made informative (`card_sub.js`).
+- Medication: 96 cards that claimed "Official source" over general text fixed (37 official, 9 unofficial, 11 global with links, 39 Vicks); all 81 Vicks inhaler country cards say "check first" (UN psychotropic list); `MED_GEN` added; country hub buttons restored (`39e2bbd9e6`).
+- Pets (`5d5a156b09`, `dup_work/b88.py`): 23 countries split; `PET_VER` head/line may be `{"dog":..,"cat":..}` (missing key = hidden), `catCard` = full cat-card override (Denmark, official cat guide); Italy cat text from the ministry page (Wayback).
+- Site basics audit 11-25: required pages, ads.txt, robots, sitemap, one H1, titles, descriptions, links all fine. No tool can predict AdSense approval.
+
+### 8. COMMANDS
+Start check:
+```
+git status --short | grep -v "^??"      # expect nothing
+git log --oneline -3
+node dup_work/cnt.js .                  # TOTAL 1496, >=60%: 0
+node dup_work/cnt55.js .                # lists >=55% (its column labels say 60/70, ignore)
+node dup_work/cnt50.js .                # lists >=50%
+node ladder_queue.js                    # 0 of 1415
+```
+Batch: `node build.js > .tmp_build.txt 2>&1` (must print PAGES GENERATED: 2284) -> `node audit_seo_change_scope.js` (limit 40) -> `node ladder_queue.js` -> `node audit_source_label.js` -> QA gate in background:
+`rm -f .tmp_gate.txt; (node qa_gate.js > .tmp_gate.txt 2>&1 &); timeout 560 bash -c 'until grep -qE "QA GATE PASSED|QA GATE FAILED" .tmp_gate.txt 2>/dev/null; do sleep 5; done'` (39 guards, ~10 min).
+Preview: `preview_start {name:"citt-preview"}` port 5055, tab "seed" (if the first navigate fails, curl it, then retry once). Then click-check changed page types, read console.
+Deploy (only on "deploy"): `git pull --rebase --autostash origin main`; `node update_rates.js`; `node update_advisories.js`; build; `node audit_seo.js --fail`; the audits above; QA gate; `git add -u` + new dup_work script (NEVER -A; never `.claude/ .tmp_*.txt dup_work/t/`); ONE commit ending with the Co-Authored-By line given in the session; `git push origin s33-integrate:main`; `gh run list --commit <full sha>` until success; compare live vs local for `git diff HEAD~1 HEAD --name-only` index pages (parallel curl with `?v=sha`, `tr -d "\r"`, `cmp`); `node indexnow.js`; open 1-2 live pages; append `## Deploy <sha10> (date)` + `- URL` lines + "No GSC requests made yet." to `GSC_INDEXING_TRACKER.md`; commit "GSC tracker: deploy <sha>", push, wait for Pages.
+
+### 9. WHERE THINGS ARE / GOTCHAS
+- Project: `the local `can-i-take-this` folder`, branch `s33-integrate`, live = `main` = canitakethis.co.
+- `canitakethis.html` = app + card data (line numbers 11-29: MED_VER 478, MED_GEN 692, MED_NOTE 694, PET_VER 949 (one-line JSON, `json.dumps(ensure_ascii=False, separators=(',',':'))` round-trips; line 950 NZV adds UK/Singapore/US), medCountryVerdict 1062, foodCountryVerdict 1105, animalVerdict 1140). `app.html` is generated.
+- `build.js` (countryShell modes cat / hub / stack; medication hub = `mode:'hub'`; TA_LIB base64 client mirror of verdicts), `seo_post.js` (dates, SEO), text data: `country_unique.json` (compact one line), `topics_new.json` + `airline_topics.js` (new `checked` date must be accepted there to replace an entry), `med_unique.json`, `vape_extra.json`, `plants_extra.json`, `food_extra.json`. JSON files are LF; BLOG_ROADMAP.md is CRLF.
+- Helper scripts copied to `dup_work/tools/` (get86.py download+passages, sec86.py, dump87.js, med85.py medication cards vs text, hub87.py repeated cards, pets89.py identical dog/cat, wrong89.py <pets89 path>, cat88.py, scan88.js species sentences, txt88.py page to text). Some expect a `dl86` folder beside them.
+- Bash heredocs eat backslashes: write scripts with the Write tool. Python on this console: `PYTHONIOENCODING=utf-8`. Never `cat > /dev/null && python - <<EOF` (hangs).
+- Many government sites block curl; Wayback `https://web.archive.org/web/2025id_/<url>` helps. salute.gov.it and maqis.gov.my failed live on 11-29, archived copies worked. Downloads go in the session scratchpad, run Python on them with `-I`.
+- Parent folder notes: `What I will do before every handoff.txt` (test everything sharing the code, nothing unordered disappears, say exactly what was tested), `what to improve.txt`.
+- Memory folder holds all feedback rules (`MEMORY.md` index); older roadmap blocks are in memory `project_blog_roadmap_archive.md` and lower in repo `BLOG_ROADMAP.md`.
+
+---
+
 ## SESSION 63 HANDOFF (2026-11-23, end of session 62) - READ FIRST, OVERRIDES EVERY OLDER BLOCK BELOW
 
 **FIRST REPLY OF THE NEXT SESSION = ONE line "I read: the TWO HARD RULES (no duplicated pages; user still gets every answer, cut repeated wording never needed information), worst pages first, source ladder official -> unofficial (reliable named third party, labelled) -> global on EVERY page and I never stop at 'blocked' before running curl + pane + Wayback + unofficial searches, NO JavaScript in the browser pane, no noindex ever, never raise limits, deploy only on his word, no hooks, zero narration" + the 3 Synced bullets below (max 120 words), NO QUESTION, then start the stream at once (he says "continue with the worst pages"). FIRST TOOL CALL of any work = `update_plan` in the same message.**
