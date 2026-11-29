@@ -16736,9 +16736,10 @@
  },
  "pets/malaysia": {
   "official": [
-   "read 28 November 2026: MAQIS pet import page, archived copy of 27 November 2026"
+   "read 28 November 2026: MAQIS pet import page, archived copy of 27 November 2026",
+   "read 2026-11-29 (Wayback copy of 2026-11-28): https://www.maqis.gov.my/index.php/haiwan-kesayangan/"
   ],
-  "date": "2026-11-28"
+  "date": "2026-11-29"
  },
  "airline/tap-air-portugal/power-bank": {
   "official": [
@@ -17139,5 +17140,17 @@
    "read 2026-11-28: https://documents.un.org/doc/undoc/gen/v24/035/96/pdf/v2403596.pdf"
   ],
   "date": "2026-11-28"
+ },
+ "pets/denmark": {
+  "official": [
+   "read 2026-11-29: https://www.en.foedevarestyrelsen.dk/animals/travelling-with-pet-animals/how-to-travel-with-your-cat-or-ferret"
+  ],
+  "date": "2026-11-29"
+ },
+ "pets/italy": {
+  "official": [
+   "read 2026-11-29 (Wayback copy of 2026-01-14): https://www.salute.gov.it/new/it/tema/animali-daffezione/viaggio-verso-litalia/"
+  ],
+  "date": "2026-11-29"
  }
 }
