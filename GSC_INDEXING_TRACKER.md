@@ -2518,3 +2518,37 @@ No GSC requests made yet.
 - https://canitakethis.co/medication/xanax/united-kingdom/
 
 No GSC requests made yet.
+
+## Deploy 5d5a156b09 (2026-11-29)
+- https://canitakethis.co/app/
+- https://canitakethis.co/blog/is-turks-and-caicos-safe-2026/
+- https://canitakethis.co/blog/level-4-travel-advisory-countries-2026/
+- https://canitakethis.co/blog/travel-warning-by-country-2026/
+- https://canitakethis.co/blog/travel-warning-caribbean-2026/
+- https://canitakethis.co/blog/travel-warning-mexico-2026/
+- https://canitakethis.co/
+- https://canitakethis.co/pets/canada/
+- https://canitakethis.co/pets/china/
+- https://canitakethis.co/pets/denmark/
+- https://canitakethis.co/pets/estonia/
+- https://canitakethis.co/pets/finland/
+- https://canitakethis.co/pets/hong-kong/
+- https://canitakethis.co/pets/hungary/
+- https://canitakethis.co/pets/iceland/
+- https://canitakethis.co/pets/israel/
+- https://canitakethis.co/pets/italy/
+- https://canitakethis.co/pets/kuwait/
+- https://canitakethis.co/pets/luxembourg/
+- https://canitakethis.co/pets/malaysia/
+- https://canitakethis.co/pets/maldives/
+- https://canitakethis.co/pets/mexico/
+- https://canitakethis.co/pets/new-zealand/
+- https://canitakethis.co/pets/norway/
+- https://canitakethis.co/pets/oman/
+- https://canitakethis.co/pets/poland/
+- https://canitakethis.co/pets/qatar/
+- https://canitakethis.co/pets/saudi-arabia/
+- https://canitakethis.co/pets/switzerland/
+- https://canitakethis.co/pets/thailand/
+
+No GSC requests made yet.
