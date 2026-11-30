@@ -2591,3 +2591,13 @@ No GSC requests made yet.
 - https://canitakethis.co/
 - https://canitakethis.co/app/
 No GSC requests made yet.
+
+## Deploy 5194c5c93a (2026-11-30)
+- https://canitakethis.co/
+- https://canitakethis.co/app/
+- https://canitakethis.co/blog/is-turks-and-caicos-safe-2026/
+- https://canitakethis.co/blog/level-4-travel-advisory-countries-2026/
+- https://canitakethis.co/blog/travel-warning-by-country-2026/
+- https://canitakethis.co/blog/travel-warning-caribbean-2026/
+- https://canitakethis.co/blog/travel-warning-mexico-2026/
+No GSC requests made yet.
