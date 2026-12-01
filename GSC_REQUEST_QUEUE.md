@@ -10,7 +10,38 @@ One list, in the order to request indexing: **tier 0 first** (Google confirmed i
 
 **Finding (90 days):** no Wi-Fi page, no Compensation page, no Customer Service page and only 2 of 72 blog articles appear in the Pages report.
 
-## 2026-11-19 DEPLOYED (read this first)
+## 2026-12-01 status (read this first)
+
+REQUESTED 2026-12-01 (Claude in the user's GSC, "Indexing requested" confirmed for each; the 12th gave "Quota Exceeded"). All were checked with URL Inspection first: not on Google, "Excluded by noindex tag" from a crawl before the 2026-11-19 deploy.
+
+- REQUESTED https://canitakethis.co/airline/emirates/perfume-aerosols/
+- REQUESTED https://canitakethis.co/airline/air-france/liquids/
+- REQUESTED https://canitakethis.co/airline/southwest/alcohol/
+- REQUESTED https://canitakethis.co/airline/alaska-airlines/liquids/
+- REQUESTED https://canitakethis.co/airline/etihad-airways/liquids/
+- REQUESTED https://canitakethis.co/airline/indigo/liquids/
+- REQUESTED https://canitakethis.co/airline/wizz-air/alcohol/
+- REQUESTED https://canitakethis.co/airline/klm/alcohol/
+- REQUESTED https://canitakethis.co/pets/switzerland/
+- REQUESTED https://canitakethis.co/pets/united-arab-emirates/
+- REQUESTED https://canitakethis.co/airline/air-france/perfume-aerosols/
+
+NEXT QUOTA (from the "Excluded by noindex tag" report, 97 pages, last update 11/27; verify each with URL Inspection first):
+
+1. https://canitakethis.co/airline/southwest/perfume-aerosols/
+2. https://canitakethis.co/airline/el-al/liquids/
+3. https://canitakethis.co/airline/el-al/power-bank/
+4. https://canitakethis.co/airline/japan-airlines/perfume-aerosols/
+5. https://canitakethis.co/airline/iberia/perfume-aerosols/
+6. https://canitakethis.co/airline/jetblue/perfume-aerosols/
+7. https://canitakethis.co/airline/frontier/perfume-aerosols/
+8. https://canitakethis.co/airline/austrian/liquids/
+9. https://canitakethis.co/airline/aer-lingus/liquids/
+10. https://canitakethis.co/airline/vueling/alcohol/
+
+After these: the rest of that report (airline pages first, then pets and country cash), then "Discovered - currently not indexed" (15, mostly medication pages).
+
+## 2026-11-19 DEPLOYED
 
 - **Commit 0d156912c, Pages build success, IndexNow sent 631 URLs to Bing/Yandex.** Full list with sections in `GSC_NEW_2026-11-19.md`: **A = 284 pages that were noindex live and are now indexable (request first)**, B = 347 pages rewritten from read sources (request after A, about 10 per day).
 - Not yet requested in Google Search Console by the user. Quota-limited: work through A first (airline perfume/alcohol/power-bank/liquids pages, country vaping/cash/plants pages, pets pages).

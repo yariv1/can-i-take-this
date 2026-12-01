@@ -2601,3 +2601,17 @@ No GSC requests made yet.
 - https://canitakethis.co/blog/travel-warning-caribbean-2026/
 - https://canitakethis.co/blog/travel-warning-mexico-2026/
 No GSC requests made yet.
+
+## 2026-12-01 GSC requests done by Claude (11 accepted, then "Quota Exceeded")
+
+- REQUESTED https://canitakethis.co/airline/emirates/perfume-aerosols/
+- REQUESTED https://canitakethis.co/airline/air-france/liquids/
+- REQUESTED https://canitakethis.co/airline/southwest/alcohol/
+- REQUESTED https://canitakethis.co/airline/alaska-airlines/liquids/
+- REQUESTED https://canitakethis.co/airline/etihad-airways/liquids/
+- REQUESTED https://canitakethis.co/airline/indigo/liquids/
+- REQUESTED https://canitakethis.co/airline/wizz-air/alcohol/
+- REQUESTED https://canitakethis.co/airline/klm/alcohol/
+- REQUESTED https://canitakethis.co/pets/switzerland/
+- REQUESTED https://canitakethis.co/pets/united-arab-emirates/
+- REQUESTED https://canitakethis.co/airline/air-france/perfume-aerosols/
