@@ -1,6 +1,6 @@
 // Fetches the official travel advisory data for the countries on this site and writes advisories.json.
 // Sources: US State Dept data feed (cadataapi.state.gov), UK GOV.UK content API (FCDO travel advice), Canada (data.international.gc.ca).
-// Run before every build (like update_rates.js) and by the scheduled job every 6 hours. Never invents data: on any source failure the
+// Run before every build (like update_rates.js) and by the scheduled job (hourly schedule). Never invents data: on any source failure the
 // previous values for that source are kept and the source keeps its old "checked" time.
 const fs = require('fs');
 const path = require('path');
@@ -9,6 +9,7 @@ const https = require('https');
 const OUT = path.join(__dirname, 'advisories.json');
 const UA = 'canitakethis.co advisory updater (contact: getapps.support@gmail.com)';
 
+const STALE_MS = 2.5 * 3600 * 1000; // rewrite a data file at least this often, so the page's "checked" time stays recent
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 // Retries on HTTP 429 / 5xx and network errors (the State Dept feed rate-limits repeated calls).
 async function get(url, tries) {
@@ -57,7 +58,7 @@ const plain = h => String(h || '').replace(/<[^>]+>/g, ' ').replace(/&[a-z#0-9]+
 const clip = (s, n) => { s = s.trim(); if (s.length <= n) return s; const c = s.slice(0, n - 1); const i = Math.max(c.lastIndexOf('. '), c.lastIndexOf(' ')); return c.slice(0, i > n * 0.6 ? i : n - 1).replace(/[,;:.]$/, '') + '...'; };
 const norm = s => String(s).toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, ' ').trim();
 // GOV.UK slugs that differ from our country names
-const UK_ALIAS = { 'saint barthelemy': 'st-martin-and-st-barthelemy', 'french saint martin': 'st-martin-and-st-barthelemy', 'sint maarten': 'st-maarten', 'saint lucia': 'st-lucia', 'saint kitts and nevis': 'st-kitts-and-nevis', 'saint vincent and the grenadines': 'st-vincent-and-the-grenadines', 'united states': 'usa', 'czechia': 'czech-republic', 'south korea': 'south-korea', 'hong kong': 'hong-kong', 'united arab emirates': 'united-arab-emirates', 'russia': 'russia', 'turkey': 'turkey', 'ireland': 'ireland' };
+const UK_ALIAS = { 'bahamas': 'the-bahamas', 'saint barthelemy': 'st-martin-and-st-barthelemy', 'french saint martin': 'st-martin-and-st-barthelemy', 'sint maarten': 'st-maarten', 'saint lucia': 'st-lucia', 'saint kitts and nevis': 'st-kitts-and-nevis', 'saint vincent and the grenadines': 'st-vincent-and-the-grenadines', 'united states': 'usa', 'czechia': 'czech-republic', 'south korea': 'south-korea', 'hong kong': 'hong-kong', 'united arab emirates': 'united-arab-emirates', 'russia': 'russia', 'turkey': 'turkey', 'ireland': 'ireland' };
 
 // The State Dept feed tags countries with FIPS codes (not ISO), so countries are matched by the name in the advisory title.
 const US_ALIAS = { 'kingdom of denmark': 'denmark', 'the bahamas': 'bahamas', 'turkiye': 'turkey', 'burma': 'myanmar', 'the gambia': 'gambia', 'the netherlands': 'netherlands', 'czech republic': 'czechia', 'hong kong sar': 'hong kong' };
@@ -119,6 +120,25 @@ async function ca(countries) {
   return out;
 }
 
+// FCDO warning paragraphs. When the places are in a list under the sentence ("... travel to:"), the list is kept.
+function ukWarnings(body) {
+  const { JSDOM } = require('jsdom');
+  const doc = new JSDOM(String(body || '')).window.document;
+  const tidy = s => String(s).replace(/\s+/g, ' ').trim().replace(/[.;,]$/, '');
+  return [...doc.querySelectorAll('p')].map(p => {
+    const t = p.textContent.replace(/\s+/g, ' ').trim();
+    if (!/^FCDO advises against (?:all but essential travel|all travel) (?:to|within)/.test(t)) return null;
+    const next = p.nextElementSibling;
+    if (!/(:|\b(?:to|within|of))$/.test(t)) return { text: t, listed: false };
+    // the places follow as a list, or (Lebanon) as a plain paragraph
+    let items = [];
+    if (next && /^(UL|OL)$/.test(next.tagName)) items = [...next.querySelectorAll('li')].filter(li => !li.querySelector('li')).map(li => tidy(li.textContent));
+    else if (next && next.tagName === 'P' && !/^(FCDO|Find out)/.test(next.textContent.trim())) items = [tidy(next.textContent)];
+    items = items.filter(Boolean);
+    return items.length ? { text: t.replace(/:$/, '') + ': ' + items.join('; ') + '.', listed: true } : null;
+  }).filter(Boolean).slice(0, 2);
+}
+
 async function uk(countries) {
   const idx = await get('https://www.gov.uk/api/content/foreign-travel-advice');
   const kids = idx.links.children.map(k => ({ slug: k.base_path.split('/').pop(), name: k.details && k.details.country && k.details.country.name, updated: k.public_updated_at }));
@@ -132,11 +152,8 @@ async function uk(countries) {
       const d = await get('https://www.gov.uk/api/content/foreign-travel-advice/' + k.slug);
       const st = (d.details && d.details.alert_status) || [];
       const wp = ((d.details && d.details.parts) || []).find(p => p.slug === 'warnings-and-insurance');
-      const txt = plain(wp && wp.body);
-      const paras = [];
-      String(wp && wp.body || '').replace(/<p[^>]*>([\s\S]*?)<\/p>/gi, (m, p1) => { paras.push(plain(p1)); return m; });
-      const sents = paras.filter(x => /^FCDO advises against (?:all but essential travel|all travel) (?:to|within)/.test(x)).slice(0, 2)
-        .map(x => clip(x.split(/\.\s+(?=[A-Z])/)[0].split(/, except|\sexcept:|:/)[0].replace(/[.]$/, '').replace(/,? including$/, '').replace(/ in the following regions$/, '') + '.', 220));
+      const sents = ukWarnings(wp && wp.body)
+        .map(w => w.listed ? clip(w.text, 1500) : clip(w.text.split(/\.\s+(?=[A-Z])/)[0].split(/, except|\sexcept:|:/)[0].replace(/[.]$/, '').replace(/,? including$/, '').replace(/ in the following regions$/, '') + '.', 220));
       out[c.code] = { status: st, date: (d.public_updated_at || k.updated || '').slice(0, 10), slug: k.slug, summary: sents.join(' ') };
     } catch (e) { console.warn('UK', c.name, e.message); }
   }
@@ -166,7 +183,7 @@ function usDetail(a) {
   const lead = plain(firstP).replace(/\s*Read (the )?(entire|full) Travel Advisory\.?/i, '').replace(/\.\s*$/, '');
   const m = /\bdue to\b\s*(.+)$/i.exec(lead);
   let reason = m ? m[1].replace(/^(the )?risk of\s+/i, '').replace(/^\s*,\s*/, '').trim() : '';
-  reason = reason.replace(/\.\s*Please read.*$/i, '').replace(/\s*Read the full.*$/i, '').trim();
+  reason = reason.replace(/\.\s*Please( read.*)?$/i, '').replace(/\s*Read the full.*$/i, '').trim();
   const rest = plain(html.slice(firstP.length)).replace(/\s*Read (the )?(entire|full) Travel Advisory\.?/i, '');
   // headings get glued to the next sentence by plain(): strip the usual ones
   const HEAD = /^(Advisory Summary:?|Restrictions on U\.S\. Government Personnel Movement|U\.S\. government employee travel restrictions|U\.S\. government employee travel restrictions|Travel restrictions for government employees|U\.S\. embassy operations|Unrest|Do not travel to [A-Z][A-Za-z .'’-]+? for any reason|For Americans in [A-Z][a-z]+)\s+/i;
@@ -210,8 +227,7 @@ async function level4(prevL4) {
         const d = await get('https://www.gov.uk/api/content/foreign-travel-advice/' + uk.slug);
         const st = (d.details && d.details.alert_status) || [];
         const wp = ((d.details && d.details.parts) || []).find(p => p.slug === 'warnings-and-insurance');
-        const paras = []; String(wp && wp.body || '').replace(/<p[^>]*>([\s\S]*?)<\/p>/gi, (x, t) => { paras.push(plain(t)); return x; });
-        const sents = paras.filter(x => /^FCDO advises against (?:all but essential travel|all travel) (?:to|within)/.test(x)).slice(0, 2).map(x => clip(x.replace(/\.$/, ''), 300));
+        const sents = ukWarnings(wp && wp.body).map(w => clip(w.text.replace(/\.$/, '') + '.', 1500));
         rec.uk = { status: st, date: (d.public_updated_at || uk.updated || '').slice(0, 10), slug: uk.slug, summary: sents.join(' ') };
       } catch (e) { console.warn('UK', name, e.message); if (prevL4 && prevL4.countries && prevL4.countries[key] && prevL4.countries[key].uk) rec.uk = prevL4.countries[key].uk; }
     } else unmatched.push('UK:' + name);
@@ -230,7 +246,7 @@ async function runLevel4() {
     const countries = await level4(prev);
     const now = new Date().toISOString();
     const res = { updated: now, countries };
-    const stale = !prev.updated || (Date.parse(now) - Date.parse(prev.updated)) > 24 * 3600 * 1000;
+    const stale = !prev.updated || (Date.parse(now) - Date.parse(prev.updated)) > STALE_MS;
     if (stale || JSON.stringify(prev.countries) !== JSON.stringify(countries)) { fs.writeFileSync(L4_OUT, JSON.stringify(res)); console.log('level4.json updated:', Object.keys(countries).length, 'destinations at US Level 3 or 4'); }
     else console.log('level4.json unchanged');
   } catch (e) { console.warn('LEVEL4 FAILED, level4.json kept as is:', e.message); }
@@ -306,7 +322,7 @@ async function runMexico() {
     cad.date = cadate;
     const now = new Date().toISOString();
     const res = { updated: now, uk: ukd, ca: cad };
-    const stale = !prev.updated || (Date.parse(now) - Date.parse(prev.updated)) > 24 * 3600 * 1000;
+    const stale = !prev.updated || (Date.parse(now) - Date.parse(prev.updated)) > STALE_MS;
     if (stale || JSON.stringify(prev.uk) !== JSON.stringify(ukd) || JSON.stringify(prev.ca) !== JSON.stringify(cad)) { fs.writeFileSync(MX_OUT, JSON.stringify(res)); console.log('mexico.json updated: UK', Object.keys(ukd.states).length, 'states, Canada', Object.keys(cad.states).length, 'states'); }
     else console.log('mexico.json unchanged');
   } catch (e) { console.warn('MEXICO FAILED, mexico.json kept as is:', e.message); }
@@ -340,9 +356,9 @@ async function runMexico() {
     res.countries[c.code] = c.extra ? { name: c.name, extra: true } : { name: c.name };
     ['us', 'uk', 'ca'].forEach(k => { if (data[k][c.code]) res.countries[c.code][k] = data[k][c.code]; });
   });
-  // only rewrite the file when a value changed, or at least once a day so the visible "checked" time stays recent (keeps scheduled commits quiet)
+  // only rewrite the file when a value changed, or when it is older than STALE_MS so the visible "checked" time stays recent
   const strip = o => JSON.stringify(o.countries) + JSON.stringify(Object.keys(o.sources || {}));
-  const stale = !prev.updated || (Date.parse(now) - Date.parse(prev.updated)) > 24 * 3600 * 1000;
+  const stale = !prev.updated || (Date.parse(now) - Date.parse(prev.updated)) > STALE_MS;
   const changed = !prev.countries || strip(prev) !== strip(res) || stale;
   if (changed) { fs.writeFileSync(OUT, JSON.stringify(res)); console.log('advisories.json updated'); }
   else console.log('advisories.json unchanged');

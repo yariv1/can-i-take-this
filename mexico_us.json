@@ -1,5 +1,5 @@
 {
- "_about": "US State Department Mexico advisory, state by state. travel.state.gov blocks scripts (bot check), so the 6-hour job cannot refresh this file: it was read by hand from the official page (in a normal browser) and is re-read at every site update. If the US national advisory date in advisories.json differs from feedDate the page shows a warning.",
+ "_about": "US State Department Mexico advisory, state by state. travel.state.gov blocks scripts (bot check), so the scheduled job cannot refresh this file: it was read by hand from the official page (in a normal browser) and is re-read at every site update. If the US national advisory date in advisories.json differs from feedDate the page shows a warning.",
  "checked": "2026-10-06",
  "issued": "2026-05-29",
  "feedDate": "2026-05-28",

@@ -33,7 +33,7 @@ function bagChecked(url) {
 // Real content-change dates per URL (rebuilt baggage pages, food test pages, homepage), approved by the user 2026-10-13.
 let LASTMOD_OV = {};
 try { LASTMOD_OV = JSON.parse(fs.readFileSync(path.join(__dirname, 'lastmod_overrides.json'), 'utf8')); } catch (e) {}
-// dateModified / sitemap lastmod, honest: the date the page content last changed, not the build date (except live pages that refresh every 6 hours)
+// dateModified / sitemap lastmod, honest: the date the page content last changed, not the build date (except live pages that refresh several times a day)
 function mod(url) {
   const m = /^\/blog\/([^/]+)\/$/.exec(url);
   if (m && LIVE_SLUGS.has(m[1])) return CUR();

@@ -1,7 +1,7 @@
 // Article 51 (Travel Safety): Level 4 travel advisory countries (2026): live US "Do Not Travel" list with the real reason, UK and Canada beside it.
 // Intent (SERP checked Oct 2026: Newsweek, AXA, Yahoo, Squaremouth): "which countries are at Level 4 right now, why, and can/should I go".
 // Data: level4.json (update_advisories.js: every destination the US State Dept feed rates Level 3 or 4, with the advisory's own "due to ..." reason,
-// the US help/embassy statements, UK FCDO status via the GOV.UK content API and the Canada data feed), refreshed every 6 hours.
+// the US help/embassy statements, UK FCDO status via the GOV.UK content API and the Canada data feed), refreshed several times a day.
 // Level definitions: travel.gc.ca (read in full), GOV.UK FCDO (warnings-and-insurance part). Checked October 2026.
 const fs = require('fs');
 const path = require('path');
@@ -49,7 +49,7 @@ const CSS4 = '<style>.l4-grid{display:grid;gap:12px;grid-template-columns:repeat
   '.l4-det{list-style:none;margin:1em 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}.l4-det li{border:1px solid #FF6B6B;border-radius:8px;padding:6px 14px;background:var(--surface);font-weight:600;font-size:.95rem}.l4-det a{color:var(--text);text-decoration:none}.l4-det a:hover{text-decoration:underline}</style>';
 
 const body = CSS + TW.__css + CSS4 + meta + hero +
-  '<p><strong>Level 4 means &ldquo;Do Not Travel&rdquo;: the US State Department&rsquo;s highest advisory, used where the risks can be life-threatening or where the US government can do very little to help you.</strong> The list below is built straight from the State Department feed and re-checked every 6 hours, so it shows the countries at Level 4 <em>today</em>, not the ones a news article listed last year. For each country you get the reason the US gives in its own words, what help to expect if something goes wrong, and what the UK and Canada say, so you can decide whether to go.</p>' +
+  '<p><strong>Level 4 means &ldquo;Do Not Travel&rdquo;: the US State Department&rsquo;s highest advisory, used where the risks can be life-threatening or where the US government can do very little to help you.</strong> The list below is built straight from the State Department feed and re-checked several times a day, so it shows the countries at Level 4 <em>today</em>, not the ones a news article listed last year. For each country you get the reason the US gives in its own words, what help to expect if something goes wrong, and what the UK and Canada say, so you can decide whether to go.</p>' +
   stat([
     ['<span id="l4-s-us4">' + R.us4 + '</span>', 'destinations at US Level 4: Do not travel'],
     ['<span id="l4-s-ukwhole">' + R.ukWhole + '</span>', 'of them the UK advises against all travel to, in the whole country'],
@@ -91,13 +91,13 @@ const body = CSS + TW.__css + CSS4 + meta + hero +
     ['📞', '<strong>Agree a communication plan.</strong> The State Department also advises a &ldquo;proof of life&rdquo; protocol with family for kidnapping or detention, and leaving a DNA sample with a medical provider.'],
     ['📍', '<strong>Enroll with your government.</strong> US citizens can enroll a trip in STEP, the State Department&rsquo;s Smart Traveler Enrollment Program; Canadians can register a trip with Global Affairs Canada. Neither is a guarantee of rescue.'],
     ['🩺', '<strong>Check insurance and medical evacuation.</strong> Read the exclusions for war, terrorism and travel against advice, and confirm medical evacuation is covered. Many Level 4 advisories describe very limited local health care.'],
-    ['🔁', '<strong>Check again the day you leave.</strong> A level can change within hours in a crisis. This page re-checks every 6 hours, but your government&rsquo;s own page is the final word.']
+    ['🔁', '<strong>Check again the day you leave.</strong> A level can change within hours in a crisis. This page re-checks several times a day, but your government&rsquo;s own page is the final word.']
   ]) +
   fig(2, 'Woman at a home desk signing a document beside a binder labelled IF I DON&rsquo;T CALL: WILL, POWER OF ATTORNEY, LOGINS, with a sticky note about a proof of life question', 'Paperwork and a communication plan come before the flight, not after.') +
   '<h2>❓ Quick answers</h2>' +
   faq([
     ['What is a Level 4 travel advisory?', 'It is the highest of the four levels used by the US State Department, called &ldquo;Do Not Travel&rdquo;. It is used where the risks can be life-threatening or where the US government has very limited ability to help Americans. It is advice, not a legal ban.'],
-    ['Which countries have a Level 4 travel advisory?', 'The section &ldquo;Countries with a Level 4 travel advisory right now&rdquo; above lists every destination the State Department rates Level 4, with its reason. The list is rebuilt from the official feed every 6 hours, so it is current.'],
+    ['Which countries have a Level 4 travel advisory?', 'The section &ldquo;Countries with a Level 4 travel advisory right now&rdquo; above lists every destination the State Department rates Level 4, with its reason. The list is rebuilt from the official feed several times a day, so it stays current.'],
     ['What are the &ldquo;do not travel&rdquo; countries?', '&ldquo;Do not travel&rdquo; is the State Department&rsquo;s wording for Level 4. The UK says &ldquo;advises against all travel&rdquo; and Canada says &ldquo;avoid all travel&rdquo;. The cards show all three for each country.'],
     ['What is the difference between Level 3 and Level 4?', 'Level 3 is &ldquo;reconsider travel&rdquo; and Level 4 is &ldquo;do not travel&rdquo;. Level 4 is used for the most serious risks, and often where the US can provide little or no emergency help.'],
     ['Is it illegal to travel to a Level 4 country?', 'Generally no: advisories are advice. Some advisories add real rules, for example a restriction on using a US passport for a destination or a rule for flying back to the US. Those are shown on the country&rsquo;s card as &ldquo;Rule beyond the advice&rdquo;.'],
@@ -117,7 +117,7 @@ const body = CSS + TW.__css + CSS4 + meta + hero +
 module.exports = {
   slug: SLUG,
   title: 'Level 4 Travel Advisory Countries (2026): Live List of US Do Not Travel Countries | canitakethis.co',
-  desc: 'Level 4 travel advisory countries: the live US Do Not Travel list with the real reason for each, plus UK and Canada levels, updated every 6 hours.',
+  desc: 'Level 4 travel advisory countries: the live US Do Not Travel list with the real reason for each, plus UK and Canada levels, updated several times a day.',
   h1: 'Level 4 Travel Advisory Countries (2026): Live List of US Do Not Travel Countries',
   body
 };

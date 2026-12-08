@@ -1,6 +1,6 @@
 // Shared by caribbean_guide.js (build time, node) and inlined into the page (browser). ES5 only.
 // cbRender(D, codes, TWC, LINKS): D = advisories "countries" object, codes = Caribbean island codes, TWC = {USN, CAN, UKS}, LINKS = {code: '/country/x/'}.
-// Returns the live "islands with a warning" HTML, the "increased caution" list and the stat numbers, so the baked page and the 6-hourly refresh use the same logic.
+// Returns the live "islands with a warning" HTML, the "increased caution" list and the stat numbers, so the baked page and the scheduled refresh use the same logic.
 function cbRender(D, codes, TWC, LINKS) {
   var esc = function (s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); };
   var hot = [], mid = [], us3 = 0, uk = 0, ca3 = 0, n = 0;

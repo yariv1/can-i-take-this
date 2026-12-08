@@ -1,5 +1,5 @@
 // Article 49 (Travel Safety): Is Turks and Caicos safe? (2026): live US/UK/Canada levels, then each risk.
-// Levels: advisories.json (US State Dept feed, GOV.UK content API, Canada), refreshed every 6 hours. Local law: US advisory text,
+// Levels: advisories.json (US State Dept feed, GOV.UK content API, Canada), refreshed several times a day. Local law: US advisory text,
 // Turks and Caicos Customs, Visit TCI, Turks and Caicos Government press office. Checked October 2026.
 const fs = require('fs');
 const path = require('path');
@@ -76,7 +76,7 @@ const DONT = T(['Item', 'Rule on arrival (Turks and Caicos Customs)'], [
 ]);
 
 const body = CSS + CSS2 + meta + hero +
-  '<p><strong>Is Turks and Caicos safe? Mostly yes for visitors, but three governments warn about specific risks, and one local law has put travelers in jail.</strong> The US rates the islands Level 2 (increased caution) because of crime. The panel below shows each government&rsquo;s current level, checked every 6 hours. Then we go risk by risk: crime, safer habits, scams, terrorism, hurricanes, health, roads, water and local laws.</p>' +
+  '<p><strong>Is Turks and Caicos safe? Mostly yes for visitors, but three governments warn about specific risks, and one local law has put travelers in jail.</strong> The US rates the islands Level 2 (increased caution) because of crime. The panel below shows each government&rsquo;s current level, checked several times a day. Then we go risk by risk: crime, safer habits, scams, terrorism, hurricanes, health, roads, water and local laws.</p>' +
   stat([
     ['3', 'governments, each with its own level for the islands'],
     ['12 years', 'mandatory minimum sentence for firearm or ammunition offences, per the islands&rsquo; government'],
@@ -167,7 +167,7 @@ const body = CSS + CSS2 + meta + hero +
   '<h2>❓ Quick answers</h2>' +
   faq([
     ['Is Turks and Caicos safe for tourists?', 'Mostly, with precautions. The US advises increased caution because of crime, mostly in Providenciales. Canada says tourists are not usually targeted. The UK says crime is low on the islands other than Providenciales and Grand Turk. Read the three cards above for each government&rsquo;s current wording.'],
-    ['What is the Turks and Caicos travel advisory?', 'It is the US, UK and Canadian governments&rsquo; official rating of the islands. The current level from each is in the panel above and refreshes automatically every 6 hours.'],
+    ['What is the Turks and Caicos travel advisory?', 'It is the US, UK and Canadian governments&rsquo; official rating of the islands. The current level from each is in the panel above and refreshes automatically several times a day.'],
     ['Is there a terrorism risk in Turks and Caicos?', 'The UK says there is no recent history of terrorism in the islands, but attacks cannot be ruled out.'],
     ['Can I bring a bullet to the Turks and Caicos Islands?', 'No. The US advisory says even a single bullet brought by mistake can lead to arrest, and the islands&rsquo; government has said firearm and ammunition offences carry a mandatory minimum sentence of twelve years plus a fine.'],
     ['Can I bring pepper spray or a stun gun?', 'No. Turks and Caicos Customs lists self-defense sprays with noxious or inflammatory gas or liquid, and stun guns, among goods banned completely.'],

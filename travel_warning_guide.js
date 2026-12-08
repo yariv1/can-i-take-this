@@ -75,12 +75,12 @@ const SYS = '<div class="tw-sys">' +
 
 const body = CSS + CSS2 + meta + hero +
   '<p><strong>A travel warning is a government telling its citizens how risky a country is.</strong> The US, UK and Canada each publish one for nearly every country, in different wording and on different scales. The table below puts all three side by side for ' + N + ' countries, using each government&rsquo;s own data.</p>' +
-  callout('💡', '<strong>In one line:</strong> the table is rebuilt from the official feeds, checked automatically every 6 hours, and every cell shows when that government last updated it. None of these systems bans you from traveling. They advise.') +
+  callout('💡', '<strong>In one line:</strong> the table is rebuilt from the official feeds, checked automatically several times a day, and every cell shows when that government last updated it. None of these systems bans you from traveling. They advise.') +
   stat([
     [String(usHigh), 'of ' + N + ' countries at US Level 3 or 4'],
     [String(ukAny), 'of ' + N + ' with a UK warning against travel (all or part)'],
     [String(caHigh), 'of ' + N + ' at Canada&rsquo;s two highest levels'],
-    ['6 hours', 'between automatic checks of the official feeds']
+    ['Several', 'automatic checks of the official feeds a day']
   ]) +
   '<h2>🌍 Current advisory levels by country</h2>' +
   '<p class="tw-lead">We are currently covering ' + N + ' countries and we keep adding. Click or tap any level to see what it means for that country.</p>' +
@@ -117,7 +117,7 @@ const body = CSS + CSS2 + meta + hero +
     ['What does Level 3 or Level 4 mean?', 'In the US system Level 3 is &ldquo;Reconsider travel&rdquo; and Level 4 is &ldquo;Do not travel&rdquo;. Canada&rsquo;s equivalents are &ldquo;Avoid non-essential travel&rdquo; and &ldquo;Avoid all travel&rdquo;. The UK uses &ldquo;advise against all but essential travel&rdquo; and &ldquo;advise against all travel&rdquo;.'],
     ['Does a travel warning stop me from traveling?', 'No. These are advice, not bans. They can still affect your travel insurance, so check your policy.'],
     ['Which government should I follow?', 'The one for your citizenship, because it plans consular help around its own citizens. Reading all three gives a fuller picture.'],
-    ['How often does this page update?', 'The data is re-checked from the official feeds automatically every 6 hours. The date under each level is when that government last changed its own advice.'],
+    ['How often does this page update?', 'The data is re-checked from the official feeds automatically several times a day. The date under each level is when that government last changed its own advice.'],
     ['Where does the data come from?', 'The US State Department data feed, the UK government content API for FCDO travel advice, and Global Affairs Canada&rsquo;s travel advice data. Nothing is entered by hand.']
   ]) +
   '<p><em>Checked October 2026 from official government data. Advice can change within hours in a crisis: always confirm on the government&rsquo;s own page before you travel.</em></p>' +

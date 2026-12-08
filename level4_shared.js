@@ -1,6 +1,6 @@
 // Shared by level4_guide.js (build time, node) and inlined into the page (browser). ES5 only.
 // l4Render(D, TWC, LINKS, FLAGS): D = level4.json "countries" (every destination the US rates Level 3 or 4), TWC = {USN, CAN, UKS},
-// LINKS = {key: '/country/x/'}. Returns the live HTML blocks and the stat numbers, so the baked page and the 6-hourly refresh use the same logic.
+// LINKS = {key: '/country/x/'}. Returns the live HTML blocks and the stat numbers, so the baked page and the scheduled refresh use the same logic.
 function l4Render(D, TWC, LINKS) {
   var esc = function (s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); };
   var MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
@@ -16,7 +16,7 @@ function l4Render(D, TWC, LINKS) {
   var caPill = function (x) { return x.ca ? pill(x.ca.level, 'Canada: ' + TWC.CAN[x.ca.level], x.ca.regional ? '+ regional advisories' : '') : pill(1, 'Canada: no advice found'); };
   var flag = function (x) { return x.code ? '<img src="https://flagcdn.com/w40/' + x.code.toLowerCase() + '.png" alt="" width="22" height="16" loading="lazy">' : ''; };
   var nameOf = function (k, x) { return LINKS && LINKS[k] ? '<a href="' + LINKS[k] + '">' + esc(x.name) + '</a>' : esc(x.name); };
-  var ukClean = function (x) { var t = x.uk && x.uk.summary; return t && !/[:,]$/.test(t) && t.length <= 260 ? t : ''; };
+  var ukClean = function (x) { var t = x.uk && x.uk.summary; return t && !/[:,]$/.test(t) && t.length <= 3100 ? t.replace(/\.$/, '') : ''; };
 
   var l4 = [], l3 = [];
   Object.keys(D).forEach(function (k) {

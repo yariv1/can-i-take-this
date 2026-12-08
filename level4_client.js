@@ -1,4 +1,4 @@
-/* Client script for the Level 4 travel advisory countries article: refreshes the lists and the stat strip from /level4.json (rebuilt every 6 hours)
+/* Client script for the Level 4 travel advisory countries article: refreshes the lists and the stat strip from /level4.json (rebuilt several times a day)
    and wires the search box. Inlined after level4_shared.js (l4Render). TWC and L4C = { links } are injected before. */
 (function () {
   var q = document.getElementById('l4-q'), count = document.getElementById('l4-count'), none = document.getElementById('l4-none'), chipBox = document.getElementById('l4-chips'), region = '';

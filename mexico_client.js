@@ -1,5 +1,5 @@
 /* Client script for the Mexico travel warning article: re-renders the table, destination cards and stats from /advisories.json (national levels)
-   and /mexico.json (UK and Canada regions, rebuilt every 6 hours); wires search and level chips. mxRender, TWC, MXC = { us, dest } are injected before. */
+   and /mexico.json (UK and Canada regions, rebuilt several times a day); wires search and level chips. mxRender, TWC, MXC = { us, dest } are injected before. */
 (function () {
   var q = document.getElementById('mx-q'), count = document.getElementById('mx-count'), none = document.getElementById('mx-none'), box = document.getElementById('mx-chips'), lvl = '';
   function applyFilter() {
@@ -21,6 +21,8 @@
     var o = mxRender(MXC.us, mx || MXC.mx, adv || MXC.adv, TWC, MXC.dest);
     set('mx-nat', o.natHtml); set('mx-body', o.rowsHtml); set('mx-dest', o.destHtml); set('mx-banner', o.banner); set('mx-chips', o.chipsHtml);
     [['l4', o.l4], ['l3', o.l3], ['uk', o.ukN], ['ca', o.caN]].forEach(function (p) { var e = document.getElementById('mx-s-' + p[0]); if (e) e.textContent = p[1]; });
+    var d = mx && new Date(mx.updated), stampEl = document.getElementById('mx-updated');
+    if (stampEl && d && !isNaN(d)) stampEl.textContent = d.getUTCDate() + ' ' + ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][d.getUTCMonth()] + ' ' + d.getUTCFullYear() + ', ' + ('0' + d.getUTCHours()).slice(-2) + ':' + ('0' + d.getUTCMinutes()).slice(-2) + ' UTC';
     mark(); applyFilter();
   });
 })();

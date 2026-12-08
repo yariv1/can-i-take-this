@@ -105,7 +105,7 @@
   window.addEventListener('scroll', function () { if (cur && !pop.hidden) place(cur); }, { passive: true });
   window.addEventListener('resize', function () { if (cur && !pop.hidden) place(cur); });
 
-  /* ---------- refresh from the 6-hourly data file ---------- */
+  /* ---------- refresh from the scheduled data file ---------- */
   fetch('/advisories.json?h=' + Math.floor(Date.now() / 3600000)).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
     if (!j || !j.countries) return;
     D = j.countries; close(); renderAll();

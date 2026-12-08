@@ -1,7 +1,7 @@
 // Article 50 (Travel Safety): Travel warning Caribbean (2026): which islands have a US, UK or Canada advisory.
 // Intent (SERP checked Oct 2026): "which Caribbean islands carry a government warning right now, and how serious". One live table of
 // 25 Caribbean islands and territories + the islands that carry a warning + hurricane season. Data: advisories.json (US State Dept feed,
-// GOV.UK content API, Canada), refreshed every 6 hours. Hurricane dates: NOAA National Hurricane Center. Checked October 2026.
+// GOV.UK content API, Canada), refreshed several times a day. Hurricane dates: NOAA National Hurricane Center. Checked October 2026.
 const fs = require('fs');
 const path = require('path');
 const H = require('./carryon_pages.js').__helpers;
@@ -64,12 +64,12 @@ const CSS3 = '<style>.cb-grid{display:grid;gap:12px;grid-template-columns:repeat
   '.cb-mid{list-style:none;margin:1em 0;padding:0;display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}.cb-mid li{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:10px 12px;display:flex;flex-direction:column;gap:2px;font-size:.95rem}.cb-mid a{color:var(--text);text-decoration:none}.cb-why{font-size:.9rem;color:var(--text);margin-top:4px}.cb-mid a:hover{color:var(--accent);text-decoration:underline}.cb-mid .tw-d{color:var(--text);font-weight:300;font-size:.95rem}</style>';
 
 const body = CSS + TW.__css + CSS3 + meta + hero +
-  '<p><strong>A travel warning for the Caribbean is not one warning: each island gets its own rating from each government.</strong> Most Caribbean islands carry the mildest US rating, a few are at increased caution because of crime, and a small number carry a serious warning. The table below puts the US, UK and Canadian level for ' + N + ' islands and territories side by side, using each government&rsquo;s own data, re-checked every 6 hours. Hurricane season (June 1 to November 30) is a separate risk that applies to every island, and crime is the usual reason behind a Level 2 rating.</p>' +
+  '<p><strong>A travel warning for the Caribbean is not one warning: each island gets its own rating from each government.</strong> Most Caribbean islands carry the mildest US rating, a few are at increased caution because of crime, and a small number carry a serious warning. The table below puts the US, UK and Canadian level for ' + N + ' islands and territories side by side, using each government&rsquo;s own data, re-checked several times a day. Hurricane season (June 1 to November 30) is a separate risk that applies to every island, and crime is the usual reason behind a Level 2 rating.</p>' +
   stat([
     ['<span id="cb-s-us3">' + R.us3 + '</span>', 'of <span id="cb-s-n">' + R.n + '</span> islands at US Level 3 or 4'],
     ['<span id="cb-s-uk">' + R.uk + '</span>', 'with a UK warning against travel (all or part)'],
     ['<span id="cb-s-ca3">' + R.ca3 + '</span>', 'at Canada&rsquo;s two highest levels'],
-    ['6 hours', 'between automatic checks of the official feeds']
+    ['Several', 'automatic checks of the official feeds a day']
   ]) +
   '<h2>🏝️ Caribbean travel advisory level for every island</h2>' +
   '<p class="tw-lead">Search an island or filter by status. Click or tap any level to read what that government says about it.</p>' +
@@ -105,7 +105,7 @@ const body = CSS + TW.__css + CSS3 + meta + hero +
   '<p>How the three scales work, and the full table for more than 80 countries, is on our <a href="/blog/travel-warning-by-country-2026/">travel warning by country</a> page.</p>' +
   '<h2>❓ Quick answers</h2>' +
   faq([
-    ['Is there a Caribbean travel advisory or travel warning?', 'There is no single Caribbean travel advisory for the whole region. The US, UK and Canada each rate every island separately, so the level depends on the island and the government. The table above shows all of them and refreshes every 6 hours.'],
+    ['Is there a Caribbean travel advisory or travel warning?', 'There is no single Caribbean travel advisory for the whole region. The US, UK and Canada each rate every island separately, so the level depends on the island and the government. The table above shows all of them and refreshes several times a day.'],
     ['Which Caribbean islands have a travel warning?', 'The section &ldquo;Caribbean islands with a travel warning right now&rdquo; above lists every island at US Level 3 or 4, Canada Level 3 or 4, or under a UK warning against travel. It is rebuilt from the official feeds, so it stays current.'],
     ['Is it safe to travel to the Caribbean right now?', 'It depends on the island. Most islands are at normal precautions with all three governments, a few are at increased caution because of crime, and a small number carry a serious warning. Check the island you plan to visit in the table, then read the government&rsquo;s own page.'],
     ['What does a Level 2 travel advisory mean in the Caribbean?', 'The US says Level 2 is &ldquo;exercise increased caution&rdquo;. It is used for many popular destinations and usually points to crime or weather, not a ban.'],
