@@ -2615,3 +2615,11 @@ No GSC requests made yet.
 - REQUESTED https://canitakethis.co/pets/switzerland/
 - REQUESTED https://canitakethis.co/pets/united-arab-emirates/
 - REQUESTED https://canitakethis.co/airline/air-france/perfume-aerosols/
+
+## Deploy 19ea9aa622 (2026-12-08)
+- https://canitakethis.co/blog/travel-warning-by-country-2026/
+- https://canitakethis.co/blog/level-4-travel-advisory-countries-2026/
+- https://canitakethis.co/blog/travel-warning-caribbean-2026/
+- https://canitakethis.co/blog/travel-warning-mexico-2026/
+- https://canitakethis.co/blog/is-turks-and-caicos-safe-2026/
+No GSC requests made yet.
