@@ -10,7 +10,24 @@ One list, in the order to request indexing: **tier 0 first** (Google confirmed i
 
 **Finding (90 days):** no Wi-Fi page, no Compensation page, no Customer Service page and only 2 of 72 blog articles appear in the Pages report.
 
-## 2026-12-01 status (read this first)
+## 2026-12-10 status (read this first)
+
+REQUESTED 2026-12-10 (Claude in the user's GSC, "Indexing requested" confirmed for each; all inspected first: not on Google, "Excluded by noindex tag" from a crawl before the 2026-11-19 deploy; el-al/power-bank and el-al/liquids needed a retry after one "Oops" error). Quota not yet exhausted (stopped after the list of 10).
+
+- REQUESTED https://canitakethis.co/airline/southwest/perfume-aerosols/
+- REQUESTED https://canitakethis.co/airline/el-al/liquids/
+- REQUESTED https://canitakethis.co/airline/el-al/power-bank/
+- REQUESTED https://canitakethis.co/airline/japan-airlines/perfume-aerosols/
+- REQUESTED https://canitakethis.co/airline/iberia/perfume-aerosols/
+- REQUESTED https://canitakethis.co/airline/jetblue/perfume-aerosols/
+- REQUESTED https://canitakethis.co/airline/frontier/perfume-aerosols/
+- REQUESTED https://canitakethis.co/airline/austrian/liquids/
+- REQUESTED https://canitakethis.co/airline/aer-lingus/liquids/
+- REQUESTED https://canitakethis.co/airline/vueling/alcohol/
+
+NEXT QUOTA: take the remaining pages of the GSC "Excluded by noindex tag" report (airline pages first, then pets and country cash), then "Discovered - currently not indexed" (mostly medication). Verify each with URL Inspection first.
+
+## 2026-12-01 status (older)
 
 REQUESTED 2026-12-01 (Claude in the user's GSC, "Indexing requested" confirmed for each; the 12th gave "Quota Exceeded"). All were checked with URL Inspection first: not on Google, "Excluded by noindex tag" from a crawl before the 2026-11-19 deploy.
 

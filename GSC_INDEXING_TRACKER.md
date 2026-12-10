@@ -2623,3 +2623,16 @@ No GSC requests made yet.
 - https://canitakethis.co/blog/travel-warning-mexico-2026/
 - https://canitakethis.co/blog/is-turks-and-caicos-safe-2026/
 No GSC requests made yet.
+
+## 2026-12-10 GSC requests done by Claude (10 accepted)
+
+- REQUESTED https://canitakethis.co/airline/southwest/perfume-aerosols/
+- REQUESTED https://canitakethis.co/airline/el-al/liquids/
+- REQUESTED https://canitakethis.co/airline/el-al/power-bank/
+- REQUESTED https://canitakethis.co/airline/japan-airlines/perfume-aerosols/
+- REQUESTED https://canitakethis.co/airline/iberia/perfume-aerosols/
+- REQUESTED https://canitakethis.co/airline/jetblue/perfume-aerosols/
+- REQUESTED https://canitakethis.co/airline/frontier/perfume-aerosols/
+- REQUESTED https://canitakethis.co/airline/austrian/liquids/
+- REQUESTED https://canitakethis.co/airline/aer-lingus/liquids/
+- REQUESTED https://canitakethis.co/airline/vueling/alcohol/
