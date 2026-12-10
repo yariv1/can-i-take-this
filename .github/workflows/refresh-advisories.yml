@@ -1,10 +1,10 @@
 name: Refresh travel advisories
 
-# Re-reads the official US, UK and Canada advisory feeds (scheduled hourly; GitHub delays or drops some runs) and commits advisories.json, level4.json and mexico.json when something changed
+# Re-reads the official US, UK and Canada advisory feeds (scheduled 4 times an hour because GitHub delays or drops many scheduled runs) and commits advisories.json, level4.json and mexico.json when something changed
 # (or when the stored copy is over 2.5 hours old, so the "checked" time on the page stays recent). Only those data files are touched.
 on:
   schedule:
-    - cron: '41 * * * *'
+    - cron: '7,22,41,53 * * * *'
   workflow_dispatch:
 
 permissions:
