@@ -628,6 +628,13 @@ function airPlaneShell(o){
   }
   else if(NOINDEX_ENABLED&&(cat==='power'||cat==='liquids')&&TOP&&TOP.unofficial&&!(JSON.parse(fs.readFileSync(__dirname+'/thin_keep_indexed.json','utf8'))).includes(canonical.replace(BASE,''))){ THIN=true; (global.__THIN=global.__THIN||new Set()).add(canonical.replace(BASE,'')); }
   if(TOP){ if(TOP.ttl) meta.ttl=TOP.ttl; if(TOP.desc) meta.desc=TOP.desc; }
+  // hand-written descriptions for pages that rank on page one in Bing with no clicks (facts taken from the page itself)
+  var OWN={
+    'British Airways|liquids':'British Airways liquids: containers up to 100 ml in one clear 20 x 20 cm bag. Baby food and prescribed liquid medicine may go over the limit.',
+    'Qatar Airways|alcohol':'Qatar Airways alcohol: 24% to 70% ABV, up to 5 litres per passenger in retail packaging, carry-on or checked. 24% or less is not dangerous goods.',
+    'Kenya Airways|vape':'Kenya Airways vapes: pack yours in the cabin bag, never checked, and do not use it on board. From IATA guidance; the airline names no vape rule.'
+  };
+  if(OWN[a.name+'|'+cat]) meta.desc=OWN[a.name+'|'+cat];
   var faqA=(vdef.head||'')+' '+((vdef.lines||[]).filter(Boolean).join(' '));
   var desc=meta.desc||((vdef.head||'')+' '+((vdef.lines||[]).filter(Boolean)[0]||'')).slice(0,155);
   var LOGOSRC='https://www.gstatic.com/flights/airline_logos/70px/'+a.iata+'.png';

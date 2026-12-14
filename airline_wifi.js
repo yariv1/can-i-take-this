@@ -84,7 +84,7 @@ const out = {};
 // cfg: { slug, name, src:[url,label,small], srcNote, checked, h1, desc, answer, faq, scen, rows, tableHead, tableTitle, tableNote, extra (html sections after the table) }
 function add(cfg) {
   out[cfg.slug] = {
-    h1: cfg.h1, ttl: cfg.h1, desc: cfg.desc, answer: cfg.answer, faq: cfg.faq,
+    h1: cfg.h1, ttl: cfg.ttl || cfg.h1, desc: cfg.desc, answer: cfg.answer, faq: cfg.faq,
     render: a => COMP.__render(a, cfg.scen, cfg.srcNote, { slab: cfg.slab || 'Which aircraft are you flying on?', tag: 'WI-FI', legend: cfg.legend || LEGEND, unofficial: cfg.unofficial, srcKind: 'ok', checked: cfg.checked }) +
       '<div class="bd-wrap">' + CSS + '<section class="bd-sec"><h2>📶 ' + esc(cfg.tableTitle) + '</h2>' + (cfg.tableNote ? '<p>' + cfg.tableNote + '</p>' : '') +
       table({ head: cfg.tableHead, rows: cfg.rows }) + '</section>' + (cfg.extra || '') +
@@ -497,6 +497,7 @@ const addN = cfg => add(Object.assign({ legend: LEGEND2, slab: cfg.slab || 'Whic
   addN({
     slug: 'frontier', slab: 'What do you want to know?',
     h1: 'Does Frontier Have WiFi or In-Flight Entertainment? (2026)',
+    ttl: 'Does Frontier Have WiFi? No, Not Yet (2026)',
     desc: 'Does Frontier have WiFi? No. Frontier says its flights do not offer Wi-Fi, TV, movies or other in-flight entertainment, and have no electrical outlets. Starlink is planned from early 2027. From Frontier\'s own help page, checked 13 October 2026.',
     answer: 'No. Frontier says its flights do not currently offer Wi-Fi, TV, movies or other in-flight entertainment options, and there are no electrical outlets on board. It says it will start installing Starlink in early 2027.',
     srcNote: 'From Frontier\'s own help article (last modified 14 July 2026), last checked 13 October 2026. This can change when Starlink is installed.',
@@ -724,6 +725,7 @@ const addN = cfg => add(Object.assign({ legend: LEGEND2, slab: cfg.slab || 'Whic
   addN({
     slug: 'icelandair', slab: 'Which aircraft?',
     h1: 'Does Icelandair Have WiFi? Aircraft, Price and Free Access (2026)',
+    ttl: 'Icelandair WiFi Cost (2026): Prices and Free Access',
     desc: 'Does Icelandair have WiFi? Yes on the A321, 757, 767 and 737. EUR 6 to EUR 24 for Economy; free for Saga Premium and Saga Gold. Not on domestic or Greenland flights. From Icelandair\'s own page, checked 13 October 2026.',
     answer: 'Icelandair says Wi-Fi is on its Airbus A321 and Boeing 757, 767 and 737 aircraft, gate to gate. Economy passengers pay for one device; Saga Premium, Saga Premium Flex and Saga Gold members get 2 devices free. Wi-Fi is not available on domestic flights and flights to Greenland.',
     srcNote: 'From Icelandair\'s own page (US site), last checked 13 October 2026. Its service differs by aircraft type, so confirm for your flight.',
