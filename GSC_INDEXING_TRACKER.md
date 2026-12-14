@@ -2651,3 +2651,13 @@ Mexico travel warning: Ciudad Juárez, Hidalgo del Parral and Tepic cards; advis
 
 - REQUESTED https://canitakethis.co/airline/israir/liquids/
 - REQUESTED https://canitakethis.co/airline/japan-airlines/alcohol/
+
+## Deploy cecef213c0 (2026-12-14)
+
+Clearer titles/descriptions for Bing page-one pages. IndexNow: 5 URLs, HTTP 200. No GSC requests made yet.
+
+- https://canitakethis.co/airline/british-airways/liquids/
+- https://canitakethis.co/airline/frontier/wifi/
+- https://canitakethis.co/airline/icelandair/wifi/
+- https://canitakethis.co/airline/kenya-airways/vape-e-cigarette/
+- https://canitakethis.co/airline/qatar-airways/alcohol/
