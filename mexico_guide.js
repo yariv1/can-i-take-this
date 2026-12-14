@@ -33,7 +33,8 @@ const TWC = { USN: US_NAMES, CAN: CA_NAMES, UKS: UK_ST };
 // destination label -> state key in mexico_us.json
 const DEST = [['Cancún, Playa del Carmen, Tulum and Cozumel', 'quintana roo'], ['Los Cabos and La Paz', 'baja california sur'], ['Mexico City', 'mexico city'],
   ['Puerto Vallarta and Guadalajara', 'jalisco'], ['Oaxaca, Puerto Escondido and Huatulco', 'oaxaca'], ['Mazatlán', 'sinaloa'], ['Acapulco', 'guerrero'],
-  ['Tijuana', 'baja california'], ['Mérida and Chichén Itzá', 'yucatan']];
+  ['Tijuana', 'baja california'], ['Mérida and Chichén Itzá', 'yucatan'],
+  ['Ciudad Juárez and Hidalgo del Parral', 'chihuahua'], ['Tepic', 'nayarit']];
 
 const R = mxRender(US, MX, ADV, TWC, DEST);
 const L4 = US.states.filter(s => s.l === 4);
