@@ -10,7 +10,24 @@ One list, in the order to request indexing: **tier 0 first** (Google confirmed i
 
 **Finding (90 days):** no Wi-Fi page, no Compensation page, no Customer Service page and only 2 of 72 blog articles appear in the Pages report.
 
-## 2026-12-10 status (read this first)
+## 2026-12-14 status (read this first)
+
+REQUESTED 2026-12-14 (Claude in the user's GSC, "Indexing requested" confirmed): 2. Then three "Oops, something went wrong" errors in a row (malta/vaping twice, pets/luxembourg once), stopped. Noindex report down from 97 to 81 pages.
+
+- REQUESTED https://canitakethis.co/airline/israir/liquids/
+- REQUESTED https://canitakethis.co/airline/japan-airlines/alcohol/
+
+NEXT QUOTA:
+1. https://canitakethis.co/country/malta/vaping/
+2. https://canitakethis.co/pets/luxembourg/
+3. https://canitakethis.co/airline/middle-east-airlines/perfume-aerosols/
+4. https://canitakethis.co/airline/royal-air-maroc/power-bank/
+5. https://canitakethis.co/country/nepal/vaping/
+6. https://canitakethis.co/airline/egyptair/power-bank/
+7. https://canitakethis.co/airline/south-african-airways/perfume-aerosols/
+8. https://canitakethis.co/airline/royal-jordanian/perfume-aerosols/
+
+## 2026-12-10 status (older)
 
 REQUESTED 2026-12-10 (Claude in the user's GSC, "Indexing requested" confirmed for each; all inspected first: not on Google, "Excluded by noindex tag" from a crawl before the 2026-11-19 deploy; el-al/power-bank and el-al/liquids needed a retry after one "Oops" error). Quota not yet exhausted (stopped after the list of 10).
 

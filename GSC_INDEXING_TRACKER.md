@@ -2646,3 +2646,8 @@ Mexico travel warning: Ciudad Juárez, Hidalgo del Parral and Tepic cards; advis
 - https://canitakethis.co/blog/travel-warning-caribbean-2026/
 - https://canitakethis.co/blog/level-4-travel-advisory-countries-2026/
 - https://canitakethis.co/blog/is-turks-and-caicos-safe-2026/
+
+## 2026-12-14 GSC requests done by Claude (2 accepted, then repeated errors)
+
+- REQUESTED https://canitakethis.co/airline/israir/liquids/
+- REQUESTED https://canitakethis.co/airline/japan-airlines/alcohol/
