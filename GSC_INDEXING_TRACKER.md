@@ -2636,3 +2636,13 @@ No GSC requests made yet.
 - REQUESTED https://canitakethis.co/airline/austrian/liquids/
 - REQUESTED https://canitakethis.co/airline/aer-lingus/liquids/
 - REQUESTED https://canitakethis.co/airline/vueling/alcohol/
+
+## Deploy be0ecb65a3 (2026-12-14)
+
+Mexico travel warning: Ciudad Juárez, Hidalgo del Parral and Tepic cards; advisory data refreshed. IndexNow: 5 URLs, HTTP 200. No GSC requests made yet.
+
+- https://canitakethis.co/blog/travel-warning-mexico-2026/
+- https://canitakethis.co/blog/travel-warning-by-country-2026/
+- https://canitakethis.co/blog/travel-warning-caribbean-2026/
+- https://canitakethis.co/blog/level-4-travel-advisory-countries-2026/
+- https://canitakethis.co/blog/is-turks-and-caicos-safe-2026/
