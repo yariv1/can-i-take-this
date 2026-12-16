@@ -15,6 +15,7 @@ const OV = 'https://www.gov.uk/duty-free-goods';
 function page() {
   const lead = 'Flying from an EU country into England, Scotland or Wales, GOV.UK lists one set of limits for Great Britain: 42 litres of beer and cider, 18 litres of wine, 4 litres of spirits over 22% and 200 cigarettes per person, and other goods up to £390. Go over one category and you pay tax and duty on all the goods in that category.';
   const sections =
+    '<section class="bd-sec"><h2>Coming back from Spain, Portugal, Greece or Cyprus</h2><p>All four are EU countries, so the Great Britain tables below apply when you fly home from them to England, Scotland or Wales. Turkey is not in the EU, but GOV.UK gives the same Great Britain limits to anyone arriving from outside the UK.</p></section>' +
     '<section class="bd-sec"><h2>🍾 Alcohol: Great Britain</h2><p>Per person, from GOV.UK "Arriving in Great Britain". No personal allowance if you are under 17.</p>' +
     table({ head: ['Drink', 'Allowance'], rows: [['Beer and cider', '42 litres'], ['Wine (still or sparkling)', '18 litres'], ['Spirits and other alcoholic products over 22% ABV', '4 litres'], ['Other alcoholic products up to 22% ABV (not beer, cider or wine)', '9 litres']] }) + '</section>' +
     '<section class="bd-sec"><h2>🚬 Tobacco and other goods: Great Britain</h2><p>Tobacco: choose one option, or split the allowance.</p>' +
