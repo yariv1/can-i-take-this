@@ -1,5 +1,10 @@
 # GSC request queue (updated 2026-10-14)
 
+## Status 2026-12-16
+- GSC requested (11, each verified "not on Google"): Connect to Wi-Fi pages for delta, southwest, united, american-airlines, air-canada, emirates, jetblue, qatar-airways, ana, etihad-airways, gulf-air.
+- Next quota: /airline/saudia/wifi/connect/ first (Quota Exceeded today), then the 11 bring-back tobacco/alcohol/duty-free pages of deploy f81c1e96d3.
+- Bing URL Submission: 100 sent (12 connect, 11 bring-back, rest from bing_next.js).
+
 One list, in the order to request indexing: **tier 0 first** (Google confirmed it has NOT indexed these), then the tiers below. Work top to bottom, about 10 per day while GSC allows. After each session write the date next to what you requested and mirror it in `GSC_INDEXING_TRACKER.md`.
 
 **Order = what users search for:** inside each tier the order follows our own Search Console impressions (90 days): airlines and countries that already get the most impressions come first; airline Baggage pages count triple; medication pages rank by the demand of their drug and country; blog articles follow the Ahrefs-sized topics. Wi-Fi, Compensation and Customer Service pages have no search data yet (new page types), so they come after the pages with proven demand.
