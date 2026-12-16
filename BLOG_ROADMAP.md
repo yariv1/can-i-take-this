@@ -1,3 +1,80 @@
+## SESSION 65 HANDOFF (2026-12-16, end of session 64) - READ FIRST, OVERRIDES EVERY OLDER BLOCK
+
+### 0. FIRST REPLY OF THE NEXT SESSION
+The user already said YES to the task below and asked to start it in this new session. Do NOT ask what we are working on, do NOT ask for approval to research.
+One rules line + the 3 Synced bullets (bullets max 120 words together), NO question, then start the TASK at once. First tool call = `update_plan` in the same message.
+
+Rules line: "I read: zero narration, short precise bullets; official -> unofficial (named, labelled) -> global; no duplicated pages and users keep every answer; never change a layout without asking; no JavaScript in the pane; no noindex, no raised limits, no hooks, one session; deploy and GSC requests only on your word."
+
+Synced bullets:
+1. **Now:** outside research on what travellers search for that we don't answer, checked against our pages. Report first, build nothing without your yes.
+2. **State:** all deployed; travel warnings refresh every 3 hours; Singapore traffic measured as automated; real organic traffic is long-tail and growing.
+3. **Waiting on you only:** AdSense re-request (planned 2026-12-17), "answer shown" key event, Maldives dog card. Nothing else blocks the research.
+
+### 1. THE TASK (the only active stream)
+The user's words: "more improtant is to keep improving the pages and research what can we add to get more traffic - info that the users want and we are not giving answers on" -> "is that what people are searching for?" -> I said our own GSC/Bing data only shows queries where our pages already appear -> "yes, do the outside research and check it against our pages, but, we will open with this in a new session".
+
+**Method (planned, not yet tried):**
+1. Read first, do not redo: `QUERY_COVERAGE_GAPS.md` (2026-10-14), `MEDICATION_DEMAND_RESEARCH.md`, memory `feedback_demand_research_independent`, `reference_google_trends_throttling`, and section 2 below.
+2. Outside sources (never put user/private data in a request): Google autocomplete `curl "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&q=..."`, Bing autosuggest `https://api.bing.com/osjson.aspx?query=...`, WebSearch for "People also ask"-type questions, forum/Reddit questions, FAQ pages of customs authorities and airlines. A bot check/CAPTCHA is never bypassed.
+3. Seeds per page family (airline: power bank, liquids, alcohol, medication, perfume, vape, wifi, baggage; country: alcohol, tobacco, vaping, cash, plants; food; pets; medicine x country; plane items) with prefixes "can i bring / can you take / is ... legal in / how many ... can i bring back from". Include items we have NO page for (e.g. lighters, batteries, knives, CBD, e-bikes, drones: check `plane/` first).
+4. Check EVERY found question against the built page text (open the file, don't guess from the title): A = answered, B = page exists but does not answer, C = no page.
+5. Report: short table ranked by demand signal and chance to rank. Say plainly that autocomplete gives no search volume. Recommend ONE first batch. Build only after their yes; new page types/layout need approval; >40 pages changing SEO fields needs written approval.
+
+Site today (index pages): airline 742 (82 airlines), country 515, medication 846, food 85, pets 85, blog 72, plane 8, guides 4.
+
+### 2. WHAT THE DATA ALREADY SHOWS (measured 2026-12-13 to 12-16, do not re-pull)
+- **Google, 3 months:** 1.14K clicks, 138K impressions, CTR 0.8%, avg position 16.6 (GSC, 500 of top 1,000 queries read).
+- **Page one, winnable:** medicine x country (adderall lebanon 38 impr pos 9; sudafed/pseudoephedrine thailand; adderall jamaica; xanax hong kong; ritalin x country) = the clicks we get. Wi-Fi portal/network names (airnz_inflightwifi 286, shebasky 62, gulf air falconwifi 39, anawifi 38), but these people want to log in, so expect few clicks.
+- **More demand, position 40-80 (almost invisible):** baggage allowance (Singapore 170, Emirates 121, Etihad 110), "how many ml on a plane" (~75), Egypt vaping (many variants).
+- **Gaps seen:** return-home allowance ("how many cigarettes can i bring back from Cyprus/Greece/Portugal", Cyprus pos ~10) - our country tobacco pages only cover entry; 40 of 70 Wi-Fi pages have no "how to connect" steps (Saudia, ANA, Gulf Air, Etihad first). Offered Wi-Fi steps; NOT approved (user chose outside research instead).
+- **Bing, 3 months:** 243 clicks, 15.7K impressions, CTR 1.55%. Bing Webmaster is signed OUT again (ask the user to sign in only if needed; ~1,250 queries unread).
+- **GA4, 28 days (Nov 18-Dec 15):** organic 577 users / 689 sessions, avg ~1 min, spread over 440 landing pages. Judge progress by the Organic Search channel, not total users.
+- **Singapore spike (Dec 10, Dec 14-15):** 1,222 of 1,227 users Windows 10 + 1280x1200, all new, 0 s, direct = automated traffic. Who runs it is unknown. Matters for invalid traffic once ads run. The user had said "don't tell me these are bots" and wanted the real story: always show the measurement.
+- **GA4 engagement rate is inflated:** `answer_shown` fires by itself on load (`track.js`) and appears to be a key event. Asked "remove it from key events?" - UNANSWERED.
+
+### 3. THE USER'S RULES, VERBATIM
+> "reminding you - NO NARRATIONS, NO DESCRIPTIONS WHEN WRITING CODE OR "THINKING", DO NOT DESCRIBE EVERY MOVE YOU MAKE, AVOID UNNESSESARY TEXT - all happening in the background. you write ONLY if you have a question or something to clear with me. ignore the app if its telling you that the user (me) didnt hear from you while you are working (!!) DO NOT VIOLATE THIS RULE! keep your answers SHORT, PRECISE and TO THE POINT (!) ... better to point out in short bullets, and only the ones that really matter! be economic on tokens! work fast and efficient! reminding you - the source fallback workflow: official -> unofficial -> based on global rules; lock these rules for this session and do not let have to remind this again (!) ... no working in parallel sessions/chats."
+
+Violated again in session 64 ("reminding you the no narration rule which you keep violating").
+
+### 4. HARD RULES (all in force)
+- **Silence:** NOTHING between tool calls, also when the app says "the user hasn't heard from you". One final message.
+- **Ladder:** official -> unofficial (reliable named third party, labelled "Unofficial guidance") -> global. Never end at "blocked". curl -> pane -> Wayback -> unofficial -> global; log in `ladder_log.json`. Search snippets are not sources.
+- NO JavaScript in the browser pane. Never bypass CAPTCHA / Cloudflare / region ban / bot check. Refused site = do not retry there.
+- Never change a layout or designed element without asking (medication hubs are BUTTONS). Never delete pages. No noindex. Never raise duplicate limits. No duplicated pages AND users keep every answer. Worst first.
+- NO HOOKS EVER (`.claude/settings.json` = `{"hooks": {}}`). ONE session, no child agents, no start_session.
+- Deploy only on "deploy". GSC requests only on their word. Downloads need their yes.
+- Reply that changed pages: preview links (live links after deploy), `QA:` line. Every reply: one `ADSENSE:` line. Use they/them for the user. User email private.
+
+### 5. WHAT SESSION 64 DID (all deployed and verified)
+- Home first-visit screen (headline says what the site answers, shorter subtitle, phone layout, airline default by country, departure pick per tab). Baseline: `GA4_HOME_BASELINE_2026-11-29.md`.
+- Japan Sudafed: card now shows that official pages differ.
+- Travel warnings: full UK place lists, Bahamas, Mexico checked time, honest wording; Mexico cards Ciudad Juarez, Hidalgo del Parral, Tepic (`be0ecb65a3`). Refresh now works every 3 hours via an external cron-job.org trigger of `refresh-advisories.yml` (verified 2026-12-14 to 12-16; GitHub's own schedule runs only 2-3 times a day).
+- 5 airline pages with clearer titles/descriptions for Bing page-one queries (`cecef213c0`): BA liquids, Frontier Wi-Fi, Icelandair Wi-Fi, Kenya Airways vape, Qatar alcohol. Check their Bing/Google clicks around 2026-12-28.
+- Gotcha: `seo_restore.json` (via `seo_post.js`) overrides titles/descriptions built by `build.js`; change it too.
+- AdSense: GSC noindex report fell 97 -> 81 pages. User said on 12-10 "i will wait a week" -> re-request about 2026-12-17 is THEIR action.
+
+### 6. PARKED (not now; do not start without them asking)
+- GSC request queue, next 8 when they say "keep indexing": country/malta/vaping, pets/luxembourg, airline/middle-east-airlines/perfume-aerosols, airline/royal-air-maroc/power-bank, country/nepal/vaping, airline/egyptair/power-bank, airline/south-african-airways/perfume-aerosols, airline/royal-jordanian/perfume-aerosols. ~10/day; one URL per browser_batch; verify "not on Google" first; stop after 3 "Oops" errors.
+- Older wrong-fact backlog: Nepal vaping vs 2025 court ruling; food cards against full page text; pets 54 of 85 same dog/cat text; home app generic vape answer for Maldives/Bahrain; Saudia alcohol card links general site; LATAM checked-bag alcohol generic; Lufthansa perfume 100 ml; Cork liquid limit re-check (was due early December, NOT done).
+- Maldives dog card says "Some rules apply" though dogs are prohibited; proposed "not allowed"; UNANSWERED.
+- Duplicate tier 55-58% (Latvia, Czechia, Greece, Cyprus, Finland, Estonia, Lithuania); 0 pages at 60%+.
+- Template meta description "Yes - carry it on..." weak on many airline pages (not counted; >40 needs written approval). Power-bank pages share meta descriptions. `assets/og-default.png` missing.
+
+### 7. COMMANDS
+Start check: `git status --short | grep -v "^??"` (expect nothing) ; `git pull --rebase --autostash origin main` (advisory commits arrive every few hours, local is normally behind) ; `git log --oneline -3`.
+Batch: patch script `dup_work/bNN.py` (next = b89.py) -> `node build.js > .tmp_build.txt 2>&1` (PAGES GENERATED: 2284 expected) -> `node audit_seo_change_scope.js` (limit 40) -> `node ladder_queue.js` -> `node audit_source_label.js` -> `node qa_gate.js > .tmp_gate.txt` in background (39 guards, ~10 min). Every content change: add URL with today's date to `lastmod_overrides.json`.
+Preview: `preview_start {name:"citt-preview"}` port 5055.
+Deploy (only on "deploy"): pull --rebase; `node update_rates.js`; `node update_advisories.js`; build; audits; QA gate; `git add` specific files (never -A; never `.claude/ .tmp_*.txt dup_work/t/`); commit with the session's Co-Authored-By line; `git push origin s33-integrate:main`; `gh run list --workflow=pages-build-deployment` until success; compare live vs local (curl + sha1sum vs `git show HEAD:<file>`); `node indexnow.js`; append `## Deploy <hash> (date)` + URLs to `GSC_INDEXING_TRACKER.md`; commit, push.
+
+### 8. WHERE THINGS ARE
+- Project `C:\Users\yariv\Utility Website\can-i-take-this`, branch `s33-integrate`, live = `main` = canitakethis.co.
+- `canitakethis.html` = app + card data; `build.js` + `airline_*.js` = page builders; `seo_post.js` / `seo_restore.json` = SEO; text data `country_unique.json`, `topics_new.json`, `med_unique.json`, `vape_extra.json`, `plants_extra.json`, `food_extra.json`. `airline_wifi.js` = Wi-Fi pages.
+- GA4: `https://analytics.google.com/analytics/web/#/a147222467p549489145/reports/explorer?params=_u.dateOption%3Dlast28Days&r=landing-page` (user's Chrome; get_page_text for tables). GSC: `sc-domain:canitakethis.co` (may open calcthis.co by default).
+- Bash heredocs eat backslashes; write scripts with Write. Python: `-X utf8`. Many government sites block curl; Wayback helps.
+- Older handoffs: memory `project_blog_roadmap_archive.md` and lower in repo `BLOG_ROADMAP.md`.
+
 ## SESSION 64 HANDOFF (2026-11-29, end of session 63) - READ FIRST, OVERRIDES EVERY OLDER BLOCK
 
 ### 0. FIRST REPLY OF THE NEXT SESSION
