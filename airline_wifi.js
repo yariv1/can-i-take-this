@@ -1932,4 +1932,5 @@ const addN = cfg => add(Object.assign({ legend: LEGEND2, slab: cfg.slab || 'Whic
   });
 }
 
+require("./wifi_connect.js").apply(out);
 module.exports = out;

@@ -17152,5 +17152,17 @@
    "read 2026-11-29 (Wayback copy of 2026-01-14): https://www.salute.gov.it/new/it/tema/animali-daffezione/viaggio-verso-litalia/"
   ],
   "date": "2026-11-29"
+ },
+ "airline/saudia/wifi/connect": {
+  "official": [
+   "tried 2026-12-16: saudia.com connectivity page: HTTP 403; saudia.com 2017 Wi-Fi press release: 'Work in Progress' page; no official connection steps read"
+  ],
+  "reliable": [
+   "read 2026-12-16: Wise: Saudia Wi-Fi, availability, costs and how to connect https://wise.com/gb/hub/airline/saudia/wifi"
+  ],
+  "other": [
+   "searched 2026-12-16: other guides give different network names; not used as a source"
+  ],
+  "date": "2026-12-16"
  }
 }
