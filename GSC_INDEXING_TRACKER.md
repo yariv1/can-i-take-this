@@ -2677,3 +2677,10 @@ Bring-back allowance wording (UK, US, Canada, Australia, Ireland). No GSC reques
 - https://canitakethis.co/country/ireland/tobacco/
 - https://canitakethis.co/country/ireland/alcohol/
 - https://canitakethis.co/country/united-kingdom/duty-free-from-eu/
+
+## Deploy ecfbbf6e43 (2026-12-16)
+New pages (Connect to Wi-Fi tab). No GSC requests made yet.
+- https://canitakethis.co/airline/ana/wifi/connect/
+- https://canitakethis.co/airline/gulf-air/wifi/connect/
+- https://canitakethis.co/airline/etihad-airways/wifi/connect/
+- https://canitakethis.co/airline/saudia/wifi/connect/
