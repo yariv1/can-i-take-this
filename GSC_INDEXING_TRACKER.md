@@ -2661,3 +2661,19 @@ Clearer titles/descriptions for Bing page-one pages. IndexNow: 5 URLs, HTTP 200.
 - https://canitakethis.co/airline/icelandair/wifi/
 - https://canitakethis.co/airline/kenya-airways/vape-e-cigarette/
 - https://canitakethis.co/airline/qatar-airways/alcohol/
+
+## Deploy f81c1e96d3 (2026-12-16)
+
+Bring-back allowance wording (UK, US, Canada, Australia, Ireland). No GSC requests made yet.
+
+- https://canitakethis.co/country/united-kingdom/tobacco/
+- https://canitakethis.co/country/united-kingdom/alcohol/
+- https://canitakethis.co/country/united-states/tobacco/
+- https://canitakethis.co/country/united-states/alcohol/
+- https://canitakethis.co/country/canada/tobacco/
+- https://canitakethis.co/country/canada/alcohol/
+- https://canitakethis.co/country/australia/tobacco/
+- https://canitakethis.co/country/australia/alcohol/
+- https://canitakethis.co/country/ireland/tobacco/
+- https://canitakethis.co/country/ireland/alcohol/
+- https://canitakethis.co/country/united-kingdom/duty-free-from-eu/
