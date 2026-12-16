@@ -2684,3 +2684,14 @@ New pages (Connect to Wi-Fi tab). No GSC requests made yet.
 - https://canitakethis.co/airline/gulf-air/wifi/connect/
 - https://canitakethis.co/airline/etihad-airways/wifi/connect/
 - https://canitakethis.co/airline/saudia/wifi/connect/
+
+## Deploy 4456abf7ff (2026-12-16)
+Connect to Wi-Fi tab: eight new pages (the four earlier ones changed to cards). No GSC requests made yet.
+- https://canitakethis.co/airline/delta/wifi/connect/
+- https://canitakethis.co/airline/southwest/wifi/connect/
+- https://canitakethis.co/airline/united/wifi/connect/
+- https://canitakethis.co/airline/american-airlines/wifi/connect/
+- https://canitakethis.co/airline/air-canada/wifi/connect/
+- https://canitakethis.co/airline/emirates/wifi/connect/
+- https://canitakethis.co/airline/jetblue/wifi/connect/
+- https://canitakethis.co/airline/qatar-airways/wifi/connect/
