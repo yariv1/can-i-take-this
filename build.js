@@ -548,6 +548,7 @@ function tabRowBlock(){return '<style>.tabs{flex-wrap:nowrap;overflow-x:auto;ove
 const AIRCOMP=require('./airline_compensation.js');
 const AIRCS=require('./airline_customer_service.js');
 const AIRWIFI=require('./airline_wifi.js');
+const WCON=require('./wifi_connect.js');
 const AIRMED=require('./airline_medication.js');
 function airTabs(sl, active){
   /* one horizontally scrollable row (YouTube-style filter chips): no 'All rules' tab (the header has Back), no 'Show more', Compensation second to last, Customer Service always LAST (user orders 2026-10-11) */
@@ -558,7 +559,7 @@ function airTabs(sl, active){
     {t:'Vape',u:'/airline/'+sl+'/vape-e-cigarette/',key:'vape'},
     {t:'Perfume',u:'/airline/'+sl+'/perfume-aerosols/',key:'perfume'},
     {t:'Alcohol',u:'/airline/'+sl+'/alcohol/',key:'alcohol'}
-  ].concat(AIRMED[sl]?[{t:'Medication',u:'/airline/'+sl+'/medication/',key:'medication'}]:[]).concat(AIRWIFI[sl]?[{t:'Wi-Fi',u:'/airline/'+sl+'/wifi/',key:'wifi'}]:[]).concat(AIRCOMP[sl]?[{t:'Compensation',u:'/airline/'+sl+'/compensation/',key:'compensation'}]:[]).concat(AIRCS[sl]?[{t:'Customer Service',u:'/airline/'+sl+'/customer-service/',key:'customer-service'}]:[]);
+  ].concat(AIRMED[sl]?[{t:'Medication',u:'/airline/'+sl+'/medication/',key:'medication'}]:[]).concat(AIRWIFI[sl]?[{t:'Wi-Fi',u:'/airline/'+sl+'/wifi/',key:'wifi'}]:[]).concat(WCON.PAGES[sl]?[{t:'Connect to Wi-Fi',u:'/airline/'+sl+'/wifi/connect/',key:'wifi-connect'}]:[]).concat(AIRCOMP[sl]?[{t:'Compensation',u:'/airline/'+sl+'/compensation/',key:'compensation'}]:[]).concat(AIRCS[sl]?[{t:'Customer Service',u:'/airline/'+sl+'/customer-service/',key:'customer-service'}]:[]);
   var tabHtml=tabs.map(function(t){return '<a class="tab'+(t.key&&t.key===active?' on':'')+'" href="'+t.u+'">'+esc(t.t)+'</a>';}).join('');
   var moreBlock=tabRowBlock();
   return {tabHtml:tabHtml, moreBlock:moreBlock};
@@ -992,6 +993,8 @@ function run(){
     if(AIRWIFI[slug(a.name)]){
       const C=AIRWIFI[slug(a.name)], curl=`/airline/${slug(a.name)}/wifi/`;
       write(curl+'index.html', airPlaneShell({a:a,cat:'wifi',url:curl,hub:true,comp:true,h1:C.h1,ttl:C.ttl,desc:C.desc,faq:C.faq,vCarry:{status:'info',head:C.answer,lines:[]},extra:C.render(a),readKey:'wifi'}));
+      const K=WCON.PAGES[slug(a.name)];
+      if(K){const kurl=curl+'connect/';write(kurl+'index.html', airPlaneShell({a:a,cat:'wifi-connect',url:kurl,hub:true,comp:true,h1:K.h1,ttl:K.ttl,desc:K.desc,faq:K.faq,vCarry:{status:'info',head:K.answer,lines:[]},extra:K.render(a),readKey:'wifi'}));pages.push({url:kurl,changefreq:'weekly'});}
       pages.push({url:curl,changefreq:'weekly'});
     }
 
