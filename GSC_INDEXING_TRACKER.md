@@ -2706,3 +2706,20 @@ Connect to Wi-Fi tab: eight more pages. No GSC requests made yet.
 - https://canitakethis.co/airline/air-france/wifi/connect/
 - https://canitakethis.co/airline/british-airways/wifi/connect/
 - https://canitakethis.co/airline/singapore-airlines/wifi/connect/
+
+## Deploy b035d100e1 (2026-12-17)
+
+- https://canitakethis.co/airline/air-india/wifi/connect/
+- https://canitakethis.co/airline/japan-airlines/wifi/connect/
+- https://canitakethis.co/airline/aer-lingus/wifi/connect/
+- https://canitakethis.co/airline/klm/wifi/connect/
+- https://canitakethis.co/airline/lufthansa/wifi/connect/
+- https://canitakethis.co/airline/turkish-airlines/wifi/connect/
+- https://canitakethis.co/airline/cathay-pacific/wifi/connect/
+- https://canitakethis.co/airline/swiss/wifi/connect/
+- https://canitakethis.co/airline/el-al/wifi/connect/
+- https://canitakethis.co/airline/avianca/wifi/connect/
+- https://canitakethis.co/airline/sas/wifi/connect/
+- https://canitakethis.co/airline/norwegian/wifi/connect/
+- https://canitakethis.co/airline/indigo/wifi/connect/
+- https://canitakethis.co/airline/air-india/wifi/
