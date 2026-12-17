@@ -2695,3 +2695,14 @@ Connect to Wi-Fi tab: eight new pages (the four earlier ones changed to cards). 
 - https://canitakethis.co/airline/emirates/wifi/connect/ — REQUESTED 2026-12-16
 - https://canitakethis.co/airline/jetblue/wifi/connect/ — REQUESTED 2026-12-16
 - https://canitakethis.co/airline/qatar-airways/wifi/connect/ — REQUESTED 2026-12-16
+
+## Deploy 6db7bdb0cf (2026-12-17)
+Connect to Wi-Fi tab: eight more pages. No GSC requests made yet.
+- https://canitakethis.co/airline/westjet/wifi/connect/
+- https://canitakethis.co/airline/virgin-atlantic/wifi/connect/
+- https://canitakethis.co/airline/alaska-airlines/wifi/connect/
+- https://canitakethis.co/airline/hawaiian-airlines/wifi/connect/
+- https://canitakethis.co/airline/qantas/wifi/connect/
+- https://canitakethis.co/airline/air-france/wifi/connect/
+- https://canitakethis.co/airline/british-airways/wifi/connect/
+- https://canitakethis.co/airline/singapore-airlines/wifi/connect/
