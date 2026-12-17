@@ -3,7 +3,7 @@
 ## Status 2026-12-17
 - GSC requested: /airline/saudia/wifi/connect/ only, then Quota Exceeded.
 - Next quota: the 8 connect pages of deploy 6db7bdb0cf (westjet first), then the 11 bring-back pages of deploy f81c1e96d3.
-- Bing: nothing sent, Bing Webmaster Tools was signed out in Chrome. Send the 8 connect pages first.
+- Bing URL Submission: 100 sent (8 connect pages, the rest from bing_next.js).
 
 ## Status 2026-12-16
 - GSC requested (11, each verified "not on Google"): Connect to Wi-Fi pages for delta, southwest, united, american-airlines, air-canada, emirates, jetblue, qatar-airways, ana, etihad-airways, gulf-air.
