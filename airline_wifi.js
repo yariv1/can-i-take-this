@@ -1250,26 +1250,26 @@ const addN = cfg => add(Object.assign({ legend: LEGEND2, slab: cfg.slab || 'Whic
 {
   const PG = ['https://www.airindia.com/in/en/experience/in-air/whats-on-my-ai/inflight-wi-fi.html', 'Air India: Inflight Wi-Fi Services and Connectivity', 'Plans, Maharaja Club benefits and aircraft'];
   addN({
-    slug: 'air-india', slab: 'Who are you?', checked: '14 October 2026',
+    slug: 'air-india', slab: 'Who are you?', checked: '17 December 2026',
     h1: 'Is Air India WiFi Free? Plans, Prices and Maharaja Club Benefits (2026)',
-    desc: 'Is Air India WiFi free? Free streaming in First Class, 1 hour of browsing in Business, and by Maharaja Club tier. Paid plans from INR 299. A350-900, select 777-300, 787-9 and A321neo. Air India\'s own page, checked 14 October 2026.',
-    answer: 'It depends on your class and Maharaja Club tier. First Class gets free full-flight streaming, Business gets 1 hour of browsing plus full-flight chat, and Platinum members get free unrestricted WiFi. Everyone else buys a plan, from INR 299. WiFi is on the A350-900, select B777-300, B787-9 and A321neo only.',
-    srcNote: 'From Air India\'s own inflight WiFi page, last checked 14 October 2026. Availability can change at the last minute, so check the Wi-Fi Onboard icon on the Flight Status page.',
+    desc: 'Is Air India WiFi free? Free streaming in First Class, 1 hour of browsing in Business, and by Maharaja Club tier. Paid plans from INR 99. A350-900, select 777-300, 787-9 and A321neo. Air India\'s own page, checked 17 December 2026.',
+    answer: 'It depends on your class and Maharaja Club tier. First Class gets free full-flight streaming, Business gets 1 hour of browsing plus full-flight chat, and Platinum members get free unrestricted WiFi. Everyone else buys a plan, from INR 99. WiFi is on the A350-900, select B777-300, B787-9 and A321neo only.',
+    srcNote: 'From Air India\'s own inflight WiFi page, last checked 17 December 2026. Availability can change at the last minute, so check the Wi-Fi Onboard icon on the Flight Status page.',
     scen: [
       card('first', 'First Class', 'go', 'Free streaming', 'Full flight', 'Air India says First Class customers enjoy complimentary full-flight streaming access.', ['Link your Maharaja Club ID through Manage Booking or Web Check-in to get your benefits.'], PG, true),
       card('business', 'Business Class', 'warn', '1 hour free browsing', 'Plus full-flight chat', 'Air India says Business Class customers enjoy complimentary WiFi for 1 hour of browsing along with full-flight chat access.', ['Link your Maharaja Club ID through Manage Booking or Web Check-in.'], PG),
       card('tiers', 'Maharaja Club members', 'warn', 'Free by tier', 'Platinum: everything free', 'Air India lists: Red and Silver tiers free 1-hour WiFi for chat; Gold tier free 1-hour browsing and unrestricted chat; Platinum tier free unrestricted browsing, chat and streaming.', ['The higher your tier, the more you save.', 'Link your Maharaja Club ID through Manage Booking or Web Check-in.'], PG),
-      card('paid', 'Everyone else', 'warn', 'From INR 299', 'Chat, Browsing or Streaming', 'Air India lists Chat and Text full flight at INR 399, Basic Browsing at INR 299 (1 hour), INR 699 (3 hours) or INR 1,199 (full flight), and Streaming full flight at INR 2,699.', ['You can pay with UPI apps, and with international credit or debit cards that do not require an OTP.', 'WiFi is on select flights shown on the Flight Status page, on the A350-900, select B777-300, B787-9 and A321neo, on domestic and international routes.'], PG)
+      card('paid', 'Everyone else', 'warn', 'From INR 99', 'Chat, Browsing or Streaming', 'Air India lists Chat and Text for the full flight from INR 99, Browsing at INR 299 (1 hour), from INR 399 (3 hours or full flight), and Streaming for the full flight from INR 999.', ['You can pay with UPI apps, and with international credit or debit cards that do not require an OTP.', 'WiFi is on select flights shown on the Flight Status page, on the A350-900, select B777-300, B787-9 and A321neo, on domestic and international routes.'], PG)
     ],
     faq: [
       ['Is Air India WiFi free?', 'For some. First Class gets free full-flight streaming. Business Class gets 1 hour of browsing plus full-flight chat. Maharaja Club members get free WiFi by tier, and Platinum gets everything free. Everyone else pays.'],
-      ['How much does Air India WiFi cost?', 'Chat INR 399 for the full flight. Browsing INR 299 for 1 hour, INR 699 for 3 hours, INR 1,199 for the full flight. Streaming INR 2,699 for the full flight.'],
+      ['How much does Air India WiFi cost?', 'Chat and Text from INR 99 for the full flight. Browsing INR 299 for 1 hour, from INR 399 for 3 hours or the full flight. Streaming from INR 999 for the full flight.'],
       ['Which Air India planes have WiFi?', 'The A350-900, select B777-300, B787-9 and A321neo, on domestic and international routes. Look for the "Wi-Fi Onboard" icon on the Flight Status page or during web check-in.'],
       ['How do I connect to Air India WiFi?', 'Turn on flight mode and connect to "Air India Wi-Fi". The portal opens, or go to wifi.airindia.com. Sign in with your last name, booking reference or last 4 digits of your ticket number, email and phone, then pick a plan.']
     ],
     tableHead: ['Plan', 'Price'], tableTitle: 'Air India\'s inflight WiFi plans',
     tableNote: 'Copied from Air India\'s inflight WiFi page.',
-    rows: [['Chat and Text, full flight', 'INR 399'], ['Basic Browsing, 1 hour', 'INR 299'], ['Basic Browsing, 3 hours', 'INR 699'], ['Basic Browsing, full flight', 'INR 1,199'], ['Streaming, full flight', 'INR 2,699'], ['Maharaja Club Platinum', 'Free browsing, chat and streaming']],
+    rows: [['Chat and Text, full flight', 'From INR 99'], ['Browsing, 1 hour', 'INR 299'], ['Browsing, 3 hours', 'From INR 399'], ['Browsing, full flight', 'From INR 399'], ['Streaming, full flight', 'From INR 999'], ['Maharaja Club Platinum', 'Free browsing, chat and streaming']],
     extra: steps(['Turn on flight mode and connect to "Air India Wi-Fi".', 'The login page opens, or go to wifi.airindia.com.', 'Enter your last name, booking reference (or last 4 digits of your ticket number), email and phone, then verify.', 'Choose your plan and pay if needed.'])
   });
 }

@@ -17165,5 +17165,123 @@
   ],
   "date": "2026-12-16"
  },
-  "airline/alaska-airlines/wifi/connect": {"official": ["https://www.alaskaair.com/content/travel-info/flight-experience/inflight-entertainment/wifi (HTTP 406, 17 Dec 2026); https://news.alaskaair.com/guest-experience/atmos-rewards-members-unlock-free-inflight-wi-fi-on-alaska-hawaiian-airlines-thanks-to-t-mobile/ read: Atmos rule, no network name or steps"], "reliable": ["https://wise.com/gb/hub/airline/alaska-airlines/wifi read 17 Dec 2026: network name, address, steps"], "other": ["not needed"], "date": "2026-12-17"}
+  "airline/alaska-airlines/wifi/connect": {"official": ["https://www.alaskaair.com/content/travel-info/flight-experience/inflight-entertainment/wifi (HTTP 406, 17 Dec 2026); https://news.alaskaair.com/guest-experience/atmos-rewards-members-unlock-free-inflight-wi-fi-on-alaska-hawaiian-airlines-thanks-to-t-mobile/ read: Atmos rule, no network name or steps"], "reliable": ["https://wise.com/gb/hub/airline/alaska-airlines/wifi read 17 Dec 2026: network name, address, steps"], "other": ["not needed"], "date": "2026-12-17"},
+  "airline/air-india/wifi/connect": {
+    "official": [
+      "read 17 December 2026: https://www.airindia.com/in/en/experience/in-air/whats-on-my-ai/inflight-wi-fi.html"
+    ],
+    "reliable": [],
+    "other": [],
+    "date": "2026-12-17"
+  },
+  "airline/japan-airlines/wifi/connect": {
+    "official": [
+      "read 14 October 2026: https://www.jal.co.jp/en-us/jal-experience/wifi.html"
+    ],
+    "reliable": [],
+    "other": [],
+    "date": "2026-12-17"
+  },
+  "airline/aer-lingus/wifi/connect": {
+    "official": [
+      "read 14 October 2026: https://www.aerlingus.com/experience/onboard-features/wifi-in-the-sky/on-board-wifi/",
+      "read 14 October 2026: https://www.aerlingus.com/experience/onboard-features/wifi-in-the-sky/starlink-wifi/"
+    ],
+    "reliable": [],
+    "other": [],
+    "date": "2026-12-17"
+  },
+  "airline/klm/wifi/connect": {
+    "official": [
+      "read 17 December 2026: https://www.klm.com/information/travel-class-extra-options/inflight-wifi"
+    ],
+    "reliable": [],
+    "other": [],
+    "date": "2026-12-17"
+  },
+  "airline/lufthansa/wifi/connect": {
+    "official": [
+      "read 13 October 2026: https://www.lufthansa.com/de/en/during-your-trip/lhg-wifi",
+      "tried 2026-12-17: own Wi-Fi page refused or gives no steps / network name"
+    ],
+    "reliable": [
+      "read 17 December 2026: https://wise.com/gb/hub/airline/lufthansa/wifi"
+    ],
+    "other": [],
+    "date": "2026-12-17"
+  },
+  "airline/turkish-airlines/wifi/connect": {
+    "official": [
+      "read 17 December 2026: https://www.turkishairlines.com/en-us/flights/fly-different/inflight-connectivity/",
+      "tried 2026-12-17: own Wi-Fi page refused or gives no steps / network name"
+    ],
+    "reliable": [
+      "read 17 December 2026: https://wise.com/gb/hub/airline/turkish-airlines/wifi"
+    ],
+    "other": [],
+    "date": "2026-12-17"
+  },
+  "airline/cathay-pacific/wifi/connect": {
+    "official": [
+      "read 17 December 2026: https://flights.cathaypacific.com/en_US/flying-with-us/wifi/connectivity.html"
+    ],
+    "reliable": [],
+    "other": [],
+    "date": "2026-12-17"
+  },
+  "airline/swiss/wifi/connect": {
+    "official": [
+      "read 13 October 2026: https://www.swiss.com/us/en/fly/on-board/swiss-connect",
+      "tried 2026-12-17: own Wi-Fi page refused or gives no steps / network name"
+    ],
+    "reliable": [
+      "read 17 December 2026: https://wise.com/gb/hub/airline/swiss-international-air-lines/wifi"
+    ],
+    "other": [],
+    "date": "2026-12-17"
+  },
+  "airline/el-al/wifi/connect": {
+    "official": [
+      "read 17 December 2026: https://digitaler.cld.bz/atmosphere302/79",
+      "read 17 December 2026: https://www.elal.com/eng/onboard/flight-entertainment"
+    ],
+    "reliable": [],
+    "other": [],
+    "date": "2026-12-17"
+  },
+  "airline/avianca/wifi/connect": {
+    "official": [
+      "read 14 October 2026: https://www.avianca.com/en/avianca-experience/onboard/connectivity"
+    ],
+    "reliable": [],
+    "other": [],
+    "date": "2026-12-17"
+  },
+  "airline/sas/wifi/connect": {
+    "official": [
+      "read 17 December 2026: https://www.sasgroup.net/newsroom/press-releases/2026/sas-goes-live-with-starlink-high-speed-wifi/",
+      "tried 2026-12-17: own Wi-Fi page refused or gives no steps / network name"
+    ],
+    "reliable": [
+      "read 17 December 2026: https://wise.com/gb/hub/airline/scandinavian-airlines/wifi"
+    ],
+    "other": [],
+    "date": "2026-12-17"
+  },
+  "airline/norwegian/wifi/connect": {
+    "official": [
+      "read 13 October 2026: https://www.norwegian.com/us/travel-info/on-board/wifi/"
+    ],
+    "reliable": [],
+    "other": [],
+    "date": "2026-12-17"
+  },
+  "airline/indigo/wifi/connect": {
+    "official": [
+      "read 14 October 2026: https://www.goindigo.in/in-flight-entertainment.html"
+    ],
+    "reliable": [],
+    "other": [],
+    "date": "2026-12-17"
+  }
 }
