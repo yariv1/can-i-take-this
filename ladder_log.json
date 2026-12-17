@@ -17283,5 +17283,133 @@
     "reliable": [],
     "other": [],
     "date": "2026-12-17"
+  },
+  "airline/air-new-zealand/wifi/connect": {
+    "official": [
+      "read 17 December 2026: https://www.airnewzealand.com/wifi"
+    ],
+    "reliable": [],
+    "other": [],
+    "date": "2026-12-17"
+  },
+  "airline/virgin-australia/wifi/connect": {
+    "official": [
+      "read 17 December 2026: https://www.virginaustralia.com/us/en/travel-info/onboard-experience/inflight-connectivity/"
+    ],
+    "reliable": [],
+    "other": [],
+    "date": "2026-12-17"
+  },
+  "airline/tap-air-portugal/wifi/connect": {
+    "official": [
+      "read 17 December 2026: https://www.flytap.com/en-us/on-board/wi-fi"
+    ],
+    "reliable": [],
+    "other": [],
+    "date": "2026-12-17"
+  },
+  "airline/malaysia-airlines/wifi/connect": {
+    "official": [
+      "read 17 December 2026: https://www.malaysiaairlines.com/hq/en/experience/in-flight-offerings/wi-fi.html"
+    ],
+    "reliable": [],
+    "other": [],
+    "date": "2026-12-17"
+  },
+  "airline/ethiopian-airlines/wifi/connect": {
+    "official": [
+      "read 17 December 2026: https://www.ethiopianairlines.com/us/services/add-on-services/on-board-wifi"
+    ],
+    "reliable": [],
+    "other": [],
+    "date": "2026-12-17"
+  },
+  "airline/ita-airways/wifi/connect": {
+    "official": [
+      "read 17 December 2026: https://www.ita-airways.com/us/en/world-of-ita-airways/services-on-board/connectivity-on-board"
+    ],
+    "reliable": [],
+    "other": [],
+    "date": "2026-12-17"
+  },
+  "airline/vietnam-airlines/wifi/connect": {
+    "official": [
+      "read 17 December 2026: https://www.vietnamairlines.com/go/en/experience/wifi-onboard"
+    ],
+    "reliable": [],
+    "other": [],
+    "date": "2026-12-17"
+  },
+  "airline/thai-airways/wifi/connect": {
+    "official": [
+      "read 17 December 2026: https://www.thaiairways.com/en-th/content/offers-Promotions/royal-orchid-plus/Complimentary-In-flight-Wi-Fi/"
+    ],
+    "reliable": [],
+    "other": [],
+    "date": "2026-12-17"
+  },
+  "airline/latam/wifi/connect": {
+    "official": [
+      "read 17 December 2026: https://latampass.latam.com/cl/es/wifi-a-bordo"
+    ],
+    "reliable": [],
+    "other": [],
+    "date": "2026-12-17"
+  },
+  "airline/finnair/wifi/connect": {
+    "official": [
+      "read 17 December 2026: https://www.finnair.com/en/in-flight-entertainment-and-wi-fi/wi-fi"
+    ],
+    "reliable": [],
+    "other": [],
+    "date": "2026-12-17"
+  },
+  "airline/iberia/wifi/connect": {
+    "official": [
+      "read 17 December 2026: https://www.iberia.com/gb/on-board/wifi/"
+    ],
+    "reliable": [],
+    "other": [],
+    "date": "2026-12-17"
+  },
+  "airline/aegean/wifi/connect": {
+    "official": [
+      "read 17 December 2026: https://en.aegeanair.com/travel-info/travelling-with-aegean/on-board/wifi-onboard/"
+    ],
+    "reliable": [],
+    "other": [],
+    "date": "2026-12-17"
+  },
+  "airline/vueling/wifi/connect": {
+    "official": [
+      "read 17 December 2026: https://www.vueling.com/en/on-board/wifi"
+    ],
+    "reliable": [],
+    "other": [],
+    "date": "2026-12-17"
+  },
+  "airline/austrian/wifi/connect": {
+    "official": [
+      "read 17 December 2026: https://www.austrian.com/kr/en/internet-on-board"
+    ],
+    "reliable": [],
+    "other": [],
+    "date": "2026-12-17"
+  },
+  "airline/icelandair/wifi/connect": {
+    "official": [
+      "read 17 December 2026: https://www.icelandair.com/flights/internet/"
+    ],
+    "reliable": [],
+    "other": [],
+    "date": "2026-12-17"
+  },
+  "airline/korean-air/wifi/connect": {
+    "official": [
+      "read 17 December 2026: https://www.koreanair.com/contents/plan-your-travel/in-flight-experience/wi-fi?hl=en"
+    ],
+    "reliable": [],
+    "other": [],
+    "date": "2026-12-17"
   }
 }
