@@ -2723,3 +2723,7 @@ Connect to Wi-Fi tab: eight more pages. No GSC requests made yet.
 - https://canitakethis.co/airline/norwegian/wifi/connect/
 - https://canitakethis.co/airline/indigo/wifi/connect/
 - https://canitakethis.co/airline/air-india/wifi/
+
+## 2026-12-17 indexing attempt
+- Quota Exceeded on the first request (westjet connect): nothing sent. Order next time: 8 older Connect pages, 11 bring-back pages, then deploy b035d100e1 (13 Connect + Air India Wi-Fi).
+- Measured: web impressions near zero from about 2026-11-26; Manual actions and Security: no issues; indexed 2.06K (report of 12/14); sitemap last read 12/8 with 2,289 pages (live has 2,313).
