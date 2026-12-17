@@ -1,4 +1,4 @@
-// "Connect to Wi-Fi" tab pages (/airline/<slug>/wifi/connect/) for airlines with a Wi-Fi page (user order 2026-12-16). Sources read 16 December 2026.
+// "Connect to Wi-Fi" tab pages (/airline/<slug>/wifi/connect/) for airlines with a Wi-Fi page (user order 2026-12-16). Sources read 16 and 17 December 2026.
 // Each entry is page-specific: heading, numbered steps, optional note, source line, FAQ answer.
 const a = (u, t) => '<a href="' + u + '" target="_blank" rel="noopener">' + t + '</a>';
 const DATA = {
@@ -105,6 +105,78 @@ const DATA = {
     q: 'How do I connect to Qatar Airways WiFi?',
     faq: 'Connect to the “Oryx Comms” network on board, then join Privilege Club or enter your member email address.',
     read: '16 December 2026'
+  },
+  "westjet": {
+    h: "How to connect to WestJet WiFi",
+    steps: ["Turn on airplane mode in your device settings.", "Connect to the WestJet Wi-Fi network.", "Sign in to the WestJet app, then select WestJet Wi-Fi.", "No app? Scan the QR code on the information card at your seat."],
+    note: "WestJet Wi-Fi is for WestJet Rewards members, and you can sign up during the flight. To see if your flight has it, look it up in the WestJet Flight Guide within 72 hours of departure. It runs from boarding until you leave the plane.",
+    src: 'Official source: ' + a('https://www.westjet.com/en-ca/help/westjet-wifi', "WestJet: WestJet Wi-Fi"),
+    q: "How do I connect to WestJet WiFi?",
+    faq: "Turn on airplane mode, connect to the WestJet Wi-Fi network, sign in to the WestJet app and select WestJet Wi-Fi.",
+    read: "17 December 2026"
+  },
+  "virgin-atlantic": {
+    h: "How to connect to Virgin Atlantic WiFi",
+    steps: ["After take-off, keep your device on flight mode and turn Wi-Fi on.", "Connect to the Virgin Atlantic network.", "You are taken to virgin-atlantic-wifi.com.", "On Starlink flights, log in with your Flying Club details. On other flights, choose a package."],
+    note: "Not a Flying Club member? Virgin Atlantic suggests joining before you fly.",
+    src: 'Official source: ' + a('https://www.virginatlantic.com/en-EU/experience/inflight-entertainment/connectivity', "Virgin Atlantic: Wi-Fi and your electronic devices"),
+    q: "How do I connect to Virgin Atlantic WiFi?",
+    faq: "After take-off, turn on Wi-Fi in flight mode, join the Virgin Atlantic network and use virgin-atlantic-wifi.com.",
+    read: "17 December 2026"
+  },
+  "alaska-airlines": {
+    h: "How to connect to Alaska Airlines WiFi",
+    steps: ["Switch your device to airplane mode and turn Wi-Fi on.", "Connect to the “AlaskaWiFi.com” or “Alaska_WiFi” network.", "Open your browser and go to alaskawifi.com.", "On a Starlink aircraft, sign in to Atmos Rewards, or join, to get free Wi-Fi."],
+    note: "Alaska says joining Atmos Rewards is free and can be done before or during the trip. Guests under 18 can instead enter their reservation details.",
+    src: 'Unofficial guidance for the network name and address (Alaska’s own Wi-Fi page could not be read): ' + a('https://wise.com/gb/hub/airline/alaska-airlines/wifi', "Wise: Alaska Airlines Wi-Fi") + '. Official source for the Atmos Rewards rule: ' + a('https://news.alaskaair.com/guest-experience/atmos-rewards-members-unlock-free-inflight-wi-fi-on-alaska-hawaiian-airlines-thanks-to-t-mobile/', "Alaska Airlines newsroom: free inflight Wi-Fi"),
+    q: "How do I connect to Alaska Airlines WiFi?",
+    faq: "Unofficial guidance: turn on airplane mode and Wi-Fi, join “AlaskaWiFi.com” or “Alaska_WiFi” and open alaskawifi.com. Free Starlink Wi-Fi needs Atmos Rewards.",
+    read: "17 December 2026"
+  },
+  "hawaiian-airlines": {
+    h: "How to connect to Hawaiian Airlines WiFi (Starlink)",
+    steps: ["At the main aircraft door, look for the Starlink decal: it marks planes that have the service.", "Turn Wi-Fi on and choose the Starlink network in your list.", "In the onboard portal, sign in to Atmos Rewards, or join in a few taps."],
+    note: "Atmos Rewards membership is free. Guests under 18 connect by entering their reservation details. Hawaiian does not plan Starlink on the Boeing 717 used for short inter-island flights.",
+    src: 'Official source for the portal and membership: ' + a('https://news.alaskaair.com/guest-experience/atmos-rewards-members-unlock-free-inflight-wi-fi-on-alaska-hawaiian-airlines-thanks-to-t-mobile/', "Hawaiian and Alaska newsroom: free inflight Wi-Fi") + '. Decal: ' + a('https://news.alaskaair.com/blog/hawaiian-debuts-high-speed-starlink-internet-on-select-flights/', "Hawaiian: Starlink debut") + '. Boeing 717: ' + a('https://news.alaskaair.com/releases/hawaiian-airlines-now-offering-fast-and-free-starlink-wi-fi-across-entire-airbus-fleet/', "Hawaiian: Starlink across the Airbus fleet"),
+    q: "How do I connect to Hawaiian Airlines WiFi?",
+    faq: "On a plane with the Starlink decal, turn on Wi-Fi, choose the Starlink network and sign in to or join Atmos Rewards in the portal.",
+    read: "17 December 2026"
+  },
+  "qantas": {
+    h: "How to connect to Qantas WiFi",
+    steps: ["Turn on flight mode.", "Select the “Qantas Free Wi-Fi” network in your device settings.", "Follow the prompts on the “You’re connected” screen.", "Page does not load? Type qantas.viasat.com into your browser."],
+    note: "Qantas suggests checking 24 to 48 hours before you fly: open the Qantas app, add the flight to My Trips and select “View onboard experience”.",
+    src: 'Official source: ' + a('https://www.qantas.com/en-us/onboard/entertainment/wifi', "Qantas: Wi-Fi"),
+    q: "How do I connect to Qantas WiFi?",
+    faq: "Turn on flight mode, select “Qantas Free Wi-Fi” and follow the prompts. If the page does not load, type qantas.viasat.com.",
+    read: "17 December 2026"
+  },
+  "air-france": {
+    h: "How to connect to Air France WiFi",
+    steps: ["With airplane mode on, select the “AirFranceWifi” network in your device settings.", "Turn off any VPN.", "Go to the “AirFranceWifi” login portal. If it does not open by itself, type wifi.airfrance.com into your browser.", "Enter your Flying Blue email address or membership number and your password."],
+    note: "The free high-speed Starlink Wi-Fi is for Flying Blue members, and joining is free. It is only on aircraft Air France has equipped so far.",
+    src: 'Official source: ' + a('https://wwws.airfrance.us/information/prepare/divertissements-wifi-presse/wifi-a-bord', "Air France: Inflight Wi-Fi"),
+    q: "How do I connect to Air France WiFi?",
+    faq: "Select “AirFranceWifi” with airplane mode on, turn off your VPN, open wifi.airfrance.com and log in with Flying Blue.",
+    read: "17 December 2026"
+  },
+  "british-airways": {
+    h: "How to connect to British Airways WiFi",
+    steps: ["Wait for the crew to say you can connect.", "Join the “BAWi-Fi” network in your Wi-Fi settings.", "Above 10,000 ft, turn on flight mode.", "Open your browser. If the page does not load by itself, type shop.ba.com.", "For free messaging, tap the “free messaging” banner and sign in to The British Airways Club. Otherwise, buy a package."],
+    note: "Choose which device you want to use for the whole flight: BA says you cannot switch the connection between devices.",
+    src: 'Official source: ' + a('https://www.britishairways.com/content/information/entertainment/wifi-on-board', "British Airways: On-board Wi-Fi"),
+    q: "How do I connect to British Airways WiFi?",
+    faq: "Join “BAWi-Fi”, turn on flight mode above 10,000 ft, open your browser or shop.ba.com, then use free messaging or buy a package.",
+    read: "17 December 2026"
+  },
+  "singapore-airlines": {
+    h: "How to connect to Singapore Airlines WiFi (KrisWorld)",
+    steps: ["Before the flight, add your KrisFlyer number to your booking.", "At cruising altitude, connect to the KrisWorld network.", "On the Wi-Fi portal, enter your details under “Complimentary Wi-Fi”."],
+    note: "Not a KrisFlyer member? You can join during the flight after connecting to KrisWorld, and you get a Wi-Fi code to use. In Premium Economy and Economy, the free plan works on one device at a time. The seat-pocket Wi-Fi card has more help.",
+    src: 'Official source: ' + a('https://www.singaporeair.com/de_DE/de/flying-withus/entertainment/inflight-connectivity/', "Singapore Airlines: Inflight connectivity (German page)") + '. Joining on board: ' + a('https://krisworld.singaporeair.com/wifi/tips.html', "KrisWorld: Wi-Fi tips"),
+    q: "How do I connect to Singapore Airlines WiFi?",
+    faq: "Add your KrisFlyer number to the booking, connect to the KrisWorld network at cruising altitude and use “Complimentary Wi-Fi” in the portal.",
+    read: "17 December 2026"
   }
 };
 const META = {
@@ -119,7 +191,15 @@ const META = {
   'air-canada': { name: 'Air Canada', answer: 'Connect to “ACWiFi.com”, type acwifi.com in your browser and follow the prompts.' },
   'emirates': { name: 'Emirates', answer: 'Join Starlink Wi-Fi where your flight has it; otherwise join “OnAir” after take-off.' },
   'jetblue': { name: 'JetBlue', answer: 'Choose the Fly-Fi network and go to www.flyfi.com. It is free.' },
-  'qatar-airways': { name: 'Qatar Airways', answer: 'Join “Oryx Comms” on board, then sign up to or use Privilege Club.' }
+  'qatar-airways': { name: 'Qatar Airways', answer: 'Join “Oryx Comms” on board, then sign up to or use Privilege Club.' },
+  "westjet": { name: "WestJet", answer: "Connect to the WestJet Wi-Fi network, then sign in to the WestJet app and select WestJet Wi-Fi." },
+  "virgin-atlantic": { name: "Virgin Atlantic", answer: "Join the Virgin Atlantic network after take-off; the Wi-Fi site virgin-atlantic-wifi.com opens." },
+  "alaska-airlines": { name: "Alaska Airlines", answer: "Unofficial guidance: join “AlaskaWiFi.com” or “Alaska_WiFi”, then open alaskawifi.com." },
+  "hawaiian-airlines": { name: "Hawaiian Airlines", answer: "Choose the Starlink network, then sign in to or join Atmos Rewards in the onboard portal." },
+  "qantas": { name: "Qantas", answer: "Turn on flight mode, select “Qantas Free Wi-Fi” and follow the prompts." },
+  "air-france": { name: "Air France", answer: "Select “AirFranceWifi”, open wifi.airfrance.com and log in with Flying Blue." },
+  "british-airways": { name: "British Airways", answer: "Join “BAWi-Fi”, open your browser, then use free messaging or buy a package." },
+  "singapore-airlines": { name: "Singapore Airlines", answer: "Connect to the KrisWorld network, then use “Complimentary Wi-Fi” in the portal." }
 };
 const COMP = require('./airline_compensation.js');
 // Pages with two different ways to connect get one card per case (chips), like every other card page.
@@ -131,12 +211,23 @@ const CARDS = {
   emirates: [
     { id: 'starlink', label: 'Starlink flights', verdict: 'Join Starlink Wi-Fi', sub: 'Free for everyone', head: 'On Starlink flights, connect to the Starlink Wi-Fi on board.', lines: ['Step 1: connect to the Starlink Wi-Fi on board.', 'Emirates says it is free for everyone and is on selected flights.'] },
     { id: 'onair', label: 'Other flights', verdict: 'Join “OnAir”', sub: 'After take-off', head: 'On other flights, connect to the “OnAir” network after take-off and choose a plan.', lines: ['Step 1: connect to the “OnAir” Wi-Fi network after take-off.', 'Step 2: log in if you are an Emirates Skywards member.', 'Step 3: choose a Wi-Fi plan.', 'Step 4: pay online.', DATA.emirates.note] }
+  ],
+  'virgin-atlantic': [
+    { id: 'starlink', label: 'Starlink flights', verdict: 'Log in with Flying Club', sub: 'A350 fleet', head: 'On Starlink flights, join the Virgin Atlantic network and log in with your Flying Club details.', lines: ['Step 1: after take-off, keep flight mode on and turn Wi-Fi on.', 'Step 2: connect to the Virgin Atlantic network.', 'Step 3: you are taken to virgin-atlantic-wifi.com.', 'Step 4: log in with your Flying Club details.', DATA['virgin-atlantic'].note], src: [0] },
+    { id: 'other', label: 'Other flights', verdict: 'Choose a package', sub: 'Aircraft without Starlink', head: 'On other flights, join the Virgin Atlantic network and pick a package on virgin-atlantic-wifi.com.', lines: ['Step 1: after take-off, keep flight mode on and turn Wi-Fi on.', 'Step 2: connect to the Virgin Atlantic network.', 'Step 3: you are taken to virgin-atlantic-wifi.com.', 'Step 4: pick messaging only, one hour or the whole flight.'], src: [0] }
   ]
 };
 const ONE = { // verdict and subtitle for the single-card pages
   ana: ['Join “ANA WiFi Service”', 'International flights'], 'etihad-airways': ['Join “Etihad Wi-Fly”', 'Then pick a package or sign in'], saudia: ['Join “SAUDIA_WIFI”', 'Then open your browser'],
   delta: ['Join “DeltaWiFi.com”', 'Log in with SkyMiles or buy a pass'], southwest: ['Join Southwest WiFi', 'Then open SouthwestWiFi.com'], united: ['Join United’s Wi-Fi', 'Then open unitedwifi.com'],
-  'american-airlines': ['Join “aainflight.com”', 'Then open aainflight.com'], 'air-canada': ['Join “ACWiFi.com”', 'Then open acwifi.com'], jetblue: ['Join Fly-Fi', 'Free, then open flyfi.com'], 'qatar-airways': ['Join “Oryx Comms”', 'Then use Privilege Club']
+  'american-airlines': ['Join “aainflight.com”', 'Then open aainflight.com'], 'air-canada': ['Join “ACWiFi.com”', 'Then open acwifi.com'], jetblue: ['Join Fly-Fi', 'Free, then open flyfi.com'], 'qatar-airways': ['Join “Oryx Comms”', 'Then use Privilege Club'],
+  "westjet": ["Join WestJet Wi-Fi", "Then sign in to the WestJet app"],
+  "alaska-airlines": ["Join Alaska’s Wi-Fi", "Then open alaskawifi.com"],
+  "hawaiian-airlines": ["Join the Starlink network", "Then use Atmos Rewards"],
+  "qantas": ["Join “Qantas Free Wi-Fi”", "Then follow the prompts"],
+  "air-france": ["Join “AirFranceWifi”", "Then log in with Flying Blue"],
+  "british-airways": ["Join “BAWi-Fi”", "Then open your browser"],
+  "singapore-airlines": ["Join KrisWorld", "Then use Complimentary Wi-Fi"]
 };
 const PAGES = {};
 for (const slug of Object.keys(DATA)) {
@@ -151,8 +242,8 @@ for (const slug of Object.keys(DATA)) {
     desc: ('How to connect to ' + m.name + ' WiFi: ' + m.answer).slice(0, 158),
     answer: m.answer, faq: [[d.q, d.faq]],
     render: a => {
-      let h = COMP.__render(a, cards, 'Read ' + (d.read || '16 December 2026') + '.', { slab: 'Which flight are you on?', tag: 'WI-FI', legend: ' ', srcKind: unofficial ? 'unofficial' : 'official', unofficial: unofficial ? 'Saudia’s own Wi-Fi page could not be read, so these steps come from a named travel guide.' : undefined });
-      if (unofficial) h = h.replace(/<small>Official guidance<\/small>/g, '<small>Unofficial guidance</small>');
+      let h = COMP.__render(a, cards, 'Read ' + (d.read || '16 December 2026') + '.', { slab: 'Which flight are you on?', tag: 'WI-FI', legend: ' ', srcKind: unofficial ? 'unofficial' : 'official', unofficial: unofficial ? (slug === 'saudia' ? 'Saudia’s own Wi-Fi page could not be read, so these steps come from a named travel guide.' : 'Alaska’s own Wi-Fi page could not be read, so the network name and address come from a named travel guide.') : undefined });
+      if (unofficial) h = h.replace(/<a [^>]*href="https:\/\/wise\.com[\s\S]*?<\/a>/g, x => x.replace('<small>Official guidance</small>', '<small>Unofficial guidance</small>'));
       // one way to connect = no picker
       return cards.length > 1 ? h : h.replace(/<div class="slab">[\s\S]*?<div class="chips cc-picker">[\s\S]*?<\/div>/, '');
     }

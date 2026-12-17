@@ -17164,5 +17164,6 @@
    "searched 2026-12-16: other guides give different network names; not used as a source"
   ],
   "date": "2026-12-16"
- }
+ },
+  "airline/alaska-airlines/wifi/connect": {"official": ["https://www.alaskaair.com/content/travel-info/flight-experience/inflight-entertainment/wifi (HTTP 406, 17 Dec 2026); https://news.alaskaair.com/guest-experience/atmos-rewards-members-unlock-free-inflight-wi-fi-on-alaska-hawaiian-airlines-thanks-to-t-mobile/ read: Atmos rule, no network name or steps"], "reliable": ["https://wise.com/gb/hub/airline/alaska-airlines/wifi read 17 Dec 2026: network name, address, steps"], "other": ["not needed"], "date": "2026-12-17"}
 }
