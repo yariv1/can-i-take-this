@@ -2683,7 +2683,7 @@ New pages (Connect to Wi-Fi tab). No GSC requests made yet.
 - https://canitakethis.co/airline/ana/wifi/connect/ — REQUESTED 2026-12-16
 - https://canitakethis.co/airline/gulf-air/wifi/connect/ — REQUESTED 2026-12-16
 - https://canitakethis.co/airline/etihad-airways/wifi/connect/ — REQUESTED 2026-12-16
-- https://canitakethis.co/airline/saudia/wifi/connect/ — TO REQUEST (quota, 2026-12-16)
+- https://canitakethis.co/airline/saudia/wifi/connect/ — REQUESTED 2026-12-17
 
 ## Deploy 4456abf7ff (2026-12-16)
 Connect to Wi-Fi tab: eight new pages (the four earlier ones changed to cards). No GSC requests made yet.

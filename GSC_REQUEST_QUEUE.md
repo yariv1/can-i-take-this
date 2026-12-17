@@ -1,5 +1,10 @@
 # GSC request queue (updated 2026-10-14)
 
+## Status 2026-12-17
+- GSC requested: /airline/saudia/wifi/connect/ only, then Quota Exceeded.
+- Next quota: the 8 connect pages of deploy 6db7bdb0cf (westjet first), then the 11 bring-back pages of deploy f81c1e96d3.
+- Bing: nothing sent, Bing Webmaster Tools was signed out in Chrome. Send the 8 connect pages first.
+
 ## Status 2026-12-16
 - GSC requested (11, each verified "not on Google"): Connect to Wi-Fi pages for delta, southwest, united, american-airlines, air-canada, emirates, jetblue, qatar-airways, ana, etihad-airways, gulf-air.
 - Next quota: /airline/saudia/wifi/connect/ first (Quota Exceeded today), then the 11 bring-back tobacco/alcohol/duty-free pages of deploy f81c1e96d3.
