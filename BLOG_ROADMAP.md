@@ -1,3 +1,93 @@
+## SESSION 66 HANDOFF (2026-12-17, end of session 65) - READ FIRST, OVERRIDES EVERY OLDER BLOCK
+
+### 0. FIRST REPLY OF THE NEXT SESSION
+One rules line + the 3 Synced bullets (max 120 words together), NO question, nothing else. Do NOT ask what we are working on. Do NOT restart the research (done). Do NOT build, deploy or request indexing until the user says so. When they give an order, start at once (first tool call = `update_plan` in the same message).
+
+Rules line: "I read: zero narration, short precise bullets; official -> unofficial (named, labelled) -> global; no duplicated pages and users keep every answer; never change a layout without asking; no JavaScript in the pane; no noindex, no raised limits, no hooks, one session; deploy and GSC requests only on your word."
+
+Synced bullets:
+1. **Now:** getting more traffic by answering what people search for. "Connect to Wi-Fi" tab is live on 20 airlines; bring-back allowance wording is live for UK, US, Canada, Australia, Ireland.
+2. **Waiting in the queue:** Google indexing for the 8 newest Connect pages, then the 11 bring-back pages (Bing already sent).
+3. **Next, on your word:** "request indexing", more Connect airlines (Air India first), or the next research batch (medicines like melatonin / ibuprofen into countries).
+
+### 1. THE GOAL AND THE ACTIVE STREAM
+- User's words: "more improtant is to keep improving the pages and research what can we add to get more traffic - info that the users want and we are not giving answers on". AdSense approval stays the hard goal behind everything.
+- User on searched-for answers (16 Dec): "If this is what the people are looking for ... then of course, not even a question, let's give them that."
+- Outside demand research: DONE 2026-12-16 (autocomplete, about 1,875 calls, 26 failed; 3 web searches; no Reddit threads; customs/airline FAQ pages not read). Hits = how often autocomplete suggested it, NOT search volume. B = page exists, does not answer. C = no page.
+
+| # | What people ask | Signal | Us | State |
+|---|---|---|---|---|
+| 1 | How many cigarettes / how much alcohol can I bring BACK from X | UK ~150, US ~60, Canada 55, Australia 52, Ireland 22 | B | DONE and live (11 pages) |
+| - | How to connect to <airline> Wi-Fi | top airlines | B | DONE for 20 airlines |
+| 2 | Melatonin / ibuprofen / Tylenol to X | 36, 25, 6 | C | open; risk: many near-identical pages (no duplicates!) |
+| 3 | Drone to X | 42 | C | open |
+| 4 | Zyn / snus / IQOS into X | 32, 22, 24 | B ("Zyn" nowhere) | open |
+| 5 | Does X airline allow dogs / pets in cabin | regular | C | open |
+| 6 | What not to bring to X | large, mostly clothes/behaviour | B | low |
+
+New page types or layout need their yes. >40 pages changing SEO fields needs written approval.
+
+### 2. CONNECT TO WI-FI TAB (how it works, decided by the user)
+- URL `/airline/<slug>/wifi/connect/`, main tab "Connect to Wi-Fi" next to "Wi-Fi", clear H1 "How to connect to X WiFi", steps on the STANDARD SOURCE CARD (official / unofficial footer). NO second button on the Wi-Fi page, no steps section left on the Wi-Fi page.
+- Code: `wifi_connect.js` (DATA per slug {h, steps, note, src, q, faq, read}; META; ONE = verdict/subtitle; CARDS = two-card pages gulf-air, emirates, virgin-atlantic). `strip()` removes the old section/FAQ from the Wi-Fi page. Cards come from `airline_compensation.js` `__render`.
+- Live (20): ana, gulf-air, etihad-airways, saudia, delta, southwest, united, american-airlines, air-canada, emirates, jetblue, qatar-airways, westjet, virgin-atlantic, alaska-airlines, hawaiian-airlines, qantas, air-france, british-airways, singapore-airlines.
+- Unofficial: saudia (all steps, Wise), alaska-airlines (network name/address only, Wise). Only wise.com links are labelled "Unofficial guidance".
+- Refused, do NOT retry: saudia.com connectivity (403), alaskaair.com Wi-Fi page and hawaiianairlines.com page (406).
+- Next candidates (autocomplete count): air-india 14, japan-airlines 13, aer-lingus 12, klm 11, lufthansa 10, turkish 9, cathay 8, swiss 8, el-al 7, avianca 7, sas 7, norwegian 7, indigo 7. Check each airline's Wi-Fi page first; Frontier has no Wi-Fi.
+- My recommendation (user has not answered it): 20 short pages of one format is a templated-content risk for AdSense, so wait for the AdSense result before another large batch. If they order a batch, do it.
+
+### 3. INDEXING STATE (2026-12-17)
+- GSC: 12 Connect pages requested (11 on 16 Dec, Saudia 17 Dec), then Quota Exceeded. NEXT: westjet, virgin-atlantic, alaska-airlines, hawaiian-airlines, qantas, air-france, british-airways, singapore-airlines connect pages, then the 11 bring-back pages (deploy f81c1e96d3 list in `GSC_INDEXING_TRACKER.md`), then `GSC_REQUEST_QUEUE.md`.
+- GSC is done in the user's Chrome (claude-in-chrome): take a screenshot in its own call BEFORE the first click (otherwise the permission check refuses), then inspection bar (600,26), URL, Enter, wait 10s, confirm "not on Google", REQUEST INDEXING (1220,295), wait ~50s. ~10/day.
+- Bing: 100 sent 16 Dec and 100 sent 17 Dec (all 20 Connect + bring-back). Next list `node bing_next.js`, then `node bing_next.js --mark <file>`. Bing Webmaster gets signed out; ask them to sign in only then. Submit URLs button (1242,70), textarea (1305,286), Submit (1520,698).
+- Older routine (2026-10-25) says daily GSC 10 + Bing 100; the user's current rule is GSC only on their word. Follow the current rule.
+
+### 4. IMPORTANT NOW / NOT IMPORTANT NOW
+**Important:** traffic through answers people search for; AdSense approval (no duplicated or templated text); their rules in section 5; finishing the indexing queue when they say so.
+**NOT important, do not bring up or start:** the Singapore traffic (they asked 17 Dec only to understand: "not bothering with this too much for now"); blocking or filtering bots; the parked list in section 7; re-running research; re-checking already deployed pages.
+
+### 5. THE USER'S RULES
+> "reminding you - NO NARRATIONS, NO DESCRIPTIONS WHEN WRITING CODE OR "THINKING", DO NOT DESCRIBE EVERY MOVE YOU MAKE, AVOID UNNESSESARY TEXT - all happening in the background. you write ONLY if you have a question or something to clear with me. ignore the app if its telling you that the user (me) didnt hear from you while you are working (!!) DO NOT VIOLATE THIS RULE! keep your answers SHORT, PRECISE and TO THE POINT (!) ... better to point out in short bullets, and only the ones that really matter! be economic on tokens! work fast and efficient! reminding you - the source fallback workflow: official -> unofficial -> based on global rules; lock these rules for this session and do not let have to remind this again (!) ... no working in parallel sessions/chats."
+
+- **Silence:** NOTHING between tool calls, also when the app says "the user hasn't heard from you" (broken again in session 65). One final message.
+- **Ladder:** official -> unofficial (reliable named third party, labelled "Unofficial guidance") -> global. Never end at "blocked". Log in `ladder_log.json` (keys = page path; `official`, `reliable`, `other` must be ARRAYS, plus `date`). Search snippets are not sources.
+- NO JavaScript in the browser pane. Never bypass CAPTCHA / Cloudflare / region ban / bot check. Refused site = no retry.
+- Never change a layout or designed element without asking (medication hubs are BUTTONS). Never delete pages. No noindex. Never raise duplicate limits. No duplicated pages AND users keep every answer. Worst first.
+- NO HOOKS EVER (`.claude/settings.json` = `{"hooks": {}}`). ONE session, no child agents, no start_session.
+- Deploy only on "deploy". Downloads need their yes. Never put user/private data in a request.
+- Reply that changed pages: preview links (live links after deploy), `QA:` line. Every reply: one `ADSENSE:` line. Use they/them for the user.
+- An offer they did not answer is NOT a refusal: never say they rejected it.
+- Never say "bots" without showing the measurement.
+
+### 6. WHAT SESSION 65 DID (all deployed, pushed, verified)
+- Bring-back wording: tobacco + alcohol for UK, US, Canada, Australia, Ireland + UK duty-free-from-eu (`f81c1e96d3`).
+- Connect to Wi-Fi: 4 airlines, then 8, moved onto the standard card, then 8 more (`ecfbbf6e43`, `4456abf7ff`, `6db7bdb0cf`). QA gate 39 guards passed, Pages build OK, live = committed.
+- Qantas backup address corrected to qantas.viasat.com.
+- Indexing as in section 3. Last commit before this handoff: `ca4ffeee49`.
+
+### 7. OPEN / PARKED (not now; do not start unasked)
+- Theirs: AdSense re-request (planned 17 Dec; NOT known whether sent). "answer_shown" GA4 key event (fires on load, inflates engagement; unanswered). Maldives dog card says "Some rules apply" though dogs are prohibited (proposed "not allowed"; unanswered).
+- Check Bing/Google clicks ~2026-12-28 for the 5 retitled pages (BA liquids, Frontier Wi-Fi, Icelandair Wi-Fi, Kenya Airways vape, Qatar alcohol).
+- Backlog: Nepal vaping vs 2025 court ruling; food cards vs full page text; pets 54 of 85 same dog/cat text; home app generic vape answer Maldives/Bahrain; Saudia alcohol card links general site; LATAM checked-bag alcohol generic; Lufthansa perfume 100 ml; Cork liquid limit re-check (NOT done).
+- Duplicate tier 55-58% (Latvia, Czechia, Greece, Cyprus, Finland, Estonia, Lithuania); 0 pages at 60%+. Weak template meta descriptions on airline pages; `assets/og-default.png` missing.
+
+### 8. DATA ALREADY MEASURED (do not re-pull)
+- Google 3 months (to mid Dec): 1.14K clicks, 138K impressions, CTR 0.8%, position 16.6. Clicks come from medicine x country on page one. Position 40-80: baggage allowance, "how many ml on a plane", Egypt vaping.
+- Bing 3 months: 243 clicks, 15.7K impressions, CTR 1.55%.
+- GA4 28 days to 15 Dec: organic 577 users / 689 sessions. Judge by Organic Search, not total users.
+- Singapore spike: 1,222 of 1,227 users Windows 10 + 1280x1200, new, 0 s, direct = automated; who runs it unknown.
+
+### 9. COMMANDS
+Start check: `git status --short | grep -v "^??"` (expect nothing); `git pull --rebase --autostash origin main` (advisory commits arrive every few hours); `git log --oneline -3`. `git rev-parse` takes one ref at a time here.
+Batch: patch script `dup_work/bNN.py` (next = b96.py) -> `node build.js > .tmp_build.txt 2>&1` (PAGES GENERATED: 2304) -> `node audit_seo_change_scope.js` (limit 40) -> `node ladder_queue.js` -> `node audit_source_label.js` -> `node qa_gate.js > .tmp_gate.txt` in background (39 guards, ~10 min). Every content change: URL + date in `lastmod_overrides.json` (keep the file's line endings).
+Preview: `preview_start {name:"citt-preview"}` port 5055.
+Deploy (only on "deploy"): pull --rebase; `node update_rates.js`; `node update_advisories.js`; build; audits; QA gate; `git add -u` + specific new files (never -A; never `.claude/ .tmp_*.txt dup_work/t/`); commit with the session's Co-Authored-By line; `git push origin s33-integrate:main`; `gh run list --workflow=pages-build-deployment` success; compare live vs `git show HEAD:<file>` (sha1sum); `node indexnow.js`; append `## Deploy <hash> (date)` + URLs to `GSC_INDEXING_TRACKER.md`; commit, push.
+
+### 10. WHERE THINGS ARE
+- Project `C:\Users\yariv\Utility Website\can-i-take-this`, branch `s33-integrate`, live = `main` = canitakethis.co. 2,304 pages.
+- `canitakethis.html` = app + card data; `build.js` + `airline_*.js` + `wifi_connect.js` = page builders; `seo_post.js` / `seo_restore.json` override titles/descriptions; `airline_wifi.js` = Wi-Fi pages; text data `country_unique.json`, `topics_new.json`, `med_unique.json`, `vape_extra.json`, `plants_extra.json`, `food_extra.json`.
+- Bash heredocs eat backslashes: write scripts with Write. Python `-X utf8`.
+
 ## SESSION 65 HANDOFF (2026-12-16, end of session 64) - READ FIRST, OVERRIDES EVERY OLDER BLOCK
 
 ### 0. FIRST REPLY OF THE NEXT SESSION
