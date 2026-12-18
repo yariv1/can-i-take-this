@@ -316,17 +316,17 @@ const ONE = { // verdict and subtitle for the single-card pages
   "icelandair": ["Join “Icelandair Internet Access”", "Address depends on the aircraft"],
   "korean-air": ["Open wifi.koreanair.com", "Network name depends on the flight"]
 };
-// Trial layout (American Airlines first): numbered badges for steps, lamp icon for extra notes.
-const NUMBERED = new Set(['american-airlines']);
+// Numbered badges for steps, lamp icon for extra notes.
 const NUM_CSS = '<style>.steps{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-direction:column;gap:12px}.steps li{display:flex;align-items:flex-start;gap:14px;line-height:1.5}.steps .n{flex:0 0 32px;width:32px;height:32px;border-radius:10px;background:#2FCF9B;color:#1F2430;font-weight:700;font-size:1rem;display:flex;align-items:center;justify-content:center}.steps .t{padding-top:4px}.tipbox{display:flex;gap:12px;align-items:flex-start;margin-top:16px;padding:12px 14px;border-radius:12px;background:rgba(47,207,155,.10);border:1px solid rgba(47,207,155,.35);line-height:1.5}.tipbox .ic{flex:0 0 auto;font-size:1.25rem;line-height:1.3}</style>';
-const numbered = h => h.replace(/<ul class="detail">([\s\S]*?)<\/ul>/, (m, inner) => {
+const numbered = h => { let first = true; return h.replace(/<ul class="detail">([\s\S]*?)<\/ul>/g, (m, inner) => {
   const items = [...inner.matchAll(/<li>([\s\S]*?)<\/li>/g)].map(x => x[1]);
   const steps = [], notes = [];
-  items.forEach(t => { const k = t.match(/^Step (\d+): ([\s\S]*)$/); if (k) steps.push(k[2]); else notes.push(t); });
+  items.forEach(t => { const k = t.match(/^Step (\d+): ([\s\S]*)$/); if (k) steps.push(k[2].replace(/^[a-z]/, c => c.toUpperCase())); else notes.push(t); });
   if (!steps.length) return m;
-  return NUM_CSS + '<ol class="steps">' + steps.map((t, i) => '<li><span class="n" aria-hidden="true">' + (i + 1) + '</span><span class="t">' + t + '</span></li>').join('') + '</ol>' +
+  const css = first ? NUM_CSS : ''; first = false;
+  return css + '<ol class="steps">' + steps.map((t, i) => '<li><span class="n" aria-hidden="true">' + (i + 1) + '</span><span class="t">' + t + '</span></li>').join('') + '</ol>' +
     notes.map(t => '<div class="tipbox"><span class="ic" aria-hidden="true">💡</span><div>' + t + '</div></div>').join('');
-});
+}); };
 const PAGES = {};
 for (const slug of Object.keys(DATA)) {
   const d = DATA[slug], m = META[slug];
@@ -342,7 +342,7 @@ for (const slug of Object.keys(DATA)) {
     render: a => {
       let h = COMP.__render(a, cards, 'Read ' + (d.read || '16 December 2026') + '.', { slab: 'Which flight are you on?', tag: 'WI-FI', legend: ' ', srcKind: unofficial ? 'unofficial' : 'official', unofficial: unofficial ? (d.why || (slug === 'saudia' ? 'Saudia’s own Wi-Fi page could not be read, so these steps come from a named travel guide.' : 'Alaska’s own Wi-Fi page could not be read, so the network name and address come from a named travel guide.')) : undefined });
       if (unofficial) h = h.replace(/<a [^>]*href="https:\/\/wise\.com[\s\S]*?<\/a>/g, x => x.replace('<small>Official guidance</small>', '<small>Unofficial guidance</small>'));
-      if (NUMBERED.has(slug)) h = numbered(h);
+      h = numbered(h);
       // one way to connect = no picker
       return cards.length > 1 ? h : h.replace(/<div class="slab">[\s\S]*?<div class="chips cc-picker">[\s\S]*?<\/div>/, '');
     }
