@@ -64,11 +64,11 @@ const DATA = {
   'american-airlines': {
     h: 'How to connect to American Airlines WiFi',
     steps: ['On a phone or tablet, turn on airplane mode, then turn Wi-Fi on.', 'Connect to the “aainflight.com” Wi-Fi signal.', 'Open a browser and enter aainflight.com if you are not redirected.', 'Choose “Free Wi-Fi” and sign in with your AAdvantage login, or choose “View Wi-Fi plans”.'],
-    note: 'Not an AAdvantage member? American says you can sign up free and then use the free Wi-Fi on your flight. To check before you fly whether your flight has Wi-Fi, look at your boarding pass or online.',
+    note: 'Not an AAdvantage member? American says you can sign up free and then use the free Wi-Fi on your flight. To check before you fly whether your flight has Wi-Fi, look at your boarding pass or online. Wi-Fi not working, or a billing question? Choose “Contact Us” in the Wi-Fi portal: American says the portal names the provider on your plane (Wi-Fi Onboard by Intelsat, Connected by Viasat or Panasonic), and each handles its own help.',
     src: 'Official source: ' + a('https://www.aa.com/web/i18n/travel-info/experience/entertainment/wi-fi-and-connectivity.html', 'American Airlines: Wi-Fi and connectivity'),
     q: 'How do I connect to American Airlines WiFi?',
     faq: 'Turn on airplane mode, connect to “aainflight.com”, open aainflight.com and choose “Free Wi-Fi” or “View Wi-Fi plans”.',
-    read: '16 December 2026'
+    read: '18 December 2026'
   },
   'air-canada': {
     h: 'How to connect to Air Canada WiFi',
