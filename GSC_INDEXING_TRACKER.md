@@ -2730,3 +2730,23 @@ Connect to Wi-Fi tab: eight more pages. No GSC requests made yet.
 
 ## 2026-12-17 sitemap resubmitted
 https://canitakethis.co/sitemap.xml submitted 17 Dec, status Success. Last read still 8 Dec, 2,280 discovered. Check last-read date next session.
+
+## Deploy 5915545d4e (2026-12-18)
+New Connect to Wi-Fi pages (16):
+- https://canitakethis.co/airline/aegean/wifi/connect/
+- https://canitakethis.co/airline/air-new-zealand/wifi/connect/
+- https://canitakethis.co/airline/austrian/wifi/connect/
+- https://canitakethis.co/airline/ethiopian-airlines/wifi/connect/
+- https://canitakethis.co/airline/finnair/wifi/connect/
+- https://canitakethis.co/airline/iberia/wifi/connect/
+- https://canitakethis.co/airline/icelandair/wifi/connect/
+- https://canitakethis.co/airline/ita-airways/wifi/connect/
+- https://canitakethis.co/airline/korean-air/wifi/connect/
+- https://canitakethis.co/airline/latam/wifi/connect/
+- https://canitakethis.co/airline/malaysia-airlines/wifi/connect/
+- https://canitakethis.co/airline/tap-air-portugal/wifi/connect/
+- https://canitakethis.co/airline/thai-airways/wifi/connect/
+- https://canitakethis.co/airline/vietnam-airlines/wifi/connect/
+- https://canitakethis.co/airline/virgin-australia/wifi/connect/
+- https://canitakethis.co/airline/vueling/wifi/connect/
+Also changed: numbered-step layout on all 49 Connect pages, American Airlines help line, Wi-Fi pages of the 16 airlines (steps moved to the Connect tab). IndexNow: 183 URLs HTTP 200. Google not requested (quota used 17 Dec; order unchanged: 8 older Connect, 11 bring-back, 13 Connect of 17 Dec + Air India Wi-Fi, then these 16).
