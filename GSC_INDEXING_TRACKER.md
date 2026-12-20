@@ -2750,3 +2750,19 @@ New Connect to Wi-Fi pages (16):
 - https://canitakethis.co/airline/virgin-australia/wifi/connect/
 - https://canitakethis.co/airline/vueling/wifi/connect/
 Also changed: numbered-step layout on all 49 Connect pages, American Airlines help line, Wi-Fi pages of the 16 airlines (steps moved to the Connect tab). IndexNow: 183 URLs HTTP 200. Google not requested (quota used 17 Dec; order unchanged: 8 older Connect, 11 bring-back, 13 Connect of 17 Dec + Air India Wi-Fi, then these 16).
+
+## 2026-12-20 GSC requests done by Claude (12 accepted, then "Quota Exceeded")
+- https://canitakethis.co/airline/westjet/wifi/connect/ — REQUESTED 2026-12-20
+- https://canitakethis.co/airline/virgin-atlantic/wifi/connect/ — REQUESTED 2026-12-20
+- https://canitakethis.co/airline/alaska-airlines/wifi/connect/ — REQUESTED 2026-12-20
+- https://canitakethis.co/airline/hawaiian-airlines/wifi/connect/ — REQUESTED 2026-12-20
+- https://canitakethis.co/airline/qantas/wifi/connect/ — REQUESTED 2026-12-20
+- https://canitakethis.co/airline/air-france/wifi/connect/ — REQUESTED 2026-12-20
+- https://canitakethis.co/airline/british-airways/wifi/connect/ — REQUESTED 2026-12-20
+- https://canitakethis.co/airline/singapore-airlines/wifi/connect/ — REQUESTED 2026-12-20
+- https://canitakethis.co/airline/lufthansa/wifi/connect/ — REQUESTED 2026-12-20
+- https://canitakethis.co/airline/turkish-airlines/wifi/connect/ — REQUESTED 2026-12-20
+- https://canitakethis.co/airline/klm/wifi/connect/ — REQUESTED 2026-12-20
+- https://canitakethis.co/airline/cathay-pacific/wifi/connect/ — REQUESTED 2026-12-20
+Next, unknown-to-Google Connect pages first: korean-air, finnair, iberia, latam, air-india, japan-airlines, aer-lingus, swiss, el-al, avianca, sas, norwegian, indigo, then the other 12 of deploy 5915545d4e; after them the 11 bring-back pages (already indexed, checked UK tobacco) and air-india/wifi.
+Bing: 100 URLs submitted 2026-12-20 (29 Connect pages + 71 country pages).
