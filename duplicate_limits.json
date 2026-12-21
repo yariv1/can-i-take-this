@@ -1,4 +1,6 @@
 {
+ "medication/*/*": 83,
+ "medication/into/*": 71,
  "airline/*/perfume-aerosols": 52,
  "airline/*/alcohol": 53,
  "country/*/vaping": 52,

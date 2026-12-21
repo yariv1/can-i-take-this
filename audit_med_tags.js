@@ -19,7 +19,7 @@ const bad = []; let n = 0;
 const EMPTY_TAGS = /^(See |Check |Read |Official rule$)/i;
 const text = v => [v.head].concat(v.lines || []).join(' ');
 for (const cn of Object.keys(w.MED_AUTH || {})) {
-  const D = { cn, isMed: true, db: w.MED_DB, auth: w.MED_AUTH[cn] || { label: cn, url: null }, medRules: w.MED_RULES, medVer: (w.MED_VER && w.MED_VER[cn]) || null, medNote: (w.MED_NOTE && w.MED_NOTE[cn]) || null, medNoteTag: (w.MED_NOTE_TAG && w.MED_NOTE_TAG[cn]) || null, catname: w.CATNAME, tagReg: { type: w.TAG_TYPE, status: w.TAG_STATUS } };
+  const D = { cn, isMed: true, db: w.MED_DB, auth: w.MED_AUTH[cn] || { label: cn, url: null }, medRules: w.MED_RULES, medVer: (w.MED_VER && w.MED_VER[cn]) || null, medNote: (w.MED_NOTE && w.MED_NOTE[cn]) || null, medNoteTag: (w.MED_NOTE_TAG && w.MED_NOTE_TAG[cn]) || null, medClass: w.MED_CLASS, medNarcBan: w.MED_NARC_BAN.indexOf(cn) > -1, catname: w.CATNAME, tagReg: { type: w.TAG_TYPE, status: w.TAG_STATUS } };
   const api = f(D, stub, { innerHeight: 800 });
   for (const e of w.MED_DB) {
     const v = api.medV(e); n++;

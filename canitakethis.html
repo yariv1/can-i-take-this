@@ -1097,9 +1097,29 @@ function medCountryVerdict(entry){
   else if(entry.controlled){medNoteApply(gv,entry,country,ing);}
   return gv;
 }
+/* 2026-12-21: say what the medicine IS under the UN drug conventions instead of asking the reader to find out. */
+var MED_UN71={label:'UN \u2014 schedules of the 1971 Convention on Psychotropic Substances (December 2024)',url:'https://documents.un.org/doc/undoc/gen/v24/035/96/pdf/v2403596.pdf'};
+var MED_NARC_BAN=['Indonesia','Kuwait'];/* their rule above bars narcotic medicines */
+var MED_CLASS={
+'Amphetamine':{h:'Controlled psychotropic medicine.',w:'psychotrop',l:'Amphetamine is in Schedule II of the 1971 UN Convention on Psychotropic Substances',y:', so the psychotropic terms above cover it.',n:', so treat it as a psychotropic medicine, not an ordinary one.',s:MED_UN71},
+'Methylphenidate':{h:'Controlled psychotropic medicine.',w:'psychotrop',l:'Methylphenidate is in Schedule II of the 1971 UN Convention on Psychotropic Substances',y:', so the psychotropic terms above cover it.',n:', so treat it as a psychotropic medicine, not an ordinary one.',s:MED_UN71},
+'Codeine':{h:'Controlled narcotic medicine.',w:'narcotic',l:'Codeine is in Schedule II of the 1961 UN Single Convention on Narcotic Drugs',y:', so the narcotic terms above cover it. Low-dose codeine mixtures can be treated more lightly.',n:', so treat it as a narcotic medicine, not an ordinary one. Low-dose codeine mixtures can be treated more lightly.',s:{label:'UN \u2014 Single Convention on Narcotic Drugs, 1961',url:'https://www.unodc.org/pdf/convention_1961_en.pdf'}},
+'Tramadol':{h:'Depends how it is classed.',l:'Tramadol is not under international drug control, but a country can control it on its own list. Ask the authority in {c} how it is classed before you fly.',s:{label:'WHO Expert Committee on Drug Dependence \u2014 tramadol',url:'https://ecddrepository.org/en/tramadol'}},
+'Cannabidiol':{h:'Depends how it is classed.',l:'Pure CBD is not listed in the UN drug conventions, but cannabis and THC are. Ask the authority in {c} how it treats CBD before you pack it.',s:{label:'WHO Expert Committee on Drug Dependence \u2014 cannabidiol',url:'https://ecddrepository.org/en/cannabidiol-cbd'}},
+'Pseudoephedrine':{h:'Depends how it is classed.',l:'Pseudoephedrine is not a narcotic or psychotropic under the UN drug conventions. It is a watched precursor chemical (1988 Convention), and a country can restrict it. Ask the authority in {c} before you fly.',s:{label:'UN \u2014 Convention against Illicit Traffic, 1988 (tables of precursors)',url:'https://www.unodc.org/pdf/convention_1988_en.pdf'}}
+};
+function medClassApply(v,ing,country){
+  var K=MED_CLASS[ing];if(!K)return;
+  var cn=(['United States','United Kingdom','Netherlands','United Arab Emirates','Philippines','Maldives','Seychelles','Dominican Republic'].indexOf(country)>-1?'the ':'')+country;
+  var rule=v.lines.slice(0,-1).join(' ').toLowerCase();
+  v.lines[v.lines.length-1]=K.l.split('{c}').join(cn)+(K.w?(rule.indexOf(K.w)>-1?K.y:K.n):'');
+  if(K.h)v.head=K.h;
+  v.source=[].concat(v.source,K.s);
+  if(ing==='Codeine'&&MED_NARC_BAN.indexOf(country)>-1){v.status='stop';v.head='Not allowed: narcotic medicines are barred, and codeine is one.';v.lines[v.lines.length-1]=K.l+'. Do not pack it; ask your doctor about an alternative before the trip.';v.tags=[v.tags[0],tgS('Not allowed')];}
+}
 function medNoteApply(v,entry,country,ing){
   var N=(typeof MED_NOTE!=='undefined')&&MED_NOTE[country];if(!N)return;
-  if(entry.controlled){v.noted=true;v.status='warn';v.head='It depends on whether it counts as a controlled substance.';v.lines=N.c.concat(['Ask your doctor or pharmacist whether '+ing+' counts as a narcotic or psychotropic substance in '+(['United States','United Kingdom','Netherlands','United Arab Emirates','Philippines','Maldives','Seychelles','Dominican Republic'].indexOf(country)>-1?'the ':'')+country+', or check with the official source below.']);v.tags=[v.tags[0],tgS('Controlled medicine')];}
+  if(entry.controlled){v.noted=true;v.status='warn';v.head='It depends on whether it counts as a controlled substance.';v.lines=N.c.concat(['Ask your doctor or pharmacist whether '+ing+' counts as a narcotic or psychotropic substance in '+(['United States','United Kingdom','Netherlands','United Arab Emirates','Philippines','Maldives','Seychelles','Dominican Republic'].indexOf(country)>-1?'the ':'')+country+', or check with the official source below.']);v.tags=[v.tags[0],tgS('Controlled medicine')];medClassApply(v,ing,country);}
   else if(N.o&&N.o.length){var T=(typeof MED_NOTE_TAG!=='undefined'&&MED_NOTE_TAG[country])||null;v.status=T?T.s:'warn';v.head=T?(T.h||(T.s==='go'?'Allowed for personal use. The official rule is below.':'Allowed with conditions. The official rule is below.')):'The official rule for medicines is below.';v.lines=N.o.concat(['Keep it in its original packaging.']);v.tags=T?[v.tags[0]].concat(tgM(T.t)):[v.tags[0]];}
 }
 function medGeneric(v,level,n,ing,country){

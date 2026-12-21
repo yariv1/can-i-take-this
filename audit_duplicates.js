@@ -10,7 +10,8 @@ function text(file){
 }
 function shingles(w){const s=new Set();for(let i=0;i+5<=w.length;i++)s.add(w.slice(i,i+5).join(' '));return s;}
 const groups={};
-function add(g,f){ if(/<meta name="robots" content="[^"]*noindex/i.test(fs.readFileSync(f,'utf8').slice(0,6000))) return; (groups[g]=groups[g]||[]).push(f);}
+const seen=new Set();
+function add(g,f){ seen.add(path.relative(root,f).replace(/\\/g,'/')); if(/<meta name="robots" content="[^"]*noindex/i.test(fs.readFileSync(f,'utf8').slice(0,6000))) return; (groups[g]=groups[g]||[]).push(f);}
 // airline/<slug>/<cat>/index.html, country/<slug>/<cat>/index.html, food/<slug>/index.html, blog/*/index.html
 for(const top of ['airline','country']){
   for(const s of fs.readdirSync(path.join(root,top))){
@@ -21,10 +22,27 @@ for(const top of ['airline','country']){
     const f0=path.join(d,'index.html');if(fs.existsSync(f0))add(top+'/*/ (main page)',f0);
   }
 }
-for(const top of ['food','blog','medication','pets']){
+for(const top of ['food','blog','medication','pets','plane','guides']){
   const dd=path.join(root,top);if(!fs.existsSync(dd))continue;
   for(const s of fs.readdirSync(dd)){const f=path.join(dd,s,'index.html');if(fs.existsSync(f))add(top+'/*',f);}
 }
+// Deeper pages. medication/<drug>/<country> and medication/into/<country> were never measured before 2026-12-21.
+function subdirs(d){return fs.existsSync(d)?fs.readdirSync(d).filter(x=>fs.statSync(path.join(d,x)).isDirectory()):[];}
+for(const d of subdirs(path.join(root,'medication')))for(const c of subdirs(path.join(root,'medication',d))){
+  const f=path.join(root,'medication',d,c,'index.html');if(fs.existsSync(f))add(d==='into'?'medication/into/*':'medication/*/*',f);
+}
+for(const s of subdirs(path.join(root,'airline')))for(const c of subdirs(path.join(root,'airline',s)))for(const x of subdirs(path.join(root,'airline',s,c))){
+  const f=path.join(root,'airline',s,c,x,'index.html');if(fs.existsSync(f))add('airline/*/'+c+'/'+x,f);
+}
+// COVERAGE: every sitemap page must be in a measured group, so no page type can ever be skipped silently again.
+const SINGLE=new Set(['','about','contact','privacy','terms','blog','guides','airline/turkish-airlines/customer-service','country/united-kingdom/duty-free-from-eu']); // one-off pages, no sibling to copy
+const measured=new Set();for(const fl of Object.values(groups))if(fl.length>=3)for(const f of fl)measured.add(path.relative(root,f).replace(/\\/g,'/'));
+const missed=[];
+for(const sm of fs.readdirSync(root).filter(f=>/^sitemap.*\.xml$/.test(f)))for(const m of fs.readFileSync(path.join(root,sm),'utf8').matchAll(/<loc>https?:\/\/[^\/<]+\/([^<]*)<\/loc>/g)){
+  const u=m[1].replace(/\/$/,'');if(/\.xml$/.test(u)||SINGLE.has(u))continue;
+  const rel=u+'/index.html';if(!measured.has(rel)&&!(seen.has(rel)&&/<meta name="robots" content="[^"]*noindex/i.test(fs.readFileSync(path.join(root,rel),'utf8'))))missed.push(u);
+}
+if(missed.length){console.log('NOT MEASURED ('+missed.length+' sitemap pages): '+missed.slice(0,10).join(', '));process.exitCode=1;}
 const out=[];
 for(const [g,files] of Object.entries(groups)){
   if(files.length<3)continue;

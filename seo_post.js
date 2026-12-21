@@ -148,7 +148,7 @@ function post(url, html) {
   // 2. title: ' | canitakethis.co' only when the title is short enough to show in full
   h = h.replace(/<title>([\s\S]*?)<\/title>/, (m, t) => { const clean = t.replace(/ \| canitakethis\.co$/, ''); const full = t; const out = (full.length <= 60 || !/ \| canitakethis\.co$/.test(full)) ? full : clean; return '<title>' + out + '</title>'; });
   // 2b. Oct 12 2026 restore: pages that earned impressions before the Oct 7 SEO batch keep their ORIGINAL title and description text (seo_restore.json, taken from the Oct 7 13:18 build). Text only; structure untouched.
-  const R = RESTORE[url]; if (R) { h = h.replace(/<title>[\s\S]*?<\/title>/, () => '<title>' + R.t + '</title>'); h = h.replace(/<meta name="description" content="[^"]*"/, () => '<meta name="description" content="' + R.d + '"'); }
+  const R = RESTORE[url]; if (R) { h = h.replace(/<title>[\s\S]*?<\/title>/, () => '<title>' + R.t + '</title>'); if (R.d) h = h.replace(/<meta name="description" content="[^"]*"/, () => '<meta name="description" content="' + R.d + '"'); }
   const title = unesc((/<title>([\s\S]*?)<\/title>/.exec(h) || [0, ''])[1]);
   const desc = unesc((/<meta name="description" content="([^"]*)"/.exec(h) || [0, ''])[1]);
   const canonical = (/<link rel="canonical" href="([^"]+)"/.exec(h) || [0, BASE + url])[1];
