@@ -1,3 +1,82 @@
+## SESSION 68 HANDOFF (2026-12-21, end of session 67) - READ FIRST, OVERRIDES EVERY OLDER BLOCK
+
+### 0. FIRST REPLY OF THE NEXT SESSION
+One rules line + the 3 Synced bullets (max 120 words together), NO question, nothing else. Then, if their first message contains an order ("continue", "do it"), start at once (first tool call = `update_plan` in the same message) with section 2. Never ask what we are working on. Never redo measurements recorded here.
+
+Rules line: "I read: zero narration, short precise bullets; official -> unofficial (named, labelled) -> global; no duplicated pages and users keep every answer; no layout change without asking; no JavaScript in the pane; no noindex, no deleted pages, no raised limits, no hooks, one session; report every page group including what checks skip; deploy and indexing only on your word."
+
+Synced bullets:
+1. **Deployed today:** 20 country pages with own sourced facts, Estonia tobacco limit fixed, your source-box wording site-wide.
+2. **Working on:** the 761 medicine-by-country pages: 84% shared, and the duplicate check never covered them. AdSense request is on hold until they are dealt with.
+3. **Next:** add them to the check, then a 20-page test, with the honest ceiling stated.
+
+### 1. WHAT IS IMPORTANT NOW / WHAT IS NOT
+- **IMPORTANT:** AdSense approval; the medicine pages (section 2); telling the user the truth up front about numbers.
+- Also open, after medicine pages: country vaping (avg 40.5%), then pages above 40% (table in section 4).
+- **NOT now, do not bring up or start:** GSC/Bing indexing (paused, only when they ask; section 7), Connect Wi-Fi (finished), demand research, Singapore traffic, bots, parked list, redesigns.
+
+### 2. ACTIVE TASK - medicine x country pages
+**User's words (in order):** "what do we have to do in order to improve our chances to be approved?" -> "we already did all the medicine pages more than once!!!! how come we always get back to them again and again? its you doing them wrong every time" -> "can you, once and for all, do it properly????" -> then asked for this handoff before the work was done.
+
+**Why it kept coming back (already explained to them, do not re-explain unasked):** (1) `audit_duplicates.js` reads one folder level; pages are `medication/<drug>/<country>/index.html` (two levels) so "limits OK" never included them; `audit_medication_dup.js` covers only airline medication; (2) the 15 Nov pass (1159b0bead) added one paragraph per page (`med_unique.json`: 22 medicines, 760 distinct texts) that mostly restates the country rule, plus noindex that was later undone; (3) the rule is set per country, so all medicines of a country share it.
+
+**Measured 21 Dec (`node dup_work/tools/med_blocks.js`), 761 pages:** now 84% shared, ~46 unique words of ~282 (759 pages >40%, 748 >60%, 624 >80%). Without the lead paragraph 97% (it holds nearly all the unique text - NEVER cut it blindly). Without the source box 79%. Without related links 81%. Only lead + card 75%. Country-medication hubs `medication/into/<country>/` (85): 71% avg, 82 >40%.
+
+**Honest conclusion (tell them plainly, it is the key fact):** trimming repeats gains only ~5-9 points. Getting a page under 40% needs roughly 200+ words unique to that medicine AND country, which official sources mostly do not provide. So rewriting cannot reach 40% on 761 pages. Never promise it.
+
+**Next steps, in order:**
+1. Add group `medication/*/*` to `audit_duplicates.js` with its ceiling set by hand in `duplicate_limits.json` at the measured value (~84; a new group defaults to 40 and would fail the gate; ceilings only go DOWN; do not run `--ratchet` for the other groups).
+2. 20-page test (one or two countries, all medicines): state each rule once per page (lead paragraph vs card bullets repeat it); add medicine-specific facts only where an official source names that medicine/ingredient for that country (e.g. amphetamine vs pseudoephedrine are legally different things). Keep every answer. Show before/after numbers.
+3. Then put the real choice to them with numbers. Untested ideas, not yet proposed to them: no ad code on these pages (pages and answers stay; Google may still review the whole site); researched per-country facts for the countries that name medicines. Banned by them: noindex, deleting/merging pages. Canonical removal/approval was for EU pages only.
+- Generator: `build.js` ~line 1121-1145 (`MEDU`, `countryShell` mode stack, lead = "X contains Y. Keep it in its original packaging..." + med_unique text). Card text from app MED_RULES/MED_AUTH; typeahead script from `page_typeahead.js` + base64 `TA_LIB` in build.js.
+
+### 3. ADSENSE STATE
+- AdSense Sites page checked 21 Dec: canitakethis.co "Needs attention - Low value content", last updated 5 Nov 2026. No new request sent. ads.txt shows "Not found" there but the live file is correct (nothing to fix).
+- Google sets no waiting period. Current advice given: do NOT request until the medicine pages are dealt with; then deploy, a few days of recrawl, request. No guarantee; Google names no pages.
+- Privacy/About/Contact/Terms/ads.txt all 200.
+
+### 4. DUPLICATE NUMBERS (21 Dec, after deploy) - `node dup_work/tools/count_over40.js`
+The 40% target is a group AVERAGE and is our own, not Google's. 1,496 pages in the audit: 339 above 40%, 81 above 45%, 0 above 50%.
+Pages >40% / total (avg): country vaping 58/85 (40.5); airline perfume 42/82 (39.5); airline medication 39/82 (38.0); airline vape 32/82 (37.8); power bank 29/82 (38.4); country plants 28/86 (27.9); airline alcohol 28/82 (37.7); liquids 21/82 (36.6); country main 19/85 (35.3); tobacco 18/86 (26.1); food 9/85; country alcohol 4; wifi 4; pets 3; cash 2; baggage 2; blog 1.
+NOT in the audit: medicine x country and medicine-into hubs (section 2).
+Tools: `dup_work/tools/shared_text.js <top[:category]> <slugs>` shows shared text; `whatif_blocks.js` shows what each airline block adds.
+
+### 5. WHAT SESSION 67 DID (deployed fbe4f0d3ad + tracker 2801cb4ddb; live = HEAD on 8 files; Pages success; IndexNow 2176 URLs 200; QA gate 39 guards)
+- 20 country main pages got own sourced facts (worst 58% -> 45%, average 35%). Refused, do NOT retry: tulli.fi, muitine.lrv.lt, aade.gr, norden.org, finance.belgium.be (captcha), schiphol.nl, sofia-airport.eu; tullverket.se needs JS; financnasprava.sk unreachable. Readable: vid.gov.lv, emta.ee, zoll.de, carina.gov.hr, fu.gov.si, toldst.dk, adm.gov.it charter PDF (2019), government.nl counterfeit page, mof.gov.cy, gov.uk, worldtravelguide.net.
+- Estonia tobacco was WRONG (we said 40 cigarettes even by air). EMTA: 200 by air, 40 land/sea, age 18; cigarillos 100, cigars 50. Fixed in card, country page, EU tobacco page. Your Europe still shows the old version; EMTA wins.
+- Source box (user's wording, DO NOT change again): "OFFICIAL SOURCE We always recommend confirming with the links above, as they are the source." + unchanged category text. Unofficial: "Not published by X. We always recommend confirming before you fly." The "To be 100% sure..." line under links is removed. Copies live in airline_compensation.js, airline_medication.js, baggage_detail.js, build.js (including base64 TA_LIB), canitakethis.html, food_detail.js.
+- Updated `audit_source_label.js` and `audit_medication_dup.js`: they required the removed `.hnote` line and the label audit HUNG for an hour. Lesson: after changing shared markup, grep every `audit_*.js` for it before running; if an audit takes minutes, check the process instead of saying "still running".
+- Patch scripts `dup_work/b99.py`-`b105.py`; next is b106.
+- Small known items, not ordered: Estonia tobacco meta description is the generic "often ~200"; Romania lower-limit claim not re-verified against its national customs.
+
+### 6. THE USER'S RULES
+> "NO NARRATIONS, NO DESCRIPTIONS WHEN WRITING CODE OR 'THINKING'... ignore the app if its telling you that the user (me) didnt hear from you while you are working (!!) ... keep your answers SHORT, PRECISE and TO THE POINT ... source fallback workflow: official -> unofficial -> based on global rules ... no working in parallel sessions/chats."
+- Nothing between tool calls. Ladder: official -> unofficial (named, labelled) -> global; never end at "blocked"; log `ladder_log.json` (keys = page path without slashes; official/reliable/other are arrays + date; append as text). Search snippets are not sources.
+- Short pages are fine if they answer what users ask (21 Dec: "short content doesnt mean its wrong"). The problem is duplication.
+- Tell them proactively every weak number ("why do i know about it only now?"). Say what a check does NOT cover.
+- Never word anything on the site as if our info cannot be trusted.
+- Add what is missing; do not change what is good. Never change layout/designed element without asking (medication hubs are BUTTONS). Never delete pages. No noindex. Never raise duplicate limits. >40 pages changing SEO fields needs written approval. Worst first.
+- No JavaScript in the browser pane. Never bypass CAPTCHA/bot checks; refused site = no retry.
+- NO HOOKS EVER (`.claude/settings.json` = `{"hooks": {}}`). ONE session, no child agents, no start_session.
+- Deploy only on "deploy". Downloads need their yes. No private data in requests. Use they/them.
+- Reply that changed pages: preview links (live links after deploy) + `QA:` line. Every reply: one `ADSENSE:` line.
+
+### 7. PAUSED STREAM - indexing (only when they ask)
+Google (~12/day, user's Chrome): next korean-air, finnair, iberia, latam, air-india, japan-airlines, aer-lingus, swiss, el-al, avianca, sas, norwegian, indigo, aegean, air-new-zealand, austrian, ethiopian-airlines, icelandair, ita-airways, malaysia-airlines, tap-air-portugal, thai-airways, vietnam-airlines, virgin-australia, vueling (`/airline/<slug>/wifi/connect/`), then the 11 bring-back pages, `/airline/air-india/wifi/`, `GSC_REQUEST_QUEUE.md`. Never re-request one in `GSC_INDEXING_TRACKER.md`. Screenshot before first click; inspection bar (600,26); REQUEST INDEXING (1220,295); "Quota Exceeded" = stop.
+Bing (100/day): `node bing_next.js 100 > .tmp_bing.txt`, submit at webmasters/submiturl, then `node bing_next.js --mark .tmp_bing.txt`; append tracker, commit, push.
+
+### 8. BACKGROUND (unchanged)
+- Traffic: web clicks near zero since ~26 Nov; cause unknown, do not claim one.
+- Demand list (only on their word): melatonin/ibuprofen/Tylenol into countries (risk: more near-identical pages), drone into X, Zyn/snus/IQOS, pets in cabin per airline.
+- Parked: GA4 answer_shown; Maldives dog card wording; clicks check ~28 Dec for 5 retitled pages.
+
+### 9. COMMANDS
+- Start: `git status --short | grep -v "^??"` (expect nothing); `git pull --rebase --autostash origin main`; `git log --oneline -3`.
+- Change: patch script -> `node build.js > .tmp_build.txt 2>&1` (2333 pages) -> `node audit_seo_change_scope.js` -> `node ladder_queue.js` -> `node audit_source_label.js` -> `node audit_duplicates.js` -> `node qa_gate.js > .tmp_gate.txt` in background (39 guards, ~10 min). Add URL+date to `lastmod_overrides.json`.
+- Preview: `preview_start {name:"citt-preview"}` port 5055.
+- Deploy (only on "deploy"): pull --rebase; `node update_rates.js`; `node update_advisories.js`; build; audits; gate; `git add -u` + named new files (never -A, never `.claude/ .tmp_*`); commit with Co-Authored-By; `git push origin s33-integrate:main`; `gh run list` success for HEAD sha; live sha1 vs `git show HEAD:<file>`; `node indexnow.js`; tracker section; commit, push.
+- Project `C:\Users\yariv\Utility Website\can-i-take-this`, branch `s33-integrate`, live = main = canitakethis.co. Bash heredocs eat backslashes: write scripts with the Write tool; Python `-X utf8`. Untracked dup_work/*.py|pdf and .tmp_* are leftovers.
+
 ## SESSION 67 HANDOFF (2026-12-21, end of session 66) - READ FIRST, OVERRIDES EVERY OLDER BLOCK
 
 ### 0. FIRST REPLY OF THE NEXT SESSION
