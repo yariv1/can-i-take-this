@@ -2770,3 +2770,7 @@ Bing: 100 URLs submitted 2026-12-20 (29 Connect pages + 71 country pages).
 ## 2026-12-21 - deploy fbe4f0d3ad (no new URLs)
 Changed: 20 country main pages (own sourced facts), Estonia tobacco limit fixed (200 by air, 40 land/sea; card, country page, EU tobacco page), shorter source box sentence site-wide.
 Live matches HEAD (8 files checked), Pages build success, IndexNow 2176 URLs HTTP 200. No new GSC requests.
+
+## 2026-12-22 - deploy c97c777517 (no new URLs)
+Changed: medicine pages (UN drug-class answers, codeine Not allowed for Kuwait and Indonesia, search descriptions now match pages).
+Live matches HEAD (8 files checked), Pages build success, IndexNow 853 URLs HTTP 200. No new GSC requests.
