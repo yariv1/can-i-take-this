@@ -17,7 +17,7 @@ function check(p) {
   if (/class="help src-/.test(s)) bad.push(p + ': old airline source style (class help src-ok / src-un)');
   if (/help-h">(✓ Official source|⚠ Unofficial source)/.test(s)) bad.push(p + ': old "Official source" / "Unofficial source" heading');
   if (/class="src-warn"/.test(s)) bad.push(p + ': old src-warn paragraph');
-  for (const m of s.matchAll(/<div class="help"><div class="help-h">([^<]*)<\/div>([\s\S]*?)<div class="hnote">/g)) {
+  for (const m of s.matchAll(/<div class="help"><div class="help-h">([^<]*)<\/div>((?:<a class="hitem"(?:(?!<\/a>)[\s\S])*<\/a>)*)/g)) {
     cardsN++;
     if (m[1] !== 'Helpful sources') bad.push(p + ': source block heading is "' + m[1] + '"');
     for (const sm of m[2].matchAll(/<small>([^<]*)<\/small>/g)) if (!/^(Official|Unofficial) guidance$/.test(sm[1])) bad.push(p + ': source link label "' + sm[1] + '" (must be "Official guidance" or "Unofficial guidance")');
@@ -69,7 +69,7 @@ console.log('OK source labels');
     const s = fs.readFileSync(p, 'utf8').replace(/\\u003c/g, '<').replace(/\\"/g, '"');
     for (const m of s.matchAll(/<a class="hitem" href="(https?:[^"]*)"(?:(?!hitem)[\s\S]){0,600}?<span class="hi-l">((?:(?!hi-go|hitem)[\s\S]){0,900}?)<small>(Official|Unofficial) guidance<\/small>/g))
       if (m[3] === 'Official' && SRCKIND.isUnofficial(m[1], m[2], url)) { console.log('UNOFFICIAL LINK CAPTIONED OFFICIAL (DS 8.21): ' + p + ' ' + m[1]); process.exitCode = 1; }
-    for (const m of s.matchAll(/<div class="help[^"]*"><div class="help-h">[^<]*<\/div>((?:<a class="hitem"[\s\S]*?<\/a>)+)<div class="hnote">[^<]*<\/div><\/div><div class="src"><b class="src-ok">/g)) {
+    for (const m of s.matchAll(/<div class="help[^"]*"><div class="help-h">[^<]*<\/div>((?:<a class="hitem"(?:(?!<\/a>)[\s\S])*<\/a>)+)(?:<div class="hnote">[^<]*<\/div>)?<\/div><div class="src"><b class="src-ok">/g)) {
       const ls = [...m[1].matchAll(/href="([^"]*)"[\s\S]*?<span class="hi-l">([\s\S]*?)<small>/g)];
       if (ls.length && ls.every(x => SRCKIND.isUnofficial(x[1], x[2], url))) { console.log('OFFICIAL SOURCE FOOTER ON UNOFFICIAL LINKS ONLY (DS 8.28): ' + p); process.exitCode = 1; }
     }

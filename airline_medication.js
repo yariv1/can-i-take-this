@@ -110,7 +110,7 @@ function add(cfg) {
   const CK = ((cfg.desc || '').match(/Checked (\d{1,2} [A-Z][a-z]+ 2026)/) || [])[1] || CHECKED;
   out[cfg.slug] = {
     h1: cfg.h1, ttl: cfg.h1, desc: cfg.desc, answer: cfg.answer, faq: cfg.faq,
-    render: a => COMP.__render(a, polish(cfg.scen, a), cfg.srcNote, { slab: 'What are you bringing?', tag: 'MEDICATION', legend: LEGEND, srcKind: 'ok', checked: CK, medStyle: true, unofficial: cfg.unofficial ? ('The rules above are taken from unofficial sources. It doesn’t mean that they are not correct, just not officially from ' + cfg.name + '. To be more sure and learn further, please check the links placed here above.') : undefined }) +
+    render: a => COMP.__render(a, polish(cfg.scen, a), cfg.srcNote, { slab: 'What are you bringing?', tag: 'MEDICATION', legend: LEGEND, srcKind: 'ok', checked: CK, medStyle: true, unofficial: cfg.unofficial ? ('Not published by ' + cfg.name + '. We always recommend confirming before you fly.') : undefined }) +
       '<div class="bd-wrap">' + CSS + '<section class="bd-sec"><h2>💊 ' + esc(cfg.tableTitle) + '</h2><p>' + cfg.tableNote + '</p>' +
       table({ head: ['Question', cfg.name + ' says'], rows: cfg.rows.filter(r => r[1] !== NP && !/^Not published/.test(r[1])) }) + '</section>' + (cfg.extra || '') +
       '<p class="bd-chk">Last checked ' + CK + ' on ' + (cfg.unofficial ? 'unofficial sources' : esc(cfg.name) + '\'s own pages') + (/tsa\.gov/.test(JSON.stringify(cfg.scen)) ? ' and on tsa.gov' : (/catsa/.test(JSON.stringify(cfg.scen)) ? ' and on catsa-acsta.gc.ca' : '')) + '. We re-check regularly because airline' + (/tsa\.gov/.test(JSON.stringify(cfg.scen)) ? ' and TSA' : '') + ' rules change.</p></div>'

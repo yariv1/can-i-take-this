@@ -36,8 +36,8 @@ function srcBlock(c, t) {
   const own = t && t.src;   // a card may carry its own source (official law card beside unofficial cards)
   const UN = own ? !t.official : !!d.unofficial;
   const rows = (own ? t.src : d.sources).map(x => '<a class="hitem" href="' + x[0] + '" target="_blank" rel="noopener"><span class="hi-ic">🌐</span><span class="hi-l">' + x[1] + '<small>' + (UN ? 'Unofficial guidance' : 'Official guidance') + '</small></span><span class="hi-go">↗</span></a>').join('');
-  return '<div class="help' + (UN ? ' src-un' : '') + '"><div class="help-h">' + (UN ? 'Unofficial sources' : 'Helpful sources') + '</div>' + rows + '<div class="hnote">To be 100% sure, we always recommend confirming with the official channels.</div></div>' +
-    '<div class="src">' + (UN ? '<b class="src-un">⚠ UNOFFICIAL SOURCE</b> The rules above are taken from unofficial sources. It doesn\u2019t mean that they are not correct, just not officially from ' + c.name + '. To be more sure and learn further, please check the links placed here above.' : '<b class="src-ok">✓ OFFICIAL SOURCE</b> The rule above is from the official rules. To be more sure and learn further, please check the links placed here above.') + ' Food rules protect against pests and disease. When unsure, always declare it - declaring is free, smuggling is fined.</div>';
+  return '<div class="help' + (UN ? ' src-un' : '') + '"><div class="help-h">' + (UN ? 'Unofficial sources' : 'Helpful sources') + '</div>' + rows + '</div>' +
+    '<div class="src">' + (UN ? '<b class="src-un">⚠ UNOFFICIAL SOURCE</b> Not an official ' + c.name + ' source. We always recommend confirming before you travel.' : '<b class="src-ok">✓ OFFICIAL SOURCE</b> We always recommend confirming with the links above, as they are the source.') + ' Food rules protect against pests and disease. When unsure, always declare it - declaring is free, smuggling is fined.</div>';
 }
 
 // one verified topic card (also used by the Which food? typeahead)

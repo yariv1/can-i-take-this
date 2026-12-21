@@ -17411,5 +17411,169 @@
     "reliable": [],
     "other": [],
     "date": "2026-12-17"
+  },
+  "country/latvia": {
+    "official": [
+      "read 21 December 2026: https://www.vid.gov.lv/en/goods-personal-luggage",
+      "read 21 December 2026: https://vid.gov.lv/en/food-products"
+    ],
+    "reliable": [],
+    "other": [],
+    "date": "2026-12-21"
+  },
+  "country/czechia": {
+    "official": [
+      "read 21 December 2026: https://www.prg.aero/en/customs-clearance-arrivals"
+    ],
+    "reliable": [],
+    "other": [],
+    "date": "2026-12-21"
+  },
+  "country/cyprus": {
+    "official": [
+      "read 21 December 2026: https://www.mof.gov.cy/mof/customs/customs.nsf/All/D8E0334067181B47C22572BF002DF37C",
+      "read 21 December 2026: https://www.hermesairports.com/prepare-your-journey/fly-in/customs-allowance"
+    ],
+    "reliable": [
+      "read 21 December 2026: https://www.gov.uk/foreign-travel-advice/cyprus/entry-requirements"
+    ],
+    "other": [],
+    "date": "2026-12-21"
+  },
+  "country/greece": {
+    "official": [],
+    "reliable": [
+      "read 21 December 2026: https://www.worldtravelguide.net/guides/europe/greece/money-duty-free"
+    ],
+    "other": [],
+    "date": "2026-12-21"
+  },
+  "country/lithuania": {
+    "official": [],
+    "reliable": [
+      "read 21 December 2026: https://www.worldtravelguide.net/guides/europe/lithuania/money-duty-free",
+      "read 21 December 2026: https://www.gov.uk/foreign-travel-advice/lithuania/entry-requirements"
+    ],
+    "other": [],
+    "date": "2026-12-21"
+  },
+  "country/finland": {
+    "official": [],
+    "reliable": [
+      "read 21 December 2026: https://www.worldtravelguide.net/guides/europe/finland/money-duty-free"
+    ],
+    "other": [],
+    "date": "2026-12-21"
+  },
+  "country/estonia": {
+    "official": [
+      "read 21 December 2026: https://www.emta.ee/en/private-client/consignments-travel-moving/travel/third-country-estonia",
+      "read 21 December 2026: https://www.emta.ee/en/private-client/consignments-travel-moving/travel/prohibited-and-restricted-goods"
+    ],
+    "reliable": [],
+    "other": [],
+    "date": "2026-12-21"
+  },
+  "country/denmark": {
+    "official": [
+      "read 21 December 2026: https://www.toldst.dk/en-us/individuals/special-rules-for-special-items",
+      "read 21 December 2026: https://www.toldst.dk/en-us/individuals/travel/travelling-outside-the-eu"
+    ],
+    "reliable": [],
+    "other": [],
+    "date": "2026-12-21"
+  },
+  "country/bulgaria": {
+    "official": [],
+    "reliable": [
+      "read 21 December 2026: https://www.gov.uk/foreign-travel-advice/bulgaria/entry-requirements",
+      "read 21 December 2026: https://www.worldtravelguide.net/guides/europe/bulgaria/money-duty-free"
+    ],
+    "other": [],
+    "date": "2026-12-21"
+  },
+  "country/hungary": {
+    "official": [],
+    "reliable": [
+      "read 21 December 2026: https://www.worldtravelguide.net/guides/europe/hungary/money-duty-free"
+    ],
+    "other": [],
+    "date": "2026-12-21"
+  },
+  "country/germany": {
+    "official": [
+      "read 21 December 2026: https://www.zoll.de/EN/Private-individuals/Travel/Entering-Germany/Restrictions/restrictions_node.html"
+    ],
+    "reliable": [],
+    "other": [],
+    "date": "2026-12-21"
+  },
+  "country/belgium": {
+    "official": [],
+    "reliable": [
+      "read 21 December 2026: https://www.worldtravelguide.net/guides/europe/belgium/money-duty-free"
+    ],
+    "other": [],
+    "date": "2026-12-21"
+  },
+  "country/sweden": {
+    "official": [],
+    "reliable": [
+      "read 21 December 2026: https://www.worldtravelguide.net/guides/europe/sweden/money-duty-free"
+    ],
+    "other": [],
+    "date": "2026-12-21"
+  },
+  "country/croatia": {
+    "official": [
+      "read 21 December 2026: https://carina.gov.hr/featured/information-for-passengers-natural-persons/relief-from-duties-and-restrictions-on-the-import-of-goods-in-the-passenger-s-personal-luggage/6715",
+      "read 21 December 2026: https://carina.gov.hr/featured/information-for-passengers-natural-persons/cultural-goods/6717",
+      "read 21 December 2026: https://carina.gov.hr/featured/information-for-passengers-natural-persons/weapons/6714"
+    ],
+    "reliable": [],
+    "other": [],
+    "date": "2026-12-21"
+  },
+  "country/slovenia": {
+    "official": [
+      "read 21 December 2026: https://www.fu.gov.si/en/life_events_individuals/import_of_medications/",
+      "read 21 December 2026: https://www.fu.gov.si/en/life_events_individuals/import_of_counterfeits/"
+    ],
+    "reliable": [],
+    "other": [],
+    "date": "2026-12-21"
+  },
+  "country/slovakia": {
+    "official": [],
+    "reliable": [
+      "read 21 December 2026: https://www.worldtravelguide.net/guides/europe/slovakia/money-duty-free"
+    ],
+    "other": [],
+    "date": "2026-12-21"
+  },
+  "country/italy": {
+    "official": [
+      "read 21 December 2026: https://www.adm.gov.it/portale/documents/20182/909438/cre-2016Travellers_customs-charter_2019_website.pdf/8320bb22-f5c3-4b26-84f9-2b75de399ab9"
+    ],
+    "reliable": [],
+    "other": [],
+    "date": "2026-12-21"
+  },
+  "country/france": {
+    "official": [],
+    "reliable": [
+      "read 21 December 2026: https://www.worldtravelguide.net/guides/europe/france/money-duty-free"
+    ],
+    "other": [],
+    "date": "2026-12-21"
+  },
+  "country/nepal": {
+    "official": [],
+    "reliable": [
+      "read 21 December 2026: https://www.gov.uk/foreign-travel-advice/nepal/entry-requirements",
+      "read 21 December 2026: https://www.worldtravelguide.net/guides/asia/nepal/money-duty-free"
+    ],
+    "other": [],
+    "date": "2026-12-21"
   }
 }

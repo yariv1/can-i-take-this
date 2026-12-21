@@ -31,22 +31,22 @@ function wrap(lead, sections, faq, sources, chk) {
 const M = {};
 
 M.tobacco = () => {
-  const lead = 'Entering the EU from a non-EU country you can bring one of: 200 cigarettes, 100 cigarillos, 50 cigars or 250 g of tobacco without paying VAT or excise duty. Eight member states apply the lower limit (40 cigarettes, 20 cigarillos, 10 cigars or 50 g) only to land and sea travellers, Estonia and Romania apply it to all travellers, and travellers under 17 have no duty-free tobacco allowance.';
+  const lead = 'Entering the EU from a non-EU country you can bring one of: 200 cigarettes, 100 cigarillos, 50 cigars or 250 g of tobacco without paying VAT or excise duty. Eight member states apply the lower limit (40 cigarettes, 20 cigarillos, 10 cigars or 50 g) only to land and sea travellers, Estonia does so for cigarettes and smoking tobacco, Romania applies it to all travellers, and travellers under 17 have no duty-free tobacco allowance.';
   const sections = '<section class="bd-sec"><h2>🚬 EU tobacco allowance from outside the EU</h2><p>From the EU\'s Your Europe page "Alcohol, tobacco and excise duties" (last checked by the EU on 21 September 2026).</p>' +
     table({ head: ['Tobacco product', 'Higher limit (one of)', 'Lower limit (one of)'], rows: [['Cigarettes', '200', '40'], ['Cigarillos (cigars up to 3 g each)', '100', '20'], ['Cigars', '50', '10'], ['Smoking tobacco', '250 g', '50 g']] }) + '</section>' +
     '<section class="bd-sec"><h2>🇪🇺 Which countries apply which limit</h2>' +
     table({ head: ['Limit applied', 'Countries'], rows: [
-      ['Lower limit for all travellers', 'Estonia, Romania'],
-      ['Lower limit for land and sea travellers (higher limit by air)', 'Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia'],
+      ['Lower limit for all travellers', 'Romania'],
+      ['Lower limit for land and sea travellers (higher limit by air)', 'Bulgaria, Croatia, Estonia (cigarettes and smoking tobacco), Greece, Hungary, Latvia, Lithuania, Poland, Slovakia'],
       ['Higher limit (not listed as applying the lower limit)', 'Austria, Belgium, Cyprus, Czechia, Denmark, Finland, France, Germany, Ireland, Italy, Luxembourg, Malta, Netherlands, Portugal, Slovenia, Spain, Sweden'] ] }) +
     '<ul><li><strong>Between EU countries:</strong> the guideline levels may not be lower than 800 cigarettes, 400 cigarillos, 200 cigars or 1 kg of tobacco.</li><li><strong>Under 17:</strong> no duty-free allowance for tobacco or alcohol.</li></ul></section>' + countryLinks('tobacco');
   const faq = [
-    ['How many cigarettes can I bring into the EU?', '200 cigarettes (or 100 cigarillos, 50 cigars or 250 g of tobacco) from outside the EU; 40 where the lower limit applies (all travellers in Estonia and Romania; land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland and Slovakia).'],
-    ['Which EU countries have the lower cigarette limit?', 'Estonia and Romania for all travellers; Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland and Slovakia for land and sea travellers only.'],
+    ['How many cigarettes can I bring into the EU?', '200 cigarettes (or 100 cigarillos, 50 cigars or 250 g of tobacco) from outside the EU; 40 where the lower limit applies (all travellers in Romania; land and sea travellers in Bulgaria, Croatia, Estonia, Greece, Hungary, Latvia, Lithuania, Poland and Slovakia).'],
+    ['Which EU countries have the lower cigarette limit?', 'Romania for all travellers; Bulgaria, Croatia, Estonia, Greece, Hungary, Latvia, Lithuania, Poland and Slovakia for land and sea travellers only.'],
     ['How many cigarettes can I carry between EU countries?', 'The EU guideline levels may not be lower than 800 cigarettes, 400 cigarillos, 200 cigars or 1 kg of tobacco.'],
     ['Can under-17s bring cigarettes into the EU duty free?', 'No. Your Europe says travellers under 17 are not entitled to the tobacco or alcohol allowance.']
   ];
-  return { ttl: 'EU Tobacco Allowance 2026: Cigarettes You Can Bring (All 27 Countries)', desc: 'EU duty-free tobacco allowance from outside the EU: 200 cigarettes, 100 cigarillos, 50 cigars or 250 g; 40 cigarettes in Estonia, Romania and by land or sea in 8 more.', h1: 'How many cigarettes can I bring into the EU? (2026)', head: '200 cigarettes from outside the EU; 40 in some countries.', lines: ['Higher limit: 200 cigarettes, or 100 cigarillos, or 50 cigars, or 250 g of tobacco.', 'Lower limit: 40, 20, 10 or 50 g, for all travellers in Estonia and Romania and for land and sea travellers in eight other states.', 'Travellers under 17 have no duty-free tobacco allowance.'], html: wrap(lead, sections, faq, [[YE, 'Your Europe &mdash; Alcohol, tobacco and excise duties']], 'Source: the EU\'s Your Europe page.'), faq };
+  return { ttl: 'EU Tobacco Allowance 2026: Cigarettes You Can Bring (All 27 Countries)', desc: 'EU duty-free tobacco allowance from outside the EU: 200 cigarettes, 100 cigarillos, 50 cigars or 250 g; 40 cigarettes in Romania and by land or sea in 9 more.', h1: 'How many cigarettes can I bring into the EU? (2026)', head: '200 cigarettes from outside the EU; 40 in some countries.', lines: ['Higher limit: 200 cigarettes, or 100 cigarillos, or 50 cigars, or 250 g of tobacco.', 'Lower limit: 40, 20, 10 or 50 g, for all travellers in Romania and for land and sea travellers in nine other states.', 'Travellers under 17 have no duty-free tobacco allowance.'], html: wrap(lead, sections, faq, [[YE, 'Your Europe &mdash; Alcohol, tobacco and excise duties']], 'Source: the EU\'s Your Europe page.'), faq };
 };
 
 M.alcohol = () => {
