@@ -2766,3 +2766,7 @@ Also changed: numbered-step layout on all 49 Connect pages, American Airlines he
 - https://canitakethis.co/airline/cathay-pacific/wifi/connect/ — REQUESTED 2026-12-20
 Next, unknown-to-Google Connect pages first: korean-air, finnair, iberia, latam, air-india, japan-airlines, aer-lingus, swiss, el-al, avianca, sas, norwegian, indigo, then the other 12 of deploy 5915545d4e; after them the 11 bring-back pages (already indexed, checked UK tobacco) and air-india/wifi.
 Bing: 100 URLs submitted 2026-12-20 (29 Connect pages + 71 country pages).
+
+## 2026-12-21 - deploy fbe4f0d3ad (no new URLs)
+Changed: 20 country main pages (own sourced facts), Estonia tobacco limit fixed (200 by air, 40 land/sea; card, country page, EU tobacco page), shorter source box sentence site-wide.
+Live matches HEAD (8 files checked), Pages build success, IndexNow 2176 URLs HTTP 200. No new GSC requests.
