@@ -2778,3 +2778,7 @@ Live matches HEAD (8 files checked), Pages build success, IndexNow 853 URLs HTTP
 ## 2026-12-22 - deploy d16e835326 (no new URLs)
 Changed: 40 out-of-date search descriptions (20 country tobacco/cash, 14 power bank, 6 pets); new guard audit_frozen_desc.js.
 Live matches HEAD (7 files checked), Pages build success, IndexNow 40 URLs HTTP 200. No new GSC requests.
+
+## 2026-12-22 - deploy 15c09275d0 (no new URLs)
+Changed: ad script removed from the 761 medicine x country pages (85 hubs keep it).
+Live matches HEAD (4 pages checked), Pages build success, IndexNow 766 URLs HTTP 200. No new GSC requests.
