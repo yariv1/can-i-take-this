@@ -2786,3 +2786,7 @@ Live matches HEAD (4 pages checked), Pages build success, IndexNow 766 URLs HTTP
 ## 2026-12-22 - deploy 46a508e82b (no new URLs)
 Changed: ad script removed from the 85 medicine hub pages; advisories refresh.
 Live matches HEAD (4 pages checked), Pages build success. IndexNow: 90 URL(s) IndexNow -> HTTP 200 (200/202 = accepted) . No new GSC requests.
+
+## 2026-12-22 - deploy 2f6302ed12 (no new URLs)
+Changed: Maldives dog card shows Not allowed.
+Live matches HEAD (3 files checked), Pages build success. IndexNow: 3 URL(s) IndexNow -> HTTP 200 (200/202 = accepted) . No new GSC requests.
