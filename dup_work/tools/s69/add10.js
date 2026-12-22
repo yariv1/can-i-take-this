@@ -1,0 +1,10 @@
+const fs=require('fs');let h=fs.readFileSync('canitakethis.html','utf8');
+const re=/(\['Cannabidiol','Philippines'[\s\S]*?,false\])\];/;if(!re.test(h))throw 'nokey';
+const J=JSON.stringify;
+const add=`['Pseudoephedrine','United States','ok',${J('Allowed, but sold behind the counter with limits.')},[${J('US law (the Combat Methamphetamine Epidemic Act) keeps pseudoephedrine behind the counter. Buyers show photo ID, the monthly amount per person is capped, and the seller keeps a record. No prescription is needed.')},${J('Carrying your own pack for personal use is normal. Bring it in the original box.')}],'Limit applies',{label:'FDA \u2014 legal requirements for the sale and purchase of pseudoephedrine products',url:'https://www.fda.gov/drugs/information-drug-class/legal-requirements-sale-and-purchase-drug-products-containing-pseudoephedrine-ephedrine-and'},false],
+['Cannabidiol','United States','rx',${J('Only the FDA-approved CBD medicine is a drug here.')},[${J('The FDA has approved one CBD medicine, Epidiolex, for two rare seizure disorders. It says it is illegal to market CBD by adding it to food or labelling it as a dietary supplement.')},${J('Hemp-derived CBD products are sold widely, but they are not FDA-approved. Carry an approved medicine with its prescription.')}],'Prescription needed|Limit applies',{label:'FDA \u2014 what you need to know about products containing cannabis or CBD',url:'https://www.fda.gov/consumers/consumer-updates/what-you-need-know-and-what-were-working-find-out-about-products-containing-cannabis-or-cannabis'},false]`;
+h=h.replace(re,'$1,\n'+add+'];');fs.writeFileSync('canitakethis.html',h);
+const log=JSON.parse(fs.readFileSync('ladder_log.json','utf8'));
+log['medication/sudafed/united-states'].official.push('read 2026-12-22: FDA legal requirements for sale of pseudoephedrine (fda.gov): behind the counter, ID, monthly cap');
+log['medication/cbd-oil/united-states'].official.push('read 2026-12-22: FDA consumer update on cannabis and CBD products (fda.gov): Epidiolex approved, CBD in food/supplements illegal to market');
+fs.writeFileSync('ladder_log.json',JSON.stringify(log,null,1));
