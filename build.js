@@ -408,7 +408,7 @@ function countryShell(o){/*data-country4*/
 +'<!-- Google tag (gtag.js) -->\n'
 +'<script async src="https://www.googletagmanager.com/gtag/js?id=G-0HQ16GNH78"></scr'+'ipt>\n'
 +'<script>\nwindow.dataLayer=window.dataLayer||[];\nfunction gtag(){dataLayer.push(arguments);}\ngtag(\'js\',new Date());\ngtag(\'config\',\'G-0HQ16GNH78\');\n</scr'+'ipt>\n'
-+'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6832331505671007" crossorigin="anonymous"></scr'+'ipt>\n'
++(o.noAds?'':'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6832331505671007" crossorigin="anonymous"></scr'+'ipt>\n')
 +'<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">\n'
 +'<title>'+esc(o.title)+'</title>\n'
 +'<meta name="description" content="'+esc(o.desc)+'">\n'+(_NI?'<meta name="robots" content="noindex,follow">\n':'')
@@ -1128,7 +1128,7 @@ function run(){
       const url=`/medication/${slug(m.brand)}/${slug(c.name)}/`;
       const others=COUNTRIES.filter(x=>['Japan','United Arab Emirates','Singapore','Thailand','United States','United Kingdom','Australia'].includes(x.name)&&x.name!==c.name).slice(0,4).map(x=>({url:`/medication/${slug(m.brand)}/${slug(x.name)}/`,t:`${m.brand} in ${x.name}`}));
       write(url+'index.html', countryShell({
-        mode:'stack', url, c, cat:'med', items:[v],
+        mode:'stack', url, c, cat:'med', items:[v], noAds:true,/* repeated-content pages carry no ad script (approved 2026-12-22) */
         title:`Is ${m.brand} Legal in ${c.name}? Travel Rules 2026 | canitakethis.co`,
         desc:batchDesc(`${m.brand} (${m.ing}) in ${c.name}`, v),
         h1:`Can I bring ${m.brand} into ${c.name}? (2026)`,
