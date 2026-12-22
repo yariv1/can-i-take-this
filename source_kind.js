@@ -17,6 +17,7 @@ function isUnofficial(url, label, pageUrl) {
   if (!m) return false;
   const host = m[1].toLowerCase().replace(/^www\./, '');
   if (THIRD_PARTY.some(d => host === d || host.endsWith('.' + d))) return true;
+  if (/travel\.state\.gov\//i.test(u) && !/united-states/i.test(String(pageUrl || ''))) return true;
   if (/gov\.uk\/foreign-travel-advice\//i.test(u) && !/united-kingdom/i.test(String(pageUrl || ''))) return true;
   return false;
 }
