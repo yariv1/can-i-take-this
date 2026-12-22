@@ -1,4 +1,76 @@
-## SESSION 68 HANDOFF (2026-12-21, end of session 67) - READ FIRST, OVERRIDES EVERY OLDER BLOCK
+## SESSION 69 HANDOFF (2026-12-22, end of session 68) - READ FIRST, OVERRIDES EVERY OLDER BLOCK
+
+### 0. FIRST REPLY OF THE NEXT SESSION
+One rules line + 3 Synced bullets (max 120 words together), NO question, nothing else. If their first message has an order ("continue", "start", "do it"), START AT ONCE: first tool call = `update_plan` in the same message, then section 3. Never ask what we are working on. Never redo measurements recorded here.
+
+Rules line: "I read: zero narration, short precise bullets; big batches; official -> unofficial (named, labelled) -> global; every answer kept; no layout change without asking; no noindex, no deleted pages, no raised limits, no hooks, one session; weak numbers told up front; deploy only on your word."
+
+Synced bullets:
+1. **Live:** medicine pages show each country's filed rules; hubs carry their country's rule; new bans (CBD, Sudafed/Mexico); repeated search descriptions made unique.
+2. **Goal:** every section of the whole site finished properly before you request AdSense review; medicine first.
+3. **Next batch:** national controlled-drug lists for the 216 "Depends how it is classed" pages, about 15 countries at a time.
+
+### 1. THE GOAL AND THEIR ORDERS (their words, this session)
+- "continue with the medicine pages - make sure we dont have to get back to them ever again"
+- "I'm not talking only on medicine pages. I'm talking about all the pages... the website is fully prepared with all pages, and not that we get rejected again and then you tell me... 500 pages that are template and identical... Check all the website section by section. Medicine pages, finish them all the way. Then go to the other pages... Do it properly once and for all."
+- "Work in bigger chunks. Stop doing 1 or 2 pages... We don't have the whole life to wait... Deploy what you did up until now and continue working."
+- Then (end of session): "create a session handoff... do not dare to miss anything... without me having to explain again."
+- **Why they are angry:** I said "all ready" several times and pages had to be reopened. See [[feedback-definition-of-done]].
+
+### 2. EXACT STATE (checked 2026-12-22 at handoff)
+- Branch `s33-integrate`, HEAD = origin/main = 3b2070a882 before the handoff commit (the handoff commit is docs + dup_work tools only). Live = main. Nothing uncommitted except old untracked leftovers (`.claude/`, `.tmp_*`, dup_work scratch files).
+- QA: 41 guards pass. `ladder_queue.js`: 0 unfinished of 1465.
+- Deployed today, in order: c97c777517, d16e835326, 15c09275d0, 46a508e82b (ad script removed from all /medication/ pages), 2f6302ed12 (Maldives dogs Not allowed), 4fcfb4e9e0 (INCB filed rules, Thailand Adderall Not allowed), 7523bb29ac (hub rule blocks, 5 CBD bans), aeec3ed341 (CBD Qatar/Egypt/Sweden, Sudafed Mexico, 191 unique descriptions).
+- AdSense: NOT requested. Sites page on 21 Dec: "Needs attention - Low value content". Advice given: do not request yet.
+
+### 3. NEXT BATCH (they were asked "Start research for the national drug lists?" and asked for this handoff instead)
+**A. "Depends how it is classed" / "We don't have verified info" medicine pages: 216** (CBD 70, pseudoephedrine/Sudafed 72, tramadol 73, plus a few). 76 countries: Israel, United States, France, Germany, Thailand, Italy, Spain, Greece, Turkey, Netherlands, Switzerland, India, China(CBD), South Korea, Qatar, Saudi Arabia, Egypt, Cyprus, Portugal, Austria, Belgium, Poland, Mexico, Brazil, Argentina, Chile, Colombia, Peru, South Africa, Morocco, Kenya, Nigeria(CBD), Ethiopia, Ireland, Sweden, Norway, Denmark, Finland, Iceland, Czechia, Hungary, Romania, Bulgaria, Croatia, Slovenia, Slovakia, Serbia, Ukraine, Georgia, Russia, Malta, Luxembourg, Estonia, Latvia, Lithuania, Jordan, Lebanon, Kuwait, Bahrain, Oman, Indonesia, Malaysia, Philippines, Vietnam, Cambodia(CBD), Sri Lanka, Taiwan, Maldives, Mauritius, Seychelles, Fiji, Costa Rica, Panama, Dominican Republic, Jamaica, Cuba.
+- Method: each country's OWN controlled-drug schedule/law (one list answers 3 pages). Official first, then named third party labelled Unofficial, then record "no published rule" and CLOSE it.
+- No bulk source exists: UK, US, Canada travel advice were already read for all countries (name these drugs for only ~10). Do not redo them. `ecddrepository.org`, UN conventions already used.
+**B. 23 green "Allowed/Usually yes" cards on general rules only:** Sudafed, codeine, tramadol in Nigeria, Cambodia, Nepal (9, worst: could be wrong); Benadryl in Cyprus, Belgium, Colombia, Kenya, Nigeria, Romania, Slovakia, Kuwait, Bahrain, Cambodia, Nepal, Maldives, Seychelles, Jamaica (14). (+4 `plane/*` general cards, fine by nature.) INCB has no filing for Nigeria, Cambodia, Nepal.
+**C. 85 vague "Controlled psychotropic/narcotic medicine" pages** (adderall 29, ritalin 28, codeine 28) in countries with no INCB filing figure: United States, France, Greece, India, South Korea, Egypt, Brazil, Peru, South Africa, Ethiopia, Sweden, Romania, Serbia, Russia, Malta, Luxembourg, Lithuania, Jordan, Indonesia, Philippines, Vietnam, Sri Lanka, Taiwan, Maldives, Mauritius, Fiji, Dominican Republic, Jamaica, Cuba.
+**D. Before calling medicine done:** read the intro (`med_unique.json`) of every page whose card changed for contradictions or "ask whether it counts" lines the card now answers. NOT fully done for the filing-headline pages, hubs or CBD/Sudafed beyond the ones rewritten.
+
+### 4. AFTER MEDICINE: the other sections (measured at handoff)
+- Repeated text (group average; 40% is OUR target, not Google's): medicine items 83%, hubs 43%, country/vaping 40%, airline perfume 40%, airline power bank/medication/vape/alcohol 38%, liquids 37%, country main 35%, plane 34%, airline main 32%, pets 31%, plants 28%; rest below.
+- Vague/cut-off search descriptions: 521 pages (medicine 427, country alcohol 44, airline liquids 23, pets 11, tobacco 6, others 10). >40 pages changing needs written approval.
+- "Unofficial source" cards 407 pages (allowed by the ladder, not a defect). Global-rules cards: airline medication 81 pages (a section to look at).
+- Old small items: ~26 country tobacco "often ~200" wording.
+- NOT CHECKED anywhere: whether facts still match their sources, external links, mobile layout. Needs its own pass before "ready".
+- Ad script stays on non-medicine pages (1483 pages).
+
+### 5. TELL THEM HONESTLY (already told; repeat only if relevant)
+Medicine pages will still look alike (83%) even with better answers; removing ads does not hide them from a reviewer; Google's spam policy on scaled content says to exclude such content from Search (noindex) which they banned - do not push it. No approval guarantee.
+
+### 6. HOW THINGS WORK NOW (new this session)
+- `canitakethis.html`: `MED_CLASS`, `MED_FILED` (46 countries' INCB filings; `.h` = handwritten headline matched to the national rule), `medFiled()/medFiledApply()`, `CBD_BAN_V1` and `US_BAN_V1` blocks (MED_RULES 'ban' + MED_VER, src `unofficial:true`), `PET_VER.status`. `build.js`: `TA_LIB` v41 (base64, edit by decode/modify/re-encode + bump), `medHubExtra()`, `noAds:true` on medicine items and hubs. `source_kind.js`: travel.state.gov is unofficial (run the SRCUN sync if edited: rewrite between `/*SRCUN*/` and `/*ENDSRCUN*/` with `clientFn()`).
+- Sources reachable: INCB country filings (incb.org/incb/en/travellers/country-regulations.html, PDFs; text copy `dup_work/tools/s68/incb_filings.txt`); gov.uk API `https://www.gov.uk/api/content/foreign-travel-advice/<slug>`; Canada `https://data.international.gc.ca/travel-voyage/cta-cap-<ISO2>.json`; US `https://cadataapi.state.gov/api/CountryTravelInformation`. travel.state.gov pages show a bot check: never bypass.
+- Tools in `dup_work/tools/s68/`: `scan.js <root>` (all sitemap pages against every test; `<root> "" list` lists green cards), `class.js <root> <incb_urls.json>`, `ctx.js`, `fcdo.js`, `adv.js`.
+- `seo_post.js` keeps the built description when `seo_restore.json` has no "d".
+
+### 7. RULES
+- Nothing between tool calls; if the app says they haven't heard from you, a few words at most. Short, precise replies.
+- Work in BIG batches ([[feedback-work-in-big-chunks]]).
+- Ladder: official -> unofficial (named, labelled) -> global; log `ladder_log.json`; search snippets are not sources; refused/CAPTCHA site = no retry; no JavaScript in the browser pane.
+- Keep every answer; add what's missing, don't change what's good; never change layout/design without asking (medication hubs are BUTTONS); never delete pages; no noindex; never raise duplicate ceilings; never word the site as if our info cannot be trusted.
+- >40 pages changing SEO fields: written approval. NEVER set `ALLOW_MASS_SEO` to anything (even 0 overrides) unless they approved that change.
+- NO HOOKS EVER (`.claude/settings.json` = `{"hooks": {}}`). ONE session, no agents, no start_session.
+- Deploy only on "deploy". Downloads need their yes (reading public source PDFs into scratchpad was how this session read filings). No private data in requests. They/them.
+- Replies that changed pages: preview links (live links after deploy) + `QA:` line. Every reply: one `ADSENSE:` line.
+- NOT now: GSC/Bing indexing (only when they ask), demand research, traffic, redesigns.
+
+### 8. COMMANDS
+- Start: `git status --short | grep -v "^??"` (expect nothing); `git pull --rebase --autostash origin main`; `git log --oneline -3`.
+- Change: script in scratchpad (write with a heredoc/Write; Bash heredocs can eat backslashes) -> `node build.js > .tmp_build.txt 2>&1` (2333 pages) -> `node qa_gate.js > .tmp_gate.txt 2>&1` (41 guards, up to 10 min).
+- Preview: `preview_start {name:"citt-preview"}` port 5055.
+- Deploy: pull --rebase; `node update_rates.js`; `node update_advisories.js`; build; gate; `git add -u` + named new files (never -A, never `.claude/ .tmp_*`); commit with Co-Authored-By; `git push origin s33-integrate:main` (if rejected the advisory bot pushed: pull --rebase, on conflict in advisories.json/level4.json take `--ours`, rerun update_advisories, build, gate); `gh run list` success for HEAD; live sha1 vs `git show HEAD:<file>`; `node indexnow.js`; `GSC_INDEXING_TRACKER.md` section; commit, push.
+
+### 9. PAUSED - indexing (only when they ask)
+Google ~12/day in their Chrome, next airline `/wifi/connect/` pages then `GSC_REQUEST_QUEUE.md`; never re-request one in `GSC_INDEXING_TRACKER.md`. Bing: `node bing_next.js 100 > .tmp_bing.txt`, submit, `--mark`. Older detail: `git show 7de6bf7ca1:BLOG_ROADMAP.md`.
+
+---
+
+## SESSION 68 HANDOFF (2026-12-21, end of session 67) - superseded by SESSION 69
 
 ### 0. FIRST REPLY OF THE NEXT SESSION
 One rules line + the 3 Synced bullets (max 120 words together), NO question, nothing else. Then, if their first message contains an order ("continue", "do it"), start at once (first tool call = `update_plan` in the same message) with section 2. Never ask what we are working on. Never redo measurements recorded here.
