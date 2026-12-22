@@ -2790,3 +2790,7 @@ Live matches HEAD (4 pages checked), Pages build success. IndexNow: 90 URL(s) In
 ## 2026-12-22 - deploy 2f6302ed12 (no new URLs)
 Changed: Maldives dog card shows Not allowed.
 Live matches HEAD (3 files checked), Pages build success. IndexNow: 3 URL(s) IndexNow -> HTTP 200 (200/202 = accepted) . No new GSC requests.
+
+## 2026-12-22 - deploy 4fcfb4e9e0 (no new URLs)
+Changed: medicine pages show per-country filed rules; Thailand Adderall not allowed.
+Live matches HEAD (4 pages checked), Pages build success. IndexNow: 848 URL(s) IndexNow -> HTTP 200 (200/202 = accepted) . No new GSC requests.
