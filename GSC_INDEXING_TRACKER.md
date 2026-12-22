@@ -2794,3 +2794,7 @@ Live matches HEAD (3 files checked), Pages build success. IndexNow: 3 URL(s) Ind
 ## 2026-12-22 - deploy 4fcfb4e9e0 (no new URLs)
 Changed: medicine pages show per-country filed rules; Thailand Adderall not allowed.
 Live matches HEAD (4 pages checked), Pages build success. IndexNow: 848 URL(s) IndexNow -> HTTP 200 (200/202 = accepted) . No new GSC requests.
+
+## 2026-12-22 - deploy 7523bb29ac (no new URLs)
+Changed: medicine hubs show each country rule; CBD not allowed in 5 countries.
+Live matches HEAD (4 pages checked), Pages build success. IndexNow: 848 URL(s) IndexNow -> HTTP 200 (200/202 = accepted) . No new GSC requests.
