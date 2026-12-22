@@ -8,7 +8,7 @@ const THIRD_PARTY = [
   'globaltimes.cn', 'airfi.aero', 'thenationalnews.com', 'paxex.aero', 'onemileatatime.com', 'aerotime.aero',
   'aduaneandoencuba.com', 'd-cuba.com', 'directoriocubano.info', 'diariolibre.com', 'eldia.com.do', 'expat-finland.com',
   'taxheaven.gr', 'news.ddtc.co.id', 'gulfnews.com', 'atolltimes.mv', 'alta.ru', '2firsts.com', 'saudigazette.com.sa',
-  'vertic.org', 'english.luatvietnam.vn', 'aegeanhub.com', 'bta.bg', 'legeaz.net', 'vrt.be', 'lenews.ch'
+  'vertic.org', 'english.luatvietnam.vn', 'aegeanhub.com', 'bta.bg', 'legeaz.net', 'vrt.be', 'lenews.ch', 'jordannews.jo'
 ];
 function isUnofficial(url, label, pageUrl) {
   if (/unofficial/i.test(String(label || ''))) return true;
