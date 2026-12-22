@@ -1145,7 +1145,7 @@ function run(){
     // DESIGN (user, 2026-11-28): this hub is one button per medicine, each opening its own page. Never stack full cards here.
     const hubCards=medFor(c).map(m=>{setS({mode:'country',cat:'med',country:c.name});const v=w.medCountryVerdict({n:m.brand,ing:m.ing,controlled:m.controlled});return {u:`/medication/${slug(m.brand)}/${slug(c.name)}/`,label:`${m.brand} (${m.ing})`,status:v.status,head:v.head};});
     write(url+'index.html', countryShell({
-      mode:'hub', url, c, cat:'med', cards:hubCards,
+      mode:'hub', url, c, cat:'med', cards:hubCards, noAds:true,/* repeated-content pages carry no ad script (approved 2026-12-22) */
       lead:`Some everyday medicines are controlled or banned in ${c.name}. Tap one to see its exact rule.`,
       title:`Bringing Medication into ${c.name} — What's Restricted (2026) | canitakethis.co`,
       desc:`Which common medications are controlled, restricted or banned when entering ${c.name} — ADHD meds, codeine, CBD, cold & flu tablets and more. 2026.`,
