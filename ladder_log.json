@@ -4996,7 +4996,8 @@
   "other": [
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for croatia unless shown above",
-   "tried 2026-12-22: halmed.hr/narodne-novine: only product leaflets found, no list"
+   "tried 2026-12-22: halmed.hr/narodne-novine: only product leaflets found, no list",
+   "tried 2026-12-23 step 2: law firm/Mondaq pieces cover medicinal cannabis, no consumer CBD import rule"
   ]
  },
  "medication/cbd-oil/cuba": {
@@ -5192,7 +5193,8 @@
   "other": [
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for georgia unless shown above",
-   "tried 2026-12-22: matsne.gov.ge narcotics law: CBD not named"
+   "tried 2026-12-22: matsne.gov.ge narcotics law: CBD not named",
+   "tried 2026-12-23 step 2: only compliance/marketing sites found"
   ]
  },
  "medication/cbd-oil/germany": {
@@ -5446,6 +5448,9 @@
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for latvia unless shown above",
    "tried 2026-12-22: likumi.lv Criminal Law annex read: lists tramadols and pseidoefedrins, but the page is marked as lapsed (Zaudejis speku), so current status unconfirmed, not used",
    "tried 2026-12-22: pvd.gov.lv/zva.gov.lv supplements guidance: CBD not named"
+  ],
+  "unofficial": [
+   "read 2026-12-23: lvportals.lv e-consultation 31736/33024: pure CBD not controlled, cosmetics/e-liquids ok, no food/supplement"
   ]
  },
  "medication/cbd-oil/lebanon": {
@@ -10652,12 +10657,14 @@
    "tried 2026-12-22: vvkt.lt narcotic and psychotropic control page and e-tar list order: HTTP 403, not read",
    "tried 2026-12-22: vmvt.lt CBD notice: Cloudflare 403, not retried",
    "tried 2026-12-22: vapris.vvkt.lt via search: Sudafed 60 mg entry is prescription-only and deregistered 2016; register pages not read directly; no card",
-   "tried 2026-12-23 step 1: no VVKT page read"
+   "tried 2026-12-23 step 1: no VVKT page read",
+   "tried 2026-12-23 step 1: muitine.lrv.lt medicine-during-a-trip (Wayback) read: no narcotic/pseudoephedrine text"
   ]
  },
  "medication/sudafed/luxembourg": {
   "official": [
-   "cited on the page as the source: INCB — Luxembourg: regulations for travellers carrying medicines with controlled substances (submitted by the government) (https://www.incb.org/documents/Travellers/files/LUX_ENG_2024.pdf)"
+   "cited on the page as the source: INCB — Luxembourg: regulations for travellers carrying medicines with controlled substances (submitted by the government) (https://www.incb.org/documents/Travellers/files/LUX_ENG_2024.pdf)",
+   "read 2026-12-23: santesecu.public.lu: non-narcotic medicines not controlled, carry prescription copy; pseudoephedrine not named"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -10717,7 +10724,8 @@
   "other": [
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for malta unless shown above",
-   "tried 2026-12-22: legislation.mt S.L.31.18 via search summary only, not read"
+   "tried 2026-12-22: legislation.mt S.L.31.18 via search summary only, not read",
+   "tried 2026-12-23 step 1: medicinesauthority.gov.mt travellingmedicines read: Schengen certificate for narcotics only; pseudoephedrine not named"
   ]
  },
  "medication/sudafed/mauritius": {
@@ -11334,7 +11342,8 @@
  "medication/tramadol/austria": {
   "official": [
    "cited on the page as the source: Austria Ministry of Health — medicines containing addictive substances when travelling (https://www.sozialministerium.gv.at/Themen/Gesundheit/Drogen-und-Sucht/Suchtmittel-NPS-Drogenausgangsstoffe/Suchtmittelhaltige-Arzneimittel-im-Reiseverkehr.html)",
-   "cited on the page as the source: Austria Ministry of Health — bringing medication into Austria (https://www.sozialministerium.gv.at/en/Topics/Health/Information-for-travellers/Bringing-medication-to-Austria.html)"
+   "cited on the page as the source: Austria Ministry of Health — bringing medication into Austria (https://www.sozialministerium.gv.at/en/Topics/Health/Information-for-travellers/Bringing-medication-to-Austria.html)",
+   "read 2026-12-23: sozialministerium.gv.at taking medication abroad: Schengen cert 30 days; tramadol not named"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -11762,7 +11771,8 @@
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for hungary unless shown above",
    "tried 2026-12-22: ogyei.gov.hu/njt.hu: no list text found",
    "tried 2026-12-22: ogyei.gov.hu CBD position PDF: connection failed, not read",
-   "tried 2026-12-23 step 1: ogyei.gov.hu database via search shows V (prescription) for tramadol products; page unreachable in curl, not cited"
+   "tried 2026-12-23 step 1: ogyei.gov.hu database via search shows V (prescription) for tramadol products; page unreachable in curl, not cited",
+   "tried 2026-12-23 step 1: nav.gov.hu medicines page loads but text not extractable; ogyei.gov.hu travelling page unreachable"
   ]
  },
  "medication/tramadol/iceland": {
@@ -11996,7 +12006,8 @@
  },
  "medication/tramadol/luxembourg": {
   "official": [
-   "cited on the page as the source: INCB — Luxembourg: regulations for travellers carrying medicines with controlled substances (submitted by the government) (https://www.incb.org/documents/Travellers/files/LUX_ENG_2024.pdf)"
+   "cited on the page as the source: INCB — Luxembourg: regulations for travellers carrying medicines with controlled substances (submitted by the government) (https://www.incb.org/documents/Travellers/files/LUX_ENG_2024.pdf)",
+   "read 2026-12-23: santesecu.public.lu travelling with controlled substances: certificate, 28 days; tramadol not named"
   ],
   "date": "2026-11-16",
   "reliable": [
