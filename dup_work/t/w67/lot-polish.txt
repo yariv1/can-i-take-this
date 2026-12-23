@@ -1,0 +1,7 @@
+Access to the website has been blocked
+Event ID: 0.8871cd17.1797536486.f91f72a  , connecting IP Address: 79.177.149.230
+Access to the website has been denied due to security policy.
+All logs with traffic violations are kept and may be used for further investigation.
+If you believe you should not be blocked, please contact our
+Security Operation Center
+(please keep the Event ID in the subject).

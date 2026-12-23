@@ -1,0 +1,11 @@
+const fs=require('fs');let h=fs.readFileSync('canitakethis.html','utf8');
+const K=require('../../../source_kind.js');
+h=h.replace(/\/\*SRCUN\*\/[\s\S]*?\/\*ENDSRCUN\*\//,'/*SRCUN*/'+K.clientFn()+'/*ENDSRCUN*/');
+const re=/(\['Cannabidiol',"Bulgaria"[\s\S]*?,false\])\];/;if(!re.test(h))throw 'nokey';
+const J=JSON.stringify;
+const add=`['Cannabidiol','Thailand','permit',${J('Extracts above 0.2% THC are still narcotics; import needs a licence.')},[${J('The Nation Thailand reports that cannabis and hemp extracts with more than 0.2% THC by weight remain narcotics. Under the regulation in force since 26 April 2026, importing them needs a permit, limited to licensed Thai companies for medical or industrial use.')},${J('A traveller cannot get that permit. Extracts under 0.2% THC are no longer narcotics, but the report gives no rule for carrying them in, so keep the pack sealed with its lab label.')}],'Limit applies',${J({label:'Unofficial: The Nation Thailand \u2014 new cannabis-hemp extract rules (Royal Gazette regulation, in force 26 Apr 2026)',url:'https://www.nationthailand.com/health-wellness/40065605',unofficial:true})},false]`;
+h=h.replace(re,'$1,\n'+add+'];');fs.writeFileSync('canitakethis.html',h);
+const log=JSON.parse(fs.readFileSync('ladder_log.json','utf8'));
+const e=log['medication/cbd-oil/thailand'];e.unofficial=e.unofficial||[];e.unofficial.push('read 2026-12-23: nationthailand.com report on Royal Gazette ministerial regulation BE 2569 (extracts over 0.2% THC narcotic; import permit only for licensed Thai juristic persons)');
+const t=log['medication/cbd-oil/turkey'];t.other.push('tried 2026-12-23 step 2: read mondaq.com (Ozbilen Aykut) note on 2026 cannabis regulation; it covers cultivation and products but gives no traveller CBD rule; still on global card');
+fs.writeFileSync('ladder_log.json',JSON.stringify(log,null,1));

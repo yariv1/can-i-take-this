@@ -1,0 +1,101 @@
+Free Inflight Wi-Fi – Air New Zealand
+Plan
+Book
+Fly
+Koru
+Help
+Free inflight Wi-Fi
+Your Inflight Wi-Fi is on us, so you can stay connected.
+Check if your flight has free Wi-Fi
+Download the Air NZ app to check if Inflight Wi-Fi is available on your flight.
+Download
+On this page
+Wi-Fi enabled aircraft
+What you can & can't do on our free Wi-Fi
+How to connect
+Need some Wi-Fi help?
+Does your flight have Inflight Wi-Fi?
+To see if Wi-Fi is available on your flight, download the
+Air NZ app
+and check for the Wi-Fi icon next to your flight in your app. The Wi-Fi icon next to your flight will only show if Inflight Wi-Fi is available. Please check again on the day of your flight as we may have had to make a late aircraft change. Or check our fleet below.
+International fleet
+Wi-Fi enabled in all cabin classes
+Boeing 777-300ER
+Boeing 787-9
+Boeing 787-9 V2
+Boeing 787-9 V3
+Boeing 787-9 V4
+Boeing 787-9 V5
+Airbus A321neo
+Airbus A320neo
+International fleet
+Wi-Fi not enabled
+Boeing 777-367ER
+Boeing 777-367ER V2
+Domestic fleet
+Wi-Fi not yet enabled
+Airbus A321neo (NZ Domestic)
+Airbus A320 (NZ Domestic)
+ATR 72
+de Havilland Q300
+What you can do on our free Inflight Wi-Fi
+You can do lots of everyday online activities on our Inflight Wi-Fi:
+Browse the web
+Send and receive emails and messages
+Check and post to social media
+You'll find that uploading is slower than downloading.
+Giving everyone a fair share of our inflight bandwidth
+To make the most of our bandwidth we block or limit some high data use services. That way everyone on board can enjoy a good online experience.
+Current aviation regulations
+prohibit all voice calls, even those that use apps
+.
+We also block content that might be objectionable.
+Here's what you can't do online when you fly:
+Make voice calls, even using an app
+Make video calls
+Download or update apps
+Stream high resolution or full-screen video
+Access cloud storage services
+Play real-time multi-player games
+View potentially offensive content, such as violent or pornographic video
+Here's how it works
+Our Wi-Fi signal goes from your device to an antenna on top of the aircraft. It then heads into space, where a satellite picks it up and sends it back to earth. Your data comes back to the satellite, down to our jet and back to your device.
+Even at 800km per hour, you only travel 450 metres between sending and receiving.
+This world-leading technology has been provided by Inmarsat, together with Panasonic Avionics. Kia ora, guys!
+Flying globally means sometimes we may briefly go through a Wi-Fi blackout area. These don't typically last long so you should be connected again shortly.
+How to connect in the sky
+Switch your device to Flight Mode
+Wait for a few minutes after takeoff
+Turn on your device's Wi-Fi while staying in Flight Mode
+Join the
+AirNZ_InflightWiFi
+network
+Go to
+wifi.airnz.com
+Follow the on-screen connection instructions
+Enjoy for free until your aircraft prepares for landing
+All of these instructions are available on board. Our crew can help you get online too.
+Need some Wi-Fi help?
+Trouble staying connected? Here are a few possible reasons why.
+Did you connect to the network?
+Search for AirNZ_InflightWiFi and connect to it from your device.
+Did you register?
+After you connect to our network, you'll need to register by opening a browser on your device. If our Wi-Fi portal doesn't automatically show up, enter wifi.airnz.com in the address bar and follow the prompts.
+Refresh and try again
+If you were idle for too long or the connection dropped for a moment, refresh your browser or try what you were doing again. Still not working? Head to
+wifi.airnz.com
+.
+Try again in 10 minutes
+We might have temporarily lost connection to our satellite. Try connecting again in 10 minutes. Let the crew know if it takes longer.
+Are we about to descend?
+Wi-Fi is only available after take-off and before descent. Be sure to wrap up your work and send all your selfies before we get ready to land.
+Were you on a VPN?
+You might need to disconnect from your VPN, open a new browser, and enter
+wifi.airnz.com
+in the address bar and register again.
+Something taking a little too long?
+Our Inflight Wi-Fi is pretty impressive, with your signal travelling 40,000km to a satellite above, and sent back to you while you move more than 800km per hour through the sky! It's perfect for good quality browsing, emails, social media, and messaging. If there's a momentary lag, it won't be long at all before it comes right.
+A handy tip here is to let your music buffer, use lower resolution messaging apps like WhatsApp, send emails without an image signature, and refresh or try again if the system seems to be lagging. Please sit tight while the satellite works its magic! The speed will return.
+For extra details, please see our
+Wi-Fi terms of use
+.

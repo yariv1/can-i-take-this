@@ -1,0 +1,593 @@
+{
+ "argentina": {
+  "n": 3821,
+  "s": [
+   "Narcotics."
+  ]
+ },
+ "austria": {
+  "n": 5575,
+  "s": [
+   "Other Goods free from duty Medicines for personal use."
+  ]
+ },
+ "bahrain": {
+  "n": 3642,
+  "s": [
+   "Medication for personal use should be accompanied by a prescription.",
+   "Narcotics, such as heroin, cocaine, and hashish.",
+   "Radio/ Remote controlled model aircraft.",
+   "Food products and pharmaceuticals require permission from the Ministry of Health .",
+   "Pedestrian controlled four wheel mini cars require a permit from the Ministry of Interior."
+  ]
+ },
+ "belgium": {
+  "n": 6157,
+  "s": [
+   "Other Goods free from duty Medicines for personal use."
+  ]
+ },
+ "brazil": {
+  "n": 5350,
+  "s": [
+   "Narcotic substances or drugs.",
+   "Medicine and medical products require consent from the National Agency of Sanitary Surveillance.",
+   "Weapons, ammunition, and other products controlled by the Army require consent from the Brazilian Army.",
+   "Narcotic substances and drugs.",
+   "Weapons, ammunition, and other controlled products.",
+   "Medicine and medical products."
+  ]
+ },
+ "bulgaria": {
+  "n": 4845,
+  "s": [
+   "Other Goods free from duty: Medicines for personal use.",
+   "Travellers may be asked to provide a prescription for certain medications.",
+   "2kg of products of animal origin such as milk powder, baby food, and food for medical purposes can be brought in personal baggage as long as they are still packaged and do not require refrigeration.",
+   "Medicine containing narcotic drugs can be imported in accordance with article 58 of Bulgarian Drugs and precursors control act as long as they have a documented prescription from a competent health country from the country of origin with quantities no greater than 30 days of treatment.",
+   "Tetrahydrocannabinol (the cannabinoid found in cannabis) are not allowed in medicinal products."
+  ]
+ },
+ "cambodia": {
+  "n": 2696,
+  "s": [
+   "Personal goods and medicines for personal use.",
+   "Narcotic drugs.",
+   "Animal medicines require an import permit from the Ministry of Agriculture, Forestry and Fishery.",
+   "Narcotic drugs."
+  ]
+ },
+ "chile": {
+  "n": 5701,
+  "s": [
+   "Narcotics, psychotropic substances, and pharmaceuticals may require permission from the Ministry of Health."
+  ]
+ },
+ "china": {
+  "n": 4558,
+  "s": [
+   "Addictive drugs and psychotropic substances, such as opium, heroin, morphine, and marijuana."
+  ]
+ },
+ "colombia": {
+  "n": 1465,
+  "s": []
+ },
+ "costa-rica": {
+  "n": 770,
+  "s": [
+   "Other goods Medication for personal use should be accompanied by a prescription."
+  ]
+ },
+ "croatia": {
+  "n": 8058,
+  "s": [
+   "Controlled breeding is allowed if you have a permit issued by the Kennel Club.",
+   "Other Goods free from duty Medicines for personal use.",
+   "Narcotic substances (unless specified by medical documentation).",
+   "Medicines for the personal needs of passengers is possible only in quantities necessary for treatment for a maximum of one month along with the appropriate medical documentation.",
+   "Medicine that contain narcotics for the personal need of passengers is possible in quantities necessary for treatment for a maximum of five days alongside medical documentation demonstrating the necessity of the medicine."
+  ]
+ },
+ "cuba": {
+  "n": 2902,
+  "s": [
+   "For further information, please visit the Institute of Veterinary Medicine.",
+   "Up to 10kg of personal medication.",
+   "Narcotic drugs and psychotropic substances."
+  ]
+ },
+ "cyprus": {
+  "n": 8049,
+  "s": [
+   "Other Goods free from duty Medicines for personal use.",
+   "Narcotic drugs, psychotropic substances and other controlled pharmaceuticals.",
+   "Precursor chemicals must have a stamping of invoice from the Department of Pharmaceutical Services and an import licence from the Ministry of Energy, Commerce, Industry &amp; Tourism ."
+  ]
+ },
+ "czechia": {
+  "n": 5325,
+  "s": [
+   "Other Goods free from duty: Medicines for personal use.",
+   "Travellers may be asked to provide a prescription for certain medications.",
+   "2kg of products of animal origin such as milk powder, baby food, and food for medical purposes can be brought in personal baggage as long as they are still packaged and do not require refrigeration.",
+   "Narcotic medications may only be imported with an import licence issued by the Ministry of Health , and an export licence from the country of origin if required."
+  ]
+ },
+ "denmark": {
+  "n": 6644,
+  "s": [
+   "Other Goods free from duty Medicines for personal use.",
+   "Prohibited Narcotics or products used to make narcotics.",
+   "Certain medicines are restricted for import by individuals.",
+   "For further information, please visit the Danish Medicines Agency."
+  ]
+ },
+ "dominican-republic": {
+  "n": 1999,
+  "s": [
+   "Medicines for personal use, in quantities that justify the exclusive use of the passenger."
+  ]
+ },
+ "egypt": {
+  "n": 2956,
+  "s": [
+   "Medicines for personal use accompanied by a doctor's prescription.",
+   "Illegal drugs."
+  ]
+ },
+ "estonia": {
+  "n": 9137,
+  "s": [
+   "Other Goods free from duty Medicinal products for personal use, subject to certain restrictions.",
+   "For further information, please visit the State Agency of Medicines.",
+   "Narcotic and psychotropic substances.",
+   "Infant formula, baby food, and food for medical purposes can be brought in baggage as long as they are still packaged and do not require refrigeration."
+  ]
+ },
+ "ethiopia": {
+  "n": 3012,
+  "s": [
+   "Illegal drugs.",
+   "Pharmaceuticals require a permit from the Food, Medicine and Health care Administration and Control Authority of Ethiopia.",
+   "Illegal drugs.",
+   "Pharmaceuticals require a permit from the Food, Medicine and Health care Administration and Control Authority of Ethiopia."
+  ]
+ },
+ "fiji": {
+  "n": 4451,
+  "s": [
+   "Personal medication should be accompanied by a prescription.",
+   "Dangerous drugs, such as opium, cocaine, and synthetic drugs.",
+   "Utensils for the preparation and consumption of drugs.",
+   "Dangerous drugs."
+  ]
+ },
+ "finland": {
+  "n": 7772,
+  "s": [
+   "Medication against echinococcosis for dogs only.",
+   "Alternatively, the dog can be medicated at least twice at intervals of up to 28 days before arriving in Finland.",
+   "Pets travelling within the EU must have a valid pet passport containing information on the identification of the animal, a record of the animal's rabies vaccination and, if necessary, a clinical examination and echinococcosis medication.",
+   "Echinococcosis medication for dogs only, which should be given for a maximum of five days before the dog's arrival in Finland.",
+   "Other Goods free from duty Medicines for personal use, up to three months' worth.",
+   "Medications classed as narcotics are subject to certain restrictions.",
+   "For further information, please visit The Finnish Medicines Agency .",
+   "Infant formula, baby food, and food for medical purposes can be brought in in baggage as long as they are still packaged and do not require refrigeration."
+  ]
+ },
+ "france": {
+  "n": 8135,
+  "s": [
+   "Pets travelling within the EU must have a valid pet passport containing information on the identification of the animal, a record of the animal's rabies vaccination and, if necessary, a clinical examination and echinococcosis medication.",
+   "Other goods Medication for personal use.",
+   "Narcotic and psychotropic drugs (except when accompanied by a prescription, medical certificate or an import and export authorisation)."
+  ]
+ },
+ "georgia": {
+  "n": 2971,
+  "s": [
+   "Medication containing narcotic and psychotropic substances if accompanied by a prescription.",
+   "Illegal drugs.",
+   "Medication containing narcotic and psychotropic substances must be accompanied by a prescription."
+  ]
+ },
+ "germany": {
+  "n": 494,
+  "s": []
+ },
+ "greece": {
+  "n": 6432,
+  "s": [
+   "Other Goods free from duty Medicines for personal use.",
+   "Travellers may be asked to provide a prescription for certain medications.",
+   "Narcotic drugs.",
+   "Medicines and medical equipment/devices."
+  ]
+ },
+ "hungary": {
+  "n": 7287,
+  "s": [
+   "Other Goods free from duty Medicinal products for personal use should be accompanied by a medical certificate and prescription.",
+   "Drugs and psychotropic substances require permission from the Health Authorization and Administration Office for Narcotic Drugs Department."
+  ]
+ },
+ "iceland": {
+  "n": 9363,
+  "s": [
+   "Approved countries are split into two categories: Category 1 (rabies free) and category 2 (rabies is present but well controlled).",
+   "An authorised veterinarian in the country of origin must perform all the required medical procedures.",
+   "An authorised veterinarian in the country of origin must perform all the required medical procedures.",
+   "Narcotics and dangerous drugs.",
+   "Medicines for personal use in quantities that are based on a maximum of 100 days of use by the person concerned, provided that it is clear what that quantity is.",
+   "Customs officers may require the traveller to provide satisfactory proof that they are required to take the medicines in the quantities specified (for example, with a medical certificate).",
+   "Illegal narcotics."
+  ]
+ },
+ "india": {
+  "n": 5963,
+  "s": [
+   "A therapy animal/emotional support dog on production of a medical certificate along with a prescription for treatment.",
+   "Narcotic drugs and psychotropic substances.",
+   "Medicines and drugs ."
+  ]
+ },
+ "indonesia": {
+  "n": 2595,
+  "s": [
+   "Narcotics and psychotropic drugs."
+  ]
+ },
+ "ireland": {
+  "n": 9000,
+  "s": [
+   "Other Goods free from duty Medicines for personal use.",
+   "Dangerous drugs.",
+   "Narcotic and psychotropic substances may only be brought to Ireland with a licence from the Minister for Health.",
+   "Explosives and pyrotechnics are strictly controlled, and require a licence issued by the Department of Justice, Home Affairs and Migration."
+  ]
+ },
+ "israel": {
+  "n": 5663,
+  "s": [
+   "Utensils used in the preparation or use of dangerous drugs."
+  ]
+ },
+ "italy": {
+  "n": 7098,
+  "s": [
+   "Other Goods free from duty Medicines for personal use.",
+   "If the quantity exceeds 30 days' worth, the Customs Authorities may ask the passenger to produce the prescription.",
+   "Drugs, psychotropic and doping substances."
+  ]
+ },
+ "jamaica": {
+  "n": 6064,
+  "s": [
+   "Illicit drugs."
+  ]
+ },
+ "jordan": {
+  "n": 400,
+  "s": []
+ },
+ "kenya": {
+  "n": 4088,
+  "s": [
+   "Narcotic drugs under international control.",
+   "Psychotropic drugs under international control."
+  ]
+ },
+ "kuwait": {
+  "n": 361,
+  "s": []
+ },
+ "latvia": {
+  "n": 7913,
+  "s": [
+   "Other Goods free from duty Medicinal products for personal use, subject to certain restrictions.",
+   "2kg of products of animal origin such as milk powder, baby food, honey, eggs, and food for medical purposes can be brought in personal baggage as long as they are still packaged.",
+   "Substances that may be used in the manufacture of drugs or psychotropic substances require a permit for import.",
+   "Substances that may be used in the manufacture of drugs or psychotropic substances require a permit for export."
+  ]
+ },
+ "lebanon": {
+  "n": 2232,
+  "s": [
+   "Medicines in a reasonable quantity for personal use.",
+   "Arms and ammunitions Narcotics Immoral publications and recordings.",
+   "Narcotics Archaeological pieces and currencies."
+  ]
+ },
+ "lithuania": {
+  "n": 7657,
+  "s": [
+   "Other Goods free from duty Medicinal products for personal use, subject to certain restrictions.",
+   "Narcotics and psychotropic substances require a special certificate from the State Medicines Control Agency."
+  ]
+ },
+ "luxembourg": {
+  "n": 6586,
+  "s": [
+   "Other Goods free from duty Medicines for personal use.",
+   "Controlled drugs."
+  ]
+ },
+ "malaysia": {
+  "n": 4459,
+  "s": [
+   "Illicit drugs including morphine, heroin, and marijuana.",
+   "The penalty for drug smuggling is death by hanging.",
+   "Pharmaceutical products."
+  ]
+ },
+ "maldives": {
+  "n": 2847,
+  "s": [
+   "Please note: all tobacco products must carry a health warning label as prescribed by the Ministry of Health.",
+   "Other goods Medicines for personal use should be accompanied by a valid medical prescription.",
+   "Narcotics and psychotropic substances."
+  ]
+ },
+ "malta": {
+  "n": 5654,
+  "s": [
+   "Other Goods free from duty Medication for personal use during the trip.",
+   "Narcotics and hallucinogens.",
+   "Narcotics and hallucinogens."
+  ]
+ },
+ "mauritius": {
+  "n": 4016,
+  "s": [
+   "Other Goods Personal medication must be accompanied by a prescription issued by a medical practitioner.",
+   "Drugs.",
+   "Pharmaceutical products."
+  ]
+ },
+ "mexico": {
+  "n": 3103,
+  "s": [
+   "Medicine for personal use.",
+   "Narcotics."
+  ]
+ },
+ "morocco": {
+  "n": 2638,
+  "s": [
+   "Medicines for personal use must be accompanied by a prescription.",
+   "Narcotic drugs and psychotropic substances."
+  ]
+ },
+ "netherlands": {
+  "n": 7383,
+  "s": [
+   "Other Goods free from duty Medicines for personal use.",
+   "Travellers may be asked to provide a prescription for certain medications.",
+   "Drugs such as hashish, cocaine, and heroin.",
+   "2kg of products of animal origin such as milk powder, baby food, and food for medical purposes can be brought in personal baggage as long as they are still packaged and do not require refrigeration."
+  ]
+ },
+ "nigeria": {
+  "n": 2329,
+  "s": [
+   "Specific medicines are prohibited, including paracetamol, chloroquine, multivitamins and aspirin.",
+   "Waste pharmaceuticals.",
+   "Restricted These goods are strictly regulated, and in most cases require a permit to be obtained prior to arrival All pharmaceutical must be in hand luggage and declared on arrival."
+  ]
+ },
+ "norway": {
+  "n": 8613,
+  "s": [
+   "Drugs, medicines and poisons.",
+   "You will be asked to present a prescription or medical certificate if you wish to import medication for personal use.",
+   "More information can be found on the Norwegian Medical Products Agency ."
+  ]
+ },
+ "oman": {
+  "n": 2151,
+  "s": [
+   "Medication containing prohibited drugs must be accompanied by a prescription certified by the Ministry of Health in the traveller's country and attested they the Omani Embassy in that country.",
+   "Drugs and drug related paraphernalia.",
+   "Cannabis plants and related products."
+  ]
+ },
+ "panama": {
+  "n": 1389,
+  "s": []
+ },
+ "peru": {
+  "n": 1811,
+  "s": [
+   "Medical and dental equipment."
+  ]
+ },
+ "philippines": {
+  "n": 3603,
+  "s": [
+   "Objects or medicines intended or adaptable for illegal abortions, and related publications.",
+   "Adulterated or misbranded drugs in violation of relevant laws.",
+   "Marijuana, opium, poppies, coca leaves, heroin or other narcotics."
+  ]
+ },
+ "poland": {
+  "n": 6791,
+  "s": [
+   "Other Goods free from duty Medicines for personal use.",
+   "2kg of products of animal origin such as milk powder, baby food, and food for medical purposes can be brought in personal baggage as long as they are still packaged and do not require refrigeration."
+  ]
+ },
+ "portugal": {
+  "n": 6302,
+  "s": [
+   "For more information, please visit the Directorate-General for Food &amp; Veterinary Medicine .",
+   "Other Goods free from duty Medicines for personal use.",
+   "If the quantity exceeds 30 days' worth, the Customs Authorities may ask the passenger to produce the prescription.",
+   "Drugs and drug precursors."
+  ]
+ },
+ "qatar": {
+  "n": 947,
+  "s": [
+   "All drugs."
+  ]
+ },
+ "romania": {
+  "n": 6667,
+  "s": [
+   "Other Goods free from duty: Medicines for personal use.",
+   "Travellers may be asked to provide a prescription for certain medications.",
+   "Narcotics.",
+   "2kg of products of animal origin such as milk powder, baby food, and food for medical purposes can be brought in personal baggage as long as they are still packaged and do not require refrigeration."
+  ]
+ },
+ "russia": {
+  "n": 1839,
+  "s": [
+   "Other Goods Medication should be for personal use, and accompanied by a prescription.",
+   "Narcotic drugs and psychotropic substances not intended for personal use with a prescription."
+  ]
+ },
+ "saudi-arabia": {
+  "n": 6667,
+  "s": [
+   "Medication must be accompanied by a prescription.",
+   "Narcotics.",
+   "Pills, creams, sexual tonics, abortion pills, herbs and lotions not registered with the Food &amp; Drug Administration.",
+   "Distillation devices require approval by the Ministry of Health or any of its branches with regard to medical and scientific purposes.",
+   "Medicament of all kinds."
+  ]
+ },
+ "serbia": {
+  "n": 2293,
+  "s": [
+   "Other Goods Medication for personal use.",
+   "A prescription may be requested by Customs.",
+   "Illegal drugs."
+  ]
+ },
+ "seychelles": {
+  "n": 6958,
+  "s": [
+   "Controlled drugs.",
+   "Pharmaceutical and veterinary products require import permission from the Ministry of Health and Social Development."
+  ]
+ },
+ "slovakia": {
+  "n": 7166,
+  "s": [
+   "Other Goods free from duty Medicines for personal use.",
+   "Travellers may be asked to provide a prescription for certain medications.",
+   "2kg of products of animal origin such as milk powder, baby food, and food for medical purposes can be brought in personal baggage as long as they are still packaged and do not require refrigeration."
+  ]
+ },
+ "slovenia": {
+  "n": 6806,
+  "s": [
+   "Other Goods free from duty Medicines for personal use.",
+   "If the quantity exceeds 30 days' worth, the Customs Authorities may ask the passenger to produce the prescription.",
+   "Illicit drugs.",
+   "2kg of products of animal origin such as milk powder, baby food, and food for medical purposes can be brought in personal baggage as long as they are still packaged and do not require refrigeration."
+  ]
+ },
+ "south-africa": {
+  "n": 6111,
+  "s": [
+   "Three months' worth of medicine for personal use, accompanied by a prescription.",
+   "Narcotic and habit-forming drugs."
+  ]
+ },
+ "south-korea": {
+  "n": 4648,
+  "s": [
+   "Narcotics drugs."
+  ]
+ },
+ "spain": {
+  "n": 6702,
+  "s": [
+   "Other Goods free from duty Medicines for personal use.",
+   "If the quantity exceeds 30 days' worth, the Customs Authorities may ask the passenger to produce the prescription."
+  ]
+ },
+ "sri-lanka": {
+  "n": 4155,
+  "s": [
+   "Narcotic drugs and psychotropic substances.",
+   "Medication for venereal disease may only be imported by a registered medical practitioner, a wholesale or retail chemist, or a person who has obtained the written sanction require the purposes of the proviso to section 3 of the Venereal Diseases Ordinance."
+  ]
+ },
+ "sweden": {
+  "n": 4095,
+  "s": [
+   "Other Goods free from duty Medicines for personal use.",
+   "For further information, please visit the Swedish Customs Service Medicines.",
+   "Narcotic drugs and performance enhancing substances may require permission from the Medical Products Agency.",
+   "Exceptions are generally made for powdered infant formula, baby food, and special foods required for medical reasons."
+  ]
+ },
+ "switzerland": {
+  "n": 6131,
+  "s": [
+   "However, exemptions are only granted in special cases (for example, for dogs and cats with a veterinary certificate stating that they cannot be vaccinated against rabies for medical reasons).",
+   "30 days' worth of medicinal products for personal use only.",
+   "Narcotics for unlawful use."
+  ]
+ },
+ "taiwan": {
+  "n": 5173,
+  "s": [
+   "Illegal drugs, such as heroin, morphine, opium, cocaine, cannabis, and amphetamines.",
+   "Medicines for personal use must have permit.",
+   "You may have a limit of 12 bottles of non-prescription medicine.",
+   "For prescription medicine, you can have up to six months supply.",
+   "Illegal drugs, such as heroin, morphine, opium, cocaine, cannabis, and amphetamines."
+  ]
+ },
+ "thailand": {
+  "n": 2466,
+  "s": [
+   "Narcotics, such as marijuana , hemp, opium, cocaine, morphine, and heroin.",
+   "Food and supplementary products may require a licence from the Food and Drug Administration.",
+   "Drugs containing narcotics may require a permit from the Narcotics Control Division of the Food and Drug Administration.",
+   "Controlled cosmetics must be declared."
+  ]
+ },
+ "turkey": {
+  "n": 2635,
+  "s": [
+   "All narcotics and their derivatives."
+  ]
+ },
+ "ukraine": {
+  "n": 2623,
+  "s": [
+   "Medication for personal use.",
+   "Evidence of a prescription may be requested.",
+   "Prohibited The following are goods which cannot be brought into the country Illegal drugs.",
+   "Illegal drugs."
+  ]
+ },
+ "united-states": {
+  "n": 7839,
+  "s": [
+   "Illegal drug paraphernalia.",
+   "Certain medications such as rohypnol are prohibited.",
+   "For further information, please visit the US Food and Drug Administration.",
+   "Prescription medication must be in its original container, with the prescription printed on the container.",
+   "Medical devices should also be accompanied by a doctor's prescription.",
+   "All medication should be declared.",
+   "Narcotics and some medication containing prohibited substances."
+  ]
+ },
+ "vietnam": {
+  "n": 2735,
+  "s": [
+   "Drugs.",
+   "Addictive medication.",
+   "Veterinary medicine.",
+   "Medicinal materials for personal use.",
+   "Drugs."
+  ]
+ }
+}

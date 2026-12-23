@@ -1,0 +1,682 @@
+Vietnam Airlines | wifi-onboard
+-->
+-->
+Plan your trip
+Best fare finder
+Lotusociety offers
+Special offers for seniors
+Timetable & Route map
+Worldwide route map
+Explore the world
+Destinations
+Travel guide
+Book flights
+How to book a flight & make payment
+How to book air tickets online
+Payment methods
+Booking & Manage booking
+Book tickets
+Reservation management
+Online check-in
+Voluntary refund and rebook
+Fare conditions
+Fare types & rules
+Taxes, fees, charges and surcharges
+Additional services
+Additional services
+Excess baggage
+Advance seat selection
+Upgrade
+Sky Sofa
+All additional services
+Travel info
+Baggage
+Baggage calculator
+Hand baggage
+Free checked baggage
+Excess baggage
+Special baggage
+Restricted baggage
+Baggage claim
+Check-in
+Online check-in
+Kiosk check-in
+Airport check-in
+Airport information
+Business lounge
+SkyPriority Airport Priority Service
+Airport guides
+Connecting flights
+Airport maps
+Special services
+Travelling with pets
+Special meals
+Infants and children
+Unaccompanied minors
+Reduced Mobility Passengers
+Pregnant passengers
+Extra seats
+Passengers with medical conditions
+Special service charges
+Infants under 02 years of age occupying seats
+Travel guide
+For Vietnam domestic flights
+For flights to Vietnam
+For flights from Vietnam to other countries
+A guide for a smooth journey
+The experience
+The experience
+Business class
+Premium Economy class
+Economy class
+In-Flight Entertainment
+In-Flight Internet Connectivity
+Lotusmiles
+Lotusmiles
+Introduction
+Membership benefits and eligibility
+Sign up and manage account
+Family account
+News and Promotions
+Earn miles
+On flights
+Spending with bank cards
+Other partners
+Claim your miles
+Use miles
+Purchase tickets by cash and miles
+Miles redemption for award tickets
+Redeem miles for baggage awards
+Redeem miles for upgrade
+Other miles usage
+Donate miles
+Buy & Transfer miles
+Purchase a Lotusmiles membership card
+Renew & Upgrade a card
+Purchase bonus miles
+Transfer bonus miles
+Extend bonus miles
+Reinstate bonus miles
+Lotusmiles Products
+Partnership with Lotusmiles
+Vietnam Airlines Status Gift
+Vietnam Airlines Status Pass
+Vietnam Airlines Status Booster
+Vietnam Airlines Status Match
+Helpdesk
+Best fare finder
+Lotusociety offers
+Special offers for seniors
+Timetable & Route map
+Worldwide route map
+Explore the world
+Destinations
+Travel guide
+How to book a flight & make payment
+How to book air tickets online
+Payment methods
+Booking & Manage booking
+Book tickets
+Reservation management
+Online check-in
+Voluntary refund and rebook
+Fare conditions
+Fare types & rules
+Taxes, fees, charges and surcharges
+Additional services
+Excess baggage
+Advance seat selection
+Upgrade
+Sky Sofa
+All additional services
+Baggage
+Baggage calculator
+Hand baggage
+Free checked baggage
+Excess baggage
+Special baggage
+Restricted baggage
+Baggage claim
+Check-in
+Online check-in
+Kiosk check-in
+Airport check-in
+Airport information
+Business lounge
+SkyPriority Airport Priority Service
+Airport guides
+Connecting flights
+Airport maps
+Special services
+Travelling with pets
+Special meals
+Infants and children
+Unaccompanied minors
+Reduced Mobility Passengers
+Pregnant passengers
+Extra seats
+Passengers with medical conditions
+Special service charges
+Infants under 02 years of age occupying seats
+Travel guide
+For Vietnam domestic flights
+For flights to Vietnam
+For flights from Vietnam to other countries
+A guide for a smooth journey
+The experience
+Business class
+Premium Economy class
+Economy class
+In-Flight Entertainment
+In-Flight Internet Connectivity
+Lotusmiles
+Introduction
+Membership benefits and eligibility
+Sign up and manage account
+Family account
+News and Promotions
+Earn miles
+On flights
+Spending with bank cards
+Other partners
+Claim your miles
+Use miles
+Purchase tickets by cash and miles
+Miles redemption for award tickets
+Redeem miles for baggage awards
+Redeem miles for upgrade
+Other miles usage
+Donate miles
+Buy & Transfer miles
+Purchase a Lotusmiles membership card
+Renew & Upgrade a card
+Purchase bonus miles
+Transfer bonus miles
+Extend bonus miles
+Reinstate bonus miles
+Lotusmiles Products
+Partnership with Lotusmiles
+Vietnam Airlines Status Gift
+Vietnam Airlines Status Pass
+Vietnam Airlines Status Booster
+Vietnam Airlines Status Match
+Notice
+Hotline <a>19001800</a> (calls within Vietnam) or <a>(+84) 24 38320320</a> (calls from abroad) Email <a>lotusmiles@vietnamairlines.com</a>', 'vipEmail': 'Your account requires additional information verification before redeeming rewards. For assistance, please contact: <br/>Hotline <a>19001800</a> (calls within Vietnam) or <a>(+84) 24 38320320</a> (calls from abroad) Email <a>vip.lotusmiles@vietnamairlines.com</a>' , 'updateButton': 'Update','closeButton': 'Close','addressError': 'Please update your mailing address to receive LotusMall gifts.', 'maintainanceMessage': 'The system is currently being upgraded and maintained. The <a>functionName</a> feature will be temporarily unavailable from <b>startTime</b> to <b>endTime</b>.<br>Please visit this feature outside of the above time period.<br>Vietnam Airlines apologizes for any inconvenience and thanks you for your understanding.', 'maintainanceGenericMessage': 'The system is currently being upgraded and maintained. This feature will be temporarily unavailable from <b>{start}</b> to <b>{end}</b>.<br>Please visit this feature outside of the above time period.<br>Vietnam Airlines apologizes for any inconvenience and thanks you for your understanding.','login/logout': 'Log in', 'changepassword': 'Change Password', 'forgotpassword': 'Forgot Password', 'activityhistory': 'Activity history', 'milecalculator': 'Calculate', 'flightclaim': 'Flight mileage claim', 'checkin': 'Check in', 'booking': 'Booking', 'managebooking': 'Manage Booking', 'flightstatus': 'Flight Status', 'flightschedule': 'Flight Schedule Lookup', 'cancelsegment': 'Booking cancellation', 'refund': 'Refund', 'airporttransport': 'Airport Transport', 'lynkedid': 'Redeem Miles - Non air: lynkedID', 'myprofile': 'Profile', 'enrollment': 'Enrollement', 'mbf': 'Redeem Miles - Non air: MBF', 'tcbs': 'Redeem Miles - Non air: TCBS', 'momo': 'Redeem Miles - Non air: MOMO', 'upoint': 'Redeem Miles - Non air: Upoint', 'mediaone': 'Redeem Miles - Non air: Mediaone', 'babybassinet': 'Infant bassinet service', 'pregnant': 'Service for pregnant passengers', 'wheelchairassistance': 'Wheelchair service', 'accor': 'Redeem Miles - Non air: Accor', 'unaccompaniedminor': 'Unaccompained Minor', 'specialbaggage': 'Special Baggage (Animal)', 'oxygenservices': 'Medical oxygen service', 'stretcherservice': 'Stretcher service', 'medicalclearance': 'Passengers requiring medical clearance', 'additionalseats': 'Buy Additional Seat', 'additionalseatsforchildren': 'Purchase seat service for infant/child', 'animal': 'Animal', 'specialmeal': 'Special meals', 'disabledsupport': 'Disabled Support', 'reinstatement': 'Reinstate expired award miles', 'prolongation': 'Prolong Miles', 'buybonusmile': 'Buy Award Miles', 'buyqualifyingmilessegments': 'Buy Qualifying Mile', 'buyqualifyingmilessegmentsalter': 'Purchase qualifying segments', 'transferbonusmiles': 'Transfer Mile', 'convertbonusmiles': 'Convert Miles', 'cobrandcard': 'Brand Card', 'baggage': 'Baggage redemption', 'upgrade': 'Redeem Upgrade Reward', 'ticket': 'Ticket redemption', 'identifiedguest': 'Identity Guest', 'luckynumber': 'Lucky Number', 'vipservice': 'Airport Pickup', 'household': 'Family Account', 'donatelandingpage': 'Donate Miles', 'menucard': 'Menu Card', 'memberintroduction': 'Member Introduction', 'giftbox': 'Gift Box', 'sentmessage': 'Contact the Program', 'lotusociety': 'LotuSociety'}">
+By continuing, you agree to the <a href=\"https://www.vietnamairlines.com/vn/en/legal/conditions-of-website-use\" target=\"_blank\">Website Terms of Use</a>, the <a href=\" https://www.vietnamairlines.com/vn/en/support/condition-of-chatbot-NEO \" target=\"_blank\">Chatbot Terms of Use</a>, and <a href=\"https://www.vietnamairlines.com/vn/en/legal/privacy-policy\" target=\"_blank\">Privacy Policy</a>.",
+customerWarningText: '',
+disabledPoweredByLink: true,
+customerTermLink:
+'https://www.vietnamairlines.com/gb/en/legal/conditions-of-website-use',
+customerButtonText: 'START',
+customerConfirmCheckbox:
+'I consent to Vietnam Airlines using all data from my conversation with NEO.',
+prefixPlaceholder: 'Title',
+css: '.control-chat__text a {    text-decoration: none;} .control-chat__text a:hover{text-decoration: underline;}',
+neoDisclaimerText: 'NEO may make mistakes, please check important information. <br><a target="_blank" href="https://www.vietnamairlines.com/gb/en/support/condition-of-chatbot-NEO">Terms of Use</a>',
+}
+// Get bot code from url if FptAppCode is empty
+if (!FptAppCode) {
+let appCodeFromHash = window.location.hash.substr(1)
+if (appCodeFromHash.length === 32) {
+FptAppCode = appCodeFromHash
+}
+}
+// Set Configs
+let FptLiveChatConfigs = {
+appName: FptAppName,
+appCode: FptAppCode,
+styles: CustomStyles,
+customertheme: 'theme1',
+namecustomer: 'VNA_VN_Sender_' + Math.floor(Math.random() * 1000),
+useClientSenderInfo: false
+}
+// Append Script
+let FptLiveChatScript = document.createElement('script')
+FptLiveChatScript.id  = 'fpt_ai_livechat_script'
+FptLiveChatScript.src = OriginSite + vnaLiveChatAsset + '/fptai-livechat.js'
+document.body.appendChild(FptLiveChatScript)
+// Append Stylesheet
+let FptLiveChatStyles  = document.createElement('link')
+FptLiveChatStyles.id   = 'fpt_ai_livechat_style'
+FptLiveChatStyles.rel  = 'stylesheet'
+FptLiveChatStyles.href = OriginSite + vnaLiveChatAsset + '/fptai-livechat.css'
+document.body.appendChild(FptLiveChatStyles)
+// Init
+FptLiveChatScript.onload = function () {
+fpt_ai_render_chatbox(
+FptLiveChatConfigs,
+liveChatBaseUrl,
+LiveChatSocketUrl
+)
+}" name="data-chatbot-script"/>
+Log in
+Sign-up
+Lotusmiles Login
+Member Number
+Email
+Phone number
+Member Number
+Email
+Country code
+Phone number
+Password
+Log in
+Forgot Password
+Lotusmiles Membership Registration
+Sign out
+Notice
+Close
+Please enter your search keyword
+Suggested results
+No search results
+-->
+Please enter your search keyword
+Suggested results
+No search results
+vi
+Select region and language
+Booking and service information for the selected country and language will be applied.
+Select country/region
+Germany
+Norway
+Belgium
+Taiwan, China
+Russia
+Hongkong, China
+Japan
+Denmark
+France
+Sweden
+Singapore
+United Kingdom
+Indonesia
+Ireland
+Cambodia
+United States of America
+Canada
+Myanmar
+Macau, China
+India
+Switzerland
+Korea
+Global
+Greece
+China
+Italy
+Malaysia
+Spain
+Austria
+Australia
+Thailand
+Laos
+Czech Republic
+Philippines
+Vietnam
+Netherlands
+Sri Lanka
+Language
+Vietnamese
+German
+English
+Vietnamese
+English
+Vietnamese
+English
+Vietnamese
+Traditional Chinese
+English
+Vietnamese
+Russian
+English
+Vietnamese
+Traditional Chinese
+English
+Vietnamese
+Japanese
+English
+Vietnamese
+English
+Vietnamese
+French
+English
+Vietnamese
+English
+Vietnamese
+English
+Vietnamese
+English
+Vietnamese
+English
+Vietnamese
+English
+Vietnamese
+English
+Vietnamese
+English
+Vietnamese
+French
+English
+Vietnamese
+English
+Vietnamese
+Traditional Chinese
+English
+Vietnamese
+English
+Vietnamese
+German
+French
+English
+Vietnamese
+Korean
+English
+Vietnamese
+English
+Vietnamese
+English
+Vietnamese
+Chinese
+English
+Vietnamese
+English
+Italian
+Vietnamese
+English
+Vietnamese
+English
+Spanish
+Vietnamese
+German
+English
+Vietnamese
+English
+Vietnamese
+Thai
+English
+Vietnamese
+English
+Vietnamese
+English
+Vietnamese
+English
+Vietnamese
+English
+Vietnamese
+English
+Vietnamese
+English
+Apply
+Lotusmiles
+My Account
+My Profile
+Corporate Information
+Family Account
+Gift Box
+Lucky Number
+Send Request
+LotuSociety
+Earn Miles
+Co-Brand Cards
+Spend and Earn
+Member Gets Members
+Use Miles
+Airline Rewards
+Reward Recipients
+LotusMall
+Other Rewards
+Donate Miles
+Buy and Transfer Miles
+Sign out
+'" aria-label="Breadcrumb" role="navigation">
+Home
+The Experience
+In-Flight Internet Connectivity
+In-Flight Entertainment
+Business Class
+Economy class
+Premium Economy class
+LotuShop
+The Experience
+In-Flight Internet Connectivity
+In-Flight Entertainment
+Business Class
+Economy class
+Premium Economy class
+LotuShop
+In-Flight Internet Connectivity
+Passengers can enjoy Internet service (In-Flight Connectivity) on selected Vietnam Airlines’ Airbus A350 aircraft, providing uninterrupted connectivity throughout the journey to facilitate work, entertainment, and personal communication needs.
+Table of contents
+Amenities
+Fares
+How to connect to Wi-Fi
+Related information
+Amenities
+Stay productive in-flight
+Maintain your work pace, promptly exchange information with partners, and keenly track all market fluctuations right from thousands of feet in the air.
+Seamless connectivity – Endless chats
+Comfortably browse the news, enjoy your favorite entertainment, and stay fully connected with loved ones throughout your journey with an exclusive 15 minutes of free messaging on domestic and international flights.
+Fares
+Route
+(between)
+Free 15-minute messaging plan
+Entire flight messaging plan
+1-hour Internet access plan
+Full flight Internet access plan
+Vietnam – United States
+Free of charge
+USD 7
+USD 12
+USD 25
+Vietnam – Europe/Australia
+Free of charge
+USD 5
+USD 10
+USD 20
+Other routes
+(except for domestic routes)
+Free of charge
+USD 5
+USD 8
+USD 18
+How to connect to Wi-Fi
+Step 1: Connect to Wi-Fi
+Turn on Wi-Fi on your personal device and connect to the "LotusConnect"
+Step 2: Open the Login Page
+Passengers can access the login page using one of the following three methods:
+Automatic Pop-up:
+The login page automatically pops up when connecting to the "LotusConnect" network.
+Scan QR Code:
+Scan the QR code displayed on the seatback entertainment screen (if available) to open the login page.
+Enter URL Directly in Browser:
+Open a web browser and enter either of the following addresses:
+lotusconnect.vietnamairlines.com.vn
+or
+wifi.inflight.viasat.com
+Step 3: Select a plan or enter a voucher code
+Purchasing a Wi-Fi plan:
+Select a suitable plan and complete the online payment.
+Using a complimentary voucher:
+Enter the provided access code to enjoy the service
+Step 4: Enter email address to confirm connection
+Enter your email address to confirm and complete the connection.
+Related information
+Business Class
+-->
+Economy class
+-->
+In-Flight Entertainment
+-->
+In-Flight Internet Connectivity
+-->
+LotuShop
+-->
+Premium Economy class
+-->
+Vietnam Airlines
+About Us
+-->
+Our Fleet
+-->
+Partners & Subsidiaries
+-->
+Press Room
+-->
+Sustainable Development
+-->
+Investor Relations
+-->
+Procurement
+-->
+Careers
+-->
+Cooperate With Vietnam Airlines
+-->
+Support
+Claim/Suggestions
+-->
+Helpdesk Center
+-->
+Vietnam Airlines' Branch Offices
+-->
+Customer Service Plan
+-->
+Vietnam Airlines Virtual Assistant
+-->
+Consumer Safety Information
+-->
+Vietnam Airlines App
+-->
+Legal
+Terms & Conditions
+-->
+Conditions Of Carriage
+-->
+Cookies Policy
+-->
+Privacy Policy
+-->
+Agency & Partner
+Booking & Ticketing Policy
+-->
+NDC Information Hub
+-->
+Useful Information
+Partnership With Lotusmiles
+Learn about the appealing information about Vietnam Airlines’ Lotusmiles Program for frequent flyers
+-->
+Heritage Magazine
+-->
+Travel Guide
+-->
+Cargo
+Cargo Website
+-->
+Vietnam Airlines
+About Us
+-->
+Our Fleet
+-->
+Partners & Subsidiaries
+-->
+Press Room
+-->
+Sustainable Development
+-->
+Investor Relation
+-->
+Procurement
+-->
+Career
+-->
+Cooperate With Vietnam Airlines
+-->
+Support
+Claim/Suggestion
+-->
+HelpDesk
+-->
+Vietnam Airlines' Branch Offices
+-->
+Customer Service Plan
+-->
+Vietnam Airlines Virtual Assistant
+-->
+Consumer Safety Information
+-->
+Web Accessibility
+-->
+Vietnam Airlines App
+-->
+Legal
+Terms & Conditions
+-->
+Conditions Of Carriage
+-->
+Cookies Policy
+-->
+Privacy Policy
+-->
+Useful Information
+Partnership With Lotusmiles
+Learn about the appealing information about Vietnam Airlines’ Lotusmiles Program for frequent flyers
+-->
+Heritage Magazine
+-->
+Travel Guide
+-->
+Optional & Special Service Charges
+Learn about the detailed regulations on special service charges, refund, and special service changes when flying with Vietnam Airlines
+-->
+Agency & Partner
+Booking & Ticketing Policy
+-->
+Cargo
+Cargo Website
+-->
+Note:
+Link opens in new window. Site may not meet accessibility guidelines.
+Vietnam Airlines Awards
+Vietnam Airlines Awards
+Site map
+Contact to purchase tickets
+Cookie Settings
+© 2025 Vietnam Airlines JSC
+Contact Center for calls within Vietnam (24/7): 1900 1100
+For Lotusmiles members: 1900 1800
+For calls from outside Vietnam (24/7): +84 24 38320320
+Email:
+Telesales@vietnamairlines.com
+Certificate of Business Registration - No.: 0100107518, Initial registration made on 30 June 2010, the 10th registration of changes made on 24 July 2025.
+You are about to leave Vietnamairlines.com
+Bạn sẽ được chuyển hướng đến một trang web không thuộc sở hữu của Vietnam Airlines và không nằm trong sự kiểm soát của
+chúng tôi. Trang web có thể không tuân theo các chính sách tiếp cận giống như Vietnam Airlines.
+Bạn có muốn tiếp tục không?
+-->
+You will be redirected to a website that is not owned by Vietnamairlines and is not within our control. The site may not follow the same accesibility polices as Vietnam Airlines.
+Would you like to continue?
+Yes
+No
+Notice
+According to regulations of the Ministry of Finance, E-VAT invoices are only issued for payment in VND. In case of paying by other currency, please change website country/region.
+Stay on [country] website
+Continue to [country] website
+Loading
+Cancel confirmation
+Are you sure you want to cancel the agency registration?
+No
+Yes
+Notice
+The session of Member has expired.
+Kindly log in again
+Agree
+Notice
+Confirm
+Agree
+Notice
+Close
+Notice
+{start}</b> to <b>{end}</b>.<br>Please visit this feature outside of the above time period.<br>Vietnam Airlines apologizes for any inconvenience and thanks you for your understanding.", "closeButton": "Close"}'>
+Close
+-->
+-->
+-->

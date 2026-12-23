@@ -1,0 +1,10 @@
+const fs=require('fs');let h=fs.readFileSync('canitakethis.html','utf8');
+const re=/(\['Pseudoephedrine','Sri Lanka'[\s\S]*?,false\])\];/;if(!re.test(h))throw 'nokey';
+const J=JSON.stringify;
+const add=`['Pseudoephedrine','Spain','ok',${J('Most pseudoephedrine medicines are sold without prescription.')},[${J('Spain\u2019s medicines register CIMA lists 28 pseudoephedrine medicines sold without prescription, among them Frenadol Descongestivo and Gelocatil Gripe con Pseudoefedrina.')},${J('Six others, mostly pseudoephedrine with an antihistamine such as Aerinaze, need a prescription. Sudafed itself is not in the register, so carry any product in its original pack.')}],'Limit applies',{label:'AEMPS CIMA register \u2014 medicines containing pseudoephedrine, without prescription (checked 22 Dec 2026)',url:'https://cima.aemps.es/cima/rest/medicamentos?practiv1=pseudoefedrina&receta=0'},false],
+['Tramadol','Spain','rx',${J('Prescription only: no tramadol medicine is sold without one.')},[${J('Spain\u2019s medicines register CIMA lists 172 authorised tramadol medicines and every one is marked as subject to medical prescription. None is sold over the counter.')},${J('AEMPS asks travellers carrying narcotic or psychotropic medicines to hold a permit or certificate. It does not name tramadol, so carry the prescription and the original pack.')}],'Prescription needed',{label:'AEMPS CIMA register \u2014 medicines containing tramadol, prescription status (checked 22 Dec 2026)',url:'https://cima.aemps.es/cima/rest/medicamentos?practiv1=tramadol&receta=1'},false]`;
+h=h.replace(re,'$1,\n'+add+'];');fs.writeFileSync('canitakethis.html',h);
+const log=JSON.parse(fs.readFileSync('ladder_log.json','utf8'));
+log['medication/sudafed/spain'].official.push('read 2026-12-22: cima.aemps.es REST register: 28 pseudoephedrine medicines without prescription, 6 prescription-only; Sudafed brand not registered');
+log['medication/tramadol/spain'].official.push('read 2026-12-22: cima.aemps.es REST register: 172 tramadol medicines, all prescription-only, none OTC');
+fs.writeFileSync('ladder_log.json',JSON.stringify(log,null,1));

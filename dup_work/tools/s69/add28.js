@@ -1,0 +1,21 @@
+const fs=require('fs');let h=fs.readFileSync('canitakethis.html','utf8');
+const re=/(\['Pseudoephedrine','Croatia'[\s\S]*?,false\])\];/;if(!re.test(h))throw 'nokey';
+const J=JSON.stringify;
+const add=`['Cannabidiol','Brazil','permit',${J('CBD products need an Anvisa authorisation and a prescription.')},[${J('Under Anvisa rule RDC 660/2022 a person may import a cannabis-derived product for their own treatment only with a doctor\u2019s prescription and an authorisation from Anvisa, valid for two years.')},${J('The prescription must give the product\u2019s trade name and the quantity, and you show it at Anvisa\u2019s desk at the airport or border post.')}],'Approval needed',{label:'gov.br / Anvisa \u2014 request authorisation to import cannabis-derived products (RDC 660/2022)',url:'https://www.gov.br/pt-br/servicos/solicitar-autorizacao-para-importacao-excepcional-de-produtos-a-base-de-canabidiol'},false],
+['Cannabidiol','Argentina','permit',${J('Import allowed only for patients with a medical indication.')},[${J('ANMAT allows cannabis oil and derivatives to be imported by patients who have a medical indication, under Resolution 654/2021 of the Ministry of Health.')},${J('Imported products must be used only to treat one individual patient or for research, and only where no registered product exists in Argentina.')}],'Approval needed',{label:'Argentina.gob.ar \u2014 Ley simple: medicinal cannabis (Law 27,350, Resolution 654/2021)',url:'https://www.argentina.gob.ar/justicia/derechofacil/leysimple/cannabis-medicinal'},false],
+['Pseudoephedrine','Sri Lanka','ok',${J('Allowed as a personal supply of up to 90 days.')},[${J('Sri Lanka\u2019s medicines regulator NMRA lets travellers carry medicine for their own use without prior approval, for the length of their stay or 90 days, whichever is less. More than that needs NMRA approval first.')},${J('Keep it in the original container, and medicines listed in Schedule III are not permitted at all. Show the prescription if asked.')}],'Limit applies',{label:'NMRA \u2014 bringing personal medicines into Sri Lanka (instructions for travellers)',url:'https://www.nmra.gov.lk/announcements/bringing-personal-medicines-into-sri-lanka'},false]`;
+h=h.replace(re,'$1,\n'+add+'];');fs.writeFileSync('canitakethis.html',h);
+const log=JSON.parse(fs.readFileSync('ladder_log.json','utf8'));
+log['medication/cbd-oil/brazil'].official.push('read 2026-12-22: gov.br Anvisa service page: RDC 660/2022 personal import with prescription, authorisation valid 2 years');
+log['medication/cbd-oil/argentina'].official.push('read 2026-12-22: argentina.gob.ar Ley simple cannabis medicinal: ANMAT import for patients with medical indication, Res. 654/2021');
+log['medication/sudafed/sri-lanka'].official.push('read 2026-12-22: nmra.gov.lk bringing personal medicines: stay or 90 days, Schedule III not permitted, original container');
+const T={'medication/cbd-oil/chile':'tried 2026-12-22: ispch.gob.cl timed out in curl and the browser pane; search summary only (CBD products need sanitary registration)',
+'medication/cbd-oil/hungary':'tried 2026-12-22: ogyei.gov.hu CBD position PDF TLS fail; search summary: CBD not an authorised novel food',
+'medication/cbd-oil/maldives':'tried 2026-12-22: customs.gov.mv prohibited list read in browser pane: narcotics/psychotropics banned, controlled drugs need prescription; CBD not named',
+'medication/tramadol/maldives':'tried 2026-12-22: customs.gov.mv read: controlled drugs need valid prescription; tramadol not named',
+'medication/cbd-oil/mexico':'tried 2026-12-22: COFEPRIS 2018 CBD guidelines were revoked; no current CBD rule read',
+'medication/cbd-oil/netherlands':'tried 2026-12-22: nvwa.nl novel-food pages read: unauthorised novel foods may not be sold; CBD not named',
+'medication/tramadol/sri-lanka':'tried 2026-12-22: nmra.gov.lk controlled-substances page read: general treaty text, tramadol not named',
+'medication/cbd-oil/india':'tried 2026-12-22: cdsco.gov.in personal-use notice read: 100 average doses of restricted drugs in baggage; CBD status under NDPS Act not stated'};
+for(const k in T){if(log[k]&&!log[k].other.includes(T[k]))log[k].other.push(T[k]);}
+fs.writeFileSync('ladder_log.json',JSON.stringify(log,null,1));

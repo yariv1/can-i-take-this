@@ -1,0 +1,16 @@
+import json
+raw=open('country_unique.json',encoding='utf8',newline='').read()
+d=json.loads(raw)
+SRC='Official source read 23 November 2026: Bulgarian Customs Agency, "Brief summary of the monetary thresholds and quantitative limits for goods contained in the personal luggage of travellers coming from third countries and territories" (customs.bg, English page; read from an archived copy because the live site refused our reader).'
+LINK=['https://customs.bg/wps/portal/agency-en/home/info-citizens/Brief%20summary%20of%20the%20monetary%20thresholds%20and%20quantitative%20limits%20for%20goods,%20contained%20in%20the%20personal%20luggage%20of%20travellers,%20coming%20from%20third%20countries%20and%20territories','Bulgarian Customs Agency: allowances for travellers from third countries']
+d['tobacco']['bulgaria']={'h':'What the Bulgarian Customs Agency says about tobacco','p':['The Bulgarian Customs Agency gives the tobacco allowance for travellers over 17 years of age arriving from a third country: 200 cigarettes for air travellers and 40 for all other travellers, 100 or 20 cigarillos, 50 or 10 cigars, and 250 g or 50 g of smoking tobacco. It can be split across products as long as the percentages used add up to no more than 100%. This settles the age question: the agency says over 17, not 18.','Crew of the vehicle you arrive on have only the lower figures: 40 cigarettes, 10 cigars, 20 cigarillos or 50 g of smoking tobacco, whatever the transport.'],'src':SRC,'link':LINK}
+d['alcohol']['bulgaria']={'h':'What the Bulgarian Customs Agency says about alcohol','p':['The Bulgarian Customs Agency allows travellers over 17 years of age arriving from a third country 1 litre of spirits above 22% vol (or undenatured ethyl alcohol of 80% vol or more) or 2 litres of drinks up to 22% vol, plus 4 litres of still wine and 16 litres of beer. The two spirit categories can be mixed while the used percentages stay within 100%; wine and beer are separate. The agency gives the age as over 17, not 18.','Crew have a smaller allowance: 1 litre of strong spirits or 1 litre of weaker drinks, plus 2 litres of still wine and 4 litres of beer. Other goods, including perfumes, coffee and tea, are free up to 430 euros for air and sea travellers, 300 euros for others and 150 euros for children; a single item cannot be split to fit. Medicines are free in the quantity and type needed for personal use, and a vehicle may bring its standard tank plus 10 litres of fuel in a portable container.'],'src':SRC,'link':LINK}
+open('country_unique.json','w',encoding='utf8',newline='').write(json.dumps(d,ensure_ascii=False,separators=(',',':')))
+p='ladder_log.json'
+l=json.loads(open(p,encoding='utf8',newline='').read())
+for k in ['country/bulgaria/tobacco','country/bulgaria/alcohol']:
+    e=l.get(k) or {'reliable':['read: Hinterland Travel (unofficial), earlier'],'other':['none needed: step 1 answered the question']}
+    e['official']=['read 2026-11-23: Bulgarian Customs Agency English page "Brief summary of the monetary thresholds and quantitative limits" (customs.bg, via archived copy; live site refuses)']
+    e['date']='2026-11-23'
+    l[k]=e
+open(p,'w',encoding='utf8',newline='').write(json.dumps(l,indent=1,ensure_ascii=False).replace('\n','\r\n'))

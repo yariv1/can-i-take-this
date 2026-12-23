@@ -1,0 +1,15 @@
+const fs=require('fs');let h=fs.readFileSync('canitakethis.html','utf8');
+const re=/(\['Tramadol','Estonia'[\s\S]*?,false\])\];/;if(!re.test(h))throw 'nokey';
+const J=JSON.stringify;
+const add=`['Tramadol','Mexico','rx',${J('Prescription only: tramadol is now a group III psychotropic.')},[${J('A reform published on 15 January 2026 moved tramadol from group IV to group III of Mexico\u2019s psychotropic list, in force since 14 July 2026. COFEPRIS says medicines with it fall under the controlled prescription regime of article 226, section III.')},${J('Carry the prescription and keep the tablets in their labelled pack. COFEPRIS\u2019s notice covers pharmacies and importers and does not say how many days a traveller may bring.')}],'Prescription needed',{label:'COFEPRIS \u2014 control measures for medicines containing tramadol (July 2026)',url:'https://www.gob.mx/cms/uploads/attachment/file/1092570/Comunicado_Decreto_por_el_que_se_reforman__adicionan_y_derogan_diversas_disposiciones_de_la_Ley_General_de_Salud_24072025.pdf'},false],
+['Tramadol','Malta','rx',${J('Controlled drug: a prescription and a Maltese control card are needed.')},[${J('Malta\u2019s Drugs (Control) Regulations list tramadol as a specified drug. Pharmacists may dispense it only against a prescription together with a control card issued by the Superintendent of Public Health.')},${J('The Superintendent can also restrict or prohibit importing a specified drug and sets the procedure for it. Bring the prescription and ask the Superintendent\u2019s office before travelling with more than a short supply.')}],'Prescription needed',{label:'Legislation Malta \u2014 Drugs (Control) Regulations, S.L. 31.18',url:'https://legislation.mt/eli/sl/31.18/eng/pdf'},false]`;
+h=h.replace(re,'$1,\n'+add+'];');fs.writeFileSync('canitakethis.html',h);
+const log=JSON.parse(fs.readFileSync('ladder_log.json','utf8'));
+log['medication/tramadol/mexico'].official.push('read 2026-12-22: COFEPRIS communique (gob.mx): tramadol group III psychotropic from 14 July 2026, art. 226 fr. III regime');
+log['medication/tramadol/malta'].official.push('read 2026-12-22: legislation.mt S.L.31.18 Second Schedule lists tramadol; regs 4 and 6: control card, Superintendent controls import');
+const T={'medication/tramadol/israel':'tried 2026-12-22: gov.il carrying-medication and drugs-personal-import pages load as script shells; search summary says tramadol not named as narcotic, so no rule read',
+'medication/tramadol/netherlands':'tried 2026-12-22: rijksoverheid.nl medicines-on-travel page read: Opium Act medicines need a CAK statement, tramadol not named as list I/II',
+'medication/tramadol/czechia':'tried 2026-12-22: sukl.cz product pages show prescription-only; no travel rule found',
+'medication/tramadol/argentina':'tried 2026-12-22: ANMAT dispositions show tramadol sold on archived prescription; no travel rule read'};
+for(const k in T){if(log[k]&&!log[k].other.includes(T[k]))log[k].other.push(T[k]);}
+fs.writeFileSync('ladder_log.json',JSON.stringify(log,null,1));

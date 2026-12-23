@@ -1,0 +1,12 @@
+import json
+raw=open('country_unique.json',encoding='utf8',newline='').read()
+d=json.loads(raw)
+d['plants']['bulgaria']={'h':'Plants and seeds in Bulgaria: what the Bulgarian plant-health ordinance says','p':['Our card gives the EU rule that applies in Bulgaria: plants and seeds from outside the EU generally need a phytosanitary certificate from the country they come from, and soil should not be packed. In Bulgaria the Bulgarian Food Safety Agency (BFSA) carries out plant-health control.','Ordinance No. 8 of 27 February 2015 on phytosanitary control says BFSA plant-protection inspectors may enter airports, ports, bus and railway stations and arriving trains, ships, aircraft and vehicles to inspect goods, consignments and luggage. It bans importing the pests listed in its annexes, whether or not they are on plants, and only the BFSA executive director may allow lightly infested material, and not for planting. So a seed packet or cutting that carries a listed pest can be refused at the border.','The UK government travel advice for Bulgaria (unofficial) covers meat and milk only and says nothing about live plants or seeds, so the general rule applies: even a single packet of seeds can need a certificate, because the rule is about keeping pests out, not counting quantities.'],'src':'Official source read 23 November 2026: Bulgarian Ministry of Agriculture, Ordinance No. 8 of 27.02.2015 on phytosanitary control (mzh.government.bg, in Bulgarian, translated by us, as amended to 2018). Second part: UK government (FCDO) travel advice, an unofficial source read 16 November 2026.','link':['https://www.mzh.government.bg/media/filer_public/2018/06/15/naredba_8_ot_27022015_g_za_fitosanitarniq_kontrol.pdf','Bulgaria: Ordinance No. 8 of 2015 on phytosanitary control (Bulgarian)']}
+open('country_unique.json','w',encoding='utf8',newline='').write(json.dumps(d,ensure_ascii=False,separators=(',',':')))
+p='ladder_log.json'
+l=json.loads(open(p,encoding='utf8',newline='').read())
+e=l.get('country/bulgaria/plants-seeds',{'reliable':['read: UK FCDO Bulgaria entry requirements (unofficial)'],'other':['none needed']})
+e['official']=['read 2026-11-23: Ordinance No. 8 of 27.02.2015 on phytosanitary control (mzh.government.bg PDF); customs.bg and bfsa.bg unreadable']
+e['date']='2026-11-23'
+l['country/bulgaria/plants-seeds']=e
+open(p,'w',encoding='utf8',newline='').write(json.dumps(l,indent=1,ensure_ascii=False).replace('\n','\r\n'))

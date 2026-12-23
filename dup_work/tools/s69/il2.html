@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="he">
+  <head>
+    <!-- Sets <html lang> from the URL culture segment before first paint.
+         Must stay dependency-free: this runs before the bundle loads.
+         The culture list is duplicated in every app's index.html and in
+         libs/react-libs/main-search-box/src/lib/advanced-search.tsx - keep in sync.
+         <html dir> is deliberately not set here: RTL is applied on <body> by the header-footer app. -->
+    <script>
+      (function () {
+        var m = location.pathname.match(/^\/(he|ar|en|es|fr|ru)(\/|$)/);
+        document.documentElement.lang = m ? m[1] : 'he';
+      })();
+    </script>
+    <meta name="google-site-verification" content="zlG0SD95Rp-PC1b5kSYHgjURO2qJBxXp_LimsYZ7z3g">
+    <meta charset="utf-8" />
+    <base href="/">    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script type="text/javascript" id="_cls_detector" name="_cls_detector"
+    src="https://cdn.gbqofs.com/govi/detector-dom.min.js" async="true"
+    data-clsconfig="reportURI=https://report.govi.gbqofs.io/reporting/e0f66a5c-6bc5-45e6-bd39-34cde8756428/cls_report;recordErrors=true;recordScrolls=true;recordMouseMoves=true;enabledByChance=0.3;">
+    </script>
+    <link href="/govilCoreCloud/cdn/govil.min.css" rel="stylesheet" />
+    <script src="/ContentpageWebApi/client-config.js"></script>
+  <link rel="stylesheet" href="/pages/styles.dc124e574e6547da.css"><link rel="stylesheet" href="/pages/main.df5fa7878212420b.css"><script>var __uzdbm_1 = "bb0f5f72-94b4-43eb-bdd2-1ff9b310125a";var __uzdbm_2 = "MDk1ZmY0ZmMtZWt3ZS00ZTI2LWFhNTQtMWU5NTM2ZTBiMjgyJDc5LjE3Ny4xNDkuMjMw";var __uzdbm_3 = "";var __uzdbm_4 = "false";var __uzdbm_5 = "";var __uzdbm_6 = "";var __uzdbm_7 = "";</script> <script>   (function (w, d, e, u, c, g, a, b) {     w["SSJSConnectorObj"] = w["SSJSConnectorObj"] || {       ss_cid: c,       domain_info: "auto",     };     w[g] = function (i, j) {       w["SSJSConnectorObj"][i] = j;     };     a = d.createElement(e);     a.async = true;     if (       navigator.userAgent.indexOf('MSIE') !== -1 ||       navigator.appVersion.indexOf('Trident/') > -1     ) {       u = u.replace("/advanced/", "/advanced/ie/");     }     a.src = u;     b = d.getElementsByTagName(e)[0];     b.parentNode.insertBefore(a, b);   })(     window, document, "script", "/18f5227b-e27b-445a-a53f-f845fbe69b40/stormcaster.js", "ekwg", "ssConf"   );   ssConf("c1", "https://www.gov.il");   ssConf("c3", "c99a4269-161c-4242-a3f0-28d44fa6ce24");   ssConf("au", "gov.il");   ssConf("cu", "validate.perfdrive.com, ssc"); </script> </head>
+  <body>
+    <script src="/govilCoreCloud/header-footer.js" type="text/javascript"></script>
+    <script>
+      var lang = document.location.pathname.split('/').filter(x=>x)?.[0] || '';
+      load_HF(lang,true);
+    </script>
+    <div  id="root"></div>
+    <script src="/govilCoreCloud/cdn/chat.js" type="text/javascript"></script>
+  <script src="/pages/runtime.29beade9a2f4cb8f.js" type="module"></script><script src="/pages/polyfills.8bb0aa0801d9a987.js" type="module"></script><script src="/pages/styles.6fd4737a39597cd8.js" type="module"></script><script src="/pages/main.984b301a425b65f0.js" type="module"></script></body>
+</html>

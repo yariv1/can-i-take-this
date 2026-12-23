@@ -1,0 +1,12 @@
+import json
+raw=open('country_unique.json',encoding='utf8',newline='').read()
+d=json.loads(raw)
+d['cash']['lithuania']={'h':'What Lithuanian Customs says about cash','p':['Lithuanian Customs says anyone entering Lithuania from a third country, or leaving it for one, with EUR 10,000 or more (or the equivalent) must hand in the Cash Declaration Form at the customs office at the border point without being asked. At an airport use the red channel, not the green one. If the cash is in your hold bag, declare it before you check the bag in. Allow enough time, and on trains the form is handed to the customs officers on board.','Cash means notes and coins, cheques, traveller\'s cheques, promissory notes and money orders, and also gold coins of at least 90% and gold bars or nuggets of at least 99.5%. Several currencies are added together at the Bank of Lithuania rate of that day. The person carrying the money declares it, whoever owns it: a father carrying EUR 30,000 that belongs to the whole family files the form himself.','Between Lithuania and another EU country, you declare more than EUR 10,000 when a customs officer asks, and an officer may ask for a lower sum if money laundering or other offences are suspected. Customs also asks for copies of documents showing where the cash comes from, such as a bank statement, an inheritance document, a sale contract or lottery winnings. A false, incomplete or missing declaration can bring a fine and detention of the cash under the Code of Administrative Offences.'],'src':'Official source read 23 November 2026: Lithuanian Customs (Lietuvos Respublikos muitine), "Cash declaration" page (muitine.lrv.lt, English; read from an archived copy because the live site refuses our reader).','link':['https://muitine.lrv.lt/en/for-passengers/cash-declaration/','Lithuanian Customs: cash declaration']}
+open('country_unique.json','w',encoding='utf8',newline='').write(json.dumps(d,ensure_ascii=False,separators=(',',':')))
+p='ladder_log.json'
+l=json.loads(open(p,encoding='utf8',newline='').read())
+e=l.get('country/lithuania/cash',{'reliable':['read: UK FCDO Lithuania entry requirements (unofficial)'],'other':['none needed']})
+e['official']=['read 2026-11-23: Lithuanian Customs "Cash declaration" page (muitine.lrv.lt/en, via archived copy; live site returns 403)']
+e['date']='2026-11-23'
+l['country/lithuania/cash']=e
+open(p,'w',encoding='utf8',newline='').write(json.dumps(l,indent=1,ensure_ascii=False).replace('\n','\r\n'))
