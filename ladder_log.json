@@ -9963,7 +9963,8 @@
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for austria unless shown above",
    "tried 2026-12-22: ris.bka.gv.at Suchtgiftverordnung: HTTP 503, not read (search snippet says tramadol in Anhang III.2/IV.2, not used)",
-   "tried 2026-12-22: sozialministerium.gv.at medication page read: 3 retail packs no permit, addictive drugs excepted; basg.gv.at page does not state pseudoephedrine class"
+   "tried 2026-12-22: sozialministerium.gv.at medication page read: 3 retail packs no permit, addictive drugs excepted; basg.gv.at page does not state pseudoephedrine class",
+   "tried 2026-12-23 step 1+2: basg.gv.at PV texts and oesterreich.gv.at read in search: no dispensing category stated"
   ]
  },
  "medication/sudafed/bahrain": {
@@ -10010,7 +10011,8 @@
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for brazil unless shown above",
    "tried 2026-12-22: anvisa Portaria 344 PDFs: HTTP 522/403, not read",
-   "tried 2026-12-22: Anvisa RDC 999/2025 read: pseudoephedrine in the precursor list F3/D2 (Federal Police control of trade); text gives no traveller rule"
+   "tried 2026-12-22: Anvisa RDC 999/2025 read: pseudoephedrine in the precursor list F3/D2 (Federal Police control of trade); text gives no traveller rule",
+   "tried 2026-12-23 step 1: anvisa RDC lists searched, pseudoephedrine not found in results"
   ]
  },
  "medication/sudafed/bulgaria": {
@@ -10026,7 +10028,8 @@
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for bulgaria unless shown above",
    "tried 2026-12-22: lex.bg/mh.government.bg classification ordinance: sources disagree on list, not used",
-   "tried 2026-12-22: bda.bg documents via search: product-specific OTC lists, no Sudafed entry"
+   "tried 2026-12-22: bda.bg documents via search: product-specific OTC lists, no Sudafed entry",
+   "tried 2026-12-23 step 1: mfa.bg medications guide read: concerns residents leaving Bulgaria, not visitors; pseudoephedrine not named"
   ]
  },
  "medication/sudafed/canada": {
@@ -10289,7 +10292,8 @@
  },
  "medication/sudafed/france": {
   "official": [
-   "cited on the page as the source: France ANSM — voyager avec mes médicaments (https://ansm.sante.fr/vos-demarches/patient/voyager-avec-mes-medicaments)"
+   "cited on the page as the source: France ANSM — voyager avec mes médicaments (https://ansm.sante.fr/vos-demarches/patient/voyager-avec-mes-medicaments)",
+   "read 2026-12-23: ansm.sante.fr 10 Dec 2024 notice: pseudoephedrine on list I, prescription mandatory from 11 Dec 2024"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -10423,7 +10427,8 @@
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for indonesia unless shown above",
    "tried 2026-12-22: pom.go.id and beacukai.go.id search: no page naming pseudoephedrine; tramadol is prescription-only (obat keras), not read in full",
    "tried 2026-12-22: Permenkes 5/2023 and BPOM rules: pseudoephedrine named as pharmaceutical precursor, no traveller rule",
-   "tried 2026-12-23 step 2: tripbase and expatfocus say restricted; not read in full"
+   "tried 2026-12-23 step 2: tripbase and expatfocus say restricted; not read in full",
+   "tried 2026-12-23 step 1+2: BPOM 5/2026 PDF (host unreachable), klikdokter/halodoc conflict, not used"
   ]
  },
  "medication/sudafed/ireland": {
@@ -10474,7 +10479,8 @@
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for italy unless shown above",
    "tried 2026-12-22: aifa.gov.it: pseudoephedrine medicines generally C-bis without prescription per older bulletin; no current Sudafed class read",
-   "tried 2026-12-23 step 1+2: aifa.gov.it notices; altroconsumo says many OTC, Aerinaze/Naristar need repeatable prescription; no Sudafed entry"
+   "tried 2026-12-23 step 1+2: aifa.gov.it notices; altroconsumo says many OTC, Aerinaze/Naristar need repeatable prescription; no Sudafed entry",
+   "tried 2026-12-23 step 1: aifa.gov.it pseudoephedrine notes (safety only), SOP status not stated"
   ]
  },
  "medication/sudafed/jamaica": {
@@ -10900,6 +10906,9 @@
    "tried 2026-12-22: government.ru Decree 681 list: not read in full",
    "tried 2026-12-22: pravo.gov.ru Decree 681: pseudoephedrine 10% or more in List IV per search summary, page not read",
    "tried 2026-12-23 step 2: reform.news article names Sudafed but is about Belarus customs, not Russia; kdmid.ru PDF served as HTML, no pseudoephedrine line"
+  ],
+  "unofficial": [
+   "read 2026-12-23: sudact.ru consolidated Decree 681: pseudoephedrine 10 percent or more in precursor list"
   ]
  },
  "medication/sudafed/saudi-arabia": {
@@ -11012,7 +11021,8 @@
   "other": [
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for south-africa unless shown above",
-   "tried 2026-12-23 step 1+2: SAHPRA schedules PDF not read; Clicks listing says Schedule 2 for Sudafed Sinus Pain"
+   "tried 2026-12-23 step 1+2: SAHPRA schedules PDF not read; Clicks listing says Schedule 2 for Sudafed Sinus Pain",
+   "tried 2026-12-23 step 1: gov.za scheduling notice for ephedrine/pseudoephedrine found, PDF damaged; sahpra consolidated schedules not read"
   ]
  },
  "medication/sudafed/south-korea": {
@@ -11087,7 +11097,8 @@
  },
  "medication/sudafed/switzerland": {
   "official": [
-   "cited on the page as the source: Swissmedic — entering Switzerland with medicinal products (https://www.swissmedic.ch/swissmedic/en/home/news/focus/einreise-in-die-schweiz-mit-medikamenten.html)"
+   "cited on the page as the source: Swissmedic — entering Switzerland with medicinal products (https://www.swissmedic.ch/swissmedic/en/home/news/focus/einreise-in-die-schweiz-mit-medikamenten.html)",
+   "read 2026-12-23: swissmedic.ch entering Switzerland: one month of non-narcotic medicines, no certificate"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -11303,7 +11314,8 @@
   "other": [
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for belgium unless shown above",
-   "tried 2026-12-22: afmps.be annex IV PDFs: not opened"
+   "tried 2026-12-22: afmps.be annex IV PDFs: not opened",
+   "tried 2026-12-23 step 1+2: fagg-afmps.be/test-achats travel guidance read in search: Belgian residents only, tramadol not named"
   ]
  },
  "medication/tramadol/brazil": {
@@ -11335,7 +11347,8 @@
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for bulgaria unless shown above",
    "tried 2026-12-22: lex.bg/mh.government.bg classification ordinance: sources disagree on list, not used",
-   "tried 2026-12-22: customs.bg did not answer in curl or the browser pane, Wayback 404; search summary only (narcotic medicines 30 days for foreign visitors, tramadol combinations up to 50 mg per unit exempt from import permit since 16 Oct 2023)"
+   "tried 2026-12-22: customs.bg did not answer in curl or the browser pane, Wayback 404; search summary only (narcotic medicines 30 days for foreign visitors, tramadol combinations up to 50 mg per unit exempt from import permit since 16 Oct 2023)",
+   "tried 2026-12-23 step 1: mfa.bg medications guide read (residents travelling abroad only); bda.bg law PDFs do not name tramadol"
   ]
  },
  "medication/tramadol/canada": {
@@ -11477,7 +11490,8 @@
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for czechia unless shown above",
    "tried 2026-12-22: zakonyprolidi.cz Decree 463/2013 consolidated text read: names o-desmethyltramadol only, tramadol itself not listed",
    "tried 2026-12-22: szpi.gov.cz 2021 CBD answer via search only, dated, not used",
-   "tried 2026-12-22: sukl.cz product pages show prescription-only; no travel rule found"
+   "tried 2026-12-22: sukl.cz product pages show prescription-only; no travel rule found",
+   "tried 2026-12-23 step 1+2: sukl.gov.cz and Act 167/1998 lists via search, tramadol list not stated"
   ]
  },
  "medication/tramadol/denmark": {
@@ -11591,7 +11605,8 @@
  },
  "medication/tramadol/france": {
   "official": [
-   "cited on the page as the source: France ANSM — voyager avec mes médicaments (https://ansm.sante.fr/vos-demarches/patient/voyager-avec-mes-medicaments)"
+   "cited on the page as the source: France ANSM — voyager avec mes médicaments (https://ansm.sante.fr/vos-demarches/patient/voyager-avec-mes-medicaments)",
+   "read 2026-12-23: ansm.sante.fr 26 Feb 2025: tramadol on secured prescription from 1 Mar 2025"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -11629,6 +11644,9 @@
   "other": [
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for germany unless shown above"
+  ],
+  "unofficial": [
+   "read 2026-12-23: nada.de Infoblatt Tramadol: verschreibungspflichtig in Deutschland"
   ]
  },
  "medication/tramadol/greece": {
@@ -11682,7 +11700,8 @@
  },
  "medication/tramadol/iceland": {
   "official": [
-   "cited on the page as the source: Icelandic Medicines Agency — medicines in luggage and postal shipments (https://www.ima.is/medicinal-products/medicines-in-luggage-and-postal-shipments/)"
+   "cited on the page as the source: Icelandic Medicines Agency — medicines in luggage and postal shipments (https://www.ima.is/medicinal-products/medicines-in-luggage-and-postal-shipments/)",
+   "read 2026-12-23: island.is/en/o/ima/travelling-with-medicines: narcotic/psychotropic 30 days, tramadol not named"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -11739,7 +11758,8 @@
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for ireland unless shown above",
    "tried 2026-12-22: irishstatutebook.ie/hpra.ie search: Schedule 3 entry not confirmed, not read",
-   "tried 2026-12-22: HPRA product listings via search only: tramadol prescription medicine, no controlled-drug list read"
+   "tried 2026-12-22: HPRA product listings via search only: tramadol prescription medicine, no controlled-drug list read",
+   "tried 2026-12-23 step 1: gov.ie Schengen controlled-drug page (403 to curl): visitors from non-Schengen up to 3 months of prescription medicines per search; tramadol schedule not stated"
   ]
  },
  "medication/tramadol/israel": {
@@ -12129,7 +12149,8 @@
   "other": [
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for philippines unless shown above",
-   "tried 2026-12-22: pdea.gov.ph CBD warning page: Cloudflare 403, not read"
+   "tried 2026-12-22: pdea.gov.ph CBD warning page: Cloudflare 403, not read",
+   "tried 2026-12-23 step 1+2: DFA consulate page and respicio.ph commentary: prescription + doctor letter, PDEA permit for dangerous drugs; tramadol not named by an official page"
   ]
  },
  "medication/tramadol/poland": {
@@ -12195,7 +12216,8 @@
   "other": [
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for romania unless shown above",
-   "tried 2026-12-22: legislatie.just.ro Law 339/2005 and Ordinance 42/2024: HTTP 403, not read"
+   "tried 2026-12-22: legislatie.just.ro Law 339/2005 and Ordinance 42/2024: HTTP 403, not read",
+   "tried 2026-12-23 step 1+2: legislatie.just.ro Law 339/2005 pages (403 earlier), anm.ro RCP read, Mediately special prescription not used"
   ]
  },
  "medication/tramadol/russia": {
@@ -12299,7 +12321,8 @@
   "other": [
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for slovenia unless shown above",
-   "tried 2026-12-22: jazmp.si/pisrs.si drug classification decree: tramadol group not shown"
+   "tried 2026-12-22: jazmp.si/pisrs.si drug classification decree: tramadol group not shown",
+   "tried 2026-12-23 step 1: gov.si JAZMP 2021 tramadol commission paper found, Slovenian entry not readable in snippet"
   ]
  },
  "medication/tramadol/south-africa": {
@@ -12384,7 +12407,8 @@
  },
  "medication/tramadol/switzerland": {
   "official": [
-   "cited on the page as the source: Swissmedic — entering Switzerland with medicinal products (https://www.swissmedic.ch/swissmedic/en/home/news/focus/einreise-in-die-schweiz-mit-medikamenten.html)"
+   "cited on the page as the source: Swissmedic — entering Switzerland with medicinal products (https://www.swissmedic.ch/swissmedic/en/home/news/focus/einreise-in-die-schweiz-mit-medikamenten.html)",
+   "read 2026-12-23: swissmedic.ch entering Switzerland: narcotics 30 days, certificate advised; tramadol not named"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -12409,13 +12433,15 @@
   "other": [
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for taiwan unless shown above",
-   "tried 2026-12-22: eweb.customs.gov.tw (does not resolve), fda.gov.tw and mohw.gov.tw controlled-drug pages read, none name tramadol or pseudoephedrine"
+   "tried 2026-12-22: eweb.customs.gov.tw (does not resolve), fda.gov.tw and mohw.gov.tw controlled-drug pages read, none name tramadol or pseudoephedrine",
+   "tried 2026-12-23 step 1: mohw.gov.tw 2017 tramadol notice read: safety only, no travel rule"
   ]
  },
  "medication/tramadol/thailand": {
   "official": [
    "cited on the page as the source: Thai FDA — guidance for travellers carrying narcotic and psychotropic medicines (https://en.fda.moph.go.th/entrepreneurs-narcotic-drugs-and-psychotropic-substances/category/guidance-for-travelers-under-treatment-carrying-personal-medications-containing-narcotic-drugs-into-/)",
-   "cited on the page as the source: Thai FDA — online permit for travellers (https://permitfortraveler.fda.moph.go.th/nct_permit_main/)"
+   "cited on the page as the source: Thai FDA — online permit for travellers (https://permitfortraveler.fda.moph.go.th/nct_permit_main/)",
+   "read 2026-12-23: Thai FDA traveller guidance v5 (21 Sep 2024): permit IC-2, 90 days, Schedule II-III narcotics / II-IV psychotropics; tramadol not named"
   ],
   "date": "2026-11-16",
   "reliable": [
