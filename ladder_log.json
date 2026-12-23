@@ -5083,7 +5083,8 @@
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for dominican-republic unless shown above",
    "tried 2026-12-22: Law 50-88 text on msp.gob.do: CBD not named",
-   "tried 2026-12-23 step 1/2: Law 50-88 not read for CBD; secondary conflict"
+   "tried 2026-12-23 step 1/2: Law 50-88 not read for CBD; secondary conflict",
+   "tried 2026-12-23 step 2: Law 50-88 does not name CBD; compliance sites only"
   ]
  },
  "medication/cbd-oil/egypt": {
@@ -5500,7 +5501,8 @@
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for luxembourg unless shown above",
    "tried 2026-12-22: legilux.public.lu regulations: list not opened",
-   "tried 2026-12-23 step 2: CMS Luxembourg page read, no CBD paragraph"
+   "tried 2026-12-23 step 2: CMS Luxembourg page read, no CBD paragraph",
+   "tried 2026-12-23 step 2: CMS Luxembourg guide read: medicinal cannabis only"
   ]
  },
  "medication/cbd-oil/malaysia": {
@@ -5562,7 +5564,8 @@
   ],
   "other": [
    "none needed: a source is cited on the page",
-   "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for mauritius unless shown above"
+   "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for mauritius unless shown above",
+   "tried 2026-12-23 step 1/2: MRA customs pages read (tramadol notice only); US advisory general"
   ]
  },
  "medication/cbd-oil/mexico": {
@@ -5597,7 +5600,8 @@
   ],
   "other": [
    "none needed: a source is cited on the page",
-   "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for morocco unless shown above"
+   "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for morocco unless shown above",
+   "tried 2026-12-23 step 2: CMS Morocco guide read: ANRAC authorised cosmetic/supplement use only; no traveller rule"
   ]
  },
  "medication/cbd-oil/netherlands": {
@@ -5615,7 +5619,8 @@
    "tried 2026-12-22: wetten.overheid.nl Opiumwet lists: page loaded without list text, not read",
    "tried 2026-12-22: nvwa.nl/rijksoverheid.nl CBD status: no usable official statement found",
    "tried 2026-12-22: nvwa.nl novel-food pages read: unauthorised novel foods may not be sold; CBD not named",
-   "tried 2026-12-23 step 2: Houthoff factsheet 404, belastingdienst opium page 404 in curl; CMS NL page has no traveller CBD rule; blenheim.nl snippet only"
+   "tried 2026-12-23 step 2: Houthoff factsheet 404, belastingdienst opium page 404 in curl; CMS NL page has no traveller CBD rule; blenheim.nl snippet only",
+   "tried 2026-12-23 step 2: CMS Netherlands guide read: hemp THC 0.2%, no CBD import rule; Houthoff factsheet seen"
   ]
  },
  "medication/cbd-oil/new-zealand": {
@@ -5821,7 +5826,8 @@
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for serbia unless shown above",
    "tried 2026-12-22: alims.gov.rs/paragraf.rs: no list text found",
    "tried 2026-12-23 step 2: CMS Serbia page read, no CBD paragraph",
-   "tried 2026-12-23 step 1/2: CMS Serbia page read, no CBD paragraph"
+   "tried 2026-12-23 step 1/2: CMS Serbia page read, no CBD paragraph",
+   "tried 2026-12-23 step 2: CMS Serbia guide read, no consumer CBD rule; compliance sites only"
   ]
  },
  "medication/cbd-oil/seychelles": {
@@ -10280,7 +10286,8 @@
  "medication/sudafed/estonia": {
   "official": [
    "cited on the page as the source: Tax and Customs Board: prohibited and restricted goods (medicinal products) (https://www.emta.ee/en/private-client/consignments-travel-moving/travel/prohibited-and-restricted-goods)",
-   "cited on the page as the source: State Agency of Medicines: travelling with medicinal products (https://ravimiamet.ee/en/medicines/medicines-across-border/travelling-medicinal-products)"
+   "cited on the page as the source: State Agency of Medicines: travelling with medicinal products (https://ravimiamet.ee/en/medicines/medicines-across-border/travelling-medicinal-products)",
+   "read 2026-12-23: Ravimiamet presentation (tervisekassa.ee PDF) Aug 2024: OTC 10 medicines x 5 packs, prescription as prescribed; pseudoephedrine not named"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -10436,7 +10443,8 @@
  },
  "medication/sudafed/iceland": {
   "official": [
-   "cited on the page as the source: Icelandic Medicines Agency — medicines in luggage and postal shipments (https://www.ima.is/medicinal-products/medicines-in-luggage-and-postal-shipments/)"
+   "cited on the page as the source: Icelandic Medicines Agency — medicines in luggage and postal shipments (https://www.ima.is/medicinal-products/medicines-in-luggage-and-postal-shipments/)",
+   "read 2026-12-23: island.is/en/o/ima travelling with medicines: certificate/prescription, narcotic 30 days, 7 days if obtained abroad; pseudoephedrine not named"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -11847,7 +11855,8 @@
    "tried 2026-12-22: irishstatutebook.ie/hpra.ie search: Schedule 3 entry not confirmed, not read",
    "tried 2026-12-22: HPRA product listings via search only: tramadol prescription medicine, no controlled-drug list read",
    "tried 2026-12-23 step 1: gov.ie Schengen controlled-drug page (403 to curl): visitors from non-Schengen up to 3 months of prescription medicines per search; tramadol schedule not stated",
-   "tried 2026-12-23 step 1: gov.ie page Wayback copy empty"
+   "tried 2026-12-23 step 1: gov.ie page Wayback copy empty",
+   "tried 2026-12-23 step 1: gov.ie Schengen page not archived; HPRA search snippet: Article 75 certificate 30 days; tramadol not named"
   ]
  },
  "medication/tramadol/israel": {
@@ -11942,7 +11951,8 @@
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for kenya unless shown above",
    "tried 2026-12-22: kenyalaw.org Narcotics Act: cannabis listed, CBD not named",
    "tried 2026-12-22: kenyalaw.org and pharmacyboardkenya.org pages returned empty/HTML shell to curl",
-   "tried 2026-12-23 step 1/2: PPB poisons list not read for tramadol"
+   "tried 2026-12-23 step 1/2: PPB poisons list not read for tramadol",
+   "tried 2026-12-23 step 1: PPB traveller page not found"
   ]
  },
  "medication/tramadol/kuwait": {
@@ -12134,7 +12144,8 @@
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for morocco unless shown above",
    "tried 2026-12-22: douane.gov.ma personal-medication rule read: prescription plus sworn undertaking, narcotics prohibited; tramadol not named",
-   "tried 2026-12-23 step 1/2: only travel sites, no Moroccan official text"
+   "tried 2026-12-23 step 1/2: only travel sites, no Moroccan official text",
+   "tried 2026-12-23 step 1/2: no ministry or ADII page found; sources conflict"
   ]
  },
  "medication/tramadol/netherlands": {
@@ -18576,7 +18587,8 @@
   "other": [
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for cambodia unless shown above",
    "tried 2026-12-22: moh.gov.kh law pages: no CBD text",
-   "tried 2026-12-23 step 1/2: only compliance sites; no official customs text"
+   "tried 2026-12-23 step 1/2: only compliance sites; no official customs text",
+   "tried 2026-12-23 step 2: WTO/Cambodia trade portal pages name Table I narcotics, CBD not confirmed"
   ],
   "date": "2026-12-22"
  },
