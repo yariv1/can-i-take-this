@@ -5798,7 +5798,8 @@
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for saudi-arabia unless shown above",
    "tried 2026-12-22: sfda.gov.sa Schedules KSA PDF: secure connection failed, not read",
-   "tried 2026-12-22: SFDA 2026 Gazette schedule PDF (names CBD per search summary): secure connection failed, not read"
+   "tried 2026-12-22: SFDA 2026 Gazette schedule PDF (names CBD per search summary): secure connection failed, not read",
+   "tried 2026-12-23 step 1: sfda.gov.sa prohibited-ingredients page not reachable by curl; step 2 search found only commercial sites"
   ]
  },
  "medication/cbd-oil/serbia": {
@@ -5910,6 +5911,9 @@
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for south-korea unless shown above",
    "tried 2026-12-22: customs.go.kr and mfds.go.kr search: no page naming pseudoephedrine or tramadol for travellers",
    "tried 2026-12-22: mfds.go.kr/mofa.go.kr medicine permit pages: CBD not named"
+  ],
+  "unofficial": [
+   "read 2026-12-23: Asia Business Daily quoting MFDS 10 Jun 2025: CBD from excluded parts still narcotic"
   ]
  },
  "medication/cbd-oil/spain": {
@@ -6021,7 +6025,8 @@
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for turkey unless shown above",
    "tried 2026-12-23 step 2: WebSearch; mondaq law-firm article on 2025-26 cannabis regulation found, not yet read; other results travel sites that conflict",
-   "tried 2026-12-23 step 2: read mondaq.com (Ozbilen Aykut) note on 2026 cannabis regulation; it covers cultivation and products but gives no traveller CBD rule; still on global card"
+   "tried 2026-12-23 step 2: read mondaq.com (Ozbilen Aykut) note on 2026 cannabis regulation; it covers cultivation and products but gives no traveller CBD rule; still on global card",
+   "tried 2026-12-23 step 2: searched law firms; Mondaq regulation article read, no traveller rule"
   ]
  },
  "medication/cbd-oil/ukraine": {
@@ -10770,7 +10775,8 @@
    "tried 2026-12-22: wetten.overheid.nl Opiumwet lists: page loaded without list text, not read",
    "tried 2026-12-22: nvwa.nl/rijksoverheid.nl CBD status: no usable official statement found",
    "tried 2026-12-22: geneesmiddeleninformatiebank.nl: Aerinaze prescription-only; Sudafed entry not found",
-   "tried 2026-12-23 step 1/2: test-aankoop says no pseudoephedrine medicines on Dutch market, unofficial and undated; not used"
+   "tried 2026-12-23 step 1/2: test-aankoop says no pseudoephedrine medicines on Dutch market, unofficial and undated; not used",
+   "tried 2026-12-23 step 1: government.nl medication page read; Opium Act generic, pseudoephedrine not named"
   ]
  },
  "medication/sudafed/new-zealand": {
@@ -10790,7 +10796,8 @@
  "medication/sudafed/norway": {
   "official": [
    "cited on the page as the source: Norwegian Medical Products Agency — bringing medicines into Norway by travel (https://www.dmp.no/en/manufacturing-import-and-retailing-of-medicines/importing-medicines-for-personal-use/bringing-medicines-into-norway-by-travel)",
-   "cited on the page as the source: Norwegian Customs — travelling with medicines (https://www.toll.no/en/goods/medicines-and-supplements/travelling-with-medicines)"
+   "cited on the page as the source: Norwegian Customs — travelling with medicines (https://www.toll.no/en/goods/medicines-and-supplements/travelling-with-medicines)",
+   "read 2026-12-23: dmp.no bringing medicines by travel: EEA 1 year, non-EEA 3 months, narcotics stricter; pseudoephedrine not named"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -11363,7 +11370,8 @@
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for belgium unless shown above",
    "tried 2026-12-22: afmps.be annex IV PDFs: not opened",
-   "tried 2026-12-23 step 1+2: fagg-afmps.be/test-achats travel guidance read in search: Belgian residents only, tramadol not named"
+   "tried 2026-12-23 step 1+2: fagg-afmps.be/test-achats travel guidance read in search: Belgian residents only, tramadol not named",
+   "tried 2026-12-23 step 1: fagg-afmps.be page read, no tramadol line"
   ]
  },
  "medication/tramadol/brazil": {
@@ -11529,7 +11537,8 @@
  },
  "medication/tramadol/czechia": {
   "official": [
-   "cited on the page as the source: Czech Customs Administration — import, export and transit of addictive substances and medicines (https://celnisprava.gov.cz/cz/dalsi-kompetence/informace-pro-fyzicke-osoby/Stranky/dovoz-vyvoz-a-pruvoz-navykovych-latek-a-leku.aspx)"
+   "cited on the page as the source: Czech Customs Administration — import, export and transit of addictive substances and medicines (https://celnisprava.gov.cz/cz/dalsi-kompetence/informace-pro-fyzicke-osoby/Stranky/dovoz-vyvoz-a-pruvoz-navykovych-latek-a-leku.aspx)",
+   "read 2026-12-23: mzv.gov.cz travelling with medication: personal quantity, doctor letter; tramadol not named"
   ],
   "date": "2026-11-16",
   "reliable": [
