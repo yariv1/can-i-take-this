@@ -10082,7 +10082,8 @@
  },
  "medication/sudafed/chile": {
   "official": [
-   "cited on the page as the source: ISP Chile — guide to bringing medicines into Chile in luggage (https://www.ispch.gob.cl/anamed/importacion-y-exportacion/guia-para-ingresar-medicamentos-a-chile-en-el-equipaje/)"
+   "cited on the page as the source: ISP Chile — guide to bringing medicines into Chile in luggage (https://www.ispch.gob.cl/anamed/importacion-y-exportacion/guia-para-ingresar-medicamentos-a-chile-en-el-equipaje/)",
+   "read 2026-12-23 (Wayback copy): ispch.gob.cl guia equipaje: prescription for personal use; pseudoephedrine not named"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -10257,7 +10258,8 @@
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for egypt unless shown above",
    "tried 2026-12-22: edaegypt.gov.eg 2026 schedule decrees: not opened",
-   "tried 2026-12-23 step 1: edaegypt.gov.eg pseudoephedrine dispensing guideline PDF downloaded but Arabic text garbled in pdftotext; goodsacrossborders says pharmacy-only (not used)"
+   "tried 2026-12-23 step 1: edaegypt.gov.eg pseudoephedrine dispensing guideline PDF downloaded but Arabic text garbled in pdftotext; goodsacrossborders says pharmacy-only (not used)",
+   "tried 2026-12-23 step 1: EDA guideline EDREX:GL.CIP.004 (dispensing instructions for pseudoephedrine) opened; Arabic text not extractable from PDF"
   ]
  },
  "medication/sudafed/estonia": {
@@ -10807,7 +10809,8 @@
  },
  "medication/sudafed/oman": {
   "official": [
-   "cited on the page as the source: INCB — Oman: regulations for travellers carrying medicines with controlled substances (submitted by the government) (https://www.incb.org/documents/Travellers/files/OMA_ENG_2016.pdf)"
+   "cited on the page as the source: INCB — Oman: regulations for travellers carrying medicines with controlled substances (submitted by the government) (https://www.incb.org/documents/Travellers/files/OMA_ENG_2016.pdf)",
+   "read 2026-12-23 (Wayback copy): moh.gov.om medications-travel: same rule; pseudoephedrine not named"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -10901,7 +10904,8 @@
  },
  "medication/sudafed/qatar": {
   "official": [
-   "cited on the page as the source: Qatar Hukoomi — MOPH electronic system for controlled medicines for travellers (https://hukoomi.gov.qa/en/News/MOPH-Launches-Electronic-System-for-Controlled-Medicines-for-Travelers)"
+   "cited on the page as the source: Qatar Hukoomi — MOPH electronic system for controlled medicines for travellers (https://hukoomi.gov.qa/en/News/MOPH-Launches-Electronic-System-for-Controlled-Medicines-for-Travelers)",
+   "read 2026-12-23 (Wayback copy): fli.moph.gov.qa GuideEn.pdf: 140 controlled medicines list (tramadol listed, pseudoephedrine not listed); 10/60 day limits"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -11412,7 +11416,8 @@
  },
  "medication/tramadol/chile": {
   "official": [
-   "cited on the page as the source: ISP Chile — guide to bringing medicines into Chile in luggage (https://www.ispch.gob.cl/anamed/importacion-y-exportacion/guia-para-ingresar-medicamentos-a-chile-en-el-equipaje/)"
+   "cited on the page as the source: ISP Chile — guide to bringing medicines into Chile in luggage (https://www.ispch.gob.cl/anamed/importacion-y-exportacion/guia-para-ingresar-medicamentos-a-chile-en-el-equipaje/)",
+   "read 2026-12-23 (Wayback copy): ispch.gob.cl guia equipaje: prescription <6 months, dose/duration; tramadol not named"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -11808,7 +11813,8 @@
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for ireland unless shown above",
    "tried 2026-12-22: irishstatutebook.ie/hpra.ie search: Schedule 3 entry not confirmed, not read",
    "tried 2026-12-22: HPRA product listings via search only: tramadol prescription medicine, no controlled-drug list read",
-   "tried 2026-12-23 step 1: gov.ie Schengen controlled-drug page (403 to curl): visitors from non-Schengen up to 3 months of prescription medicines per search; tramadol schedule not stated"
+   "tried 2026-12-23 step 1: gov.ie Schengen controlled-drug page (403 to curl): visitors from non-Schengen up to 3 months of prescription medicines per search; tramadol schedule not stated",
+   "tried 2026-12-23 step 1: gov.ie page Wayback copy empty"
   ]
  },
  "medication/tramadol/israel": {
@@ -12146,7 +12152,8 @@
  },
  "medication/tramadol/oman": {
   "official": [
-   "cited on the page as the source: INCB — Oman: regulations for travellers carrying medicines with controlled substances (submitted by the government) (https://www.incb.org/documents/Travellers/files/OMA_ENG_2016.pdf)"
+   "cited on the page as the source: INCB — Oman: regulations for travellers carrying medicines with controlled substances (submitted by the government) (https://www.incb.org/documents/Travellers/files/OMA_ENG_2016.pdf)",
+   "read 2026-12-23 (Wayback copy): moh.gov.om medications-travel: controlled substances report+prescription, one month; non-controlled 3 months; drug not named"
   ],
   "date": "2026-11-16",
   "reliable": [
