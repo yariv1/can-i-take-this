@@ -4997,7 +4997,8 @@
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for croatia unless shown above",
    "tried 2026-12-22: halmed.hr/narodne-novine: only product leaflets found, no list",
-   "tried 2026-12-23 step 2: law firm/Mondaq pieces cover medicinal cannabis, no consumer CBD import rule"
+   "tried 2026-12-23 step 2: law firm/Mondaq pieces cover medicinal cannabis, no consumer CBD import rule",
+   "tried 2026-12-23 step 1/2: NN 39/2019 covers cultivation; no traveller rule"
   ]
  },
  "medication/cbd-oil/cuba": {
@@ -5195,7 +5196,8 @@
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for georgia unless shown above",
    "tried 2026-12-22: matsne.gov.ge narcotics law: CBD not named",
-   "tried 2026-12-23 step 2: only compliance/marketing sites found"
+   "tried 2026-12-23 step 2: only compliance/marketing sites found",
+   "tried 2026-12-23 step 2: OC Media and Constitutional Court cover consumption, not CBD products for travellers"
   ]
  },
  "medication/cbd-oil/germany": {
@@ -5961,7 +5963,8 @@
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for sri-lanka unless shown above",
    "tried 2026-12-22: nmra.gov.lk controlled substances and personal medicines pages: CBD not named",
-   "tried 2026-12-23 step 2: only a compliance site found"
+   "tried 2026-12-23 step 2: only a compliance site found",
+   "tried 2026-12-23 step 1/2: customs.gov.lk lists detections only; Thai embassy advisory cannabis general; compliance sites"
   ]
  },
  "medication/cbd-oil/sweden": {
@@ -10286,7 +10289,8 @@
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for egypt unless shown above",
    "tried 2026-12-22: edaegypt.gov.eg 2026 schedule decrees: not opened",
    "tried 2026-12-23 step 1: edaegypt.gov.eg pseudoephedrine dispensing guideline PDF downloaded but Arabic text garbled in pdftotext; goodsacrossborders says pharmacy-only (not used)",
-   "tried 2026-12-23 step 1: EDA guideline EDREX:GL.CIP.004 (dispensing instructions for pseudoephedrine) opened; Arabic text not extractable from PDF"
+   "tried 2026-12-23 step 1: EDA guideline EDREX:GL.CIP.004 (dispensing instructions for pseudoephedrine) opened; Arabic text not extractable from PDF",
+   "tried 2026-12-23 step 1: EDA alert page read: about medicines leaving Egypt, not arrivals"
   ]
  },
  "medication/sudafed/estonia": {
@@ -10325,7 +10329,8 @@
  },
  "medication/sudafed/fiji": {
   "official": [
-   "cited on the page as the source: Fiji Ministry of Health — guidelines for import of medicinal products (travellers) (https://www.health.gov.fj/wp-content/uploads/2024/05/Import-Permit-Guidelines-240305.pdf)"
+   "cited on the page as the source: Fiji Ministry of Health — guidelines for import of medicinal products (travellers) (https://www.health.gov.fj/wp-content/uploads/2024/05/Import-Permit-Guidelines-240305.pdf)",
+   "read 2026-12-23: FRCS FAQ: prescription, check FPBS; pseudoephedrine not named"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -10557,7 +10562,8 @@
  "medication/sudafed/jamaica": {
   "official": [
    "cited on the page as the source: Jamaica Customs Agency — importing personal medical devices or medications (https://jca.gov.jm/faq/what-is-the-procedure-for-importing-personal-medical-device-or-medications/)",
-   "cited on the page as the source: Ministry of Foreign Affairs and Foreign Trade — importation of prescription drugs (2016) (https://mfaft.gov.jm/site/importation-of-prescription-drugs/)"
+   "cited on the page as the source: Ministry of Foreign Affairs and Foreign Trade — importation of prescription drugs (2016) (https://mfaft.gov.jm/site/importation-of-prescription-drugs/)",
+   "read 2026-12-23: Jamaican embassy Brussels page: prescription copy, containers, letter; narcotics permit; pseudoephedrine not named"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -10598,6 +10604,9 @@
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for jordan unless shown above",
    "tried 2026-12-23 step 1/2: jfda PDF unreachable by curl; Jordan Times Cloudflare-blocked",
    "tried 2026-12-23 step 1: jfda.jo pseudoephedrine PDF not archived/reachable; Jordan Times Cloudflare"
+  ],
+  "unofficial": [
+   "read 2026-12-23: Jordan News 25 Jul 2022 quoting JFDA DG: 3 months personal use, prescription; pseudoephedrine not named"
   ]
  },
  "medication/sudafed/kenya": {
@@ -10665,7 +10674,8 @@
  },
  "medication/sudafed/lithuania": {
   "official": [
-   "cited on the page as the source: Lithuanian Customs — medicines on a journey (https://lrmuitine.lt/web/guest/keleiviams/vaistai)"
+   "cited on the page as the source: Lithuanian Customs — medicines on a journey (https://lrmuitine.lt/web/guest/keleiviams/vaistai)",
+   "read 2026-12-23: Lithuanian Customs medicine page (Wayback): certificate, 10 packages/month without; narcotic limits; pseudoephedrine not named"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -10894,7 +10904,8 @@
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for peru unless shown above",
    "tried 2026-12-22: digemid.minsa.gob.pe controlled-substances PDF: HTTP 403, not read",
    "tried 2026-12-23 step 1: digemid.minsa.gob.pe alerts on pseudoephedrine safety; no sale condition stated",
-   "tried 2026-12-23 step 1: DIGEMID consideraciones PDF not readable by curl"
+   "tried 2026-12-23 step 1: DIGEMID consideraciones PDF not readable by curl",
+   "tried 2026-12-23 step 1: DIGEMID Consideraciones 2026 snippet only; pseudoephedrine precursor in law, no traveller text read"
   ]
  },
  "medication/sudafed/philippines": {
@@ -11046,7 +11057,8 @@
   "other": [
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for seychelles unless shown above",
-   "tried 2026-12-23 step 1: src.gov.sc Customs Instructions for Passengers PDF read, no medicine paragraph"
+   "tried 2026-12-23 step 1: src.gov.sc Customs Instructions for Passengers PDF read, no medicine paragraph",
+   "tried 2026-12-23 step 1: SRC passenger brochure read, no medicine rule"
   ]
  },
  "medication/sudafed/singapore": {
@@ -11681,7 +11693,8 @@
  },
  "medication/tramadol/fiji": {
   "official": [
-   "cited on the page as the source: Fiji Ministry of Health — guidelines for import of medicinal products (travellers) (https://www.health.gov.fj/wp-content/uploads/2024/05/Import-Permit-Guidelines-240305.pdf)"
+   "cited on the page as the source: Fiji Ministry of Health — guidelines for import of medicinal products (travellers) (https://www.health.gov.fj/wp-content/uploads/2024/05/Import-Permit-Guidelines-240305.pdf)",
+   "read 2026-12-23: FRCS FAQ: prescription, check FPBS; tramadol not named"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -11916,7 +11929,8 @@
  "medication/tramadol/jamaica": {
   "official": [
    "cited on the page as the source: Jamaica Customs Agency — importing personal medical devices or medications (https://jca.gov.jm/faq/what-is-the-procedure-for-importing-personal-medical-device-or-medications/)",
-   "cited on the page as the source: Ministry of Foreign Affairs and Foreign Trade — importation of prescription drugs (2016) (https://mfaft.gov.jm/site/importation-of-prescription-drugs/)"
+   "cited on the page as the source: Ministry of Foreign Affairs and Foreign Trade — importation of prescription drugs (2016) (https://mfaft.gov.jm/site/importation-of-prescription-drugs/)",
+   "read 2026-12-23: same page: narcotic prescriptions need MOH special permit; tramadol not named"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -12415,7 +12429,8 @@
   ],
   "other": [
    "none needed: a source is cited on the page",
-   "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for seychelles unless shown above"
+   "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for seychelles unless shown above",
+   "tried 2026-12-23 step 1: SRC passenger brochure read, no medicine rule"
   ]
  },
  "medication/tramadol/singapore": {
