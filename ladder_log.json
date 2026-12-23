@@ -10438,7 +10438,8 @@
  },
  "medication/sudafed/hungary": {
   "official": [
-   "cited on the page as the source: Hungary OGYÉI — travelling with medicine (https://ogyei.gov.hu/travelling_with_medicine)"
+   "cited on the page as the source: Hungary OGYÉI — travelling with medicine (https://ogyei.gov.hu/travelling_with_medicine)",
+   "read 2026-12-23: OGYEI travelling with medicine (Wayback): non-controlled need nothing; narcotic 3 days GP / 90 days official; pseudoephedrine not named"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -10722,7 +10723,8 @@
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for malaysia unless shown above",
    "tried 2026-12-22: npra.gov.my and pharmacy.moh.gov.my search (Poisons Act): npra.gov.my connection failed, not read",
    "tried 2026-12-22: Dangerous Drugs Act 1952 (cannabis incl. extracts) via pharmacy.moh.gov.my search only, not read; NPRA connection failed",
-   "tried 2026-12-23 step 1+2: pharmacy.moh.gov.my traveller guide and control list timed out in curl (not read); search shows pseudoephedrine listed as poison under Poisons Act 1952; no unofficial page read yet"
+   "tried 2026-12-23 step 1+2: pharmacy.moh.gov.my traveller guide and control list timed out in curl (not read); search shows pseudoephedrine listed as poison under Poisons Act 1952; no unofficial page read yet",
+   "tried 2026-12-23 step 1: pharmacy.moh.gov.my FAQ returns navigation only"
   ]
  },
  "medication/sudafed/maldives": {
@@ -11426,7 +11428,8 @@
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for belgium unless shown above",
    "tried 2026-12-22: afmps.be annex IV PDFs: not opened",
    "tried 2026-12-23 step 1+2: fagg-afmps.be/test-achats travel guidance read in search: Belgian residents only, tramadol not named",
-   "tried 2026-12-23 step 1: fagg-afmps.be page read, no tramadol line"
+   "tried 2026-12-23 step 1: fagg-afmps.be page read, no tramadol line",
+   "tried 2026-12-23 step 1: AFMPS page behind captcha; Test-Achats (consumer group) says Schengen form 20 working days"
   ]
  },
  "medication/tramadol/brazil": {
@@ -11459,7 +11462,8 @@
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for bulgaria unless shown above",
    "tried 2026-12-22: lex.bg/mh.government.bg classification ordinance: sources disagree on list, not used",
    "tried 2026-12-22: customs.bg did not answer in curl or the browser pane, Wayback 404; search summary only (narcotic medicines 30 days for foreign visitors, tramadol combinations up to 50 mg per unit exempt from import permit since 16 Oct 2023)",
-   "tried 2026-12-23 step 1: mfa.bg medications guide read (residents travelling abroad only); bda.bg law PDFs do not name tramadol"
+   "tried 2026-12-23 step 1: mfa.bg medications guide read (residents travelling abroad only); bda.bg law PDFs do not name tramadol",
+   "tried 2026-12-23 step 1: customs.bg page not archived; MFA PDFs are for Bulgarians travelling abroad"
   ]
  },
  "medication/tramadol/canada": {
@@ -11573,7 +11577,8 @@
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for cuba unless shown above",
    "tried 2026-12-22: no Cuban health ministry CBD text found",
    "tried 2026-12-23 step 1: Manual del Viajero read, tramadol not named",
-   "tried 2026-12-23 step 2: directoriocubano.info page loaded, no tramadol line"
+   "tried 2026-12-23 step 2: directoriocubano.info page loaded, no tramadol line",
+   "tried 2026-12-23 step 1/2: Aduana pages via news sites only; MINSAP permit mentioned"
   ]
  },
  "medication/tramadol/cyprus": {
@@ -11688,7 +11693,8 @@
   "other": [
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for ethiopia unless shown above",
-   "tried 2026-12-23 step 1/2: EFDA directive 1121 and Addis Fortune read: no visitor rule or tramadol schedule"
+   "tried 2026-12-23 step 1/2: EFDA directive 1121 and Addis Fortune read: no visitor rule or tramadol schedule",
+   "tried 2026-12-23 step 1: EFDA directive PDF 1121/2025 returned header only; Addis Fortune report 3-month supply unread"
   ]
  },
  "medication/tramadol/fiji": {
@@ -11807,7 +11813,8 @@
  },
  "medication/tramadol/hungary": {
   "official": [
-   "cited on the page as the source: Hungary OGYÉI — travelling with medicine (https://ogyei.gov.hu/travelling_with_medicine)"
+   "cited on the page as the source: Hungary OGYÉI — travelling with medicine (https://ogyei.gov.hu/travelling_with_medicine)",
+   "read 2026-12-23: same OGYEI page; tramadol not named"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -11986,7 +11993,8 @@
    "tried 2026-12-22: kenyalaw.org Narcotics Act: cannabis listed, CBD not named",
    "tried 2026-12-22: kenyalaw.org and pharmacyboardkenya.org pages returned empty/HTML shell to curl",
    "tried 2026-12-23 step 1/2: PPB poisons list not read for tramadol",
-   "tried 2026-12-23 step 1: PPB traveller page not found"
+   "tried 2026-12-23 step 1: PPB traveller page not found",
+   "tried 2026-12-23 step 1: KRA passenger handbook text not read; PPB traveller page not found"
   ]
  },
  "medication/tramadol/kuwait": {
@@ -12095,7 +12103,8 @@
    "tried 2026-12-22: npra.gov.my and pharmacy.moh.gov.my search (Poisons Act): npra.gov.my connection failed, not read",
    "tried 2026-12-22: Dangerous Drugs Act 1952 (cannabis incl. extracts) via pharmacy.moh.gov.my search only, not read; NPRA connection failed",
    "tried 2026-12-23 step 1/2: Poisons Act group B per consumer group; pharmacy.moh.gov.my unreachable",
-   "tried 2026-12-23 step 1: pharmacy.moh.gov.my FAQ Wayback copy loaded without readable answer text"
+   "tried 2026-12-23 step 1: pharmacy.moh.gov.my FAQ Wayback copy loaded without readable answer text",
+   "tried 2026-12-23 step 1: pharmacy.moh.gov.my FAQ returns navigation only; secondary: 1 month supply"
   ]
  },
  "medication/tramadol/maldives": {
@@ -12368,7 +12377,8 @@
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for romania unless shown above",
    "tried 2026-12-22: legislatie.just.ro Law 339/2005 and Ordinance 42/2024: HTTP 403, not read",
    "tried 2026-12-23 step 1+2: legislatie.just.ro Law 339/2005 pages (403 earlier), anm.ro RCP read, Mediately special prescription not used",
-   "tried 2026-12-23 step 1/2: no ANMDMR traveller page found; Order 4965/2024 lists tramadol medicines as narcotic/psychotropic (economica.net snippet, not read)"
+   "tried 2026-12-23 step 1/2: no ANMDMR traveller page found; Order 4965/2024 lists tramadol medicines as narcotic/psychotropic (economica.net snippet, not read)",
+   "tried 2026-12-23 step 1: no ANM traveller page found"
   ]
  },
  "medication/tramadol/russia": {
@@ -12464,7 +12474,8 @@
  },
  "medication/tramadol/slovenia": {
   "official": [
-   "cited on the page as the source: Slovenia Financial Administration — import of medications (https://www.fu.gov.si/en/life_events_individuals/import_of_medications)"
+   "cited on the page as the source: Slovenia Financial Administration — import of medications (https://www.fu.gov.si/en/life_events_individuals/import_of_medications)",
+   "read 2026-12-23: fu.gov.si import of medications: 3 weeks acute / 3 months chronic; tramadol not named"
   ],
   "date": "2026-11-16",
   "reliable": [
