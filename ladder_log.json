@@ -10639,6 +10639,9 @@
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for kuwait unless shown above",
    "tried 2026-12-22: moh.gov.kw search: no tramadol rule; INCB filing read (no drug named)",
    "tried 2026-12-22: customs.gov.kw Law 10/2003 and moh.gov.kw: CBD not named"
+  ],
+  "unofficial": [
+   "read 2026-12-24: Arab Times 21 Dec 2025 (Wayback) on resolution 302/2025: 15 days narcotic, 1 month psychotropic, certified prescription; pseudoephedrine not named"
   ]
  },
  "medication/sudafed/latvia": {
@@ -10759,7 +10762,8 @@
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for malta unless shown above",
    "tried 2026-12-22: legislation.mt S.L.31.18 via search summary only, not read",
    "tried 2026-12-23 step 1: medicinesauthority.gov.mt travellingmedicines read: Schengen certificate for narcotics only; pseudoephedrine not named",
-   "tried 2026-12-23 step 1: Medicines Authority travelling page read: Schengen certificate only, no drug rule"
+   "tried 2026-12-23 step 1: Medicines Authority travelling page read: Schengen certificate only, no drug rule",
+   "tried 2026-12-24 step 1: Medicines Authority page covers Schengen certificate for residents leaving only"
   ]
  },
  "medication/sudafed/mauritius": {
@@ -10820,7 +10824,8 @@
    "tried 2026-12-22: nvwa.nl/rijksoverheid.nl CBD status: no usable official statement found",
    "tried 2026-12-22: geneesmiddeleninformatiebank.nl: Aerinaze prescription-only; Sudafed entry not found",
    "tried 2026-12-23 step 1/2: test-aankoop says no pseudoephedrine medicines on Dutch market, unofficial and undated; not used",
-   "tried 2026-12-23 step 1: government.nl medication page read; Opium Act generic, pseudoephedrine not named"
+   "tried 2026-12-23 step 1: government.nl medication page read; Opium Act generic, pseudoephedrine not named",
+   "tried 2026-12-24 step 1: government.nl page is for people leaving the Netherlands; belastingdienst page 404"
   ]
  },
  "medication/sudafed/new-zealand": {
@@ -11029,12 +11034,14 @@
    "tried 2026-12-22: SFDA 2026 Gazette schedule PDF (names CBD per search summary): secure connection failed, not read",
    "tried 2026-12-23 step 1: sfda.gov.sa controlled-medicine permit news found; pseudoephedrine not named",
    "tried 2026-12-23 step 1: SFDA safety notes only, no dispensing class read",
-   "tried 2026-12-23 step 1: SFDA news 19049 not archived; clearance via cds.sfda.gov.sa for listed medicines per search"
+   "tried 2026-12-23 step 1: SFDA news 19049 not archived; clearance via cds.sfda.gov.sa for listed medicines per search",
+   "tried 2026-12-24 step 1: sfda.gov.sa closed connection, Wayback empty; SFDA clearance for narcotic/psychotropic medicines (Nov 2025) known from search only"
   ]
  },
  "medication/sudafed/serbia": {
   "official": [
-   "cited on the page as the source: Serbian Customs Administration — useful information for passengers (medicines) (https://www.carina.rs/en/passengers/passenger-custom-clerance/useful-information-for-passengers.html)"
+   "cited on the page as the source: Serbian Customs Administration — useful information for passengers (medicines) (https://www.carina.rs/en/passengers/passenger-custom-clerance/useful-information-for-passengers.html)",
+   "read 2026-12-24: carina.rs useful information: 15 days no opinion; up to 6 months ministry approval; pseudoephedrine not named"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -11583,7 +11590,8 @@
  },
  "medication/tramadol/cyprus": {
   "official": [
-   "cited on the page as the source: Cyprus Pharmaceutical Services — narcotics and psychotropics (visitor permits) (https://www.moh.gov.cy/moh/phs/phs.nsf/drugsphych_en/drugsphych_en)"
+   "cited on the page as the source: Cyprus Pharmaceutical Services — narcotics and psychotropics (visitor permits) (https://www.moh.gov.cy/moh/phs/phs.nsf/drugsphych_en/drugsphych_en)",
+   "read 2026-12-24: mof.gov.cy customs: controlled pharmaceuticals prohibited; tramadol not named"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -11794,7 +11802,8 @@
    "tried 2026-12-22: eof.gr script-only; gov.uk Greece health: carry doctor letter, EOF clearance@eof.gr, tramadol not named; is-this-legal.com rejected as unverifiable",
    "tried 2026-12-23 step 1+2: mediately.co lists Tramal under Table D of Law 3459/06 (commercial database, not read)",
    "tried 2026-12-23 step 1/2: EOF/UNODC search: Law 3459/2006; tramadol schedule not read",
-   "tried 2026-12-23 step 1/2: eof.gr not found by search; UK FCDO lists clearance@eof.gr contact only"
+   "tried 2026-12-23 step 1/2: eof.gr not found by search; UK FCDO lists clearance@eof.gr contact only",
+   "tried 2026-12-24 step 1/2: no EOF page read; embassy/gov.uk pages only secondary"
   ]
  },
  "medication/tramadol/hong-kong": {
@@ -11881,7 +11890,8 @@
  },
  "medication/tramadol/ireland": {
   "official": [
-   "cited on the page as the source: Ireland Department of Health — travelling into Ireland with narcotics and psychotropic substances (https://www.gov.ie/en/department-of-health/services/travelling-into-ireland-from-schengen-countries-with-prescribed-narcotics-andor-psychotropic-substances/)"
+   "cited on the page as the source: Ireland Department of Health — travelling into Ireland with narcotics and psychotropic substances (https://www.gov.ie/en/department-of-health/services/travelling-into-ireland-from-schengen-countries-with-prescribed-narcotics-andor-psychotropic-substances/)",
+   "read 2026-12-24: gov.ie (Wayback) Article 75 for Schengen residents; non-Schengen 3 months; tramadol not named"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -12189,7 +12199,8 @@
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for morocco unless shown above",
    "tried 2026-12-22: douane.gov.ma personal-medication rule read: prescription plus sworn undertaking, narcotics prohibited; tramadol not named",
    "tried 2026-12-23 step 1/2: only travel sites, no Moroccan official text",
-   "tried 2026-12-23 step 1/2: no ministry or ADII page found; sources conflict"
+   "tried 2026-12-23 step 1/2: no ministry or ADII page found; sources conflict",
+   "tried 2026-12-24 step 1/2: only bladi.net/travel-site summaries, not read in full"
   ]
  },
  "medication/tramadol/netherlands": {
@@ -12395,7 +12406,8 @@
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for russia unless shown above",
    "tried 2026-12-22: government.ru Decree 681 list: not read in full",
    "tried 2026-12-22: pravo.gov.ru Decree 681: pseudoephedrine 10% or more in List IV per search summary, page not read",
-   "tried 2026-12-23 step 2: t-j.ru and FTS summary seen in search; not read as source"
+   "tried 2026-12-23 step 2: t-j.ru and FTS summary seen in search; not read as source",
+   "tried 2026-12-24 step 1: kdmid.ru PDF unreadable text; reform.news item is about Belarus"
   ]
  },
  "medication/tramadol/saudi-arabia": {
