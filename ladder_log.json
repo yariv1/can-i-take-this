@@ -5952,7 +5952,8 @@
   "other": [
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for sri-lanka unless shown above",
-   "tried 2026-12-22: nmra.gov.lk controlled substances and personal medicines pages: CBD not named"
+   "tried 2026-12-22: nmra.gov.lk controlled substances and personal medicines pages: CBD not named",
+   "tried 2026-12-23 step 2: only a compliance site found"
   ]
  },
  "medication/cbd-oil/sweden": {
@@ -10023,7 +10024,8 @@
   ],
   "other": [
    "none needed: a source is cited on the page",
-   "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for bahrain unless shown above"
+   "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for bahrain unless shown above",
+   "tried 2026-12-23 step 1/2: no NHRA traveller page found; only dispensing circulars and law-firm summary"
   ]
  },
  "medication/sudafed/belgium": {
@@ -10057,7 +10059,8 @@
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for brazil unless shown above",
    "tried 2026-12-22: anvisa Portaria 344 PDFs: HTTP 522/403, not read",
    "tried 2026-12-22: Anvisa RDC 999/2025 read: pseudoephedrine in the precursor list F3/D2 (Federal Police control of trade); text gives no traveller rule",
-   "tried 2026-12-23 step 1: anvisa RDC lists searched, pseudoephedrine not found in results"
+   "tried 2026-12-23 step 1: anvisa RDC lists searched, pseudoephedrine not found in results",
+   "tried 2026-12-23 step 1: Receita/Anvisa pages found, no pseudoephedrine line read"
   ]
  },
  "medication/sudafed/bulgaria": {
@@ -10531,7 +10534,8 @@
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for italy unless shown above",
    "tried 2026-12-22: aifa.gov.it: pseudoephedrine medicines generally C-bis without prescription per older bulletin; no current Sudafed class read",
    "tried 2026-12-23 step 1+2: aifa.gov.it notices; altroconsumo says many OTC, Aerinaze/Naristar need repeatable prescription; no Sudafed entry",
-   "tried 2026-12-23 step 1: aifa.gov.it pseudoephedrine notes (safety only), SOP status not stated"
+   "tried 2026-12-23 step 1: aifa.gov.it pseudoephedrine notes (safety only), SOP status not stated",
+   "tried 2026-12-23 step 1: salute.gov.it page returns only a script shell; Swiss pages not Italian rules"
   ]
  },
  "medication/sudafed/jamaica": {
@@ -10576,7 +10580,8 @@
   "other": [
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for jordan unless shown above",
-   "tried 2026-12-23 step 1/2: jfda PDF unreachable by curl; Jordan Times Cloudflare-blocked"
+   "tried 2026-12-23 step 1/2: jfda PDF unreachable by curl; Jordan Times Cloudflare-blocked",
+   "tried 2026-12-23 step 1: jfda.jo pseudoephedrine PDF not archived/reachable; Jordan Times Cloudflare"
   ]
  },
  "medication/sudafed/kenya": {
@@ -10990,7 +10995,8 @@
    "tried 2026-12-22: sfda.gov.sa Schedules KSA PDF: secure connection failed, not read",
    "tried 2026-12-22: SFDA 2026 Gazette schedule PDF (names CBD per search summary): secure connection failed, not read",
    "tried 2026-12-23 step 1: sfda.gov.sa controlled-medicine permit news found; pseudoephedrine not named",
-   "tried 2026-12-23 step 1: SFDA safety notes only, no dispensing class read"
+   "tried 2026-12-23 step 1: SFDA safety notes only, no dispensing class read",
+   "tried 2026-12-23 step 1: SFDA news 19049 not archived; clearance via cds.sfda.gov.sa for listed medicines per search"
   ]
  },
  "medication/sudafed/serbia": {
@@ -11087,7 +11093,8 @@
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for south-africa unless shown above",
    "tried 2026-12-23 step 1+2: SAHPRA schedules PDF not read; Clicks listing says Schedule 2 for Sudafed Sinus Pain",
-   "tried 2026-12-23 step 1: gov.za scheduling notice for ephedrine/pseudoephedrine found, PDF damaged; sahpra consolidated schedules not read"
+   "tried 2026-12-23 step 1: gov.za scheduling notice for ephedrine/pseudoephedrine found, PDF damaged; sahpra consolidated schedules not read",
+   "tried 2026-12-23 step 1: SAHPRA gazette/schedules found, no traveller page read"
   ]
  },
  "medication/sudafed/south-korea": {
@@ -11182,7 +11189,8 @@
  },
  "medication/sudafed/taiwan": {
   "official": [
-   "cited on the page as the source: Taipei Customs — medicines carried by arriving passengers (https://web.customs.gov.tw/etaipei/singlehtml/3396?cntId=1c1ab06901934524b5c7494c42251bf7)"
+   "cited on the page as the source: Taipei Customs — medicines carried by arriving passengers (https://web.customs.gov.tw/etaipei/singlehtml/3396?cntId=1c1ab06901934524b5c7494c42251bf7)",
+   "read 2026-12-23: fda.gov.tw same page; pseudoephedrine not named"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -11528,7 +11536,8 @@
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for cuba unless shown above",
    "tried 2026-12-22: no Cuban health ministry CBD text found",
-   "tried 2026-12-23 step 1: Manual del Viajero read, tramadol not named"
+   "tried 2026-12-23 step 1: Manual del Viajero read, tramadol not named",
+   "tried 2026-12-23 step 2: directoriocubano.info page loaded, no tramadol line"
   ]
  },
  "medication/tramadol/cyprus": {
@@ -11888,7 +11897,8 @@
   "other": [
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for jamaica unless shown above",
-   "tried 2026-12-22: cla.org.jm FAQ: extracts imported only with Chief Medical Officer approval, not read in full"
+   "tried 2026-12-22: cla.org.jm FAQ: extracts imported only with Chief Medical Officer approval, not read in full",
+   "tried 2026-12-23 step 1: mfaft.gov.jm importation page not archived"
   ]
  },
  "medication/tramadol/japan": {
@@ -11952,6 +11962,9 @@
    "tried 2026-12-22: arabtimesonline.com read: 15 days narcotics / 1 month psychotropics with certified report (Decree-Law 159/2025); tramadol table not named; osac.gov 403; gov.uk Kuwait health read: permission needed for certain prescription drugs, none named",
    "tried 2026-12-23 step 2: arabtimesonline.com reports Ministerial Resolution 302/2025 (narcotic 15 days, psychotropic one month, certified prescription); tramadol schedule not found in any source read",
    "tried 2026-12-23 step 1/2: OSAC page 403 to curl, hfw.com law-firm note read: no tramadol line; Resolution 302/2025 only via news"
+  ],
+  "unofficial": [
+   "read 2026-12-23: Arab Times 21 Dec 2025 on Resolution 302/2025: narcotics 15 days, psychotropics one month, certification"
   ]
  },
  "medication/tramadol/latvia": {
@@ -12036,7 +12049,8 @@
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for malaysia unless shown above",
    "tried 2026-12-22: npra.gov.my and pharmacy.moh.gov.my search (Poisons Act): npra.gov.my connection failed, not read",
    "tried 2026-12-22: Dangerous Drugs Act 1952 (cannabis incl. extracts) via pharmacy.moh.gov.my search only, not read; NPRA connection failed",
-   "tried 2026-12-23 step 1/2: Poisons Act group B per consumer group; pharmacy.moh.gov.my unreachable"
+   "tried 2026-12-23 step 1/2: Poisons Act group B per consumer group; pharmacy.moh.gov.my unreachable",
+   "tried 2026-12-23 step 1: pharmacy.moh.gov.my FAQ Wayback copy loaded without readable answer text"
   ]
  },
  "medication/tramadol/maldives": {
@@ -12429,7 +12443,8 @@
   ],
   "other": [
    "none needed: a source is cited on the page",
-   "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for south-africa unless shown above"
+   "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for south-africa unless shown above",
+   "tried 2026-12-23 step 1: SAHPRA gazette/schedules found, no traveller page read"
   ]
  },
  "medication/tramadol/south-korea": {
@@ -12516,7 +12531,8 @@
  },
  "medication/tramadol/taiwan": {
   "official": [
-   "cited on the page as the source: Taipei Customs — medicines carried by arriving passengers (https://web.customs.gov.tw/etaipei/singlehtml/3396?cntId=1c1ab06901934524b5c7494c42251bf7)"
+   "cited on the page as the source: Taipei Customs — medicines carried by arriving passengers (https://web.customs.gov.tw/etaipei/singlehtml/3396?cntId=1c1ab06901934524b5c7494c42251bf7)",
+   "read 2026-12-23: fda.gov.tw controlled drugs for personal use: certificate, six months, not by mail; tramadol not named"
   ],
   "date": "2026-11-16",
   "reliable": [
