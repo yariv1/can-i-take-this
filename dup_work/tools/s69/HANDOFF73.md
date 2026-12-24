@@ -1,3 +1,5 @@
+## SESSION 74 NOTE (2026-12-24): open Depends 32 -> 6 (Bulgaria sudafed+tramadol, Malta sudafed, Romania sudafed+tramadol, Belgium tramadol; official+step 2 logged, sources unreadable). add65-68 built, gate passed, committed locally. Next: group B, C, D. Rest of this block unchanged.
+
 ## SESSION 73 HANDOFF (2026-12-24, end of session 72) - READ FIRST, OVERRIDES EVERY OLDER BLOCK (the "SESSION 72", "SESSION 70", 3b, 3c blocks below are history; their commands, source tricks and rules still apply)
 
 ### 0. FIRST REPLY OF THE NEXT SESSION
