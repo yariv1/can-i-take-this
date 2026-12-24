@@ -10021,7 +10021,8 @@
  "medication/sudafed/austria": {
   "official": [
    "cited on the page as the source: Austria Ministry of Health — medicines containing addictive substances when travelling (https://www.sozialministerium.gv.at/Themen/Gesundheit/Drogen-und-Sucht/Suchtmittel-NPS-Drogenausgangsstoffe/Suchtmittelhaltige-Arzneimittel-im-Reiseverkehr.html)",
-   "cited on the page as the source: Austria Ministry of Health — bringing medication into Austria (https://www.sozialministerium.gv.at/en/Topics/Health/Information-for-travellers/Bringing-medication-to-Austria.html)"
+   "cited on the page as the source: Austria Ministry of Health — bringing medication into Austria (https://www.sozialministerium.gv.at/en/Topics/Health/Information-for-travellers/Bringing-medication-to-Austria.html)",
+   "read 2026-12-24: bmf.gv.at medicines page: foreign residents may carry medicines needed for the trip; pseudoephedrine not named"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -10218,7 +10219,8 @@
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for cuba unless shown above",
    "tried 2026-12-22: no Cuban health ministry CBD text found",
-   "tried 2026-12-23 step 1: Manual del Viajero (aduana.gob.cu, OnCuba copy) read: up to 10 kg of medicines, psychotropic substances prohibited; pseudoephedrine/tramadol not named"
+   "tried 2026-12-23 step 1: Manual del Viajero (aduana.gob.cu, OnCuba copy) read: up to 10 kg of medicines, psychotropic substances prohibited; pseudoephedrine/tramadol not named",
+   "tried 2026-12-24 step 1/2: same"
   ]
  },
  "medication/sudafed/cyprus": {
@@ -10304,7 +10306,8 @@
    "tried 2026-12-22: edaegypt.gov.eg 2026 schedule decrees: not opened",
    "tried 2026-12-23 step 1: edaegypt.gov.eg pseudoephedrine dispensing guideline PDF downloaded but Arabic text garbled in pdftotext; goodsacrossborders says pharmacy-only (not used)",
    "tried 2026-12-23 step 1: EDA guideline EDREX:GL.CIP.004 (dispensing instructions for pseudoephedrine) opened; Arabic text not extractable from PDF",
-   "tried 2026-12-23 step 1: EDA alert page read: about medicines leaving Egypt, not arrivals"
+   "tried 2026-12-23 step 1: EDA alert page read: about medicines leaving Egypt, not arrivals",
+   "tried 2026-12-24 step 1: EDA pages are about leaving Egypt"
   ]
  },
  "medication/sudafed/estonia": {
@@ -10329,7 +10332,8 @@
  },
  "medication/sudafed/ethiopia": {
   "official": [
-   "cited on the page as the source: Ethiopian Food and Drug Authority — guideline on medical products special import permit (http://www.efda.gov.et/wp-content/uploads/2023/06/Guideline-on-Medical-Products-Special-import-permit.pdf)"
+   "cited on the page as the source: Ethiopian Food and Drug Authority — guideline on medical products special import permit (http://www.efda.gov.et/wp-content/uploads/2023/06/Guideline-on-Medical-Products-Special-import-permit.pdf)",
+   "read 2026-12-24: EFDA port clearance guideline 2025 section 6: OTC 90 days, POM 90 days (6 months with approval); pseudoephedrine not named"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -10638,7 +10642,8 @@
   "other": [
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for kenya unless shown above",
-   "tried 2026-12-22: kenyalaw.org Narcotics Act: cannabis listed, CBD not named"
+   "tried 2026-12-22: kenyalaw.org Narcotics Act: cannabis listed, CBD not named",
+   "tried 2026-12-24 step 1: same KRA pack"
   ]
  },
  "medication/sudafed/kuwait": {
@@ -10744,7 +10749,8 @@
    "tried 2026-12-22: npra.gov.my and pharmacy.moh.gov.my search (Poisons Act): npra.gov.my connection failed, not read",
    "tried 2026-12-22: Dangerous Drugs Act 1952 (cannabis incl. extracts) via pharmacy.moh.gov.my search only, not read; NPRA connection failed",
    "tried 2026-12-23 step 1+2: pharmacy.moh.gov.my traveller guide and control list timed out in curl (not read); search shows pseudoephedrine listed as poison under Poisons Act 1952; no unofficial page read yet",
-   "tried 2026-12-23 step 1: pharmacy.moh.gov.my FAQ returns navigation only"
+   "tried 2026-12-23 step 1: pharmacy.moh.gov.my FAQ returns navigation only",
+   "tried 2026-12-24 step 1: same"
   ]
  },
  "medication/sudafed/maldives": {
@@ -11014,7 +11020,8 @@
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for romania unless shown above",
    "tried 2026-12-22: legislatie.just.ro Law 339/2005 and Ordinance 42/2024: HTTP 403, not read",
-   "tried 2026-12-22: nomenclator.anm.ro lists pseudoephedrine products but prescription class not shown in the pages read"
+   "tried 2026-12-22: nomenclator.anm.ro lists pseudoephedrine products but prescription class not shown in the pages read",
+   "tried 2026-12-24 step 1/2: same"
   ]
  },
  "medication/sudafed/russia": {
@@ -11086,7 +11093,8 @@
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for seychelles unless shown above",
    "tried 2026-12-23 step 1: src.gov.sc Customs Instructions for Passengers PDF read, no medicine paragraph",
-   "tried 2026-12-23 step 1: SRC passenger brochure read, no medicine rule"
+   "tried 2026-12-23 step 1: SRC passenger brochure read, no medicine rule",
+   "tried 2026-12-24 step 1: SRC customs instructions PDF has no readable medicine text"
   ]
  },
  "medication/sudafed/singapore": {
@@ -11458,7 +11466,8 @@
    "tried 2026-12-22: afmps.be annex IV PDFs: not opened",
    "tried 2026-12-23 step 1+2: fagg-afmps.be/test-achats travel guidance read in search: Belgian residents only, tramadol not named",
    "tried 2026-12-23 step 1: fagg-afmps.be page read, no tramadol line",
-   "tried 2026-12-23 step 1: AFMPS page behind captcha; Test-Achats (consumer group) says Schengen form 20 working days"
+   "tried 2026-12-23 step 1: AFMPS page behind captcha; Test-Achats (consumer group) says Schengen form 20 working days",
+   "tried 2026-12-24 step 2: Test-Achats covers Schengen form for residents leaving; no inbound rule"
   ]
  },
  "medication/tramadol/brazil": {
@@ -11609,7 +11618,8 @@
    "tried 2026-12-22: no Cuban health ministry CBD text found",
    "tried 2026-12-23 step 1: Manual del Viajero read, tramadol not named",
    "tried 2026-12-23 step 2: directoriocubano.info page loaded, no tramadol line",
-   "tried 2026-12-23 step 1/2: Aduana pages via news sites only; MINSAP permit mentioned"
+   "tried 2026-12-23 step 1/2: Aduana pages via news sites only; MINSAP permit mentioned",
+   "tried 2026-12-24 step 1/2: Aduana manual copy (2023, hosted by OnCuba) is dated; MINSAP permit mentioned only"
   ]
  },
  "medication/tramadol/cyprus": {
@@ -11715,7 +11725,8 @@
  },
  "medication/tramadol/ethiopia": {
   "official": [
-   "cited on the page as the source: Ethiopian Food and Drug Authority — guideline on medical products special import permit (http://www.efda.gov.et/wp-content/uploads/2023/06/Guideline-on-Medical-Products-Special-import-permit.pdf)"
+   "cited on the page as the source: Ethiopian Food and Drug Authority — guideline on medical products special import permit (http://www.efda.gov.et/wp-content/uploads/2023/06/Guideline-on-Medical-Products-Special-import-permit.pdf)",
+   "read 2026-12-24: same EFDA guideline: controlled substances need prescription within 3 months + EFDA request; tramadol not named"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -12029,7 +12040,8 @@
    "tried 2026-12-22: kenyalaw.org and pharmacyboardkenya.org pages returned empty/HTML shell to curl",
    "tried 2026-12-23 step 1/2: PPB poisons list not read for tramadol",
    "tried 2026-12-23 step 1: PPB traveller page not found",
-   "tried 2026-12-23 step 1: KRA passenger handbook text not read; PPB traveller page not found"
+   "tried 2026-12-23 step 1: KRA passenger handbook text not read; PPB traveller page not found",
+   "tried 2026-12-24 step 1: KRA Passenger Info Pack PDF has no medicine rule beyond narcotics prohibited list"
   ]
  },
  "medication/tramadol/kuwait": {
@@ -12140,7 +12152,8 @@
    "tried 2026-12-22: Dangerous Drugs Act 1952 (cannabis incl. extracts) via pharmacy.moh.gov.my search only, not read; NPRA connection failed",
    "tried 2026-12-23 step 1/2: Poisons Act group B per consumer group; pharmacy.moh.gov.my unreachable",
    "tried 2026-12-23 step 1: pharmacy.moh.gov.my FAQ Wayback copy loaded without readable answer text",
-   "tried 2026-12-23 step 1: pharmacy.moh.gov.my FAQ returns navigation only; secondary: 1 month supply"
+   "tried 2026-12-23 step 1: pharmacy.moh.gov.my FAQ returns navigation only; secondary: 1 month supply",
+   "tried 2026-12-24 step 1: pharmacy.moh.gov.my traveller guide URL returned nothing readable"
   ]
  },
  "medication/tramadol/maldives": {
@@ -12417,7 +12430,8 @@
    "tried 2026-12-22: legislatie.just.ro Law 339/2005 and Ordinance 42/2024: HTTP 403, not read",
    "tried 2026-12-23 step 1+2: legislatie.just.ro Law 339/2005 pages (403 earlier), anm.ro RCP read, Mediately special prescription not used",
    "tried 2026-12-23 step 1/2: no ANMDMR traveller page found; Order 4965/2024 lists tramadol medicines as narcotic/psychotropic (economica.net snippet, not read)",
-   "tried 2026-12-23 step 1: no ANM traveller page found"
+   "tried 2026-12-23 step 1: no ANM traveller page found",
+   "tried 2026-12-24 step 1/2: search returned Moldova customs pages and ANM courier notice only"
   ]
  },
  "medication/tramadol/russia": {
@@ -12480,7 +12494,8 @@
   "other": [
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for seychelles unless shown above",
-   "tried 2026-12-23 step 1: SRC passenger brochure read, no medicine rule"
+   "tried 2026-12-23 step 1: SRC passenger brochure read, no medicine rule",
+   "tried 2026-12-24 step 1: same"
   ]
  },
  "medication/tramadol/singapore": {
