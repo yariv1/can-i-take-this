@@ -1728,7 +1728,8 @@
  "country/belgium/tobacco": {
   "official": [
    "tried 2026-11-16: fin.belgium.be and belgium.be customs pages: human-verification challenge, not read; not bypassed",
-   "read 2026-11-26: news.belgium.be 15 Sep 2025 smoking ban draft (browser pane), https://news.belgium.be/fr/interdiction-de-fumer-dans-certains-lieux"
+   "read 2026-11-26: news.belgium.be 15 Sep 2025 smoking ban draft (browser pane), https://news.belgium.be/fr/interdiction-de-fumer-dans-certains-lieux",
+   "read 2026-12-24 (live, browser pane): fin.belgium.be non-EU goods page, non-commercial goods table: 200 cigarettes, 100 cigarillos, 50 cigars, 250 g, traveller 17 or older; card matches"
   ],
   "reliable": [
    "read: Travel Doc customs information page for belgium (infopages.traveldoc.aero)",
@@ -1737,7 +1738,7 @@
   "other": [
    "none needed: step 2a answered the question"
   ],
-  "date": "2026-11-26"
+  "date": "2026-12-24"
  },
  "country/poland/alcohol": {
   "official": [
@@ -18351,15 +18352,17 @@
  },
  "country/latvia/tobacco": {
   "official": [
-   "read 28 November 2026: https://likumi.lv/ta/en/en/id/282077"
+   "read 28 November 2026: https://likumi.lv/ta/en/en/id/282077",
+   "read 2026-12-24 (live): vid.gov.lv excise goods page: persons under 20 are prohibited from bringing tobacco products into Latvia; card age line corrected from 17 to 20"
   ],
-  "date": "2026-11-28"
+  "date": "2026-12-24"
  },
  "country/ireland/tobacco": {
   "official": [
-   "read 28 November 2026: https://revisedacts.lawreform.ie/eli/2002/act/6/revised/en/pdf?annotations=true"
+   "read 28 November 2026: https://revisedacts.lawreform.ie/eli/2002/act/6/revised/en/pdf?annotations=true",
+   "read 2026-12-24 (live): revenue.ie duty-free allowances and rules, from outside the EU: 200 cigarettes, 100 cigarillos, 50 cigars, 250 g, under-17s not entitled; card matches"
   ],
-  "date": "2026-11-28"
+  "date": "2026-12-24"
  },
  "airline/latam/power-bank": {
   "official": [
@@ -19925,7 +19928,8 @@
  "country/spain/tobacco": {
   "official": [
    "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 cigarettes outside the EU) matches",
-   "read 2026-12-24 (live): sede.agenciatributaria.gob.es franquicias: 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; card matches"
+   "read 2026-12-24 (live): sede.agenciatributaria.gob.es franquicias: 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; card matches",
+   "read 2026-12-24 (live): sede.agenciatributaria.gob.es franchises page: under-17s not eligible for tobacco allowance; card matches"
   ],
   "reliable": [
    "not needed: step 1 answered the question"
