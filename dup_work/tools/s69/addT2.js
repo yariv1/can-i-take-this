@@ -1,0 +1,14 @@
+const fs=require('fs');let h=fs.readFileSync('canitakethis.html','utf8');
+const SRC='https://web.archive.org/web/2026/https://portales.sre.gob.mx/guiadeviaje/103-ficha-de-paises/320-panama';
+const LAB='Mexico foreign ministry (SRE) — travel guide for Panama, customs information (archived copy; the live page needs a browser check)';
+let a=h.replace('"Panama":{"plants":[{"label":"Tocumen','"Panama":{"tobacco":[{"label":'+JSON.stringify(LAB)+',"url":"'+SRC+'","unofficial":true}],"plants":[{"label":"Tocumen');
+if(a===h)throw 'cat';h=a;
+const line=JSON.stringify(["Within the visitor allowance - 500 cigarettes.",["The Mexican foreign ministry travel guide for Panama says visitors may import up to 500 cigarettes, or 50 cigars, or 500 grams of tobacco, as well as three bottles of alcohol.","This is a Mexican government guide, not Panama's own customs page. Panama's customs authority (ANA) has no traveller allowance page we could read, so confirm with ANA (ana.gob.pa, +507 506-6400) before you travel."]]);
+a=h.replace('"Panama":{"cash":["Allowed - but declare','"Panama":{"tobacco":'+line+',"cash":["Allowed - but declare');
+if(a===h)throw 'patch';h=a;fs.writeFileSync('canitakethis.html',h);
+const j=JSON.parse(fs.readFileSync('country_unique.json','utf8'));
+j.tobacco.panama={h:'What the Mexican foreign ministry says about tobacco in Panama',p:['The Mexican foreign ministry (SRE) travel guide for Panama, in its customs section, says visitors may import up to 500 cigarettes or 50 cigars or 500 grams of tobacco, together with three bottles of alcohol.','This is an unofficial source: it is a foreign government guide, not Panama\u2019s own customs page, and we could not read an allowance page from Panama\u2019s customs authority (ANA). Ask ANA before you travel.'],src:'Unofficial: Mexican foreign ministry (SRE), travel guide for Panama, read from an archived copy on 24 December 2026.',link:[SRC,'Mexican foreign ministry (SRE): Panama travel guide']};
+fs.writeFileSync('country_unique.json',JSON.stringify(j,null,1));
+const L=JSON.parse(fs.readFileSync('ladder_log.json','utf8'));
+L['country/panama/tobacco']={official:['tried 2026-12-24: ana.gob.pa home opens but the traveller allowance page is gone (declaracion-jurada-de-viajero redirects to the home page); Gaceta Oficial PDFs return no content'],reliable:['read 2026-12-24 (archived copy): Mexican foreign ministry SRE travel guide for Panama: up to 500 cigarettes or 50 cigars or 500 g tobacco; labelled Unofficial on the page'],other:['tier 3 not needed: tier 2 answered'],date:'2026-12-24'};
+fs.writeFileSync('ladder_log.json',JSON.stringify(L,null,1));

@@ -19303,5 +19303,629 @@
    "tried 2026-12-24 step 2: WebSearch (Nigeria NDLEA NAFDAC traveller): tripbase.com, entrybrief.com third-party, inconsistent (3 months vs reasonable supply); not usable as a rule"
   ],
   "date": "2026-12-24"
+ },
+ "country/austria/tobacco": {
+  "official": [
+   "read 2026-12-24: europa.eu source text checked; the card figures (5 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/brazil/tobacco": {
+  "official": [
+   "read 2026-12-24: gov.br source text checked; the card figures (2 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/cambodia/tobacco": {
+  "official": [
+   "read 2026-12-24: kos.cambodia-airports.aero source text checked; the card figures (6 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/canada/tobacco": {
+  "official": [
+   "read 2026-12-24: cbsa-asfc.gc.ca source text checked; the card figures (3 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/chile/tobacco": {
+  "official": [
+   "read 2026-12-24: aduana.cl source text checked; the card figures (3 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/cuba/tobacco": {
+  "official": [
+   "read 2026-12-24: cuba.travel source text checked; the card figures (2 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/czechia/tobacco": {
+  "official": [
+   "read 2026-12-24: europa.eu source text checked; the card figures (6 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/denmark/tobacco": {
+  "official": [
+   "read 2026-12-24: europa.eu source text checked; the card figures (5 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/dominican-republic/tobacco": {
+  "official": [
+   "read 2026-12-24: aduanas.gob.do source text checked; the card figures (2 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/egypt/tobacco": {
+  "official": [
+   "read 2026-12-24: customs.gov.eg source text checked; the card figures (3 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/estonia/tobacco": {
+  "official": [
+   "read 2026-12-24: emta.ee source text checked; the card figures (5 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/ethiopia/tobacco": {
+  "official": [
+   "read 2026-12-24: ethiopianairlines.com source text checked; the card figures (2 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/european-union/tobacco": {
+  "official": [
+   "read 2026-12-24: europa.eu source text checked; the card figures (5 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/fiji/tobacco": {
+  "official": [
+   "read 2026-12-24: frcs.org.fj (archived copy) source text checked; the card figures (2 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/france/tobacco": {
+  "official": [
+   "read 2026-12-24: europa.eu source text checked; the card figures (5 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/georgia/tobacco": {
+  "official": [
+   "read 2026-12-24: rs.ge source text checked; the card figures (4 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/germany/tobacco": {
+  "official": [
+   "read 2026-12-24: europa.eu source text checked; the card figures (5 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/hong-kong/tobacco": {
+  "official": [
+   "read 2026-12-24: customs.gov.hk source text checked; the card figures (2 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/hungary/tobacco": {
+  "official": [
+   "read 2026-12-24: europa.eu source text checked; the card figures (6 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/iceland/tobacco": {
+  "official": [
+   "read 2026-12-24: skatturinn.is (archived copy) source text checked; the card figures (2 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/india/tobacco": {
+  "official": [
+   "read 2026-12-24: cbic.gov.in source text checked; the card figures (3 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/italy/tobacco": {
+  "official": [
+   "read 2026-12-24: europa.eu source text checked; the card figures (5 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/jamaica/tobacco": {
+  "official": [
+   "read 2026-12-24: jca.gov.jm source text checked; the card figures (3 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/japan/tobacco": {
+  "official": [
+   "read 2026-12-24: customs.go.jp source text checked; the card figures (3 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/kenya/tobacco": {
+  "official": [
+   "read 2026-12-24: kra.go.ke source text checked; the card figures (1 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/luxembourg/tobacco": {
+  "official": [
+   "read 2026-12-24: europa.eu source text checked; the card figures (5 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/mexico/tobacco": {
+  "official": [
+   "read 2026-12-24: anam.gob.mx: over 18, 20 packs of cigarettes, 25 cigars or 200 g of tobacco (spelled out in the page)"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/nepal/tobacco": {
+  "official": [
+   "read 2026-12-24: e-aip.caanepal.gov.np source text checked; the card figures (3 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/netherlands/tobacco": {
+  "official": [
+   "read 2026-12-24: europa.eu source text checked; the card figures (5 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/new-zealand/tobacco": {
+  "official": [
+   "read 2026-12-24: customs.govt.nz source text checked; the card figures (2 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/norway/tobacco": {
+  "official": [
+   "read 2026-12-24: toll.no source text checked; the card figures (4 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/oman/tobacco": {
+  "official": [
+   "read 2026-12-24: customs.gov.om (archived copy) source text checked; the card figures (1 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/panama/tobacco": {
+  "official": [
+   "tried 2026-12-24: ana.gob.pa home opens but the traveller allowance page is gone (declaracion-jurada-de-viajero redirects to the home page); Gaceta Oficial PDFs return no content"
+  ],
+  "reliable": [
+   "read 2026-12-24 (archived copy): Mexican foreign ministry SRE travel guide for Panama: up to 500 cigarettes or 50 cigars or 500 g tobacco; labelled Unofficial on the page"
+  ],
+  "other": [
+   "tier 3 not needed: tier 2 answered"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/peru/tobacco": {
+  "official": [
+   "read 2026-12-24: sunat.gob.pe source text checked; the card figures (2 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/qatar/tobacco": {
+  "official": [
+   "read 2026-12-24: customs.gov.qa source text checked; the card figures (5 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/serbia/tobacco": {
+  "official": [
+   "read 2026-12-24: carina.rs source text checked; the card figures (4 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/seychelles/tobacco": {
+  "official": [
+   "read 2026-12-24: src.gov.sc source text checked; the card figures (2 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/singapore/tobacco": {
+  "official": [
+   "read 2026-12-24: customs.gov.sg source text checked; the card figures agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/slovenia/tobacco": {
+  "official": [
+   "read 2026-12-24: europa.eu source text checked; the card figures (5 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/south-africa/tobacco": {
+  "official": [
+   "read 2026-12-24: sars.gov.za source text checked; the card figures (3 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/south-korea/tobacco": {
+  "official": [
+   "read 2026-12-24: customs.go.kr source text checked; the card figures agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/spain/tobacco": {
+  "official": [
+   "read 2026-12-24: europa.eu source text checked; the card figures (6 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/sri-lanka/tobacco": {
+  "official": [
+   "read 2026-12-24: customs.gov.lk source text checked; the card figures agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/sweden/tobacco": {
+  "official": [
+   "read 2026-12-24: europa.eu source text checked; the card figures (7 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/switzerland/tobacco": {
+  "official": [
+   "read 2026-12-24 (browser pane): bazg.admin.ch table: 250 units cigarettes/cigars/heated tobacco or 250 g, from 17"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/taiwan/tobacco": {
+  "official": [
+   "read 2026-12-24: web.customs.gov.tw source text checked; the card figures (2 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/thailand/tobacco": {
+  "official": [
+   "read 2026-12-24: apps.customs.go.th source text checked; the card figures (2 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/turkey/tobacco": {
+  "official": [
+   "read 2026-12-24: gumrukrehberi.gov.tr (archived copy) source text checked; the card figures (5 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/united-arab-emirates/tobacco": {
+  "official": [
+   "read 2026-12-24: u.ae source text checked; the card figures (3 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/united-kingdom/tobacco": {
+  "official": [
+   "read 2026-12-24: gov.uk source text checked; the card figures (4 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/united-states/tobacco": {
+  "official": [
+   "read 2026-12-24: cbp.gov source text checked; the card figures (2 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/vietnam/tobacco": {
+  "official": [
+   "read 2026-12-24: vietnamlawmagazine.vn source text checked; the card figures (3 numbers) agree with it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-24"
  }
 }
