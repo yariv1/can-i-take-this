@@ -4986,7 +4986,8 @@
  },
  "medication/cbd-oil/croatia": {
   "official": [
-   "cited on the page as the source: Croatian Customs Administration — bringing in medicine and narcotics (https://carina.gov.hr/featured/information-for-passengers-natural-persons/bringing-in-medicine-and-narcotics/6745)"
+   "cited on the page as the source: Croatian Customs Administration — bringing in medicine and narcotics (https://carina.gov.hr/featured/information-for-passengers-natural-persons/bringing-in-medicine-and-narcotics/6745)",
+   "read 2026-12-24: gov.hr bringing in medicine: 1 month; medicine containing drug 5 days; CBD not named"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -5199,7 +5200,8 @@
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for georgia unless shown above",
    "tried 2026-12-22: matsne.gov.ge narcotics law: CBD not named",
    "tried 2026-12-23 step 2: only compliance/marketing sites found",
-   "tried 2026-12-23 step 2: OC Media and Constitutional Court cover consumption, not CBD products for travellers"
+   "tried 2026-12-23 step 2: OC Media and Constitutional Court cover consumption, not CBD products for travellers",
+   "tried 2026-12-24 step 1: rs.ge medicines brochure (31 days narcotics, names tramadol/pseudoephedrine) has no CBD rule; MFA PDF same"
   ]
  },
  "medication/cbd-oil/germany": {
@@ -5407,7 +5409,8 @@
   ],
   "other": [
    "none needed: a source is cited on the page",
-   "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for jordan unless shown above"
+   "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for jordan unless shown above",
+   "tried 2026-12-24 step 1/2: only compliance sites; JFDA page is medicines only"
   ]
  },
  "medication/cbd-oil/kenya": {
@@ -5439,7 +5442,8 @@
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for kuwait unless shown above",
    "tried 2026-12-22: moh.gov.kw search: no tramadol rule; INCB filing read (no drug named)",
-   "tried 2026-12-22: customs.gov.kw Law 10/2003 and moh.gov.kw: CBD not named"
+   "tried 2026-12-22: customs.gov.kw Law 10/2003 and moh.gov.kw: CBD not named",
+   "tried 2026-12-24 step 2: Arab Times piece covers narcotic/psychotropic medicines, no CBD"
   ]
  },
  "medication/cbd-oil/latvia": {
@@ -5545,7 +5549,8 @@
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for maldives unless shown above",
    "tried 2026-12-22: customs.gov.mv prohibited items page: narcotics banned, CBD not named",
    "tried 2026-12-22: customs.gov.mv prohibited list read in browser pane: narcotics/psychotropics banned, controlled drugs need prescription; CBD not named",
-   "tried 2026-12-23 step 1/2: Maldives customs blog read (image tweet only); MFDA guideline not traveller-specific"
+   "tried 2026-12-23 step 1/2: Maldives customs blog read (image tweet only); MFDA guideline not traveller-specific",
+   "tried 2026-12-24 step 1: High Commission customs page empty; MFDA PDF text not read"
   ]
  },
  "medication/cbd-oil/malta": {
@@ -5681,7 +5686,8 @@
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for oman unless shown above",
    "tried 2026-12-22: moh.gov.om travel medicines pages: list circular not opened",
    "tried 2026-12-22: moh.gov.om refused connection; third-party sites only",
-   "tried 2026-12-23 step 1: moh.gov.om PDF damaged in curl and Wayback; CBD not named in snippets"
+   "tried 2026-12-23 step 1: moh.gov.om PDF damaged in curl and Wayback; CBD not named in snippets",
+   "tried 2026-12-24 step 1: customs.gov.om returned nothing readable"
   ]
  },
  "medication/cbd-oil/panama": {
@@ -5974,7 +5980,8 @@
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for sri-lanka unless shown above",
    "tried 2026-12-22: nmra.gov.lk controlled substances and personal medicines pages: CBD not named",
    "tried 2026-12-23 step 2: only a compliance site found",
-   "tried 2026-12-23 step 1/2: customs.gov.lk lists detections only; Thai embassy advisory cannabis general; compliance sites"
+   "tried 2026-12-23 step 1/2: customs.gov.lk lists detections only; Thai embassy advisory cannabis general; compliance sites",
+   "tried 2026-12-24 step 1: customs.gov.lk FAQ lists narcotic substances prohibited, CBD not named"
   ]
  },
  "medication/cbd-oil/sweden": {
@@ -6118,7 +6125,8 @@
  },
  "medication/cbd-oil/vietnam": {
   "official": [
-   "cited on the page as the source: Vietnam Customs: rules for carrying personal medicines on entry (https://kv16.customs.gov.vn/index.jsp?aid=1644&cid=46&pageId=2)"
+   "cited on the page as the source: Vietnam Customs: rules for carrying personal medicines on entry (https://kv16.customs.gov.vn/index.jsp?aid=1644&cid=46&pageId=2)",
+   "read 2026-12-24: vietnamembassy.org.au bring medication: narcotic 7 days, psychotropic 10 days, declared; CBD not named"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -18709,7 +18717,8 @@
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for nigeria unless shown above",
    "tried 2026-12-22: nafdac.gov.ng herbal guidelines: CBD not named",
    "tried 2026-12-23 step 1/2: sources conflict (NAFDAC registration route vs NDLEA)",
-   "tried 2026-12-23 step 1/2: only enforcement news, no traveller rule"
+   "tried 2026-12-23 step 1/2: only enforcement news, no traveller rule",
+   "tried 2026-12-24 step 1/2: only news on seizures and compliance sites"
   ],
   "date": "2026-12-22"
  }
