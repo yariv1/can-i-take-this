@@ -10061,6 +10061,9 @@
    "tried 2026-12-23 step 1/2: no NHRA traveller page found; only dispensing circulars and law-firm summary",
    "tried 2026-12-23 step 1/2: no NHRA traveller page; commercial guides only",
    "tried 2026-12-24 step 1/2: NHRA/customs page not found"
+  ],
+  "unofficial": [
+   "read 2026-12-24: UK FCDO travel advice health page (gov.uk API); prior agreement may be needed; pseudoephedrine not named"
   ]
  },
  "medication/sudafed/belgium": {
@@ -10098,6 +10101,9 @@
    "tried 2026-12-23 step 1: Receita/Anvisa pages found, no pseudoephedrine line read",
    "tried 2026-12-23 step 1: Anvisa pages cover importers, no traveller text read",
    "tried 2026-12-24 step 1: Anvisa news page returned header only; RDC 81/2008 personal use rule known from search only"
+  ],
+  "unofficial": [
+   "read 2026-12-24: UK FCDO travel advice health page (gov.uk API); prescription or doctor letter; pseudoephedrine not named"
   ]
  },
  "medication/sudafed/bulgaria": {
@@ -10316,6 +10322,9 @@
    "tried 2026-12-23 step 1: EDA guideline EDREX:GL.CIP.004 (dispensing instructions for pseudoephedrine) opened; Arabic text not extractable from PDF",
    "tried 2026-12-23 step 1: EDA alert page read: about medicines leaving Egypt, not arrivals",
    "tried 2026-12-24 step 1: EDA pages are about leaving Egypt"
+  ],
+  "unofficial": [
+   "read 2026-12-24: UK FCDO travel advice health page (gov.uk API); some Rx/OTC controlled, GP letter; pseudoephedrine not named"
   ]
  },
  "medication/sudafed/estonia": {
@@ -10446,6 +10455,9 @@
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for greece unless shown above",
    "tried 2026-12-22: e-nomothesia.gr Law 4139/2013: schedules not opened",
    "tried 2026-12-22: eof.gr cannabis products page: loaded as menu only, not read"
+  ],
+  "unofficial": [
+   "read 2026-12-24: UK FCDO travel advice health page (gov.uk API); doctor letter with quantity, controlled via OKANA; pseudoephedrine not named"
   ]
  },
  "medication/sudafed/hong-kong": {
@@ -10704,6 +10716,9 @@
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for lebanon unless shown above",
    "tried 2026-12-22: moph.gov.lb narcotics tables (Law 673/98): list not read",
    "tried 2026-12-24 step 1/2: same"
+  ],
+  "unofficial": [
+   "read 2026-12-24: UK FCDO travel advice health page (gov.uk API); medical certificate; pseudoephedrine not named"
   ]
  },
  "medication/sudafed/lithuania": {
@@ -11070,6 +11085,9 @@
    "tried 2026-12-23 step 1: SFDA safety notes only, no dispensing class read",
    "tried 2026-12-23 step 1: SFDA news 19049 not archived; clearance via cds.sfda.gov.sa for listed medicines per search",
    "tried 2026-12-24 step 1: sfda.gov.sa closed connection, Wayback empty; SFDA clearance for narcotic/psychotropic medicines (Nov 2025) known from search only"
+  ],
+  "unofficial": [
+   "read 2026-12-24: UK FCDO travel advice health page (gov.uk API); some Rx/OTC controlled, approval may be needed; pseudoephedrine not named"
   ]
  },
  "medication/sudafed/serbia": {
@@ -11575,6 +11593,9 @@
    "tried 2026-12-23 step 1/2: Invima: opioids by prescription; tramadol schedule not read",
    "tried 2026-12-23 step 1: FNE/INVIMA pages are importer rules, no traveller rule",
    "tried 2026-12-24 step 1: DIAN traveller regime covers medicines for treatment; INVIMA no traveller rule read"
+  ],
+  "unofficial": [
+   "read 2026-12-24: UK FCDO travel advice health page (gov.uk API); own responsibility, original container, Spanish generic-name prescription; tramadol not named"
   ]
  },
  "medication/tramadol/costa-rica": {
@@ -11847,6 +11868,9 @@
    "tried 2026-12-23 step 1/2: EOF/UNODC search: Law 3459/2006; tramadol schedule not read",
    "tried 2026-12-23 step 1/2: eof.gr not found by search; UK FCDO lists clearance@eof.gr contact only",
    "tried 2026-12-24 step 1/2: no EOF page read; embassy/gov.uk pages only secondary"
+  ],
+  "unofficial": [
+   "read 2026-12-24: UK FCDO travel advice health page (gov.uk API); same; tramadol not named"
   ]
  },
  "medication/tramadol/hong-kong": {
@@ -12107,6 +12131,9 @@
    "tried 2026-12-22: moph.gov.lb narcotics tables (Law 673/98): list not read",
    "tried 2026-12-23 step 1/2: no MoPH traveller page; customs guides only",
    "tried 2026-12-24 step 1/2: only entrybrief; MoPH has no traveller page"
+  ],
+  "unofficial": [
+   "read 2026-12-24: UK FCDO travel advice health page (gov.uk API); medical certificate; tramadol not named"
   ]
  },
  "medication/tramadol/lithuania": {
@@ -12458,6 +12485,9 @@
    "tried 2026-12-22: pravo.gov.ru Decree 681: pseudoephedrine 10% or more in List IV per search summary, page not read",
    "tried 2026-12-23 step 2: t-j.ru and FTS summary seen in search; not read as source",
    "tried 2026-12-24 step 1: kdmid.ru PDF unreadable text; reform.news item is about Belarus"
+  ],
+  "unofficial": [
+   "read 2026-12-24: UK FCDO travel advice health page (gov.uk API); notarised Russian prescription for narcotic/psychoactive; tramadol not named"
   ]
  },
  "medication/tramadol/saudi-arabia": {
