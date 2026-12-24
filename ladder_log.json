@@ -2975,7 +2975,8 @@
  "medication/adderall/jamaica": {
   "official": [
    "cited on the page as the source: Jamaica Customs Agency — importing personal medical devices or medications (https://jca.gov.jm/faq/what-is-the-procedure-for-importing-personal-medical-device-or-medications/)",
-   "cited on the page as the source: Ministry of Foreign Affairs and Foreign Trade — importation of prescription drugs (2016) (https://mfaft.gov.jm/site/importation-of-prescription-drugs/)"
+   "cited on the page as the source: Ministry of Foreign Affairs and Foreign Trade — importation of prescription drugs (2016) (https://jamaica-brussels.be/importation-of-prescription-drugs-to-jamaica/)",
+   "2026-12-24 re-read: mfaft.gov.jm page now returns 404 (pane + curl 406); same Ministry text read on Embassy of Jamaica in Brussels page jamaica-brussels.be (prescription copy, physician letter, flight details, narcotics permit from Ministry of Health)"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -3318,7 +3319,8 @@
  },
  "medication/adderall/saudi-arabia": {
   "official": [
-   "cited on the page as the source: SFDA — Guideline for the clearance permit of controlled drugs for travelers (https://sfda.gov.sa/en/news/4292351)"
+   "cited on the page as the source: SFDA — Guideline for the clearance permit of controlled drugs for travelers (https://sfda.gov.sa/en/news/4292351)",
+   "2026-12-24: sfda.gov.sa/en/news/4292351 now returns SFDA 404 (Wayback 2026), oldsfda and www.sfda.gov.sa refuse connection from here; claims confirmed on Saudi Gazette report 14 Aug 2025 (cds.sfda.gov.sa, prescription + medical report + ID, status labels) - shown as Unofficial"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -4217,9 +4219,10 @@
  "medication/benadryl/jamaica": {
   "official": [
    "cited on the page as the source: Jamaica Customs Agency — importing personal medical devices or medications (https://jca.gov.jm/faq/what-is-the-procedure-for-importing-personal-medical-device-or-medications/)",
-   "cited on the page as the source: Ministry of Foreign Affairs and Foreign Trade — importation of prescription drugs (2016) (https://mfaft.gov.jm/site/importation-of-prescription-drugs/)",
+   "cited on the page as the source: Ministry of Foreign Affairs and Foreign Trade — importation of prescription drugs (2016) (https://jamaica-brussels.be/importation-of-prescription-drugs-to-jamaica/)",
    "2026-11-28: https://jca.gov.jm/faq/what-is-the-procedure-for-importing-personal-medical-device-or-medications/ states no rule for this medicine",
-   "2026-11-28: https://mfaft.gov.jm/site/importation-of-prescription-drugs/ states no rule for this medicine"
+   "2026-11-28: https://jamaica-brussels.be/importation-of-prescription-drugs-to-jamaica/ states no rule for this medicine",
+   "2026-12-24 re-read: mfaft.gov.jm page now returns 404 (pane + curl 406); same Ministry text read on Embassy of Jamaica in Brussels page jamaica-brussels.be (prescription copy, physician letter, flight details, narcotics permit from Ministry of Health)"
   ],
   "date": "2026-11-28",
   "reliable": [
@@ -4572,7 +4575,8 @@
  "medication/benadryl/saudi-arabia": {
   "official": [
    "cited on the page as the source: SFDA — Guideline for the clearance permit of controlled drugs for travelers (https://sfda.gov.sa/en/news/4292351)",
-   "2026-11-28: searched customs and health authority pages for a rule on ordinary medicines in Saudi Arabia; none read"
+   "2026-11-28: searched customs and health authority pages for a rule on ordinary medicines in Saudi Arabia; none read",
+   "2026-12-24: sfda.gov.sa/en/news/4292351 now returns SFDA 404 (Wayback 2026), oldsfda and www.sfda.gov.sa refuse connection from here; claims confirmed on Saudi Gazette report 14 Aug 2025 (cds.sfda.gov.sa, prescription + medical report + ID, status labels) - shown as Unofficial"
   ],
   "date": "2026-11-28",
   "reliable": [
@@ -5435,7 +5439,8 @@
  "medication/cbd-oil/jamaica": {
   "official": [
    "cited on the page as the source: Jamaica Customs Agency — importing personal medical devices or medications (https://jca.gov.jm/faq/what-is-the-procedure-for-importing-personal-medical-device-or-medications/)",
-   "cited on the page as the source: Ministry of Foreign Affairs and Foreign Trade — importation of prescription drugs (2016) (https://mfaft.gov.jm/site/importation-of-prescription-drugs/)"
+   "cited on the page as the source: Ministry of Foreign Affairs and Foreign Trade — importation of prescription drugs (2016) (https://jamaica-brussels.be/importation-of-prescription-drugs-to-jamaica/)",
+   "2026-12-24 re-read: mfaft.gov.jm page now returns 404 (pane + curl 406); same Ministry text read on Embassy of Jamaica in Brussels page jamaica-brussels.be (prescription copy, physician letter, flight details, narcotics permit from Ministry of Health)"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -5921,7 +5926,8 @@
  },
  "medication/cbd-oil/saudi-arabia": {
   "official": [
-   "cited on the page as the source: SFDA — Guideline for the clearance permit of controlled drugs for travelers (https://sfda.gov.sa/en/news/4292351)"
+   "cited on the page as the source: SFDA — Guideline for the clearance permit of controlled drugs for travelers (https://sfda.gov.sa/en/news/4292351)",
+   "2026-12-24: sfda.gov.sa/en/news/4292351 now returns SFDA 404 (Wayback 2026), oldsfda and www.sfda.gov.sa refuse connection from here; claims confirmed on Saudi Gazette report 14 Aug 2025 (cds.sfda.gov.sa, prescription + medical report + ID, status labels) - shown as Unofficial"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -6709,7 +6715,8 @@
  "medication/codeine/jamaica": {
   "official": [
    "cited on the page as the source: Jamaica Customs Agency — importing personal medical devices or medications (https://jca.gov.jm/faq/what-is-the-procedure-for-importing-personal-medical-device-or-medications/)",
-   "cited on the page as the source: Ministry of Foreign Affairs and Foreign Trade — importation of prescription drugs (2016) (https://mfaft.gov.jm/site/importation-of-prescription-drugs/)"
+   "cited on the page as the source: Ministry of Foreign Affairs and Foreign Trade — importation of prescription drugs (2016) (https://jamaica-brussels.be/importation-of-prescription-drugs-to-jamaica/)",
+   "2026-12-24 re-read: mfaft.gov.jm page now returns 404 (pane + curl 406); same Ministry text read on Embassy of Jamaica in Brussels page jamaica-brussels.be (prescription copy, physician letter, flight details, narcotics permit from Ministry of Health)"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -7051,7 +7058,8 @@
  },
  "medication/codeine/saudi-arabia": {
   "official": [
-   "cited on the page as the source: SFDA — Guideline for the clearance permit of controlled drugs for travelers (https://sfda.gov.sa/en/news/4292351)"
+   "cited on the page as the source: SFDA — Guideline for the clearance permit of controlled drugs for travelers (https://sfda.gov.sa/en/news/4292351)",
+   "2026-12-24: sfda.gov.sa/en/news/4292351 now returns SFDA 404 (Wayback 2026), oldsfda and www.sfda.gov.sa refuse connection from here; claims confirmed on Saudi Gazette report 14 Aug 2025 (cds.sfda.gov.sa, prescription + medical report + ID, status labels) - shown as Unofficial"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -7893,12 +7901,13 @@
  "medication/into/jamaica": {
   "official": [
    "cited on the page as the source: Jamaica Customs Agency — importing personal medical devices or medications (https://jca.gov.jm/faq/what-is-the-procedure-for-importing-personal-medical-device-or-medications/)",
-   "cited on the page as the source: Ministry of Foreign Affairs and Foreign Trade — importation of prescription drugs (2016) (https://mfaft.gov.jm/site/importation-of-prescription-drugs/)",
+   "cited on the page as the source: Ministry of Foreign Affairs and Foreign Trade — importation of prescription drugs (2016) (https://jamaica-brussels.be/importation-of-prescription-drugs-to-jamaica/)",
    "2026-11-28: https://jca.gov.jm/faq/what-is-the-procedure-for-importing-personal-medical-device-or-medications/ states no rule for this medicine",
-   "2026-11-28: https://mfaft.gov.jm/site/importation-of-prescription-drugs/ states no rule for this medicine",
+   "2026-11-28: https://jamaica-brussels.be/importation-of-prescription-drugs-to-jamaica/ states no rule for this medicine",
    "read 2026-11-28: https://documents.un.org/doc/undoc/gen/v24/035/96/pdf/v2403596.pdf",
    "read 2026-11-28: https://jca.gov.jm/faq/what-is-the-procedure-for-importing-personal-medical-device-or-medications/",
-   "read 2026-11-28: https://mfaft.gov.jm/site/importation-of-prescription-drugs/"
+   "read 2026-11-28: https://jamaica-brussels.be/importation-of-prescription-drugs-to-jamaica/",
+   "2026-12-24 re-read: mfaft.gov.jm page now returns 404 (pane + curl 406); same Ministry text read on Embassy of Jamaica in Brussels page jamaica-brussels.be (prescription copy, physician letter, flight details, narcotics permit from Ministry of Health)"
   ],
   "date": "2026-11-28",
   "reliable": [
@@ -8301,7 +8310,8 @@
    "cited on the page as the source: SFDA — Guideline for the clearance permit of controlled drugs for travelers (https://sfda.gov.sa/en/news/4292351)",
    "read 2026-11-28: https://documents.un.org/doc/undoc/gen/v24/035/96/pdf/v2403596.pdf",
    "read 2026-11-28: https://sfda.gov.sa/en/news/4292351",
-   "2026-11-28: searched customs and health authority pages for a rule on ordinary medicines in Saudi Arabia; none read"
+   "2026-11-28: searched customs and health authority pages for a rule on ordinary medicines in Saudi Arabia; none read",
+   "2026-12-24: sfda.gov.sa/en/news/4292351 now returns SFDA 404 (Wayback 2026), oldsfda and www.sfda.gov.sa refuse connection from here; claims confirmed on Saudi Gazette report 14 Aug 2025 (cds.sfda.gov.sa, prescription + medical report + ID, status labels) - shown as Unofficial"
   ],
   "date": "2026-11-28",
   "reliable": [
@@ -9503,7 +9513,8 @@
  "medication/ritalin/jamaica": {
   "official": [
    "cited on the page as the source: Jamaica Customs Agency — importing personal medical devices or medications (https://jca.gov.jm/faq/what-is-the-procedure-for-importing-personal-medical-device-or-medications/)",
-   "cited on the page as the source: Ministry of Foreign Affairs and Foreign Trade — importation of prescription drugs (2016) (https://mfaft.gov.jm/site/importation-of-prescription-drugs/)"
+   "cited on the page as the source: Ministry of Foreign Affairs and Foreign Trade — importation of prescription drugs (2016) (https://jamaica-brussels.be/importation-of-prescription-drugs-to-jamaica/)",
+   "2026-12-24 re-read: mfaft.gov.jm page now returns 404 (pane + curl 406); same Ministry text read on Embassy of Jamaica in Brussels page jamaica-brussels.be (prescription copy, physician letter, flight details, narcotics permit from Ministry of Health)"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -9846,7 +9857,8 @@
  },
  "medication/ritalin/saudi-arabia": {
   "official": [
-   "cited on the page as the source: SFDA — Guideline for the clearance permit of controlled drugs for travelers (https://sfda.gov.sa/en/news/4292351)"
+   "cited on the page as the source: SFDA — Guideline for the clearance permit of controlled drugs for travelers (https://sfda.gov.sa/en/news/4292351)",
+   "2026-12-24: sfda.gov.sa/en/news/4292351 now returns SFDA 404 (Wayback 2026), oldsfda and www.sfda.gov.sa refuse connection from here; claims confirmed on Saudi Gazette report 14 Aug 2025 (cds.sfda.gov.sa, prescription + medical report + ID, status labels) - shown as Unofficial"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -10441,7 +10453,8 @@
  "medication/sudafed/cyprus": {
   "official": [
    "cited on the page as the source: Cyprus Pharmaceutical Services — narcotics and psychotropics (visitor permits) (https://www.moh.gov.cy/moh/phs/phs.nsf/drugsphych_en/drugsphych_en)",
-   "read 2026-12-24: mof.gov.cy customs passenger page: narcotic/psychotropic/controlled pharmaceuticals prohibited; pseudoephedrine not named"
+   "read 2026-12-24: mof.gov.cy customs passenger page: narcotic/psychotropic/controlled pharmaceuticals prohibited; pseudoephedrine not named",
+   "2026-12-24 re-check: moh.gov.cy page redirects to gov.cy home in the pane and refuses curl, not archived on Wayback; WebSearch shows the page text (Inspection Department issues visitor permits for small quantities); read INCB Cyprus filing 21.02.2025 (permit from Pharmaceutical Services, 30 days narcotics and psychotropics) and added it to the card"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -10732,7 +10745,8 @@
  "medication/sudafed/indonesia": {
   "official": [
    "cited on the page as the source: Indonesia BPOM — restrictions on passenger belongings (medicines) (https://www.pom.go.id/storage/katabpom-dokumen/LXqn7aHCBH2EjRm5s5I3vofa67UQfnG8BENemKwd.pdf)",
-   "read 2026-12-24: Bali customs page (Wayback 2025): declare personal medicine, carry prescription; drug not named"
+   "read 2026-12-24: Bali customs page (Wayback 2025): declare personal medicine, carry prescription; drug not named",
+   "2026-12-24 re-check: bcngurahrai.beacukai.go.id no longer resolves; page read as Wayback copy, linked as archived copy; BPOM leaflet pom.go.id 200"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -10808,8 +10822,9 @@
  "medication/sudafed/jamaica": {
   "official": [
    "cited on the page as the source: Jamaica Customs Agency — importing personal medical devices or medications (https://jca.gov.jm/faq/what-is-the-procedure-for-importing-personal-medical-device-or-medications/)",
-   "cited on the page as the source: Ministry of Foreign Affairs and Foreign Trade — importation of prescription drugs (2016) (https://mfaft.gov.jm/site/importation-of-prescription-drugs/)",
-   "read 2026-12-23: Jamaican embassy Brussels page: prescription copy, containers, letter; narcotics permit; pseudoephedrine not named"
+   "cited on the page as the source: Ministry of Foreign Affairs and Foreign Trade — importation of prescription drugs (2016) (https://jamaica-brussels.be/importation-of-prescription-drugs-to-jamaica/)",
+   "read 2026-12-23: Jamaican embassy Brussels page: prescription copy, containers, letter; narcotics permit; pseudoephedrine not named",
+   "2026-12-24 re-read: mfaft.gov.jm page now returns 404 (pane + curl 406); same Ministry text read on Embassy of Jamaica in Brussels page jamaica-brussels.be (prescription copy, physician letter, flight details, narcotics permit from Ministry of Health)"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -11297,7 +11312,8 @@
  },
  "medication/sudafed/saudi-arabia": {
   "official": [
-   "cited on the page as the source: SFDA — Guideline for the clearance permit of controlled drugs for travelers (https://sfda.gov.sa/en/news/4292351)"
+   "cited on the page as the source: SFDA — Guideline for the clearance permit of controlled drugs for travelers (https://sfda.gov.sa/en/news/4292351)",
+   "2026-12-24: sfda.gov.sa/en/news/4292351 now returns SFDA 404 (Wayback 2026), oldsfda and www.sfda.gov.sa refuse connection from here; claims confirmed on Saudi Gazette report 14 Aug 2025 (cds.sfda.gov.sa, prescription + medical report + ID, status labels) - shown as Unofficial"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -12187,7 +12203,8 @@
  "medication/tramadol/indonesia": {
   "official": [
    "cited on the page as the source: Indonesia BPOM — restrictions on passenger belongings (medicines) (https://www.pom.go.id/storage/katabpom-dokumen/LXqn7aHCBH2EjRm5s5I3vofa67UQfnG8BENemKwd.pdf)",
-   "read 2026-12-24: Bali customs page (Wayback 2025): declare personal medicine, carry prescription; drug not named"
+   "read 2026-12-24: Bali customs page (Wayback 2025): declare personal medicine, carry prescription; drug not named",
+   "2026-12-24 re-check: bcngurahrai.beacukai.go.id no longer resolves; page read as Wayback copy, linked as archived copy; BPOM leaflet pom.go.id 200"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -12264,8 +12281,9 @@
  "medication/tramadol/jamaica": {
   "official": [
    "cited on the page as the source: Jamaica Customs Agency — importing personal medical devices or medications (https://jca.gov.jm/faq/what-is-the-procedure-for-importing-personal-medical-device-or-medications/)",
-   "cited on the page as the source: Ministry of Foreign Affairs and Foreign Trade — importation of prescription drugs (2016) (https://mfaft.gov.jm/site/importation-of-prescription-drugs/)",
-   "read 2026-12-23: same page: narcotic prescriptions need MOH special permit; tramadol not named"
+   "cited on the page as the source: Ministry of Foreign Affairs and Foreign Trade — importation of prescription drugs (2016) (https://jamaica-brussels.be/importation-of-prescription-drugs-to-jamaica/)",
+   "read 2026-12-23: same page: narcotic prescriptions need MOH special permit; tramadol not named",
+   "2026-12-24 re-read: mfaft.gov.jm page now returns 404 (pane + curl 406); same Ministry text read on Embassy of Jamaica in Brussels page jamaica-brussels.be (prescription copy, physician letter, flight details, narcotics permit from Ministry of Health)"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -12760,7 +12778,8 @@
  "medication/tramadol/saudi-arabia": {
   "official": [
    "cited on the page as the source: SFDA — Guideline for the clearance permit of controlled drugs for travelers (https://sfda.gov.sa/en/news/4292351)",
-   "read 2026-12-22: INCB tramadol alert June 2018"
+   "read 2026-12-22: INCB tramadol alert June 2018",
+   "2026-12-24: sfda.gov.sa/en/news/4292351 now returns SFDA 404 (Wayback 2026), oldsfda and www.sfda.gov.sa refuse connection from here; claims confirmed on Saudi Gazette report 14 Aug 2025 (cds.sfda.gov.sa, prescription + medical report + ID, status labels) - shown as Unofficial"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -13713,10 +13732,11 @@
  "medication/vicks-inhaler/jamaica": {
   "official": [
    "cited on the page as the source: Jamaica Customs Agency — importing personal medical devices or medications (https://jca.gov.jm/faq/what-is-the-procedure-for-importing-personal-medical-device-or-medications/)",
-   "cited on the page as the source: Ministry of Foreign Affairs and Foreign Trade — importation of prescription drugs (2016) (https://mfaft.gov.jm/site/importation-of-prescription-drugs/)",
+   "cited on the page as the source: Ministry of Foreign Affairs and Foreign Trade — importation of prescription drugs (2016) (https://jamaica-brussels.be/importation-of-prescription-drugs-to-jamaica/)",
    "read 2026-11-28: https://documents.un.org/doc/undoc/gen/v24/035/96/pdf/v2403596.pdf",
    "read 2026-11-28: https://jca.gov.jm/faq/what-is-the-procedure-for-importing-personal-medical-device-or-medications/",
-   "read 2026-11-28: https://mfaft.gov.jm/site/importation-of-prescription-drugs/"
+   "read 2026-11-28: https://jamaica-brussels.be/importation-of-prescription-drugs-to-jamaica/",
+   "2026-12-24 re-read: mfaft.gov.jm page now returns 404 (pane + curl 406); same Ministry text read on Embassy of Jamaica in Brussels page jamaica-brussels.be (prescription copy, physician letter, flight details, narcotics permit from Ministry of Health)"
   ],
   "date": "2026-11-28",
   "reliable": [
@@ -14114,7 +14134,8 @@
    "cited on the page as the source: SFDA — Guideline for the clearance permit of controlled drugs for travelers (https://sfda.gov.sa/en/news/4292351)",
    "read 2026-11-28: https://documents.un.org/doc/undoc/gen/v24/035/96/pdf/v2403596.pdf",
    "read 2026-11-28: https://sfda.gov.sa/en/news/4292351",
-   "2026-11-28: searched customs and health authority pages for a rule on ordinary medicines in Saudi Arabia; none read"
+   "2026-11-28: searched customs and health authority pages for a rule on ordinary medicines in Saudi Arabia; none read",
+   "2026-12-24: sfda.gov.sa/en/news/4292351 now returns SFDA 404 (Wayback 2026), oldsfda and www.sfda.gov.sa refuse connection from here; claims confirmed on Saudi Gazette report 14 Aug 2025 (cds.sfda.gov.sa, prescription + medical report + ID, status labels) - shown as Unofficial"
   ],
   "date": "2026-11-28",
   "reliable": [

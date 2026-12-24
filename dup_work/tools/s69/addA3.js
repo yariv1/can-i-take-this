@@ -1,0 +1,10 @@
+const fs=require('fs');let h=fs.readFileSync('canitakethis.html','utf8');
+const NWU='https://www.nederlandwereldwijd.nl/reizen-naar-nederland/medicijnen-meenemen-nederland';
+const NWL='Government of the Netherlands (NederlandWereldwijd) \\u2014 taking medicines to the Netherlands';
+const OLDL='Government of the Netherlands \\u2014 can I take my medication abroad?';
+const NEWL='Government of the Netherlands \\u2014 can I take my medication abroad? (examples of Opium Act medicines)';
+let c=0;const rep=(a,b)=>{if(!h.includes(a))throw 'missing '+a.slice(0,60);h=h.split(a).join(b);c++};
+rep("var GOV={label:'"+OLDL+"',url:'https://www.government.nl/documents/question-and-answer/can-i-take-my-medication-abroad'};","var NW={label:'"+NWL+"',url:'"+NWU+"'};var GOV={label:'"+NEWL+"',url:'https://www.government.nl/documents/question-and-answer/can-i-take-my-medication-abroad'};");
+rep("function ap(ing,ex){return {src:[GOV],","function ap(ing,ex){return {src:[NW,GOV],");
+rep("Netherlands:[{label:'"+OLDL+"',url:'https://www.government.nl/documents/question-and-answer/can-i-take-my-medication-abroad'}","Netherlands:[{label:'"+NWL+"',url:'"+NWU+"'},{label:'"+NEWL+"',url:'https://www.government.nl/documents/question-and-answer/can-i-take-my-medication-abroad'}");
+fs.writeFileSync('canitakethis.html',h);console.log(c);
