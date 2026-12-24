@@ -1,0 +1,60 @@
+const fs=require('fs');const L=JSON.parse(fs.readFileSync('ladder_log.json','utf8'));const D='2026-12-24';
+const EU='read 2026-12-24 (live): europa.eu Your Europe "Alcohol, tobacco and excise duties" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; ';
+const eu={austria:1,czechia:1,denmark:1,france:1,germany:1,italy:1,luxembourg:1,netherlands:1,slovenia:1,spain:1,sweden:1,finland:1};
+const t={
+ brazil:'read 2026-12-24 (live): Receita Federal "Cota de isenção e bagagem tributável": 10 packs of foreign cigarettes (20 each), 25 cigars/cigarillos, 250 g fumo, same by air/sea and land; card agrees',
+ cambodia:'read 2026-12-24 (browser pane): customs.gov.kh "Goods or personal effect of passengers": not more than 200 cigarettes, 50 cigars or 250 g tobacco, not for under 18; card now cites it first; Cambodia Airports (live) same; tourismcambodia.com says 400/100/400 g, labelled as not matching',
+ canada:'read 2026-12-24 (live): CBSA "What visitors can bring": 200 cigarettes, 50 cigars, 200 g manufactured tobacco, 200 tobacco sticks, 18+ for tobacco; travel.gc.ca same',
+ chile:'read 2026-12-24 (live): Aduana de Chile FAQ for travellers: 400 cigarettes, 500 g pipe tobacco, 50 cigars per adult, buyer over 18; card agrees',
+ cuba:'read 2026-12-24 (live): cuba.travel "Accessories for traveling": 400 cigarettes, 500 g pipe tobacco, 50 Cuban cigars per adult; tourism portal, labelled Unofficial on the card; Cuban Customs site unreadable (tried earlier)',
+ 'dominican-republic':'read 2026-12-24 (live): aduanas.gob.do Manual del viajero: 20 packs of cigarettes, or 25 cigars, or 200 g tobacco; card agrees',
+ egypt:'read 2026-12-24 (live PDF): Egyptian Customs Authority legislation PDF: one carton (200 cigarettes), 25 cigars or 200 g, recorded in the passport; the HTML page has no tobacco text in the archive copy; card agrees',
+ estonia:'read 2026-12-24 (live): emta.ee third-country travel page: 40 cigarettes (air passengers up to 200) or 100 cigarillos, 50 cigars, 50 g (air 250 g), from 18; the EU page lists Estonia under the lower limit for all travellers, the national authority is more specific so the card follows emta.ee',
+ ethiopia:'read 2026-12-24 (live): Ministry of Finance directive text on ethiopianairlines.com (airline copy, labelled Unofficial): cigarettes 200 g or 20 pieces, 250 g loose tobacco; official ministry site not found',
+ fiji:'read 2026-12-24 (archived copy; live unreachable): FRCS "Arriving in Fiji": 200 cigarettes or 200 g cigars/tobacco, 18+, chewing tobacco prohibited; card agrees',
+ georgia:'read 2026-12-24 (live PDF): Revenue Service of Georgia brochure: 200 cigarettes or 50 cigars or 50 cigarillos or 250 g, 18+, e-liquid 50 ml; card agrees',
+ 'hong-kong':'read 2026-12-24 (live): Customs and Excise Dept duty-free concessions: 18+, 19 cigarettes or 1 cigar/25 g cigars or 25 g other tobacco; card agrees',
+ hungary:EU+'card (200 air, 40 land/sea) matches; national customs page not read (NAV)',
+ iceland:'read 2026-12-24 (archived copy; skatturinn.is unreachable from here): Icelandic Tax and Customs: 200 cigarettes or 250 g other tobacco, 18+; card agrees',
+ india:'read 2026-12-24 (live PDF): CBIC "Customs clearance of passengers at a glance": 100 cigarettes or 25 cigars or 125 g tobacco; card agrees',
+ jamaica:'read 2026-12-24 (live): Jamaica Customs Agency duty-free allowances: 18+, 200 cigarettes, 50 cigars or 230 g processed tobacco; card agrees',
+ japan:'read 2026-12-24 (live): Japan Customs duty-free allowance FAQ and passenger summary: 200 cigarettes, 50 cigars, 10 heat-not-burn packages, 250 g other (total 250 g when mixed), age 20; card agrees',
+ kenya:'read 2026-12-24 (live): KRA passenger terminal clearance FAQ: cigarettes, cigars, cheroots, cigarillos, tobacco and snuff not exceeding 250 g in all; card agrees',
+ nepal:'read 2026-12-24 (live PDF): Nepal AIP customs section 1.3: cigarette up to 200 sticks, cigar 50, tobacco 250 g for a foreign passenger with a passport; card agrees',
+ 'new-zealand':'read 2026-12-24 (live): NZ Customs duty-free shopping page: 50 cigarettes or 50 g cigars/tobacco products or 50 g mix, 17+; card agrees',
+ norway:'read 2026-12-24 (live): toll.no quotas: tourists 200 cigarettes or 250 g tobacco and 200 papers; residents 100 or 125 g; card agrees',
+ oman:'read 2026-12-24 (archived copy; live unreachable): Oman Customs traveller services: cigarettes up to 400; card agrees',
+ peru:'read 2026-12-24 (live): SUNAT equipaje y bienes: over 18, 20 packs cigarettes or 50 cigars or 250 g loose tobacco; card agrees',
+ qatar:'read 2026-12-24 (live): Qatar Customs travelers declaration page: 400 cigarettes, or 20 cigars, or 300 g pipe tobacco, or 500 g raw tobacco, or 2 kg shisha; card agrees',
+ serbia:'read 2026-12-24 (live): carina.rs tourists FAQ: 50 cigarettes, 25 cigarillos, 10 cigars, 50 g tobacco or combination; card agrees',
+ seychelles:'read 2026-12-24 (live): Seychelles Revenue Commission customs page: 18+, 250 g tobacco product or 200 cigarettes; card agrees',
+ singapore:'read 2026-12-24 (live): Singapore Customs: no duty-free concession or GST relief on cigarettes and tobacco, all taxed; card agrees',
+ 'south-africa':'read 2026-12-24 (live PDF): SARS duty-free allowances for travellers: 200 cigarettes, 20 cigars, 250 g pipe/cigarette tobacco; card agrees',
+ 'south-korea':'read 2026-12-24 (live): Korea Customs Service English: 200 cigarette sticks, nicotine liquid 20 ml, apart from the general allowance, under 19 excluded; card agrees',
+ 'sri-lanka':'read 2026-12-24 (live): Sri Lanka Customs passenger services: cigarettes, cigars, beedies and snuff not allowed as personal baggage; card agrees',
+ taiwan:'read 2026-12-24 (live): Taipei Customs: age 20+, 200 cigarettes or 25 cigars or 1 lb smoking tobacco or 200 approved heated products; e-cigarettes prohibited; card agrees',
+ thailand:'read 2026-12-24 (live): Thai Customs: not more than 200 cigarettes or 250 g tobacco or 250 g combined; card agrees',
+ turkey:'read 2026-12-24 (archived copy; gumrukrehberi.gov.tr unreachable): Gümrük Rehberi: 600 cigarettes, 100 cigarillos, 50 cigars, 250 g cut tobacco, 250 g pipe tobacco, 18+; card agrees',
+ 'united-arab-emirates':'read 2026-12-24 (live): u.ae customs page quoting the Dubai passenger guide: 200 cigarettes or 50 cigars or 500 g tobacco; card agrees',
+ 'united-kingdom':'read 2026-12-24 (live): gov.uk duty-free goods arriving in Great Britain: 200 cigarettes, 100 cigarillos, 50 cigars, 250 g tobacco or 200 sticks heated tobacco, splittable; card agrees',
+ 'united-states':'read 2026-12-24 (live): CBP customs duty information: not more than 200 cigarettes and 100 cigars under the personal exemptions; card agrees',
+ vietnam:'tried 2026-12-24: kv16.customs.gov.vn unreachable; read 2026-12-24 (live): Vietnam Law Magazine (vietnamlawmagazine.vn) quoting the rules: 200 cigarettes or 250 g shredded tobacco or 20 cigars, 18+; card labels it Unofficial',
+ australia:'read 2026-12-24 (browser pane): abf.gov.au prohibited goods / tobacco, travellers arriving: 18+, one unopened packet up to 25 cigarettes or 25 g other tobacco plus one open packet, duty on all if over; the duty-free page itself does not repeat the figure; card agrees',
+ china:'read 2026-12-24 (live): english.customs.gov.cn passenger notice: declare 400 or more cigarette sticks, 100 or more cigars, 500 g or more tobacco; card agrees',
+ colombia:'read 2026-12-24 (live): Decreto 1165 de 2019 arts 266-273 and 268 on normograma.dian.gov.co: US$2,000 baggage allowance, no tobacco quantity limit in the traveller articles; card agrees',
+ indonesia:'read 2026-12-24 (archived copy; beacukai.go.id unreachable): Bea Cukai barang penumpang: per adult 200 sigaret, 25 cerutu, 100 g tembakau iris, 100 g other; card agrees',
+ jordan:'read 2026-12-24 (browser pane): Queen Alia Airport journey page: each passenger 200 cigarettes and a bottle of spirits; airport operator, labelled Unofficial; Travel Doc page also read; customs.gov.jo not reachable',
+ philippines:'read 2026-12-24 (archived copy; customs.gov.ph unreachable): Bureau of Customs guidelines for arriving travelers: 2 reams of cigarettes or 50 sticks of cigars or 250 g pipe tobacco (CAO 01-2017); card agrees',
+ argentina:'read 2026-12-24 (live): Decreto 1001/1982 as updated, argentina.gob.ar: 400 cigarettes + 50 cigars (non-neighbour), 200 cigarettes + 20 cigars (neighbour countries); card agrees',
+ 'saudi-arabia':'read 2026-12-24 (archived copy; zatca.gov.sa unreachable): ZATCA personal quantities of tobacco: up to 200 cigarettes exempt, 200-2,400 duty on the whole quantity with SFDA approval, over 2,400 commercial; card agrees',
+ malaysia:'read 2026-12-24: official Customs Declaration form (Kastam No. 7, archived copy) asks whether you carry tobacco and tobacco products and lists no allowance; step 2 read 2026-12-24 (live): asklegal.my states the JKDM exemption tables exclude cigarettes and tobacco entirely; card says declare it',
+ kuwait:'read 2026-12-24 (archived copy; customs.gov.kw unreachable): GCC rules Article 20: exemption limited to not more than 400 cigarettes; card agrees',
+ romania:EU+'card (40 cigarettes, lower limit all travellers) matches; national customs page not read',
+};
+for(const c of Object.keys(eu))t[c]=EU+'card ('+(c==='finland'?'200':'200')+' cigarettes outside the EU) matches; national customs page not read';
+for(const [c,v] of Object.entries(t)){const k='country/'+c+'/tobacco';const o=L[k]||{};
+ const prev=(o.official||[]).filter(x=>/^tried/.test(x));
+ const isUnoff=/Unofficial|asklegal/.test(v);
+ L[k]={official:prev.concat(isUnoff&&!/^read/.test(v)?[v]:(c==='jordan'||c==='cuba'||c==='ethiopia'||c==='vietnam'?['tried: official site not readable; see step 2']:[v])),
+  reliable:isUnoff?[v]:['not needed: step 1 answered the question'],other:['not needed: step 1/2 answered the question'],date:D};}
+fs.writeFileSync('ladder_log.json',JSON.stringify(L,null,1));console.log(Object.keys(t).length);

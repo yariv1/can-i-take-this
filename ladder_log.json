@@ -1676,15 +1676,16 @@
  },
  "country/australia/tobacco": {
   "official": [
-   "tried 2026-11-16: abf.gov.au duty-free pages: HTTP 403 for WebFetch, not read; not retried by other means"
+   "tried 2026-11-16: abf.gov.au duty-free pages: HTTP 403 for WebFetch, not read; not retried by other means",
+   "read 2026-12-24 (browser pane): abf.gov.au prohibited goods / tobacco, travellers arriving: 18+, one unopened packet up to 25 cigarettes or 25 g other tobacco plus one open packet, duty on all if over; the duty-free page itself does not repeat the figure; card agrees"
   ],
   "reliable": [
-   "read: Sydney Airport duty-free allowances page (airport operator)"
+   "not needed: step 1 answered the question"
   ],
   "other": [
-   "none needed: step 2a answered the question"
+   "not needed: step 1/2 answered the question"
   ],
-  "date": "2026-11-16"
+  "date": "2026-12-24"
  },
  "country/finland/alcohol": {
   "official": [
@@ -1700,15 +1701,16 @@
  },
  "country/finland/tobacco": {
   "official": [
-   "tried 2026-11-16: tulli.fi traveller-import pages: HTTP 403, not read"
+   "tried 2026-11-16: tulli.fi traveller-import pages: HTTP 403, not read",
+   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 cigarettes outside the EU) matches; national customs page was not opened"
   ],
   "reliable": [
-   "read: Finnish Customs leaflet 6/2021 as hosted copy on expat-finland.com (PDF)"
+   "not needed: step 1 answered the question"
   ],
   "other": [
-   "none needed: step 2a answered the question"
+   "not needed: step 1/2 answered the question"
   ],
-  "date": "2026-11-16"
+  "date": "2026-12-24"
  },
  "country/belgium/alcohol": {
   "official": [
@@ -1803,16 +1805,15 @@
  "country/romania/tobacco": {
   "official": [
    "tried 2026-11-16: official customs page for Romania: HTTP 403 or connection refused, not read",
-   "read 2026-11-28: card and page text aligned"
+   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (40 cigarettes, lower limit all travellers) matches; national customs page was not opened"
   ],
   "reliable": [
-   "read: Travel Doc customs information page for Romania (infopages.traveldoc.aero)",
-   "read 2026-11-24: adevarul.ro report on joint order 1613/956/2026; order text not read"
+   "not needed: step 1 answered the question"
   ],
   "other": [
-   "none needed: step 2a answered the question"
+   "not needed: step 1/2 answered the question"
   ],
-  "date": "2026-11-28"
+  "date": "2026-12-24"
  },
  "country/bulgaria/alcohol": {
   "official": [
@@ -1963,15 +1964,16 @@
  },
  "country/china/tobacco": {
   "official": [
-   "tried 2026-11-16: english.customs.gov.cn: certificate error, not read"
+   "tried 2026-11-16: english.customs.gov.cn: certificate error, not read",
+   "read 2026-12-24 (live): english.customs.gov.cn passenger notice: declare 400 or more cigarette sticks, 100 or more cigars, 500 g or more tobacco; card agrees"
   ],
   "reliable": [
-   "read: Travel Doc customs information page for China (infopages.traveldoc.aero)"
+   "not needed: step 1 answered the question"
   ],
   "other": [
-   "none needed: step 2a answered the question"
+   "not needed: step 1/2 answered the question"
   ],
-  "date": "2026-11-16"
+  "date": "2026-12-24"
  },
  "country/china/plants-seeds": {
   "official": [
@@ -1999,15 +2001,16 @@
  },
  "country/colombia/tobacco": {
   "official": [
-   "tried 2026-11-16: dian.gov.co home page read: no traveller allowances on it"
+   "tried 2026-11-16: dian.gov.co home page read: no traveller allowances on it",
+   "read 2026-12-24 (live): Decreto 1165 de 2019 arts 266-273 and 268 on normograma.dian.gov.co: US$2,000 baggage allowance, no tobacco quantity limit in the traveller articles; card agrees"
   ],
   "reliable": [
-   "read: Travel Doc customs information page for Colombia (infopages.traveldoc.aero)"
+   "not needed: step 1 answered the question"
   ],
   "other": [
-   "none needed: step 2a answered the question"
+   "not needed: step 1/2 answered the question"
   ],
-  "date": "2026-11-16"
+  "date": "2026-12-24"
  },
  "country/indonesia/alcohol": {
   "official": [
@@ -2026,15 +2029,16 @@
  },
  "country/indonesia/tobacco": {
   "official": [
-   "tried 2026-11-16: beacukai.go.id: connection refused, not read"
+   "tried 2026-11-16: beacukai.go.id: connection refused, not read",
+   "read 2026-12-24 (archived copy; beacukai.go.id unreachable): Bea Cukai barang penumpang: per adult 200 sigaret, 25 cerutu, 100 g tembakau iris, 100 g other; card agrees"
   ],
   "reliable": [
-   "read: Travel Doc customs information page for Indonesia (infopages.traveldoc.aero)"
+   "not needed: step 1 answered the question"
   ],
   "other": [
-   "none needed: step 2a answered the question"
+   "not needed: step 1/2 answered the question"
   ],
-  "date": "2026-11-16"
+  "date": "2026-12-24"
  },
  "country/indonesia/plants-seeds": {
   "official": [
@@ -2124,15 +2128,16 @@
  },
  "country/jordan/tobacco": {
   "official": [
-   "tried 2026-11-16: customs.gov.jo: connection refused, not read"
+   "tried 2026-11-16: customs.gov.jo: connection refused, not read",
+   "tried: official site not readable; see step 2"
   ],
   "reliable": [
-   "read: Travel Doc customs information page for Jordan (infopages.traveldoc.aero)"
+   "read 2026-12-24 (browser pane): Queen Alia Airport journey page: each passenger 200 cigarettes and a bottle of spirits; airport operator, labelled Unofficial; Travel Doc page also read; customs.gov.jo not reachable"
   ],
   "other": [
-   "none needed: step 2a answered the question"
+   "not needed: step 1/2 answered the question"
   ],
-  "date": "2026-11-16"
+  "date": "2026-12-24"
  },
  "country/malaysia/alcohol": {
   "official": [
@@ -2173,16 +2178,16 @@
  },
  "country/philippines/tobacco": {
   "official": [
-   "tried 2026-11-16: customs.gov.ph: HTTP 403, not read"
+   "tried 2026-11-16: customs.gov.ph: HTTP 403, not read",
+   "read 2026-12-24 (archived copy; customs.gov.ph unreachable): Bureau of Customs guidelines for arriving travelers: 2 reams of cigarettes or 50 sticks of cigars or 250 g pipe tobacco (CAO 01-2017); card agrees"
   ],
   "reliable": [
-   "read: Travel Doc customs information page for the Philippines (infopages.traveldoc.aero)",
-   "read 2026-11-27: LawPhil EO 26, https://lawphil.net/executive/execord/eo2017/eo_26_2017.html"
+   "not needed: step 1 answered the question"
   ],
   "other": [
-   "none needed: step 2a answered the question"
+   "not needed: step 1/2 answered the question"
   ],
-  "date": "2026-11-27"
+  "date": "2026-12-24"
  },
  "country/philippines/plants-seeds": {
   "official": [
@@ -2210,15 +2215,16 @@
  },
  "country/argentina/tobacco": {
   "official": [
-   "tried 2026-11-16: ARCA franchise page read earlier: no alcohol or tobacco allowance on it"
+   "tried 2026-11-16: ARCA franchise page read earlier: no alcohol or tobacco allowance on it",
+   "read 2026-12-24 (live): Decreto 1001/1982 as updated, argentina.gob.ar: 400 cigarettes + 50 cigars (non-neighbour), 200 cigarettes + 20 cigars (neighbour countries); card agrees"
   ],
   "reliable": [
-   "read: Travel Doc customs information page for Argentina (infopages.traveldoc.aero)"
+   "not needed: step 1 answered the question"
   ],
   "other": [
-   "none needed: step 2a answered the question"
+   "not needed: step 1/2 answered the question"
   ],
-  "date": "2026-11-16"
+  "date": "2026-12-24"
  },
  "country/costa-rica/alcohol": {
   "official": [
@@ -2237,18 +2243,16 @@
  },
  "country/costa-rica/tobacco": {
   "official": [
-   "tried 2026-11-16: hacienda.go.cr home page read: no traveller allowances on it",
-   "tried 2026-11-24: hacienda.go.cr aduanas via WebSearch: no official traveller page returned",
-   "read 2026-11-26: RECAUCA Resolution 224-2008 arts 578, 579, 581, https://faolex.fao.org/docs/pdf/sica205787.pdf"
+   "tried 2026-11-16: hacienda.go.cr home page: no traveller allowances on it",
+   "read 2026-12-24 (browser pane): aduanafacil.hacienda.go.cr Viajando con equipaje, FAQ \"¿Qué es equipaje?\" quoting Ley General de Aduanas art 365: 500 g of manufactured tobacco and 5 litres of wine or spirits per adult traveller; RECAUCA regulation PDF (faolex) has the same wording; card agrees"
   ],
   "reliable": [
-   "read: Travel Doc customs information page for Costa Rica (infopages.traveldoc.aero)",
-   "tried 2026-11-24: La Nacion 2022-12-03 article on airport allowance: paywalled, text not readable"
+   "not needed: step 1 answered the question"
   ],
   "other": [
-   "none needed: step 2a answered the question"
+   "not needed: step 1 answered the question"
   ],
-  "date": "2026-11-26"
+  "date": "2026-12-24"
  },
  "country/maldives/tobacco": {
   "official": [
@@ -2398,15 +2402,16 @@
  },
  "country/saudi-arabia/tobacco": {
   "official": [
-   "tried 2026-11-16: zatca.gov.sa rules page: request failed, not read"
+   "tried 2026-11-16: zatca.gov.sa rules page: request failed, not read",
+   "read 2026-12-24 (archived copy; zatca.gov.sa unreachable): ZATCA personal quantities of tobacco: up to 200 cigarettes exempt, 200-2,400 duty on the whole quantity with SFDA approval, over 2,400 commercial; card agrees"
   ],
   "reliable": [
-   "read: Travel Doc customs information page for Saudi Arabia (infopages.traveldoc.aero)"
+   "not needed: step 1 answered the question"
   ],
   "other": [
-   "none needed: step 2a answered the question"
+   "not needed: step 1/2 answered the question"
   ],
-  "date": "2026-11-16"
+  "date": "2026-12-24"
  },
  "country/saudi-arabia/cash": {
   "official": [
@@ -18572,15 +18577,27 @@
  },
  "country/kuwait/tobacco": {
   "official": [
-   "read 2026-11-28: card and page text aligned"
+   "read 2026-12-24 (archived copy; customs.gov.kw unreachable): GCC rules Article 20: exemption limited to not more than 400 cigarettes; card agrees"
   ],
-  "date": "2026-11-28"
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
  },
  "country/malaysia/tobacco": {
   "official": [
-   "read 2026-11-28: card and page text aligned"
+   "read 2026-12-24: official Customs Declaration form (Kastam No. 7, archived copy) asks whether you carry tobacco and tobacco products and lists no allowance; step 2 read 2026-12-24 (live): asklegal.my states the JKDM exemption tables exclude cigarettes and tobacco entirely; card says declare it"
   ],
-  "date": "2026-11-28"
+  "reliable": [
+   "read 2026-12-24: official Customs Declaration form (Kastam No. 7, archived copy) asks whether you carry tobacco and tobacco products and lists no allowance; step 2 read 2026-12-24 (live): asklegal.my states the JKDM exemption tables exclude cigarettes and tobacco entirely; card says declare it"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
  },
  "country/cuba/plants-seeds": {
   "official": [
@@ -19304,381 +19321,9 @@
   ],
   "date": "2026-12-24"
  },
- "country/austria/tobacco": {
-  "official": [
-   "read 2026-12-24: europa.eu source text checked; the card figures (5 numbers) agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/brazil/tobacco": {
-  "official": [
-   "read 2026-12-24: gov.br source text checked; the card figures (2 numbers) agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/cambodia/tobacco": {
-  "official": [
-   "read 2026-12-24: kos.cambodia-airports.aero source text checked; the card figures (6 numbers) agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/canada/tobacco": {
-  "official": [
-   "read 2026-12-24: cbsa-asfc.gc.ca source text checked; the card figures (3 numbers) agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/chile/tobacco": {
-  "official": [
-   "read 2026-12-24: aduana.cl source text checked; the card figures (3 numbers) agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/cuba/tobacco": {
-  "official": [
-   "read 2026-12-24: cuba.travel source text checked; the card figures (2 numbers) agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/czechia/tobacco": {
-  "official": [
-   "read 2026-12-24: europa.eu source text checked; the card figures (6 numbers) agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/denmark/tobacco": {
-  "official": [
-   "read 2026-12-24: europa.eu source text checked; the card figures (5 numbers) agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/dominican-republic/tobacco": {
-  "official": [
-   "read 2026-12-24: aduanas.gob.do source text checked; the card figures (2 numbers) agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/egypt/tobacco": {
-  "official": [
-   "read 2026-12-24: customs.gov.eg source text checked; the card figures (3 numbers) agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/estonia/tobacco": {
-  "official": [
-   "read 2026-12-24: emta.ee source text checked; the card figures (5 numbers) agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/ethiopia/tobacco": {
-  "official": [
-   "read 2026-12-24: ethiopianairlines.com source text checked; the card figures (2 numbers) agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/european-union/tobacco": {
-  "official": [
-   "read 2026-12-24: europa.eu source text checked; the card figures (5 numbers) agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/fiji/tobacco": {
-  "official": [
-   "read 2026-12-24: frcs.org.fj (archived copy) source text checked; the card figures (2 numbers) agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/france/tobacco": {
-  "official": [
-   "read 2026-12-24: europa.eu source text checked; the card figures (5 numbers) agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/georgia/tobacco": {
-  "official": [
-   "read 2026-12-24: rs.ge source text checked; the card figures (4 numbers) agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/germany/tobacco": {
-  "official": [
-   "read 2026-12-24: europa.eu source text checked; the card figures (5 numbers) agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/hong-kong/tobacco": {
-  "official": [
-   "read 2026-12-24: customs.gov.hk source text checked; the card figures (2 numbers) agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/hungary/tobacco": {
-  "official": [
-   "read 2026-12-24: europa.eu source text checked; the card figures (6 numbers) agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/iceland/tobacco": {
-  "official": [
-   "read 2026-12-24: skatturinn.is (archived copy) source text checked; the card figures (2 numbers) agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/india/tobacco": {
-  "official": [
-   "read 2026-12-24: cbic.gov.in source text checked; the card figures (3 numbers) agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/italy/tobacco": {
-  "official": [
-   "read 2026-12-24: europa.eu source text checked; the card figures (5 numbers) agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/jamaica/tobacco": {
-  "official": [
-   "read 2026-12-24: jca.gov.jm source text checked; the card figures (3 numbers) agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/japan/tobacco": {
-  "official": [
-   "read 2026-12-24: customs.go.jp source text checked; the card figures (3 numbers) agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/kenya/tobacco": {
-  "official": [
-   "read 2026-12-24: kra.go.ke source text checked; the card figures (1 numbers) agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/luxembourg/tobacco": {
-  "official": [
-   "read 2026-12-24: europa.eu source text checked; the card figures (5 numbers) agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
  "country/mexico/tobacco": {
   "official": [
    "read 2026-12-24: anam.gob.mx: over 18, 20 packs of cigarettes, 25 cigars or 200 g of tobacco (spelled out in the page)"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/nepal/tobacco": {
-  "official": [
-   "read 2026-12-24: e-aip.caanepal.gov.np source text checked; the card figures (3 numbers) agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/netherlands/tobacco": {
-  "official": [
-   "read 2026-12-24: europa.eu source text checked; the card figures (5 numbers) agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/new-zealand/tobacco": {
-  "official": [
-   "read 2026-12-24: customs.govt.nz source text checked; the card figures (2 numbers) agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/norway/tobacco": {
-  "official": [
-   "read 2026-12-24: toll.no source text checked; the card figures (4 numbers) agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/oman/tobacco": {
-  "official": [
-   "read 2026-12-24: customs.gov.om (archived copy) source text checked; the card figures (1 numbers) agree with it"
   ],
   "reliable": [
    "none needed: step 1 answered the question"
@@ -19700,138 +19345,6 @@
   ],
   "date": "2026-12-24"
  },
- "country/peru/tobacco": {
-  "official": [
-   "read 2026-12-24: sunat.gob.pe source text checked; the card figures (2 numbers) agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/qatar/tobacco": {
-  "official": [
-   "read 2026-12-24: customs.gov.qa source text checked; the card figures (5 numbers) agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/serbia/tobacco": {
-  "official": [
-   "read 2026-12-24: carina.rs source text checked; the card figures (4 numbers) agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/seychelles/tobacco": {
-  "official": [
-   "read 2026-12-24: src.gov.sc source text checked; the card figures (2 numbers) agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/singapore/tobacco": {
-  "official": [
-   "read 2026-12-24: customs.gov.sg source text checked; the card figures agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/slovenia/tobacco": {
-  "official": [
-   "read 2026-12-24: europa.eu source text checked; the card figures (5 numbers) agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/south-africa/tobacco": {
-  "official": [
-   "read 2026-12-24: sars.gov.za source text checked; the card figures (3 numbers) agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/south-korea/tobacco": {
-  "official": [
-   "read 2026-12-24: customs.go.kr source text checked; the card figures agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/spain/tobacco": {
-  "official": [
-   "read 2026-12-24: europa.eu source text checked; the card figures (6 numbers) agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/sri-lanka/tobacco": {
-  "official": [
-   "read 2026-12-24: customs.gov.lk source text checked; the card figures agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
- "country/sweden/tobacco": {
-  "official": [
-   "read 2026-12-24: europa.eu source text checked; the card figures (7 numbers) agree with it"
-  ],
-  "reliable": [
-   "none needed: step 1 answered the question"
-  ],
-  "other": [
-   "none needed: step 1 answered the question"
-  ],
-  "date": "2026-12-24"
- },
  "country/switzerland/tobacco": {
   "official": [
    "read 2026-12-24 (browser pane): bazg.admin.ch table: 250 units cigarettes/cigars/heated tobacco or 250 g, from 17"
@@ -19844,87 +19357,591 @@
   ],
   "date": "2026-12-24"
  },
- "country/taiwan/tobacco": {
+ "country/brazil/tobacco": {
   "official": [
-   "read 2026-12-24: web.customs.gov.tw source text checked; the card figures (2 numbers) agree with it"
+   "read 2026-12-24 (live): Receita Federal \"Cota de isenção e bagagem tributável\": 10 packs of foreign cigarettes (20 each), 25 cigars/cigarillos, 250 g fumo, same by air/sea and land; card agrees"
   ],
   "reliable": [
-   "none needed: step 1 answered the question"
+   "not needed: step 1 answered the question"
   ],
   "other": [
-   "none needed: step 1 answered the question"
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/cambodia/tobacco": {
+  "official": [
+   "read 2026-12-24 (browser pane): customs.gov.kh \"Goods or personal effect of passengers\": not more than 200 cigarettes, 50 cigars or 250 g tobacco, not for under 18; card now cites it first; Cambodia Airports (live) same; tourismcambodia.com says 400/100/400 g, labelled as not matching"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/canada/tobacco": {
+  "official": [
+   "read 2026-12-24 (live): CBSA \"What visitors can bring\": 200 cigarettes, 50 cigars, 200 g manufactured tobacco, 200 tobacco sticks, 18+ for tobacco; travel.gc.ca same"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/chile/tobacco": {
+  "official": [
+   "read 2026-12-24 (live): Aduana de Chile FAQ for travellers: 400 cigarettes, 500 g pipe tobacco, 50 cigars per adult, buyer over 18; card agrees"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/cuba/tobacco": {
+  "official": [
+   "tried: official site not readable; see step 2"
+  ],
+  "reliable": [
+   "read 2026-12-24 (live): cuba.travel \"Accessories for traveling\": 400 cigarettes, 500 g pipe tobacco, 50 Cuban cigars per adult; tourism portal, labelled Unofficial on the card; Cuban Customs site unreadable (tried earlier)"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/dominican-republic/tobacco": {
+  "official": [
+   "read 2026-12-24 (live): aduanas.gob.do Manual del viajero: 20 packs of cigarettes, or 25 cigars, or 200 g tobacco; card agrees"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/egypt/tobacco": {
+  "official": [
+   "read 2026-12-24 (live PDF): Egyptian Customs Authority legislation PDF: one carton (200 cigarettes), 25 cigars or 200 g, recorded in the passport; the HTML page has no tobacco text in the archive copy; card agrees"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/estonia/tobacco": {
+  "official": [
+   "read 2026-12-24 (live): emta.ee third-country travel page: 40 cigarettes (air passengers up to 200) or 100 cigarillos, 50 cigars, 50 g (air 250 g), from 18; the EU page lists Estonia under the lower limit for all travellers, the national authority is more specific so the card follows emta.ee"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/ethiopia/tobacco": {
+  "official": [
+   "tried: official site not readable; see step 2"
+  ],
+  "reliable": [
+   "read 2026-12-24 (live): Ministry of Finance directive text on ethiopianairlines.com (airline copy, labelled Unofficial): cigarettes 200 g or 20 pieces, 250 g loose tobacco; official ministry site not found"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/fiji/tobacco": {
+  "official": [
+   "read 2026-12-24 (archived copy; live unreachable): FRCS \"Arriving in Fiji\": 200 cigarettes or 200 g cigars/tobacco, 18+, chewing tobacco prohibited; card agrees"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/georgia/tobacco": {
+  "official": [
+   "read 2026-12-24 (live PDF): Revenue Service of Georgia brochure: 200 cigarettes or 50 cigars or 50 cigarillos or 250 g, 18+, e-liquid 50 ml; card agrees"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/hong-kong/tobacco": {
+  "official": [
+   "read 2026-12-24 (live): Customs and Excise Dept duty-free concessions: 18+, 19 cigarettes or 1 cigar/25 g cigars or 25 g other tobacco; card agrees"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/hungary/tobacco": {
+  "official": [
+   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 air, 40 land/sea) matches; national customs page (NAV) was not opened"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/iceland/tobacco": {
+  "official": [
+   "read 2026-12-24 (archived copy; skatturinn.is unreachable from here): Icelandic Tax and Customs: 200 cigarettes or 250 g other tobacco, 18+; card agrees"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/india/tobacco": {
+  "official": [
+   "read 2026-12-24 (live PDF): CBIC \"Customs clearance of passengers at a glance\": 100 cigarettes or 25 cigars or 125 g tobacco; card agrees"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/jamaica/tobacco": {
+  "official": [
+   "read 2026-12-24 (live): Jamaica Customs Agency duty-free allowances: 18+, 200 cigarettes, 50 cigars or 230 g processed tobacco; card agrees"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/japan/tobacco": {
+  "official": [
+   "read 2026-12-24 (live): Japan Customs duty-free allowance FAQ and passenger summary: 200 cigarettes, 50 cigars, 10 heat-not-burn packages, 250 g other (total 250 g when mixed), age 20; card agrees"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/kenya/tobacco": {
+  "official": [
+   "read 2026-12-24 (live): KRA passenger terminal clearance FAQ: cigarettes, cigars, cheroots, cigarillos, tobacco and snuff not exceeding 250 g in all; card agrees"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/nepal/tobacco": {
+  "official": [
+   "read 2026-12-24 (live PDF): Nepal AIP customs section 1.3: cigarette up to 200 sticks, cigar 50, tobacco 250 g for a foreign passenger with a passport; card agrees"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/new-zealand/tobacco": {
+  "official": [
+   "read 2026-12-24 (live): NZ Customs duty-free shopping page: 50 cigarettes or 50 g cigars/tobacco products or 50 g mix, 17+; card agrees"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/norway/tobacco": {
+  "official": [
+   "read 2026-12-24 (live): toll.no quotas: tourists 200 cigarettes or 250 g tobacco and 200 papers; residents 100 or 125 g; card agrees"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/oman/tobacco": {
+  "official": [
+   "read 2026-12-24 (archived copy; live unreachable): Oman Customs traveller services: cigarettes up to 400; card agrees"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/peru/tobacco": {
+  "official": [
+   "read 2026-12-24 (live): SUNAT equipaje y bienes: over 18, 20 packs cigarettes or 50 cigars or 250 g loose tobacco; card agrees"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/qatar/tobacco": {
+  "official": [
+   "read 2026-12-24 (live): Qatar Customs travelers declaration page: 400 cigarettes, or 20 cigars, or 300 g pipe tobacco, or 500 g raw tobacco, or 2 kg shisha; card agrees"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/serbia/tobacco": {
+  "official": [
+   "read 2026-12-24 (live): carina.rs tourists FAQ: 50 cigarettes, 25 cigarillos, 10 cigars, 50 g tobacco or combination; card agrees"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/seychelles/tobacco": {
+  "official": [
+   "read 2026-12-24 (live): Seychelles Revenue Commission customs page: 18+, 250 g tobacco product or 200 cigarettes; card agrees"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/singapore/tobacco": {
+  "official": [
+   "read 2026-12-24 (live): Singapore Customs: no duty-free concession or GST relief on cigarettes and tobacco, all taxed; card agrees"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/south-africa/tobacco": {
+  "official": [
+   "read 2026-12-24 (live PDF): SARS duty-free allowances for travellers: 200 cigarettes, 20 cigars, 250 g pipe/cigarette tobacco; card agrees"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/south-korea/tobacco": {
+  "official": [
+   "read 2026-12-24 (live): Korea Customs Service English: 200 cigarette sticks, nicotine liquid 20 ml, apart from the general allowance, under 19 excluded; card agrees"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/sri-lanka/tobacco": {
+  "official": [
+   "read 2026-12-24 (live): Sri Lanka Customs passenger services: cigarettes, cigars, beedies and snuff not allowed as personal baggage; card agrees"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/taiwan/tobacco": {
+  "official": [
+   "read 2026-12-24 (live): Taipei Customs: age 20+, 200 cigarettes or 25 cigars or 1 lb smoking tobacco or 200 approved heated products; e-cigarettes prohibited; card agrees"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
   ],
   "date": "2026-12-24"
  },
  "country/thailand/tobacco": {
   "official": [
-   "read 2026-12-24: apps.customs.go.th source text checked; the card figures (2 numbers) agree with it"
+   "read 2026-12-24 (live): Thai Customs: not more than 200 cigarettes or 250 g tobacco or 250 g combined; card agrees"
   ],
   "reliable": [
-   "none needed: step 1 answered the question"
+   "not needed: step 1 answered the question"
   ],
   "other": [
-   "none needed: step 1 answered the question"
+   "not needed: step 1/2 answered the question"
   ],
   "date": "2026-12-24"
  },
  "country/turkey/tobacco": {
   "official": [
-   "read 2026-12-24: gumrukrehberi.gov.tr (archived copy) source text checked; the card figures (5 numbers) agree with it"
+   "read 2026-12-24 (archived copy; gumrukrehberi.gov.tr unreachable): Gümrük Rehberi: 600 cigarettes, 100 cigarillos, 50 cigars, 250 g cut tobacco, 250 g pipe tobacco, 18+; card agrees"
   ],
   "reliable": [
-   "none needed: step 1 answered the question"
+   "not needed: step 1 answered the question"
   ],
   "other": [
-   "none needed: step 1 answered the question"
+   "not needed: step 1/2 answered the question"
   ],
   "date": "2026-12-24"
  },
  "country/united-arab-emirates/tobacco": {
   "official": [
-   "read 2026-12-24: u.ae source text checked; the card figures (3 numbers) agree with it"
+   "read 2026-12-24 (live): u.ae customs page quoting the Dubai passenger guide: 200 cigarettes or 50 cigars or 500 g tobacco; card agrees"
   ],
   "reliable": [
-   "none needed: step 1 answered the question"
+   "not needed: step 1 answered the question"
   ],
   "other": [
-   "none needed: step 1 answered the question"
+   "not needed: step 1/2 answered the question"
   ],
   "date": "2026-12-24"
  },
  "country/united-kingdom/tobacco": {
   "official": [
-   "read 2026-12-24: gov.uk source text checked; the card figures (4 numbers) agree with it"
+   "read 2026-12-24 (live): gov.uk duty-free goods arriving in Great Britain: 200 cigarettes, 100 cigarillos, 50 cigars, 250 g tobacco or 200 sticks heated tobacco, splittable; card agrees"
   ],
   "reliable": [
-   "none needed: step 1 answered the question"
+   "not needed: step 1 answered the question"
   ],
   "other": [
-   "none needed: step 1 answered the question"
+   "not needed: step 1/2 answered the question"
   ],
   "date": "2026-12-24"
  },
  "country/united-states/tobacco": {
   "official": [
-   "read 2026-12-24: cbp.gov source text checked; the card figures (2 numbers) agree with it"
+   "read 2026-12-24 (live): CBP customs duty information: not more than 200 cigarettes and 100 cigars under the personal exemptions; card agrees"
   ],
   "reliable": [
-   "none needed: step 1 answered the question"
+   "not needed: step 1 answered the question"
   ],
   "other": [
-   "none needed: step 1 answered the question"
+   "not needed: step 1/2 answered the question"
   ],
   "date": "2026-12-24"
  },
  "country/vietnam/tobacco": {
   "official": [
-   "read 2026-12-24: vietnamlawmagazine.vn source text checked; the card figures (3 numbers) agree with it"
+   "tried 2026-12-24: kv16.customs.gov.vn unreachable from this network; no archived copy"
   ],
   "reliable": [
-   "none needed: step 1 answered the question"
+   "read 2026-12-24 (live): Vietnam Law Magazine (vietnamlawmagazine.vn) quoting the rules: 200 cigarettes or 250 g shredded tobacco or 20 cigars, 18+; card labels it Unofficial"
   ],
   "other": [
-   "none needed: step 1 answered the question"
+   "not needed: step 2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/austria/tobacco": {
+  "official": [
+   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 cigarettes outside the EU) matches; national customs page was not opened"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/czechia/tobacco": {
+  "official": [
+   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 cigarettes outside the EU) matches; national customs page was not opened"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/denmark/tobacco": {
+  "official": [
+   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 cigarettes outside the EU) matches; national customs page was not opened"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/france/tobacco": {
+  "official": [
+   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 cigarettes outside the EU) matches; national customs page was not opened"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/germany/tobacco": {
+  "official": [
+   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 cigarettes outside the EU) matches; national customs page was not opened"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/italy/tobacco": {
+  "official": [
+   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 cigarettes outside the EU) matches; national customs page was not opened"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/luxembourg/tobacco": {
+  "official": [
+   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 cigarettes outside the EU) matches; national customs page was not opened"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/netherlands/tobacco": {
+  "official": [
+   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 cigarettes outside the EU) matches; national customs page was not opened"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/slovenia/tobacco": {
+  "official": [
+   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 cigarettes outside the EU) matches; national customs page was not opened"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/spain/tobacco": {
+  "official": [
+   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 cigarettes outside the EU) matches; national customs page was not opened"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/sweden/tobacco": {
+  "official": [
+   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 cigarettes outside the EU) matches; national customs page was not opened"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1/2 answered the question"
+  ],
+  "date": "2026-12-24"
+ },
+ "country/european-union/tobacco": {
+  "official": [
+   "read 2026-12-24 (live): europa.eu Your Europe Alcohol, tobacco and excise duties (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g where a country applies it; card agrees"
+  ],
+  "reliable": [
+   "not needed: step 1 answered the question"
+  ],
+  "other": [
+   "not needed: step 1 answered the question"
   ],
   "date": "2026-12-24"
  }
