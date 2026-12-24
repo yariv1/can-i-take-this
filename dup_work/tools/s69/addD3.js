@@ -1,0 +1,11 @@
+const fs=require('fs');let h=fs.readFileSync('canitakethis.html','utf8');
+const a="\"Carry the prescription and the original pack. The register does not give a rule for visitors bringing their own supply.\"],'Prescription needed',{label:'VVKT \u2014 medicines register entry, Tramadolis Sanitas (prescription, narcotic)',url:'https://vapris.vvkt.lt/vvkt-web/public/medications/view/10150'}";
+if(h.split(a).length!==2)throw 'anchor';
+const b="\"Lithuanian Customs names tramadol among narcotic medicines. You may carry it only for personal medical use, in the original packaging and in your own name, for up to 30 days when travelling to a Schengen state (with a certificate in the set form from a health care institution) and up to 15 days when travelling to a non-Schengen state (prescription copies are enough), and not more than the certificate or prescription says.\",\"Carry the prescription and the original pack.\"],'Prescription needed',[{label:'Lithuanian Customs \u2014 medicines on a journey',url:'https://muitine.lrv.lt/en/for-passengers/medicine-during-a-trip/'},{label:'VVKT \u2014 medicines register entry, Tramadolis Sanitas (prescription, narcotic)',url:'https://vapris.vvkt.lt/vvkt-web/public/medications/view/10150'}]";
+h=h.replace(a,()=>b);fs.writeFileSync('canitakethis.html',h);
+const j=JSON.parse(fs.readFileSync('med_unique.json','utf8'));
+j.tramadol.vietnam="For tramadol, Vietnam\u2019s Customs page gives the general rule: your own treatment only, no more than 7 days\u2019 use if it is a narcotic or 10 days\u2019 use if it is a psychotropic or precursor, according to the prescribed dose. The page cites Decree 54/2017 and names no drugs; a travel guide citing Decree 163/2025 lists tramadol as a narcotic, so plan on 7 days and carry the prescription with the daily dose.";
+fs.writeFileSync('med_unique.json',JSON.stringify(j,null,1));
+const L=JSON.parse(fs.readFileSync('ladder_log.json','utf8'));
+const e=L['medication/tramadol/lithuania'];e.official=(e.official||[]).concat(['read 2026-12-24 (Wayback copy): Lithuanian Customs medicines page names tramadol as narcotic: 30 days Schengen, 15 days non-Schengen; card now carries it and links the customs page']);e.date='2026-12-24';
+fs.writeFileSync('ladder_log.json',JSON.stringify(L,null,1));console.log('ok');
