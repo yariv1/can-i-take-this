@@ -3782,7 +3782,7 @@
   ],
   "other": [
    "2026-11-28: web search for news and travel guides on Bahrain: nothing reliable stating a rule for this medicine",
-   "tried 2026-12-24 step 2: searched again for a diphenhydramine or ordinary-medicine rule; only general travel articles, no official or named source stating one"
+   "tried 2026-12-24 step 2: WebSearch (Bahrain): trade.gov commercial guide (commercial import only), newsofbahrain.com NHRA note on Panadol Night; no traveller rule for diphenhydramine"
   ]
  },
  "medication/benadryl/belgium": {
@@ -3796,7 +3796,7 @@
   ],
   "other": [
    "2026-11-28: web search for news and travel guides on Belgium: nothing reliable stating a rule for this medicine",
-   "tried 2026-12-24 step 2: searched again for a diphenhydramine or ordinary-medicine rule; only general travel articles, no official or named source stating one"
+   "tried 2026-12-24 step 2: WebSearch (Belgium) and FAMHP travellers page read in the browser pane (updated 19/06/2026): narcotic/psychotropic medicines only, diphenhydramine not named"
   ]
  },
  "medication/benadryl/brazil": {
@@ -3877,7 +3877,7 @@
   ],
   "other": [
    "2026-11-28: web search for news and travel guides on Colombia: nothing reliable stating a rule for this medicine",
-   "tried 2026-12-24 step 2: searched again for a diphenhydramine or ordinary-medicine rule; only general travel articles, no official or named source stating one"
+   "tried 2026-12-24 step 2: WebSearch (Colombia, Spanish) and dian.gov.co English traveller page read: medicines are goods with administrative restrictions under INVIMA; diphenhydramine not named"
   ]
  },
  "medication/benadryl/costa-rica": {
@@ -3929,7 +3929,7 @@
   ],
   "other": [
    "2026-11-28: web search for news and travel guides on Cyprus: nothing reliable stating a rule for this medicine",
-   "tried 2026-12-24 step 2: searched again for a diphenhydramine or ordinary-medicine rule; only general travel articles, no official or named source stating one"
+   "tried 2026-12-24 step 2: WebSearch (Cyprus): only general US travel articles (yahoo.com, globalrescue.com), no Cyprus rule"
   ]
  },
  "medication/benadryl/czechia": {
@@ -4196,7 +4196,8 @@
   ],
   "other": [
    "2026-11-28: web search for news and travel guides on Jamaica: nothing reliable stating a rule for this medicine",
-   "tried 2026-12-24 step 2: Jamaica embassy Brussels page read: regular prescriptions with copy, original containers and physician letter; narcotics need MOH permit; ordinary antihistamine not named"
+   "tried 2026-12-24 step 2: Jamaica embassy Brussels page read: regular prescriptions with copy, original containers and physician letter; narcotics need MOH permit; ordinary antihistamine not named",
+   "tried 2026-12-24 step 2: WebSearch (Jamaica): jamaica-brussels.be embassy page read: regular prescriptions with copy, original containers, physician letter; narcotics need MOH permit; ordinary antihistamine not named"
   ]
  },
  "medication/benadryl/japan": {
@@ -4237,7 +4238,7 @@
   ],
   "other": [
    "2026-11-28: web search for news and travel guides on Kenya: nothing reliable stating a rule for this medicine",
-   "tried 2026-12-24 step 2: searched again for a diphenhydramine or ordinary-medicine rule; only general travel articles, no official or named source stating one"
+   "tried 2026-12-24 step 2: WebSearch (Nigeria/Kenya): same; Canada and UK FCDO advice for Kenya name no rule for ordinary medicines"
   ]
  },
  "medication/benadryl/kuwait": {
@@ -4251,7 +4252,7 @@
   ],
   "other": [
    "2026-11-28: web search for news and travel guides on Kuwait: nothing reliable stating a rule for this medicine",
-   "tried 2026-12-24 step 2: searched again for a diphenhydramine or ordinary-medicine rule; only general travel articles, no official or named source stating one"
+   "tried 2026-12-24 step 2: WebSearch (Kuwait): osac.gov and gov.uk/foreign-travel-advice/kuwait/health say permission is needed for certain prescription drugs, antihistamines not named"
   ]
  },
  "medication/benadryl/latvia": {
@@ -4327,7 +4328,7 @@
   ],
   "other": [
    "2026-11-28: web search for news and travel guides on Maldives: nothing reliable stating a rule for this medicine",
-   "tried 2026-12-24 step 2: searched again for a diphenhydramine or ordinary-medicine rule; only general travel articles, no official or named source stating one"
+   "tried 2026-12-24 step 2: WebSearch (Maldives): health.gov.mv MFDA patient-specific import guideline PDF read (patient import pathway, not a traveller allowance)"
   ]
  },
  "medication/benadryl/malta": {
@@ -4522,7 +4523,7 @@
   ],
   "other": [
    "2026-11-28: web search for news and travel guides on Romania: nothing reliable stating a rule for this medicine",
-   "tried 2026-12-24 step 2: searched again for a diphenhydramine or ordinary-medicine rule; only general travel articles, no official or named source stating one"
+   "tried 2026-12-24 step 2: WebSearch (Romania) and customs.ro entering-Romania page read via Wayback 2026: only the written declaration of narcotic/psychotropic medicines, no rule on ordinary antihistamines"
   ]
  },
  "medication/benadryl/russia": {
@@ -4573,7 +4574,7 @@
   ],
   "other": [
    "2026-11-28: web search for news and travel guides on Seychelles: nothing reliable stating a rule for this medicine",
-   "tried 2026-12-24 step 2: searched again for a diphenhydramine or ordinary-medicine rule; only general travel articles, no official or named source stating one"
+   "tried 2026-12-24 step 2: WebSearch (Seychelles): globalrescue.com island-nations article, no Seychelles rule"
   ]
  },
  "medication/benadryl/singapore": {
@@ -4601,7 +4602,7 @@
   ],
   "other": [
    "2026-11-28: web search for news and travel guides on Slovakia: nothing reliable stating a rule for this medicine",
-   "tried 2026-12-24 step 2: searched again for a diphenhydramine or ordinary-medicine rule; only general travel articles, no official or named source stating one"
+   "tried 2026-12-24 step 2: WebSearch (Slovak): startitup.sk, noviny.sk articles on travelling with medicines; sukl.sk and customs pages give no rule on ordinary medicines"
   ]
  },
  "medication/benadryl/slovenia": {
@@ -10204,7 +10205,8 @@
  },
  "medication/sudafed/bulgaria": {
   "official": [
-   "cited on the page as the source: Bulgarian Customs Agency — FAQ for citizens (medicines with narcotic substances) (https://customs.bg/wps/portal/agency/home/info-citizens/faq-citizens)"
+   "cited on the page as the source: Bulgarian Customs Agency — FAQ for citizens (medicines with narcotic substances) (https://customs.bg/wps/portal/agency/home/info-citizens/faq-citizens)",
+   "read 2026-12-24: customs.bg FAQ for citizens (Wayback 2026, Bulgarian): Art. 58, 30 days, home-country document; drug not named"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -10912,7 +10914,8 @@
  },
  "medication/sudafed/malta": {
   "official": [
-   "cited on the page as the source: INCB — Malta: regulations for travellers carrying medicines with controlled substances (submitted by the government) (https://www.incb.org/documents/Travellers/files/MAT_ENG_2017.pdf)"
+   "cited on the page as the source: INCB — Malta: regulations for travellers carrying medicines with controlled substances (submitted by the government) (https://www.incb.org/documents/Travellers/files/MAT_ENG_2017.pdf)",
+   "read 2026-12-24: superintendencepublichealth.gov.mt guidelines for travellers (browser pane): prescription/certificate, original packaging; drug not named"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -11160,7 +11163,8 @@
  },
  "medication/sudafed/romania": {
   "official": [
-   "cited on the page as the source: Romanian Customs Authority — entering Romania from a non-EU state (https://www.customs.ro/calatori/intrarea-in-romania-dintr-un-stat-neunional)"
+   "cited on the page as the source: Romanian Customs Authority — entering Romania from a non-EU state (https://www.customs.ro/calatori/intrarea-in-romania-dintr-un-stat-neunional)",
+   "read 2026-12-24: customs.ro entering Romania from non-EU state (Wayback 2026): written declaration for medicines with narcotic/psychotropic substances; drug not named"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -11614,7 +11618,8 @@
  },
  "medication/tramadol/belgium": {
   "official": [
-   "cited on the page as the source: Belgium FAMHP — information for travellers (narcotics and psychotropics) (https://www.famhp.be/en/human_use/particular_products/specially_reglemented_substances/narcotics_psychotropics/informations_pour_les_voyageurs)"
+   "cited on the page as the source: Belgium FAMHP — information for travellers (narcotics and psychotropics) (https://www.famhp.be/en/human_use/particular_products/specially_reglemented_substances/narcotics_psychotropics/informations_pour_les_voyageurs)",
+   "read 2026-12-24: FAMHP information for travellers (browser pane, updated 19/06/2026): 3 months, prescription or certificate; tramadol not named"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -11651,7 +11656,8 @@
  },
  "medication/tramadol/bulgaria": {
   "official": [
-   "cited on the page as the source: Bulgarian Customs Agency — FAQ for citizens (medicines with narcotic substances) (https://customs.bg/wps/portal/agency/home/info-citizens/faq-citizens)"
+   "cited on the page as the source: Bulgarian Customs Agency — FAQ for citizens (medicines with narcotic substances) (https://customs.bg/wps/portal/agency/home/info-citizens/faq-citizens)",
+   "read 2026-12-24: customs.bg FAQ for citizens (Wayback 2026, Bulgarian): Art. 58, 30 days, home-country document; drug not named"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -12618,7 +12624,8 @@
  },
  "medication/tramadol/romania": {
   "official": [
-   "cited on the page as the source: Romanian Customs Authority — entering Romania from a non-EU state (https://www.customs.ro/calatori/intrarea-in-romania-dintr-un-stat-neunional)"
+   "cited on the page as the source: Romanian Customs Authority — entering Romania from a non-EU state (https://www.customs.ro/calatori/intrarea-in-romania-dintr-un-stat-neunional)",
+   "read 2026-12-24: customs.ro entering Romania from non-EU state (Wayback 2026): written declaration for medicines with narcotic/psychotropic substances; drug not named"
   ],
   "date": "2026-11-16",
   "reliable": [
@@ -18931,61 +18938,107 @@
  },
  "medication/sudafed/nigeria": {
   "official": [
-   "tried 2026-12-24 step 1: NAFDAC and Nigeria Customs pages cover commercial import and export only, no traveller medicine rule; step 2: searched for embassy, ministry or newspaper pages: only commercial travel guides (entrybrief, goodsacrossborders, logistics blogs), not usable"
+   "tried 2026-12-24 step 1: NAFDAC and Nigeria Customs pages cover commercial import and export only, no traveller medicine rule; step 2: searched for embassy, ministry or newspaper pages: only commercial travel guides (entrybrief, goodsacrossborders, logistics blogs), not usable",
+   "tried 2026-12-24 step 1: customs.gov.ng returns 403 and nafdac.gov.ng returns 406 to automated reading (not bypassed); no traveller medicine page in WebSearch results"
   ],
   "reliable": [
    "no named reliable source found 2026-12-24 (UK FCDO and Canada advice for Nigeria name no medicine import rule)"
   ],
   "other": [
-   "tried 2026-12-24 step 2b: entrybrief.com, goodsacrossborders.com and logistics blogs: commercial sites, not usable; nafdac.gov.ng pages cover commercial import only"
+   "tried 2026-12-24 step 2b: entrybrief.com, goodsacrossborders.com and logistics blogs: commercial sites, not usable; nafdac.gov.ng pages cover commercial import only",
+   "tried 2026-12-24 step 2: second individual WebSearch (Nigeria Customs Service passenger restricted items, NAFDAC): allafrica.com, guardian.ng, saharareporters.com seizure news and entrybrief.com, goodsacrossborders.com guides: no traveller rule; not usable"
   ],
   "date": "2026-12-24"
  },
  "medication/tramadol/nigeria": {
   "official": [
-   "tried 2026-12-24 step 1: NAFDAC and Nigeria Customs pages cover commercial import and export only, no traveller medicine rule; step 2: searched for embassy, ministry or newspaper pages: only commercial travel guides (entrybrief, goodsacrossborders, logistics blogs), not usable"
+   "tried 2026-12-24 step 1: NAFDAC and Nigeria Customs pages cover commercial import and export only, no traveller medicine rule; step 2: searched for embassy, ministry or newspaper pages: only commercial travel guides (entrybrief, goodsacrossborders, logistics blogs), not usable",
+   "tried 2026-12-24 step 1: customs.gov.ng returns 403 and nafdac.gov.ng returns 406 to automated reading (not bypassed); no traveller medicine page in WebSearch results"
   ],
   "reliable": [
    "no named reliable source found 2026-12-24 (UK FCDO and Canada advice for Nigeria name no medicine import rule)"
   ],
   "other": [
-   "tried 2026-12-24 step 2b: entrybrief.com, goodsacrossborders.com and logistics blogs: commercial sites, not usable; nafdac.gov.ng pages cover commercial import only"
+   "tried 2026-12-24 step 2b: entrybrief.com, goodsacrossborders.com and logistics blogs: commercial sites, not usable; nafdac.gov.ng pages cover commercial import only",
+   "tried 2026-12-24 step 2: second individual WebSearch (Nigeria Customs Service passenger restricted items, NAFDAC): allafrica.com, guardian.ng, saharareporters.com seizure news and entrybrief.com, goodsacrossborders.com guides: no traveller rule; not usable"
   ],
   "date": "2026-12-24"
  },
  "medication/codeine/nigeria": {
   "official": [
-   "tried 2026-12-24 step 1: NAFDAC and Nigeria Customs pages cover commercial import and export only, no traveller medicine rule; step 2: searched for embassy, ministry or newspaper pages: only commercial travel guides (entrybrief, goodsacrossborders, logistics blogs), not usable"
+   "tried 2026-12-24 step 1: NAFDAC and Nigeria Customs pages cover commercial import and export only, no traveller medicine rule; step 2: searched for embassy, ministry or newspaper pages: only commercial travel guides (entrybrief, goodsacrossborders, logistics blogs), not usable",
+   "tried 2026-12-24 step 1: customs.gov.ng returns 403 and nafdac.gov.ng returns 406 to automated reading (not bypassed); no traveller medicine page in WebSearch results"
   ],
   "reliable": [
    "no named reliable source found 2026-12-24 (UK FCDO and Canada advice for Nigeria name no medicine import rule)"
   ],
   "other": [
-   "tried 2026-12-24 step 2b: entrybrief.com, goodsacrossborders.com and logistics blogs: commercial sites, not usable; nafdac.gov.ng pages cover commercial import only"
+   "tried 2026-12-24 step 2b: entrybrief.com, goodsacrossborders.com and logistics blogs: commercial sites, not usable; nafdac.gov.ng pages cover commercial import only",
+   "tried 2026-12-24 step 2: second individual WebSearch (Nigeria Customs Service passenger restricted items, NAFDAC): allafrica.com, guardian.ng, saharareporters.com seizure news and entrybrief.com, goodsacrossborders.com guides: no traveller rule; not usable"
   ],
   "date": "2026-12-24"
  },
  "medication/sudafed/cambodia": {
   "official": [
-   "tried 2026-12-24 step 1: no Ministry of Health or customs traveller page; WTO licensing database lists ephedrine/pseudoephedrine medicines under import licensing (commercial import, not a traveller rule)"
+   "tried 2026-12-24 step 1: no Ministry of Health or customs traveller page; WTO licensing database lists ephedrine/pseudoephedrine medicines under import licensing (commercial import, not a traveller rule)",
+   "read 2026-12-24: customs.gov.kh homepage read, no traveller medicine page or link; WebSearch found only WTO licensing lists (commercial import)"
   ],
   "reliable": [
    "no named reliable source found 2026-12-24 (UK FCDO and Canada advice for Cambodia name no medicine import rule)"
   ],
   "other": [
-   "tried 2026-12-24 step 2b: cambodiantr.gov.kh and importlicensing.wto.org list licensing for commercial import only; goodsacrossborders.com, roafly.com not usable"
+   "tried 2026-12-24 step 2b: cambodiantr.gov.kh and importlicensing.wto.org list licensing for commercial import only; goodsacrossborders.com, roafly.com not usable",
+   "tried 2026-12-24 step 2: WebSearch results goodsacrossborders.com, roafly.com, entrybrief.com commercial; trade.gov commercial guide covers commercial import only"
   ],
   "date": "2026-12-24"
  },
  "medication/sudafed/nepal": {
   "official": [
-   "tried 2026-12-24 step 1: no Department of Drug Administration or customs traveller medicine page found; customs duty-free list notice is a scanned gazette about goods, not a medicine rule"
+   "tried 2026-12-24 step 1: no Department of Drug Administration or customs traveller medicine page found; customs duty-free list notice is a scanned gazette about goods, not a medicine rule",
+   "read 2026-12-24: dda.gov.np homepage and narcotics category read: no traveller medicine rule; customs.gov.np/en returns 404"
   ],
   "reliable": [
    "no named reliable source found 2026-12-24 (UK FCDO, US State Department and CDC pages name no Nepal pseudoephedrine rule)"
   ],
   "other": [
-   "tried 2026-12-24 step 2b: roafly.com, tripbase.com, iamovers.org commercial guides not usable; no named embassy or ministry page"
+   "tried 2026-12-24 step 2b: roafly.com, tripbase.com, iamovers.org commercial guides not usable; no named embassy or ministry page",
+   "tried 2026-12-24 step 2: WebSearch results nepalnews.com (general customs article), roafly.com, tripbase.com: no pseudoephedrine rule; not usable"
+  ],
+  "date": "2026-12-24"
+ },
+ "medication/benadryl/nigeria": {
+  "official": [
+   "tried 2026-12-24 step 1: no official traveller page for ordinary medicines found (see step 2 sites)"
+  ],
+  "reliable": [
+   "tried 2026-12-24 step 2a: UK FCDO and Canada advice for nigeria name no rule for ordinary medicines"
+  ],
+  "other": [
+   "tried 2026-12-24 step 2: WebSearch (Nigeria/Kenya): businessday.ng, globalrescue.com; no rule for diphenhydramine; customs.gov.ng 403, nafdac.gov.ng 406"
+  ],
+  "date": "2026-12-24"
+ },
+ "medication/benadryl/cambodia": {
+  "official": [
+   "tried 2026-12-24 step 1: no official traveller page for ordinary medicines found (see step 2 sites)"
+  ],
+  "reliable": [
+   "tried 2026-12-24 step 2a: UK FCDO and Canada advice for cambodia name no rule for ordinary medicines"
+  ],
+  "other": [
+   "tried 2026-12-24 step 2: WebSearch (Cambodia): only general travel articles; customs.gov.kh homepage read"
+  ],
+  "date": "2026-12-24"
+ },
+ "medication/benadryl/nepal": {
+  "official": [
+   "tried 2026-12-24 step 1: no official traveller page for ordinary medicines found (see step 2 sites)"
+  ],
+  "reliable": [
+   "tried 2026-12-24 step 2a: UK FCDO and Canada advice for nepal name no rule for ordinary medicines"
+  ],
+  "other": [
+   "tried 2026-12-24 step 2: WebSearch (Nepal): nepalnews.com general customs article; dda.gov.np read: no traveller rule"
   ],
   "date": "2026-12-24"
  }
