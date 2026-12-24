@@ -1702,7 +1702,8 @@
  "country/finland/tobacco": {
   "official": [
    "tried 2026-11-16: tulli.fi traveller-import pages: HTTP 403, not read",
-   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 cigarettes outside the EU) matches; national customs page was not opened"
+   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 cigarettes outside the EU) matches",
+   "read 2026-12-24 (archived 2026 copy of tulli.fi traveller imports; live returns 403 to this network): 200 cigarettes or 50 cigars or 100 cigarillos or 250 g from outside the EU, own use only, aged 18 or over; card age line corrected from 17 to 18"
   ],
   "reliable": [
    "not needed: step 1 answered the question"
@@ -1805,7 +1806,8 @@
  "country/romania/tobacco": {
   "official": [
    "tried 2026-11-16: official customs page for Romania: HTTP 403 or connection refused, not read",
-   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (40 cigarettes, lower limit all travellers) matches; national customs page was not opened"
+   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (40 cigarettes, lower limit all travellers) matches",
+   "read 2026-12-24 (archived copy of customs.ro traveller page dated 2026-06-17; live returns 403): 200 cigarettes by air, 40 by other transport, 100 cigarillos, 50 cigars, 250 g, under-17s excluded. This differs from the EU Your Europe page, which lists Romania at the lower limit for all travellers; the card keeps the lower figure (40) and the page text states both"
   ],
   "reliable": [
    "not needed: step 1 answered the question"
@@ -19504,7 +19506,8 @@
  },
  "country/hungary/tobacco": {
   "official": [
-   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 air, 40 land/sea) matches; national customs page (NAV) was not opened"
+   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 air, 40 land/sea) matches; national customs page (NAV) was not opened",
+   "read 2026-12-24 (live): nav.gov.hu utastajekoztato dohanyaruk: air 200 cigarettes, road or rail 40; card matches"
   ],
   "reliable": [
    "not needed: step 1 answered the question"
@@ -19804,7 +19807,8 @@
  },
  "country/austria/tobacco": {
   "official": [
-   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 cigarettes outside the EU) matches; national customs page was not opened"
+   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 cigarettes outside the EU) matches",
+   "read 2026-12-24 (live): bmf.gv.at duty-free amounts and allowances, non-EU entry: 200 cigarettes or 100 cigarillos or 50 cigars or 250 g, traveller 17 or older; card matches"
   ],
   "reliable": [
    "not needed: step 1 answered the question"
@@ -19816,7 +19820,8 @@
  },
  "country/czechia/tobacco": {
   "official": [
-   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 cigarettes outside the EU) matches; national customs page was not opened"
+   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 cigarettes outside the EU) matches",
+   "read 2026-12-24 (archived copy of celnisprava.gov.cz traveller page; live site not reachable from here): Czech excise-law wording on the tobacco exemption, under-17s excluded; card matches"
   ],
   "reliable": [
    "not needed: step 1 answered the question"
@@ -19828,7 +19833,8 @@
  },
  "country/denmark/tobacco": {
   "official": [
-   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 cigarettes outside the EU) matches; national customs page was not opened"
+   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 cigarettes outside the EU) matches",
+   "read 2026-12-24 (live): info.skat.dk F.A.29 Rejsegods: 200 cigarettes or 100 cigarillos or 50 cigars or 250 g, age 17; card matches"
   ],
   "reliable": [
    "not needed: step 1 answered the question"
@@ -19840,7 +19846,8 @@
  },
  "country/france/tobacco": {
   "official": [
-   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 cigarettes outside the EU) matches; national customs page was not opened"
+   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 cigarettes outside the EU) matches",
+   "read 2026-12-24 (live): douane.gouv.fr exemptions in quantities and values: 200 cigarettes, 100 cigarillos, 50 cigars, 250 g, under-17s excluded; card matches"
   ],
   "reliable": [
    "not needed: step 1 answered the question"
@@ -19852,7 +19859,8 @@
  },
  "country/germany/tobacco": {
   "official": [
-   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 cigarettes outside the EU) matches; national customs page was not opened"
+   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 cigarettes outside the EU) matches",
+   "read 2026-12-24 (live): zoll.de travellers allowances: 200 cigarettes or 100 cigarillos or 50 cigars or 250 g, importer 17 or older; card matches"
   ],
   "reliable": [
    "not needed: step 1 answered the question"
@@ -19864,7 +19872,8 @@
  },
  "country/italy/tobacco": {
   "official": [
-   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 cigarettes outside the EU) matches; national customs page was not opened"
+   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 cigarettes outside the EU) matches",
+   "read 2026-12-24 (live PDF): ADM Carta doganale del viaggiatore July 2025, non-EU purchases: 200 cigarettes, 100 cigarillos, 50 cigars, 250 g; card matches"
   ],
   "reliable": [
    "not needed: step 1 answered the question"
@@ -19876,7 +19885,8 @@
  },
  "country/luxembourg/tobacco": {
   "official": [
-   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 cigarettes outside the EU) matches; national customs page was not opened"
+   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 cigarettes outside the EU) matches",
+   "read 2026-12-24 (live): douanes.public.lu franchises hors CE: 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; card matches"
   ],
   "reliable": [
    "not needed: step 1 answered the question"
@@ -19888,7 +19898,8 @@
  },
  "country/netherlands/tobacco": {
   "official": [
-   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 cigarettes outside the EU) matches; national customs page was not opened"
+   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 cigarettes outside the EU) matches",
+   "read 2026-12-24 (live): douane.nl cigarettes or tobacco page: 200 cigarettes or 50 cigars or 250 g or 100 cigarillos, 17 and older; card matches"
   ],
   "reliable": [
    "not needed: step 1 answered the question"
@@ -19900,7 +19911,8 @@
  },
  "country/slovenia/tobacco": {
   "official": [
-   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 cigarettes outside the EU) matches; national customs page was not opened"
+   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 cigarettes outside the EU) matches",
+   "read 2026-12-24 (live): fu.gov.si import of alcoholic beverages and tobacco products: 200 cigarettes, 100 cigarillos, 50 cigars, 250 g; card matches"
   ],
   "reliable": [
    "not needed: step 1 answered the question"
@@ -19912,7 +19924,8 @@
  },
  "country/spain/tobacco": {
   "official": [
-   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 cigarettes outside the EU) matches; national customs page was not opened"
+   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 cigarettes outside the EU) matches",
+   "read 2026-12-24 (live): sede.agenciatributaria.gob.es franquicias: 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; card matches"
   ],
   "reliable": [
    "not needed: step 1 answered the question"
@@ -19924,7 +19937,8 @@
  },
  "country/sweden/tobacco": {
   "official": [
-   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 cigarettes outside the EU) matches; national customs page was not opened"
+   "read 2026-12-24 (live): europa.eu Your Europe \"Alcohol, tobacco and excise duties\" (last checked 21/09/2026): 200 cigarettes or 100 cigarillos or 50 cigars or 250 g; lower limit 40/20/10/50 g for land and sea travellers in Bulgaria, Croatia, Greece, Hungary, Latvia, Lithuania, Poland, Slovakia and for all travellers in Estonia and Romania; card (200 cigarettes outside the EU) matches",
+   "read 2026-12-24 (archived 2026 copy of tullverket.se; live returns 403 to this network): 200 cigarettes, 100 cigarillos, 50 cigars, 250 g, must be 18 or over; card age line corrected from 17 to 18"
   ],
   "reliable": [
    "not needed: step 1 answered the question"
