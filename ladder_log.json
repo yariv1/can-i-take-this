@@ -5202,6 +5202,9 @@
    "tried 2026-12-23 step 2: only compliance/marketing sites found",
    "tried 2026-12-23 step 2: OC Media and Constitutional Court cover consumption, not CBD products for travellers",
    "tried 2026-12-24 step 1: rs.ge medicines brochure (31 days narcotics, names tramadol/pseudoephedrine) has no CBD rule; MFA PDF same"
+  ],
+  "unofficial": [
+   "read 2026-12-24: UK FCDO travel advice (gov.uk API); cannabis/medicine line; CBD or drug not named"
   ]
  },
  "medication/cbd-oil/germany": {
@@ -5232,6 +5235,9 @@
    "tried 2026-12-22: e-nomothesia.gr Law 4139/2013: schedules not opened",
    "tried 2026-12-22: eof.gr cannabis products page: loaded as menu only, not read",
    "tried 2026-12-23 step 1/2: Law 5302/2026 per press; CBD oils rule not read from gazette"
+  ],
+  "unofficial": [
+   "read 2026-12-24: UK FCDO travel advice (gov.uk API); cannabis/medicine line; CBD or drug not named"
   ]
  },
  "medication/cbd-oil/hong-kong": {
@@ -5498,6 +5504,9 @@
    "tried 2026-12-22: vvkt.lt narcotic and psychotropic control page and e-tar list order: HTTP 403, not read",
    "tried 2026-12-22: vmvt.lt CBD notice: Cloudflare 403, not retried",
    "tried 2026-12-24 step 1: muitine.lrv.lt restrictions page returned no text"
+  ],
+  "unofficial": [
+   "read 2026-12-24: UK FCDO travel advice (gov.uk API); cannabis/medicine line; CBD or drug not named"
   ]
  },
  "medication/cbd-oil/luxembourg": {
@@ -5533,6 +5542,9 @@
    "tried 2026-12-22: npra.gov.my and pharmacy.moh.gov.my search (Poisons Act): npra.gov.my connection failed, not read",
    "tried 2026-12-22: Dangerous Drugs Act 1952 (cannabis incl. extracts) via pharmacy.moh.gov.my search only, not read; NPRA connection failed",
    "tried 2026-12-22: moh.gov.my Poisons Act PDF returned 403; pharmacy.moh.gov.my search summary only"
+  ],
+  "unofficial": [
+   "read 2026-12-24: UK FCDO travel advice (gov.uk API); cannabis/medicine line; CBD or drug not named"
   ]
  },
  "medication/cbd-oil/maldives": {
@@ -5551,6 +5563,9 @@
    "tried 2026-12-22: customs.gov.mv prohibited list read in browser pane: narcotics/psychotropics banned, controlled drugs need prescription; CBD not named",
    "tried 2026-12-23 step 1/2: Maldives customs blog read (image tweet only); MFDA guideline not traveller-specific",
    "tried 2026-12-24 step 1: High Commission customs page empty; MFDA PDF text not read"
+  ],
+  "unofficial": [
+   "read 2026-12-24: UK FCDO travel advice (gov.uk API); cannabis/medicine line; CBD or drug not named"
   ]
  },
  "medication/cbd-oil/malta": {
@@ -5566,6 +5581,9 @@
    "none needed: a source is cited on the page",
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for malta unless shown above",
    "tried 2026-12-22: legislation.mt S.L.31.18 via search summary only, not read"
+  ],
+  "unofficial": [
+   "read 2026-12-24: UK FCDO travel advice (gov.uk API); cannabis/medicine line; CBD or drug not named"
   ]
  },
  "medication/cbd-oil/mauritius": {
@@ -5582,6 +5600,9 @@
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for mauritius unless shown above",
    "tried 2026-12-23 step 1/2: MRA customs pages read (tramadol notice only); US advisory general",
    "tried 2026-12-24 step 1: mra.mu drugs offences page returned no text, Wayback empty; MRA notices only via search"
+  ],
+  "unofficial": [
+   "read 2026-12-24: UK FCDO travel advice (gov.uk API); cannabis/medicine line; CBD or drug not named"
   ]
  },
  "medication/cbd-oil/mexico": {
@@ -5619,6 +5640,9 @@
    "read 2026-12-22: WHO ECDD tramadol review (ecddrepository.org) and INCB tramadol alert 2018: no country-specific rule for morocco unless shown above",
    "tried 2026-12-23 step 2: CMS Morocco guide read: ANRAC authorised cosmetic/supplement use only; no traveller rule",
    "tried 2026-12-24 step 2: CMS guide read, no CBD traveller rule"
+  ],
+  "unofficial": [
+   "read 2026-12-24: UK FCDO travel advice (gov.uk API); cannabis/medicine line; CBD or drug not named"
   ]
  },
  "medication/cbd-oil/netherlands": {
@@ -5848,6 +5872,9 @@
    "tried 2026-12-23 step 2: CMS Serbia page read, no CBD paragraph",
    "tried 2026-12-23 step 1/2: CMS Serbia page read, no CBD paragraph",
    "tried 2026-12-23 step 2: CMS Serbia guide read, no consumer CBD rule; compliance sites only"
+  ],
+  "unofficial": [
+   "read 2026-12-24: UK FCDO travel advice (gov.uk API); cannabis/medicine line; CBD or drug not named"
   ]
  },
  "medication/cbd-oil/seychelles": {
@@ -5982,6 +6009,9 @@
    "tried 2026-12-23 step 2: only a compliance site found",
    "tried 2026-12-23 step 1/2: customs.gov.lk lists detections only; Thai embassy advisory cannabis general; compliance sites",
    "tried 2026-12-24 step 1: customs.gov.lk FAQ lists narcotic substances prohibited, CBD not named"
+  ],
+  "unofficial": [
+   "read 2026-12-24: UK FCDO travel advice (gov.uk API); cannabis/medicine line; CBD or drug not named"
   ]
  },
  "medication/cbd-oil/sweden": {
@@ -6062,6 +6092,9 @@
    "tried 2026-12-23 step 2: read mondaq.com (Ozbilen Aykut) note on 2026 cannabis regulation; it covers cultivation and products but gives no traveller CBD rule; still on global card",
    "tried 2026-12-23 step 2: searched law firms; Mondaq regulation article read, no traveller rule",
    "tried 2026-12-24 step 1: mfa.gov.tr customs FAQ covers Annex-9 medicines only, CBD not named"
+  ],
+  "unofficial": [
+   "read 2026-12-24: UK FCDO travel advice (gov.uk API); cannabis/medicine line; CBD or drug not named"
   ]
  },
  "medication/cbd-oil/ukraine": {
@@ -11009,6 +11042,9 @@
    "tried 2026-12-22: dgav.pt supplements FAQ read: generic novel-food text, CBD not named",
    "tried 2026-12-22: infarmed.pt: MNSRM framework only, pseudoephedrine class not confirmed",
    "tried 2026-12-24 step 1/2: Infarmed pages cover business import; Ordem dos Farmaceuticos 2016 e-pub too general"
+  ],
+  "unofficial": [
+   "read 2026-12-24: UK FCDO travel advice (gov.uk API); cannabis/medicine line; CBD or drug not named"
   ]
  },
  "medication/sudafed/qatar": {
@@ -12429,6 +12465,9 @@
    "tried 2026-12-23 step 1: infarmed search returned no Infomed class page",
    "tried 2026-12-23 step 1: Infarmed pages are for companies; Observador July 2026 article general",
    "tried 2026-12-24 step 1/2: same; no traveller page found"
+  ],
+  "unofficial": [
+   "read 2026-12-24: UK FCDO travel advice (gov.uk API); cannabis/medicine line; CBD or drug not named"
   ]
  },
  "medication/tramadol/qatar": {
@@ -18736,7 +18775,10 @@
    "tried 2026-12-23 step 2: WTO/Cambodia trade portal pages name Table I narcotics, CBD not confirmed",
    "tried 2026-12-24 step 1/2: only compliance aggregators found"
   ],
-  "date": "2026-12-22"
+  "date": "2026-12-22",
+  "unofficial": [
+   "read 2026-12-24: UK FCDO travel advice (gov.uk API); cannabis/medicine line; CBD or drug not named"
+  ]
  },
  "medication/cbd-oil/nigeria": {
   "official": [],
@@ -18750,6 +18792,9 @@
    "tried 2026-12-23 step 1/2: only enforcement news, no traveller rule",
    "tried 2026-12-24 step 1/2: only news on seizures and compliance sites"
   ],
-  "date": "2026-12-22"
+  "date": "2026-12-22",
+  "unofficial": [
+   "read 2026-12-24: UK FCDO travel advice (gov.uk API); cannabis/medicine line; CBD or drug not named"
+  ]
  }
 }
