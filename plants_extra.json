@@ -2106,11 +2106,19 @@
   }
  },
  "Panama": {
-  "date": "Tocumen airport page read 21 October 2026",
+  "date": "MIDA decree read 25 December 2026; Tocumen airport page read 21 October 2026",
   "ttl": "Can You Bring Seeds & Plants into Panama? Permit Rules (2026)",
   "desc": "Bringing plants or seeds into Panama (2026): Do not bring plants or seeds without a permit.",
-  "lead": "Panama’s own plant-health rule for a traveller’s bag could not be read. Tocumen airport’s page on arrivals says the customs form asks whether you bring fruit, meat, food or live animals, and that every live plant, and every product of plant or animal origin, must come with the phytosanitary or sanitary certificate issued by the country of origin.",
+  "lead": "Panama's agriculture ministry (MIDA) physically inspects arriving passengers' luggage for plants and products of plant or animal origin, with sniffer dogs at air terminals, and charges a fee when something regulated is found and seized. Tocumen airport adds that every live plant and every product of plant or animal origin must come with the phytosanitary or sanitary certificate of the country of origin, and that the customs form asks whether you bring fruit, meat, food or live animals.",
   "rows": [
+   [
+    "Luggage inspection",
+    "MIDA's 2019 fee decree lists physical inspection of passengers' luggage, including by sniffer dogs at air terminals"
+   ],
+   [
+    "Seizure fee",
+    "A passenger whose regulated product is seized after a dog detection pays the entomological analysis"
+   ],
    [
     "Customs form",
     "Asks whether you bring fruit, meat, food or live animals; one form per family"
@@ -2129,9 +2137,17 @@
    ]
   ],
   "notes": [
-   "<strong>Not read:</strong> the page gives no list of plant products allowed in a traveller’s bag and no small-quantity allowance, so we do not state one. Ask MIDA, Panama’s agriculture ministry, before you pack plant material."
+   "<strong>Not read:</strong> neither source gives a list of plant products allowed in a traveller's bag or a small-quantity allowance, so we do not state one. Ask MIDA, Panama's agriculture ministry, before you pack plant material."
   ],
   "faq": [
+   [
+    "Is my luggage checked for plants in Panama?",
+    "Yes. MIDA's quarantine service inspects passengers' luggage, with sniffer dogs at air terminals (Executive Decree of 2019)."
+   ],
+   [
+    "What happens if a dog finds a regulated product?",
+    "It is seized and the passenger pays for the entomological analysis of the product."
+   ],
    [
     "Can I bring plants or seeds into Panama?",
     "Every live plant and every product of plant origin must come with the phytosanitary certificate of the country of origin, according to Tocumen airport’s customs page."
@@ -2143,19 +2159,23 @@
   ],
   "src": [
    [
+    "https://faolex.fao.org/docs/pdf/pan190171.pdf",
+    "Panama: Executive Decree of 2019 (Gaceta Oficial Digital 28782) on quarantine service fees, Ministry of Agriculture (Spanish, FAOLEX)"
+   ],
+   [
     "https://www.tocumenpanama.aero/index.php/inmigracion/aduana",
     "Tocumen International Airport — customs and quarantine for arriving passengers (page in Spanish)"
    ]
   ],
   "keepSchema": true,
-  "unofficial": true,
+  "unofficial": false,
   "card": {
    "status": "warn",
-   "head": "Plants need a phytosanitary certificate.",
+   "head": "Luggage is inspected; plants need a phytosanitary certificate.",
    "lines": [
+    "MIDA, the agriculture ministry, inspects arriving passengers’ luggage for plant and animal products, with sniffer dogs at air terminals.",
     "Tocumen airport says every live plant and plant product must come with the phytosanitary certificate of its country of origin.",
-    "The customs form asks whether you carry fruit, meat, food or live animals.",
-    "The page gives no list of what is allowed in a traveller’s bag."
+    "Neither source gives a list of what is allowed in a traveller’s bag."
    ]
   }
  },

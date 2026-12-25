@@ -1264,6 +1264,7 @@
  },
  "food/bahrain": {
   "official": [
+   "read 2026-12-25: bahrain.bh service 1573 (entry permit for plants with travellers) and GCC Plant Quarantine Law arts 17, 20, 24 (FAOLEX, ratified by Bahrain Law 5/2003); IATA removed",
    "read 2026-12-25: bahraincustoms.gov.bh prohibited and restricted items (Wayback copy; live site no response): live pigs prohibited, restricted goods need agency permit, no food rule; 2021 traveller PDF not archived",
    "tried 2026-11-09 (session 43-45): official customs/agriculture portal of bahrain blocked, silent or no traveller food rule"
   ],
@@ -1323,6 +1324,7 @@
  },
  "food/cuba": {
   "official": [
+   "read 2026-12-25: Decreto-Ley 137/1993 veterinary medicine Art 20 and Decreto 169/1992 plant health offences Art 1 j (Spanish, WTO import licensing site); aduana.gob.cu refused connection and gacetaoficial.gob.cu returned 403, not bypassed; IATA and blog removed",
    "tried 2026-11-09 (session 43-45): official customs/agriculture portal of cuba blocked, silent or no traveller food rule",
    "read 28 November 2026: aduana.gob.cu home page opened; no traveller food page readable (404, then no connection)"
   ],
@@ -1367,6 +1369,7 @@
  },
  "food/israel": {
   "official": [
+   "read 2026-12-25: Plant Protection Regulations (Plant Import) Feb 2009, ministry unofficial English translation, FAOLEX isr195198: reg 3(b) permit, reg 3(c) excludes hand baggage, etrog; Plant Protection Law 1956 summary isr19155; gov.il pages are script shells, customs pages blocked; IATA claims removed",
    "tried 2026-11-09 (session 43-45): official customs/agriculture portal of israel blocked, silent or no traveller food rule"
   ],
   "reliable": [
@@ -1426,6 +1429,7 @@
  },
  "food/morocco": {
   "official": [
+   "read 2026-12-25: Law 76-17 plant protection Articles 35-41 (French, ma.chm-cbd.net), ONSSA order 2279-22 and ONSSA import-control page (law 28-07); press ban on traveller plants not found on onssa.gov.ma; IATA removed",
    "tried 2026-11-09 (session 43-45): official customs/agriculture portal of morocco blocked, silent or no traveller food rule"
   ],
   "reliable": [
@@ -1471,6 +1475,7 @@
  },
  "food/saudi-arabia": {
   "official": [
+   "read 2026-12-25: ZATCA prohibited-goods page (guru fruit, nutmeg) and GCC Plant Quarantine Law Articles 17, 18, 20, 24 (FAOLEX; Saudi Royal Decree M/9 of 2005); IATA removed",
    "read 2026-12-25: ZATCA Restricted or Prohibited Goods (Wayback): only guru fruits, nutmeg fruit/powder among food/plant items; no meat/dairy/fresh-produce rule",
    "tried 2026-11-09 (session 43-45): official customs/agriculture portal of saudi-arabia blocked, silent or no traveller food rule"
   ],
@@ -1535,6 +1540,7 @@
  },
  "food/kuwait": {
   "official": [
+   "read 2026-12-25: PAFN Ministerial Resolution 6/2023 on imported food (English, FAOLEX kuw221743E): personal-use food small quantities within PAFN limits, halal, registration and pledge; Law 19/2009 article 24; EntryBrief removed",
    "read 2026-12-25 via Wayback copy of customs.gov.kw home page: no traveller food rules on it; WebSearch found no official Kuwait food page",
    "WebSearch 2026-12-25 for customs traveller rules: no official page found",
    "tried 2026-12-25: Wayback of customs.gov.kw procedure guide is a script shell; unified guide PDF is for ports of entry cargo",
@@ -1551,6 +1557,7 @@
  },
  "food/lebanon": {
   "official": [
+   "read 2026-12-25: Lebanon Law 778/2006 plant quarantine (Arabic, FAOLEX leb159813) Articles 4, 5, 27, 28; EntryBrief removed",
    "read 2026-12-25: Lebanese Customs traveller guide (customs.gov.lb Page.aspx?Item_Id=6, Arabic, curl): arrivals allowances, cash USD 15,000, banned arms/drugs/antiquities; no food rule; restrictions table is HS-code based and for ministry controls",
    "WebSearch in Arabic and English 2026-12-25: no ministry traveller food list",
    "tried 2026-12-25: FAOLEX copy of the Lebanese plant health law is a scanned image with unreadable text"
@@ -1612,6 +1619,7 @@
  },
  "food/qatar": {
   "official": [
+   "read 2026-12-25: Qatar Law 12/1981 agricultural quarantine as amended by Law 6/1996 (Arabic, FAOLEX qat63235) Articles 3, 4, 7, 9; airport guide topic removed",
    "tried: Qatar customs (GAC) traveller page not readable"
   ],
   "reliable": [
@@ -20571,6 +20579,7 @@
  },
  "country/panama/plants-seeds": {
   "official": [
+   "read 2026-12-25: MIDA Executive Decree of 2019 (Gaceta Oficial Digital 28782, FAOLEX pan190171): fee for physical inspection of passengers’ luggage incl. sniffer dogs; seizure analysis fee paid by passenger; mida.gob.pa and aduanas.gob.pa unreachable",
    "MIDA Panama (mida.gob.pa) searched 2026-12-25: bulletins show quarantine inspection of baggage at Tocumen but no traveller plant rule page was found"
   ],
   "reliable": [
@@ -24660,7 +24669,9 @@
   "date": "2026-12-25"
  },
  "pets/ethiopia": {
-  "official": [],
+  "official": [
+   "read 2026-12-25: Animal Diseases Prevention and Control Proclamation 267/2002 Articles 13-14 (English, FAOLEX eth44186): entrance permit, port-of-entry check, international health certificate; PetTravel details kept as unsourced text"
+  ],
   "reliable": [
    "read 2026-12-25: PetTravel.com Ethiopia pet import page (pane and curl, named unofficial, live): microchip, rabies 30 days to 12 months before entry, titre test for high-rabies origins, health certificate, Ministry of Agriculture import permit; no Ethiopian government page found; card now shows this source labelled unofficial"
   ],
