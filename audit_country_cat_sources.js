@@ -9,6 +9,8 @@ const OK_SAME = { 'taiwan/vaping': 1, 'turkey/vaping': 1,
   'iceland/plants-seeds': 1, 'india/plants-seeds': 1, 'kenya/plants-seeds': 1, 'maldives/plants-seeds': 1, 'georgia/plants-seeds': 1, 'georgia/vaping': 1, 'morocco/plants-seeds': 1, 'israel/plants-seeds': 1, 'egypt/vaping': 1,
   // read in full 2026-10-18: the GACC passenger guide itself states the plant rule (red channel, fruit/soil banned)
   'china/plants-seeds': 1,
+  // read in full 2026-12-25: the ZATCA Restricted or Prohibited Goods page itself names guru fruits and nutmeg fruit and powder
+  'saudi-arabia/plants-seeds': 1,
   // vaping pages read in full 2026-10-18: the cited customs page itself states the e-cigarette / vaping-liquid rule
   'canada/vaping': 1, 'south-korea/vaping': 1, 'switzerland/vaping': 1,
   // read in full 2026-11-19: the Autoridade Tributaria travellers guide PDF itself lists the 30 ml e-cigarette liquid allowance (row "Liquido para cigarros eletronicos")

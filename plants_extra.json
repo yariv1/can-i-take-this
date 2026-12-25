@@ -1932,11 +1932,15 @@
   }
  },
  "Nigeria": {
-  "date": "UK government travel advice read 21 October 2026",
+  "date": "NAQS Plant Quarantine page and UK government advice read 25 December 2026",
   "ttl": "Can You Bring Seeds & Plants into Nigeria? Permit Rules (2026)",
   "desc": "Bringing plants or seeds into Nigeria (2026): Do not bring plants or seeds without a permit.",
-  "lead": "Nigeria’s own plant-health rule for a traveller’s bag could not be read. The UK government’s travel advice for Nigeria says it is illegal to import fruits, vegetables and cereals, among other goods, and that you must declare anything that may be prohibited or subject to tax or duty.",
+  "lead": "The Nigeria Agricultural Quarantine Service (NAQS) says its Plant Quarantine Department issues import permits for plant products, soil, bio-control agents and other regulated articles. It publishes no rule for a traveller’s bag. The UK government’s travel advice (unofficial) says it is illegal to import fruits, vegetables and cereals, among other goods, and that you must declare anything that may be prohibited or subject to tax or duty.",
   "rows": [
+   [
+    "Plant products, soil and other regulated articles",
+    "Need an import permit from NAQS Plant Quarantine"
+   ],
    [
     "Fruits",
     "Illegal to import"
@@ -1955,9 +1959,13 @@
    ]
   ],
   "notes": [
-   "<strong>Not read:</strong> the advice does not mention seeds, live plants or cuttings, so we do not state a rule for them. Ask the Nigerian agricultural quarantine service before you pack plant material."
+   "<strong>Not read:</strong> NAQS gives no rule or quantity for a traveller carrying seeds, live plants or cuttings, and the UK advice does not mention them. Ask NAQS before you pack plant material."
   ],
   "faq": [
+   [
+    "Do plant products need a permit in Nigeria?",
+    "NAQS says its Plant Quarantine Department issues import permits for plant products, soil and other regulated articles."
+   ],
    [
     "Can I bring fruit or vegetables into Nigeria?",
     "No. The UK government’s advice lists fruits, vegetables and cereals among the goods it is illegal to import into Nigeria."
@@ -1969,12 +1977,16 @@
   ],
   "src": [
    [
+    "https://naqs.gov.ng/plant_quarantine/",
+    "Nigeria Agricultural Quarantine Service (NAQS): Plant Quarantine"
+   ],
+   [
     "https://www.gov.uk/foreign-travel-advice/nigeria/entry-requirements",
-    "UK government (FCDO) — Nigeria travel advice: entry requirements and customs rules"
+    "Unofficial: UK government (FCDO) — Nigeria travel advice: entry requirements and customs rules"
    ]
   ],
   "keepSchema": true,
-  "unofficial": true,
+  "unofficial": false,
   "card": {
    "status": "stop",
    "head": "No fruit, vegetables or cereals.",
@@ -1986,7 +1998,7 @@
   }
  },
  "Lebanon": {
-  "date": "Beirut airport page read 21 October 2026",
+  "date": "Beirut airport page (Directorate General of Civil Aviation) and customs.gov.lb traveller guide read 25 December 2026",
   "ttl": "Can You Bring Seeds & Plants into Lebanon? Permit Rules (2026)",
   "desc": "Bringing plants or seeds into Lebanon (2026): Do not bring plants or seeds without a permit.",
   "lead": "Lebanon’s own plant-health rule for a traveller’s bag could not be read. The website of Beirut’s airport, run by the Directorate General of Civil Aviation, says passengers arriving in Lebanon are prohibited from carrying fresh fruit and vegetables, because they can hold fruit-fly eggs and larvae that the eye cannot see.",
@@ -2005,7 +2017,7 @@
    ]
   ],
   "notes": [
-   "<strong>Not read:</strong> the page says nothing about seeds, live plants or cuttings, so we do not state a rule for them. Ask the Lebanese Ministry of Agriculture before you pack plant material."
+   "<strong>Not read:</strong> the page says nothing about seeds, live plants or cuttings, and the Lebanese Customs traveller guide (customs.gov.lb, read 25 December 2026) lists no plant rule either. Ask the Lebanese Ministry of Agriculture before you pack plant material."
   ],
   "faq": [
    [
@@ -2024,7 +2036,7 @@
    ]
   ],
   "keepSchema": true,
-  "unofficial": true,
+  "unofficial": false,
   "card": {
    "status": "stop",
    "head": "No fresh fruit or vegetables.",

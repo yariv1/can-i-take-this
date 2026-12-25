@@ -1586,6 +1586,7 @@
  },
  "food/jordan": {
   "official": [
+   "read 2026-12-25: Jordan CARC AIP GEN 1.3 section 3.3: food samples inspected by appropriate authorities, no quantities; customs.gov.jo refused connection",
    "read 2026-12-25 via Wayback copy of customs.gov.jo home page: no traveller food rules on it; WebSearch found no customs.gov.jo food page",
    "WebSearch 2026-12-25 for customs/agriculture traveller rules: no official page found",
    "tried 2026-12-25: Arabic WebSearch found the customs.gov.jo passenger guide PDF (jobs.customs.gov.jo .../Passengers/4.pdf); host closes the connection by curl and in the pane, Wayback not archived",
@@ -2174,29 +2175,27 @@
  },
  "country/jordan/alcohol": {
   "official": [
-   "tried 2026-11-16: customs.gov.jo: connection refused, not read"
+   "read 2026-12-25: Jordan CARC AIP GEN 1.3 customs requirements (Wayback copy, amdt 43/2006): 1 L alcohol and 200 cigarettes for over 18; customs.gov.jo refused connection"
   ],
   "reliable": [
-   "read: Travel Doc customs information page for Jordan (infopages.traveldoc.aero)",
-   "read 2026-12-25: source text fetched from qaiairport.com (archived copy), infopages.traveldoc.aero (archived copy); every figure on the page (1) was found in that text"
+   "read: Travel Doc Jordan customs page and Queen Alia airport page, same figures"
   ],
   "other": [
-   "none needed: step 2a answered the question"
+   "none needed: step 1 answered the question"
   ],
   "date": "2026-12-25"
  },
  "country/jordan/tobacco": {
   "official": [
-   "tried 2026-11-16: customs.gov.jo: connection refused, not read",
-   "tried: official site not readable; see step 2"
+   "read 2026-12-25: Jordan CARC AIP GEN 1.3 customs requirements (Wayback copy, amdt 43/2006): 1 L alcohol and 200 cigarettes for over 18; customs.gov.jo refused connection"
   ],
   "reliable": [
-   "read 2026-12-24 (browser pane): Queen Alia Airport journey page: each passenger 200 cigarettes and a bottle of spirits; airport operator, labelled Unofficial; Travel Doc page also read; customs.gov.jo not reachable"
+   "read: Travel Doc Jordan customs page and Queen Alia airport page, same figures"
   ],
   "other": [
-   "not needed: step 1/2 answered the question"
+   "none needed: step 1 answered the question"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-25"
  },
  "country/malaysia/alcohol": {
   "official": [
@@ -20935,9 +20934,11 @@
   "date": "2026-12-25"
  },
  "country/dominican-republic/plants-seeds": {
-  "official": [],
+  "official": [
+   "read 2026-12-25: aduanas.gob.do Manual del Viajero page: plants, farm products, food and medicines regulated by Agriculture or Health ministries, declare; no list or quantities"
+  ],
   "reliable": [
-   "read 2026-12-25: source text fetched from diariolibre.com (live), eldia.com.do (live); every figure on the page (no numeric limits) was found in that text"
+   "read: Diario Libre article Dec 2020 on Agriculture Ministry airport plant checks (labelled unofficial)"
   ],
   "other": [
    "none needed: step 1 answered the question"
@@ -21469,9 +21470,11 @@
   "date": "2026-12-25"
  },
  "country/lebanon/plants-seeds": {
-  "official": [],
+  "official": [
+   "read 2026-12-25: beirutairport.gov.lb (Directorate General of Civil Aviation) fresh fruit and vegetables page; customs.gov.lb traveller guide and exemptions page read, no plant rule; FAOLEX plant law scan unreadable"
+  ],
   "reliable": [
-   "read 2026-12-25: source text fetched from beirutairport.gov.lb (live); every figure on the page (no numeric limits) was found in that text"
+   "none needed: step 1 answered the question"
   ],
   "other": [
    "none needed: step 1 answered the question"
@@ -21659,12 +21662,14 @@
   "date": "2026-12-25"
  },
  "country/nigeria/plants-seeds": {
-  "official": [],
+  "official": [
+   "read 2026-12-25: naqs.gov.ng Plant Quarantine page: import permits for plant products, soil, regulated articles; no traveller rule; NAQS prohibited-items and FAQ pages opened, no plant line"
+  ],
   "reliable": [
-   "read 2026-12-25: source text fetched from gov.uk (live); every figure on the page (no numeric limits) was found in that text"
+   "read 2026-12-25: UK FCDO Nigeria entry requirements (labelled unofficial): fruit, vegetables, cereals illegal to import"
   ],
   "other": [
-   "none needed: step 1 answered the question"
+   "none needed: step 1 and 2 answered the question"
   ],
   "date": "2026-12-25"
  },

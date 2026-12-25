@@ -8345,8 +8345,12 @@
  },
  "Jordan": {
   "checked": "25 December 2026",
-  "answer": "Jordan's Customs Department home page has no food rule and its passenger guide could not be opened, so this comes from the EntryBrief guide to Jordanian customs, last reviewed 1 October 2026. It says pork and anything containing it is prohibited, fresh fruit, vegetables, seeds and plants are generally banned or need a phytosanitary certificate, and meat and dairy from non-approved countries are banned. Sealed snacks and canned goods are usually fine in small amounts.",
+  "answer": "Jordan's Civil Aviation Regulatory Commission (AIP GEN 1.3, read 25 December 2026) says samples of all kinds of food arriving at Jordanian airports are inspected by the appropriate authorities, and gives no quantities. The Customs Department home page has no food rule and its passenger guide could not be opened, so the detail comes from the EntryBrief guide to Jordanian customs, last reviewed 1 October 2026. It says pork and anything containing it is prohibited, fresh fruit, vegetables, seeds and plants are generally banned or need a phytosanitary certificate, and meat and dairy from non-approved countries are banned. Sealed snacks and canned goods are usually fine in small amounts.",
   "sources": [
+   [
+    "https://www.carc.gov.jo/sites/default/files/inline-files/GEN_1.3_Entry_Transit_and_Departure_of_Passengers_and_Crew.pdf",
+    "Jordan Civil Aviation Regulatory Commission: AIP GEN 1.3, agricultural quarantine requirements"
+   ],
    [
     "https://entrybrief.com/customs/jordan/",
     "EntryBrief — Jordan customs guide (last reviewed 1 October 2026; not an official page)"
