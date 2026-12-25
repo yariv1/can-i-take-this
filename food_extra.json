@@ -489,6 +489,10 @@
    [
     "https://www.aphis.usda.gov/traveling-with-ag-products/milk-dairy-eggs",
     "USDA APHIS — International traveler: milk, dairy and egg products"
+   ],
+   [
+    "https://www.aphis.usda.gov/traveling-with-ag-products/meats-poultry-seafood",
+    "USDA APHIS — International traveler: meats, poultry and seafood"
    ]
   ],
   "faq": [
@@ -8803,14 +8807,14 @@
     "label": "Meat, dairy, eggs & produce",
     "status": "stop",
     "verdict": "Not allowed",
-    "head": "Fresh food is prohibited unless the Ministry of Agriculture permits it.",
+    "head": "Fresh food is prohibited unless an import permit allows it.",
     "scen": [
      {
       "when": "Fresh meat, dairy, fruit, vegetables",
       "status": "stop",
       "tag": "Not allowed",
       "lines": [
-       "Prohibited, or allowed only with an import permit from the Ministry of Agriculture."
+       "Prohibited, or allowed only with an import permit; the guide does not say which office issues it."
       ]
      },
      {

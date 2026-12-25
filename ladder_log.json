@@ -1519,9 +1519,9 @@
    "tried: IATA Travel Centre page silent for this country; FCDO page has no food line"
   ],
   "other": [
-   "EntryBrief country page (named third party, last reviewed 1 Oct 2026): read 2026-11-14, tier-2 source"
+   "read 2026-12-25: EntryBrief Egypt page in the pane (live; named unofficial, not an official page): pork and pork products banned under Egyptian law; fresh food, meat, dairy, fruit, vegetables, seeds and plants generally prohibited or need a permit; no official Egyptian page found"
   ],
-  "date": "2026-11-16"
+  "date": "2026-12-25"
  },
  "food/kuwait": {
   "official": [
@@ -1531,9 +1531,9 @@
    "tried: IATA Travel Centre page silent for this country; FCDO page has no food line"
   ],
   "other": [
-   "EntryBrief country page (named third party, last reviewed 1 Oct 2026): read 2026-11-14, tier-2 source"
+   "read 2026-12-25: EntryBrief Kuwait page in the pane (live; named unofficial): pork and pork-derived products on prohibited list; fresh fruit, vegetables, meat, dairy and homemade food generally prohibited or heavily restricted; no official Kuwaiti page found"
   ],
-  "date": "2026-11-16"
+  "date": "2026-12-25"
  },
  "food/lebanon": {
   "official": [
@@ -1543,9 +1543,9 @@
    "tried: IATA Travel Centre page silent for this country; FCDO page has no food line"
   ],
   "other": [
-   "EntryBrief country page (named third party, last reviewed 1 Oct 2026): read 2026-11-14, tier-2 source"
+   "read 2026-12-25: EntryBrief Lebanon page in the pane (live; named unofficial): pork banned for religious reasons; fresh meat, dairy, fruit, vegetables prohibited or need an import permit; the page does not name the Ministry of Agriculture, so that wording was removed from the card"
   ],
-  "date": "2026-11-16"
+  "date": "2026-12-25"
  },
  "food/oman": {
   "official": [
@@ -1555,9 +1555,9 @@
    "tried: IATA Travel Centre page silent for this country; FCDO page has no food line"
   ],
   "other": [
-   "EntryBrief country page (named third party, last reviewed 1 Oct 2026): read 2026-11-14, tier-2 source"
+   "read 2026-12-25: EntryBrief Oman page in the pane (live; named unofficial): pork and pork products prohibited; live animals and plants need import permit and health certificates; no official Omani page found"
   ],
-  "date": "2026-11-16"
+  "date": "2026-12-25"
  },
  "food/panama": {
   "official": [
@@ -1567,9 +1567,9 @@
    "tried: IATA Travel Centre page silent for this country; FCDO page has no food line"
   ],
   "other": [
-   "EntryBrief country page (named third party, last reviewed 1 Oct 2026): read 2026-11-14, tier-2 source"
+   "read 2026-12-25: EntryBrief Panama page in the pane (live; named unofficial): all food, plants, seeds, animal products must be declared; fresh fruit, vegetables, plants prohibited; packaged non-perishable snacks usually allowed if declared; no official Panamanian page found"
   ],
-  "date": "2026-11-16"
+  "date": "2026-12-25"
  },
  "food/jordan": {
   "official": [
@@ -1579,9 +1579,9 @@
    "tried: IATA Travel Centre page silent for this country; FCDO page has no food line"
   ],
   "other": [
-   "EntryBrief country page (named third party, last reviewed 1 Oct 2026): read 2026-11-14, tier-2 source"
+   "read 2026-12-25: EntryBrief Jordan page in the pane (live; named unofficial): pork products and foods containing pork prohibited; fresh fruit, vegetables, seeds, plants prohibited or need a certificate; no official Jordanian page found"
   ],
-  "date": "2026-11-16"
+  "date": "2026-12-25"
  },
  "food/qatar": {
   "official": [
@@ -19091,9 +19091,15 @@
  },
  "pets/italy": {
   "official": [
-   "read 2026-11-29 (Wayback copy of 2026-01-14): https://www.salute.gov.it/new/it/tema/animali-daffezione/viaggio-verso-litalia/"
+   "read 2026-12-25: Ministero della Salute 'In viaggio verso l'Italia' page, Wayback copy 2026 (curl; live page returns 504 in the pane today): microchip or pre-3 July 2011 tattoo, under 12 weeks unvaccinated banned, 12 to 16 weeks banned until vaccination valid (at least 21 days after the first protocol), five animals maximum with a five-day gap; card agrees"
   ],
-  "date": "2026-11-29"
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
  },
  "airline/saudia/wifi/connect": {
   "official": [
@@ -24336,6 +24342,364 @@
  "pets/united-states": {
   "official": [
    "read 2026-12-25: source text fetched from cdc.gov (archived copy); every figure on the page (no numeric limits) was found in that text"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "pets/bahrain": {
+  "official": [
+   "read 2026-12-25: customs.gov.bh Personal Pets page in the pane (live): pets restricted, Veterinary Quarantine of the Ministry of Municipalities, coordinate arrival in advance, simplified declaration after; the page lists no vaccination or microchip conditions, as the card says"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "pets/cuba": {
+  "official": [
+   "read 2026-12-25: minag.gob.cu CENASA pets page in the pane (live, Spanish): export certificate with rabies vaccine data, airport vet inspection, home visit within 15 days, same certificate usable if the pet leaves within 30 days; card agrees"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "pets/israel": {
+  "official": [
+   "read 2026-12-25: gov.il Import of dogs and cats page in the pane (live, updated 5 Aug 2025): written import licence from the Director of Veterinary Services, Animal Diseases (Import of Animals) Regulations 1974; card agrees"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "pets/finland": {
+  "official": [
+   "read 2026-12-25: the card's old Ruokavirasto page now returns 404 (site reorganised); replaced by the live Ruokavirasto tapeworm FAQ (pane): dog tapeworm treatment 1-5 days (24-120 hours) before arrival; the Ruokavirasto dogs-cats-ferrets page (updated 21 Apr 2026): five-day owner rule. The 15-week, 21-day and titre lines come from the earlier read of the removed page and were not re-read (the entry-conditions search tool on the new site is script-driven)"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "pets/ireland": {
+  "official": [
+   "read 2026-12-25: pettravel.gov.ie outside-EU page in the pane (live): original documents, authorised person within 5 days, more than 5 pets is commercial, microchip before rabies, advance notice and compliance check; card agrees (the 21-day wait lines on the page below the first screen were not re-read)"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "pets/jordan": {
+  "official": [
+   "read 2026-12-25: Micor (Australian Dept of Agriculture) Jordan dogs page in the pane (live, entry reviewed 16 Dec 2025): no import permits since 27 Nov 2025, health certificate free of rabies and vaccinated, two pets of each species per traveller; card agrees"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "pets/lebanon": {
+  "official": [
+   "read 2026-12-25: Micor Lebanon dogs page in the pane (live, entry last reviewed 6 July 2021): health requirements as required by Lebanon, contact info@agriculture.gov.lb; card agrees"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "pets/egypt": {
+  "official": [
+   "read 2026-12-25: Micor Egypt dogs page in the pane (live, based on Egyptian Ministry of Agriculture letter of 18 Dec 2025): ISO microchip, rabies vaccine after chip and at least 21 days before travel, official health certificate; card agrees"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "pets/vietnam": {
+  "official": [
+   "read 2026-12-25: Micor Vietnam dogs page in the pane (live, certificate of July 2021, reviewed 20 July 2023): rabies vaccination at least 30 days before departure, vaccination certificate details; card agrees"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "pets/hong-kong": {
+  "official": [
+   "read 2026-12-25: AFCD import of dogs and cats pages in the pane (live; the Group IIIA page): primary rabies vaccination at 90 days old or above, 30 days between vaccination and antibody test, antibody test blood sample not less than 90 days before export, minimum 30 days post-arrival quarantine; card agrees"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "pets/nigeria": {
+  "official": [
+   "read 2026-12-25: GOV.UK certificate 3713 page (live) and its linked certificate PDF 3713EHC and notes 3713NFG (curl, pypdf): examination not more than 48 hours before export, antibody at least 0.5 IU/ml, certificate valid 7 days from signature; card agrees"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "pets/singapore": {
+  "official": [
+   "read 2026-12-25: AVS importing dogs and cats page in the pane (live): rabies blood test at least 28 days after vaccination and at least 90 days before export, import licence valid 90 days; card agrees"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "pets/switzerland": {
+  "official": [
+   "read 2026-12-25: BLV travel with dogs, cats and ferrets page in the pane (live, moved to blv.admin.ch/de/reisen-heimtiere-hunde-katzen-frettchen; updated 2026): docked tails/cropped ears import banned, third-country entry check at the red exit, chip before rabies vaccination, first vaccination from 12 weeks valid after 21 days, 7-month rule for risk countries; card agrees"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "pets/united-arab-emirates": {
+  "official": [
+   "read 2026-12-25: MOCCAE import of pets page in the pane (live): permit valid 90 days, max 2 companion animals per person per year, microchip, health certificate, antibody titre 0.5 IU/ml for high-risk countries; card agrees"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "pets/ukraine": {
+  "official": [
+   "read 2026-12-25: USDA APHIS pet travel to Ukraine page in the pane (live, modified 30 July 2025, relaying Ukrainian rules): microchip or pre-2011 tattoo, endorsed health certificate, rabies vaccine and titer more than three months before export; card agrees"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "pets/saudi-arabia": {
+  "official": [
+   "read 2026-12-25: USDA APHIS pet travel to Saudi Arabia page in the pane (live, modified 30 July 2025): dogs not generally allowed except hunting dogs, import permit from the Saudi agriculture ministry for dogs and cats, endorsed certificate plus certificate of origin without embassy attestation; card agrees"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "pets/qatar": {
+  "official": [
+   "read 2026-12-25: Hukoomi pets and animal control page in the pane (live): import permit from the Department of Animal Resources, rabies certificate, pet over four months old, vaccinated at least 30 days before travel, permit valid one month, 14 banned dog breeds listed; card agrees"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "pets/spain": {
+  "official": [
+   "read 2026-12-25: MAPA travelling with pets page in the pane (live): dogs, cats and ferrets must enter through a Traveller Entry Point (PEV); the certificate-model details further down the page were not re-read"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "pets/mauritius": {
+  "official": [
+   "read 2026-12-25: Mauritius Division of Veterinary Services PDF 'Importation of pet animals' and the dog guidelines PDF (sps.govmu.org) (curl, pypdf, live): manifested cargo only, permit, Rs 500 + Rs 500 fees, quarantine minimum five working days or one month depending on origin. The old MRA page (404) said one month; the card now follows the Division and links it"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "pets/ethiopia": {
+  "official": [],
+  "reliable": [
+   "read 2026-12-25 (WebSearch results only, not page reads): pet-travel guides name a Ministry of Agriculture import permit, rabies vaccination and a health certificate, and disagree on titre test and timings; no Ethiopian government page found"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "pets/indonesia": {
+  "official": [
+   "read 2026-12-25: karantinaindonesia.go.id animal import procedure page in the pane (live, Indonesian): application with prior notice and health certificate, document check, health exam, outcomes release/treatment/rejection/destruction, payment; card agrees"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "food/indonesia": {
+  "official": [
+   "read 2026-12-25: Badan Karantina Indonesia news page of 6 April 2026 in the pane (live): travellers returning are asked to report baggage in the All Indonesia app and report quarantine commodities to officers at the airport; card agrees"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "food/new-zealand": {
+  "official": [
+   "read 2026-12-25: MPI how to declare items page in the pane (live): declare all risk goods on the traveller declaration, amnesty bins on arrival, $400 instant fine, up to NZD 100,000 fine; card agrees"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "food/united-states": {
+  "official": [
+   "read 2026-12-25: USDA APHIS traveling from another country page, fruits and vegetables page (screenshot after expanding: fresh/frozen prohibited incl. airplane or cruise ship; canned allowed if declared, home-canned not, dried list), milk/dairy/eggs page (declare statement) and meats, poultry and seafood page (expanded: disease list, proof of origin, more than 50 pounds is commercial, cured hams from France/Germany/Italy/Spain) in the pane (live, Jan-Mar 2026); the meats page link was added to the card"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "food/croatia": {
+  "official": [
+   "read 2026-12-25: Ministry of Agriculture border veterinary inspection brochure PDF (curl, pypdf, live): third-country meat and milk not allowed, 10 kg per person from Faroe Islands, Greenland and Iceland, no limit from EU, Andorra, Liechtenstein, Norway, San Marino, Switzerland; card agrees"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "food/switzerland": {
+  "official": [
+   "read 2026-12-25: BAZG general information on duty-free quantities (curl, live): meat and dairy products and most fruit and vegetables from third countries are prohibited, refers to BLV; card agrees"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "food/mauritius": {
+  "official": [
+   "read 2026-12-25: MRA Import Restrictions page, Wayback copy of 6 August 2025 (curl; live URL now 404): fresh fruits and vegetables and dried ones with seeds or skin, plants, seeds and spices must be declared and need Ministry of Agro-Industry and Food Security clearance before Customs releases them; card agrees; card link now points to the archived copy"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "read 2026-12-25: ilemaurice.im guide in the pane (named unofficial, live): fresh fruit and vegetables, live plants and seeds need an import permit"
+  ],
+  "date": "2026-12-25"
+ },
+ "food/chile": {
+  "official": [
+   "read 2026-12-25: ChileAtiende fact sheet of the Servicio Agricola y Ganadero in the pane (live, updated 30 Oct 2026): declaration under oath of plant and animal products in clothing or luggage regardless of quantity, inspector assesses, false declaration can be fined; sag.gob.cl itself returns 403 to the pane; the who-must-declare detail (Chileans, foreigners, diplomats) is on the SAG page and was not on the page read"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "country/france/cash": {
+  "official": [
+   "read 2026-12-25: douane.gouv.fr fiche 'Vous voyagez avec 10 000 euros ou plus' (live, pane+curl): EUR 10,000 threshold, DALIA declaration up to 30 days before travel, Customs Code L222-1 to L222-9; page has no fine amount; card agrees; page link added to the detail"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "country/spain/cash": {
+  "official": [
+   "read 2026-12-25: Agencia Tributaria 'Medios de pago' page (live, pane+curl): EUR 10,000 entry/exit, EUR 100,000 within Spain, unaccompanied declaration within 30 days before, fine minimum EUR 600 and up to 50 per cent of value; card agrees; page link added to the detail"
   ],
   "reliable": [
    "none needed: step 1 answered the question"

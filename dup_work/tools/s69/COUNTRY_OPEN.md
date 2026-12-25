@@ -1,43 +1,12 @@
-# COUNTRY FAMILIES: pages NOT yet verified 100% (session 78, 2026-12-25)
-Auto-checked and logged: every figure found in fetched source text. Listed here = could not be matched or source unreadable; need pane read or ladder step.
+# COUNTRY FAMILIES: pages NOT yet verified 100% (session 78, updated 2026-12-25 end of day)
+Done today with true entries: pets (all except ethiopia), food (all except unverified sub-claims below), alcohol, cash, plants, vaping first pass.
 
-## food/pets (second pass)
-bahrain/pets (no readable source)
-chile/food (no readable source)
-croatia/food (no readable source)
-cuba/pets (no readable source)
-egypt/food (no readable source)
-egypt/pets (unmatched 21)
-ethiopia/pets (no readable source)
-finland/pets (unmatched 5,21,30,10)
-hong-kong/pets (unmatched 30,90)
-indonesia/food (no readable source)
-indonesia/pets (no readable source)
-ireland/pets (unmatched 5,21,30,10,24,120)
-israel/pets (no readable source)
-italy/pets (unmatched 21)
-jordan/food (no readable source)
-jordan/pets (no readable source)
-kuwait/food (no readable source)
-lebanon/food (no readable source)
-lebanon/pets (no readable source)
-mauritius/food (no readable source)
-mauritius/pets (no readable source)
-new-zealand/food (no readable source)
-nigeria/pets (unmatched 48)
-oman/food (no readable source)
-panama/food (no readable source)
-qatar/pets (unmatched 30)
-saudi-arabia/pets (no readable source)
-singapore/pets (no readable source)
-spain/pets (no readable source)
-switzerland/food (no readable source)
-switzerland/pets (no readable source)
-ukraine/pets (no readable source)
-united-arab-emirates/pets (no readable source)
-united-states/food (no readable source)
-vietnam/pets (unmatched 30)
-## alcohol/cash/plants/vaping (first pass, still open after hand checks)
-cuba/alcohol (2,500 cc matched by hand, ok), israel/plants-seeds, malaysia/cash, malaysia/plants-seeds, mauritius/plants-seeds, oman/cash, philippines/plants-seeds, south-korea/plants-seeds, luxembourg/plants-seeds (fine 1000 from law not linked), slovenia/plants-seeds (0.5 kg), italy/plants-seeds (50 euro, Bolzano law unreachable), france/cash (30,000 DGDDI not linked), spain/cash (30 days AEAT not linked), japan/vaping, malta/vaping, norway/vaping, thailand/vaping, spain/vaping, romania/vaping (tobacco quota figures from customs pages not linked)
-
-## food pages resting only on EntryBrief (named unofficial, not re-read today): egypt, jordan, kuwait, lebanon, oman, panama (Tocumen airport list and Copa quarantine page exist as better named sources for panama)
+## Still open
+- pets/ethiopia: no Ethiopian government page found; only WebSearch results (pet-travel guides disagree on titre test); needs a named source read.
+- pets/spain: only the PEV (entry point) line re-read; certificate-model details not re-read.
+- food/united-states: fruit/veg and meat pages read; dairy/eggs and seafood accordions not expanded.
+- food/oman, egypt, jordan, kuwait, lebanon, panama: only the named unofficial EntryBrief read (no official page); panama has better named sources (Tocumen airport list, Copa quarantine page).
+- plants-seeds: israel, malaysia, mauritius, philippines (customs.gov.ph 403), south-korea (APQA image), luxembourg (law not linked/read), slovenia (0.5 kg, FURS page), italy (ADM 5 kg/2 kg re-read 2026-12-25; Bolzano fines 50/5/30 euro rest on the 27 Nov read; PDF opens but penalty pages not reached).
+- cash: malaysia (live official page unreadable; FCFO unofficial), oman (customs.gov.om unresolvable).
+- vaping: tobacco quota figures from customs pages not linked: japan, malta, norway, thailand, spain, romania.
+- Not run today: full `node qa_gate.js`.
