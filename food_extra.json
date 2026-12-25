@@ -6689,8 +6689,12 @@
  },
  "Bahrain": {
   "checked": "9 November 2026",
-  "answer": "Bahrain's own customs pages could not be used for a traveller food rule, so this comes from the IATA Travel Centre customs page for Bahrain, which airlines use. Meat, fish, fruit, vegetables, plants and their derivative products require a permit from the Ministry of Municipalities and Agriculture Affairs. Food products require permission from the Ministry of Health. Live swine are prohibited. It has no separate line for dairy or eggs and no quantity limits. The page shows no date, so confirm with Bahrain customs before you travel.",
+  "answer": "Bahrain Customs Affairs (page read 25 December 2026 through an archived copy) lists live pigs as prohibited to import and says restricted goods need a permit from the government agency concerned, but it names no meat, fish, fruit or vegetable rule and gives no quantities. The detail comes from the IATA Travel Centre customs page for Bahrain, which airlines use. Meat, fish, fruit, vegetables, plants and their derivative products require a permit from the Ministry of Municipalities and Agriculture Affairs. Food products require permission from the Ministry of Health. Live swine are prohibited. It has no separate line for dairy or eggs and no quantity limits. The page shows no date, so confirm with Bahrain customs before you travel.",
   "sources": [
+   [
+    "https://bahraincustoms.gov.bh/en/prohibited-and-declared",
+    "Bahrain Customs Affairs: prohibited and restricted items"
+   ],
    [
     "https://infopages.traveldoc.aero/Customs/BHR/Plain",
     "IATA Travel Centre — Bahrain customs: prohibited and restricted goods (undated)"
@@ -7423,49 +7427,55 @@
     "id": "produce",
     "label": "Fruit & vegetables",
     "status": "warn",
-    "verdict": "Certificate",
-    "head": "Fruits, vegetables and plants need a phytosanitary certificate.",
+    "verdict": "Permit",
+    "head": "Plants and plant products need an import permit.",
     "scen": [
      {
-      "when": "Fruits, vegetables and plants",
+      "when": "Plants and plant products",
       "status": "warn",
-      "tag": "Certificate",
+      "tag": "Permit",
       "lines": [
-       "The page says they require a phytosanitary certificate."
+       "Jamaica's Plant Quarantine and Produce Inspection Branch says a permit is required to import plants and plant products, and reminds travellers of it.",
+       "Register as an importer on the Ministry's trade site, apply and pay online, and receive the permit online. The Branch is on 876-977-6401."
       ]
      }
     ],
     "src": [
      [
-      "https://infopages.traveldoc.aero/Customs/JAM/Plain",
-      "IATA Travel Centre — Jamaica customs: prohibited and restricted goods (undated)"
+      "https://moa.gov.jm/content/permit-required-import-plants-and-plant-products",
+      "Jamaica Ministry of Agriculture: permit required to import plants and plant products (September 2020)"
      ]
     ],
-    "official": false
+    "official": true
    },
    {
     "id": "coconut",
     "label": "Coconut products",
     "status": "warn",
-    "verdict": "Permit",
-    "head": "Coconut derivatives need a permit from the Coconut Industry Board.",
+    "verdict": "Licence",
+    "head": "Coconut products need a licence from the Coconut Industry Board.",
     "scen": [
      {
-      "when": "Coconut oil, soap and other coconut derivatives",
+      "when": "Coconut oil, soap and other coconut products or substitutes",
       "status": "warn",
-      "tag": "Permit",
+      "tag": "Licence",
       "lines": [
-       "The page says they require a permit from the Coconut Industry Board."
+       "The Coconut Industry Aid Act says it is not lawful to import any coconut product or substitute into Jamaica except under a licence first obtained from the Coconut Industry Board.",
+       "The Coconut Industry Control (Cess) Regulations 1999 add that the cess is paid to the Board before customs clearance and a customs release is shown to the officer. Permits may now be handled by JACRA: ask before you pack."
       ]
      }
     ],
     "src": [
      [
-      "https://infopages.traveldoc.aero/Customs/JAM/Plain",
-      "IATA Travel Centre — Jamaica customs: prohibited and restricted goods (undated)"
+      "https://faolex.fao.org/docs/pdf/jam81493.pdf",
+      "Jamaica: Coconut Industry Aid Act, section 4 (FAO FAOLEX copy)"
+     ],
+     [
+      "https://faolex.fao.org/docs/pdf/jam18881.pdf",
+      "Jamaica: Coconut Industry Control (Cess) Regulations 1999 (FAO FAOLEX copy)"
      ]
     ],
-    "official": false
+    "official": true
    },
    {
     "id": "declare",
