@@ -1309,6 +1309,7 @@
  },
  "food/costa-rica": {
   "official": [
+   "read 2026-12-25: Ley 7664 de Protección Fitosanitaria Articles 7, 48, 50, 51 (IPPC copy): luggage inspected, prior authorisation for plants, soil banned",
    "tried 2026-11-09 (session 43-45): official customs/agriculture portal of costa-rica blocked, silent or no traveller food rule"
   ],
   "reliable": [
@@ -1337,6 +1338,7 @@
  },
  "food/ethiopia": {
   "official": [
+   "read 2026-12-25: Plant Quarantine Council of Ministers Regulation 4/1992 (FAOLEX) Articles 3-8, Schedules I and II; IATA topics removed, no traveller allowance in official text",
    "tried 2026-11-09 (session 43-45): official customs/agriculture portal of ethiopia blocked, silent or no traveller food rule",
    "read 2026-11-26: Ethiopia: Plant Quarantine Council of Ministers Regulation No. 4/1992 (FAOLEX), https://faolex.fao.org/docs/pdf/eth4524.pdf"
   ],
@@ -1394,7 +1396,7 @@
  },
  "food/malaysia": {
   "official": [
-   "read 2026-12-25: klia2.com.my quarantine regulations (operator page): import permit and phytosanitary certificate for plant produce, declare to inspectors; MAQIS site not opened",
+   "read 2026-12-25: Malaysian Quarantine and Inspection Services Act 2011 (Act 728) sections 11-14, English text on the WTO import licensing site: permit needed for plants, animals, carcasses, fish, produce, soil; no traveller exemption",
    "tried 2026-11-09 (session 43-45): official customs/agriculture portal of malaysia blocked, silent or no traveller food rule"
   ],
   "reliable": [
@@ -1455,6 +1457,7 @@
  },
  "food/nigeria": {
   "official": [
+   "read 2026-12-25: naqs.gov.ng Prohibition List press release (27 June 2018), Plant Quarantine page and FAQ: fresh meat, frozen poultry, poultry eggs, soil, cassava cuttings prohibited; plant import permit; Customs holds the separate national list",
    "tried 2026-11-09 (session 43-45): official customs/agriculture portal of nigeria blocked, silent or no traveller food rule"
   ],
   "reliable": [
@@ -1510,21 +1513,15 @@
  },
  "food/vietnam": {
   "official": [
-   "tried 2026-11-09 (session 43-45): official customs/agriculture portal of vietnam blocked, silent or no traveller food rule",
-   "tried 2026-11-24: WebSearch for Vietnam customs/plant protection traveller food rule: only travel blogs and USDA trade reports",
-   "read 2026-11-26: Vietnam: Law on Plant Protection and Quarantine No. 41/2013/QH13 (English translation on IPPC), https://www.ippc.int/static/media/files/reportingobligation/2015/09/01/PQ_LAW_41_QH_13.pdf"
+   "read 2026-12-25: Vietnam Law on Veterinary Medicine 79/2015 Articles 44 and 46 (FAOLEX Vietnamese text) and Law on Plant Protection and Quarantine 41/2013 Articles 13 and 29 (IPPC English)"
   ],
-  "reliable": [
-   "IATA Travel Centre customs page infopages.traveldoc.aero (named, undated): read 2026-11-09, quoted on the page",
-   "read 2026-12-25: source text fetched from infopages.traveldoc.aero (live), ippc.int (live); every figure on the page (no numeric limits) was found in that text"
-  ],
-  "other": [
-   "none needed: step 2a answered the question"
-  ],
+  "reliable": [],
+  "other": [],
   "date": "2026-12-25"
  },
  "food/egypt": {
   "official": [
+   "read 2026-12-25: Plant Quarantine Regulation Ministerial Decree 562/2019 (English, IPPC): passenger goods inspected; personal-use consignments of allowed items exempt up to 50 kg except propagation material; ornamental seeds 50 g or 5 seeds; customs.gov.eg passenger page: agricultural seeds restricted",
    "read 2026-12-25: Egyptian Customs Authority traveller page (customs.gov.eg, Arabic, curl): restricted goods list names agricultural seeds (Ministry of Agriculture clearance), allowances EGP 15,000; no food or pork rule",
    "WebSearch 2026-12-25 for plant quarantine traveller rules: only commercial rules"
   ],
@@ -1568,6 +1565,7 @@
  },
  "food/oman": {
   "official": [
+   "read 2026-12-25: Oman Agricultural Quarantine Law Executive Regulation, Ministerial Decision 32/2006 (Arabic, IPPC) Articles 9-14, 34: traveller plants 10 kg or 20 units, no certificate; EntryBrief removed",
    "read 2026-12-25 via Wayback copy (2025-10-09) of customs.gov.om traveller-services: official guide covers cash declaration 6000 OMR, allowances, GCC smuggling articles; it has no food, pork or plant line, so it cannot answer the cards",
    "WebSearch 2026-12-25 for Ministry of Agriculture traveller baggage rules: only commercial import rules (plant quarantine law, meat permit); no personal-baggage list",
    "WebSearch in Arabic 2026-12-25: customs.gov.om traveller guide read earlier (no food line); no ministry traveller food list",
@@ -1596,6 +1594,7 @@
  },
  "food/jordan": {
   "official": [
+   "read 2026-12-25: Jordan Provisional Law 44/2002 Law of Agriculture Articles 26 and 51 (English Official Gazette text, FAOLEX) plus CARC AIP GEN 1.3 food inspection line; EntryBrief topics removed",
    "read 2026-12-25: Jordan CARC AIP GEN 1.3 section 3.3: food samples inspected by appropriate authorities, no quantities; customs.gov.jo refused connection",
    "read 2026-12-25 via Wayback copy of customs.gov.jo home page: no traveller food rules on it; WebSearch found no customs.gov.jo food page",
    "WebSearch 2026-12-25 for customs/agriculture traveller rules: no official page found",
@@ -1626,6 +1625,7 @@
  },
  "food/russia": {
   "official": [
+   "read 2026-12-25: Rosselkhoznadzor regional pages 10.fsvps.gov.ru (6 June 2021) and 05.fsvps.gov.ru FAQ: Decision 317 5 kg rule, raw products need permit, plant quarantine allowances; Meduza explainer removed",
    "tried: Rosselkhoznadzor / Russian customs traveller pages not readable"
   ],
   "reliable": [
@@ -18468,6 +18468,7 @@
  },
  "food/bulgaria": {
   "official": [
+   "2026-12-25: BNT news topic about seizures at Kapitan Andreevo removed from the page (news is not a rule); page now rests on Your Europe (EU) rules only",
    "read 28 November 2026: European Union Your Europe page (EN and BG); applies to Bulgaria",
    "tried 28 November 2026: bfsa.egov.bg and customs.bg did not open (curl, pane); Wayback listed no traveller food page"
   ],

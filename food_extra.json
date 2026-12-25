@@ -6177,12 +6177,12 @@
   ]
  },
  "Vietnam": {
-  "checked": "9 November 2026",
-  "answer": "Vietnam's own customs pages could not be used for a traveller food rule, so this comes from the IATA Travel Centre customs page for Vietnam, which airlines use. Certain food products (salt, poultry eggs for example) are restricted and generally need a permit before arrival, as do certain livestock and live plants. It gives no limits and does not name meat, dairy, fruit or vegetables. The page shows no date, so confirm with Vietnamese customs before you travel. Separately, Vietnam's plant protection law says plant items carried in luggage must be declared for plant quarantine inspection.",
+  "checked": "25 December 2026",
+  "answer": "Two Vietnamese laws apply, both read in full on FAO and IPPC copies. The Law on Plant Protection and Quarantine (41/2013) requires plants and plant products in hand or checked luggage to be declared for inspection, and bans soil with harmful organisms. The Law on Veterinary Medicine (79/2015, amended 2025) requires a quarantine certificate from the exporting country for animal products used as food. Traveller allowances and item lists are set by agriculture ministry rules that we could not read, so ask Vietnamese customs before you bring meat, dairy, eggs or fresh produce.",
   "sources": [
    [
-    "https://infopages.traveldoc.aero/Customs/VNM/Plain",
-    "IATA Travel Centre — Vietnam customs: prohibited and restricted goods (undated)"
+    "https://faolex.fao.org/docs/pdf/vie168546.pdf",
+    "Vietnam: Law on Veterinary Medicine No. 79/2015/QH13, consolidated text in Vietnamese incl. 2025 amendments (FAOLEX)"
    ],
    [
     "https://www.ippc.int/static/media/files/reportingobligation/2015/09/01/PQ_LAW_41_QH_13.pdf",
@@ -6191,76 +6191,45 @@
   ],
   "faq": [
    [
-    "Can I bring eggs into Vietnam?",
-    "The IATA page lists poultry eggs as an example of restricted food products, which generally need a permit before arrival."
-   ],
-   [
-    "Are plants restricted?",
-    "Yes, the page lists certain live plants as restricted."
-   ],
-   [
-    "Is there a food limit?",
-    "The page states none."
-   ],
-   [
     "Do I have to declare plants in my luggage in Vietnam?",
     "Yes. Article 29 of Law No. 41/2013/QH13 says quarantine objects, which include plants and plant products, carried in hand or sent luggage must be declared for inspection."
    ],
    [
     "Can I carry soil into Vietnam?",
     "Article 13 prohibits sending or carrying in soil that contains harmful organisms."
+   ],
+   [
+    "Can I bring meat, dairy or eggs?",
+    "Article 44 of the Veterinary Law requires a quarantine certificate from the exporting country for animal products used as food. The law leaves traveller rules to the agriculture ministry, so ask Vietnamese customs first."
+   ],
+   [
+    "Is there a food allowance?",
+    "Neither law sets one."
    ]
   ],
   "topics": [
    {
-    "id": "eggs",
-    "label": "Eggs",
+    "id": "animal",
+    "label": "Meat, dairy & eggs",
     "status": "warn",
-    "verdict": "Permit",
-    "head": "Certain food products, poultry eggs for example, are restricted.",
+    "verdict": "Certificate",
+    "head": "Animal products for food need a quarantine certificate from the exporting country.",
+    "official": true,
+    "src": [
+     [
+      "https://faolex.fao.org/docs/pdf/vie168546.pdf",
+      "Vietnam: Law on Veterinary Medicine No. 79/2015/QH13, consolidated text in Vietnamese incl. 2025 amendments (FAOLEX)"
+     ]
+    ],
     "scen": [
      {
-      "when": "Poultry eggs and certain other food products",
+      "when": "Meat, dairy, eggs and other animal products for food",
       "status": "warn",
-      "tag": "Restricted",
+      "tag": "Certificate",
       "lines": [
-       "The page lists certain food products (salt, poultry eggs for example) as restricted.",
-       "Restricted goods generally need a permit before arrival."
-      ]
-     }
-    ]
-   },
-   {
-    "id": "plants",
-    "label": "Plants & seeds",
-    "status": "warn",
-    "verdict": "Restricted",
-    "head": "Certain live plants are restricted.",
-    "scen": [
-     {
-      "when": "Live plants",
-      "status": "warn",
-      "tag": "Restricted",
-      "lines": [
-       "The page lists certain animal livestock and live plants as restricted."
-      ]
-     }
-    ]
-   },
-   {
-    "id": "fresh",
-    "label": "Meat, dairy, eggs & produce",
-    "status": "warn",
-    "verdict": "Ask first",
-    "head": "The page gives no rule for meat, dairy, fruit or vegetables.",
-    "scen": [
-     {
-      "when": "Meat, dairy, eggs, fruit and vegetables",
-      "status": "warn",
-      "tag": "Ask first",
-      "lines": [
-       "The IATA Travel Centre page does not say whether meat, dairy, fruit or vegetables are allowed.",
-       "Ask Vietnamese customs before you bring them."
+       "Article 44 of the Veterinary Law says animal products used as food need a quarantine certificate from the exporting country, and must come from a plant registered to export to Vietnam.",
+       "Article 46 requires the importer to register the quarantine and declare it to the veterinary authority before the goods reach the border gate.",
+       "The law leaves the rules for products carried by a traveller to the agriculture ministry; we did not read them, so treat even small amounts as needing approval."
       ]
      }
     ]
@@ -6313,22 +6282,27 @@
     "label": "Not covered",
     "status": "warn",
     "verdict": "Ask first",
-    "head": "The page leaves out some foods and shows no date.",
+    "head": "Traveller allowances and item lists are not in the laws.",
+    "official": true,
+    "src": [
+     [
+      "https://faolex.fao.org/docs/pdf/vie168546.pdf",
+      "Vietnam: Law on Veterinary Medicine No. 79/2015/QH13, consolidated text in Vietnamese incl. 2025 amendments (FAOLEX)"
+     ]
+    ],
     "scen": [
      {
-      "when": "What the page does not say",
+      "when": "What the laws do not say",
       "status": "warn",
       "tag": "Ask first",
       "lines": [
-       "It gives no limits and does not name meat, dairy, fruit or vegetables. The page shows no update date.",
-       "Its own customs pages gave no readable food rule. Ask Vietnamese customs before you bring any food."
+       "Both laws leave item lists, allowances and carried-luggage procedures to ministry rules, which we did not read.",
+       "Ask Vietnamese customs before you bring any food."
       ]
      }
     ]
    }
-  ],
-  "unofficial": true,
-  "lawNote": "The plant quarantine law card was read on 26 November 2026 in an English translation on the IPPC site."
+  ]
  },
  "Cambodia": {
   "checked": "25 December 2026",
@@ -6581,98 +6555,103 @@
  },
  "Malaysia": {
   "checked": "25 December 2026",
-  "answer": "The Kuala Lumpur airport operator's quarantine page (klia2.com.my) says visitors bringing plants, planting material, plant produce such as fruit and vegetables, or rooting media must hold an import permit from the Department of Agriculture and a phytosanitary certificate from the country of origin, and must declare them to plant quarantine inspectors. The permit costs RM15 and is applied for online. For other foods the detail comes from the IATA Travel Centre customs page (unofficial): food up to RM75 is free to import, and eggs, meat, animal fats, live fish, plants, soil and rice are restricted. Confirm with Malaysian customs or MAQIS before you travel.",
+  "answer": "Malaysia's Quarantine and Inspection Services Act 2011 (Act 728) says no one may import any plant, animal, carcass, fish, agricultural produce, soil or microorganism without a permit, licence or certificate (section 11). It has no exemption for travellers, so fresh fruit, vegetables, meat, fish and soil in your luggage need a permit from the quarantine service, MAQIS. Importing without one carries up to RM100,000 or six years in prison. The Act sets no weights, no list of banned fruit and no duty-free food allowance; those sit in orders we did not read, so ask Malaysian customs or MAQIS before you bring food.",
   "sources": [
    [
-    "https://www.klia2.com.my/passenger_guides/quarantine_regulations.htm",
-    "Kuala Lumpur International Airport (klia2): quarantine regulations"
-   ],
-   [
-    "https://infopages.traveldoc.aero/Customs/MYS/Plain",
-    "IATA Travel Centre — Malaysia customs: prohibited and restricted goods (undated)"
+    "https://www.importlicensing.wto.org/sites/default/files/members/91/Act%20No.728%20-%20Malaysian%20Quarantine%20and%20Inspection%20Services%202011_18.08.2011.pdf",
+    "Malaysia: Malaysian Quarantine and Inspection Services Act 2011 (Act 728), English text filed by Malaysia with the WTO"
    ]
   ],
   "faq": [
    [
-    "How much food can I bring into Malaysia duty-free?",
-    "The IATA page lists food products up to RM75 in value as free to import."
+    "Do I need a permit to bring fruit or vegetables into Malaysia?",
+    "Yes. Section 11 of Act 728 requires a permit, licence or certificate for any agricultural produce, with no exemption for travellers."
    ],
    [
-    "Can I bring meat or eggs?",
-    "The page lists eggs, meat and other animal products as restricted."
+    "Can I bring meat, fish or eggs?",
+    "Section 11 covers animals, carcasses and fish, and the Act has no personal-use exemption, so a permit is needed."
    ],
    [
-    "Is any fruit banned?",
-    "Yes: cocoa pods, rambutans, pulasans, longans and nam nam fruit from the Philippines and Indonesia."
+    "What is the penalty?",
+    "Up to RM100,000 or six years in prison, or both; up to RM150,000 or seven years for a repeat offence (section 11(3))."
+   ],
+   [
+    "Is there a duty-free food allowance?",
+    "The Act does not set one. Airline guides quote a figure, but we did not read the Customs order, so ask Malaysian customs."
    ]
   ],
   "topics": [
    {
-    "id": "allowance",
-    "label": "Food in luggage",
-    "status": "go",
-    "verdict": "RM75",
-    "head": "Food products up to RM75 in value are free to import.",
+    "id": "plants",
+    "label": "Plants, fruit & vegetables",
+    "status": "warn",
+    "verdict": "Permit",
+    "head": "Plants, fruit, vegetables, seeds and soil need a permit.",
+    "official": true,
+    "src": [
+     [
+      "https://www.importlicensing.wto.org/sites/default/files/members/91/Act%20No.728%20-%20Malaysian%20Quarantine%20and%20Inspection%20Services%202011_18.08.2011.pdf",
+      "Malaysia: Malaysian Quarantine and Inspection Services Act 2011 (Act 728), English text filed by Malaysia with the WTO"
+     ]
+    ],
     "scen": [
      {
-      "when": "Food products",
-      "status": "go",
-      "tag": "Up to RM75",
+      "when": "Plants, agricultural produce (fruit, vegetables, seeds) and soil",
+      "status": "warn",
+      "tag": "Permit",
       "lines": [
-       "The page lists food products up to RM75 in value as free to import."
+       "Section 11(1) of Act 728 bars importing them without a permit, licence or certificate.",
+       "The Act makes no exception for small or personal amounts."
       ]
      }
     ]
    },
    {
     "id": "animal",
-    "label": "Meat & dairy",
+    "label": "Meat, fish & eggs",
     "status": "warn",
-    "verdict": "Restricted",
-    "head": "Meat, eggs and other animal products are restricted.",
+    "verdict": "Permit",
+    "head": "Animals, carcasses (meat) and fish need a permit.",
+    "official": true,
+    "src": [
+     [
+      "https://www.importlicensing.wto.org/sites/default/files/members/91/Act%20No.728%20-%20Malaysian%20Quarantine%20and%20Inspection%20Services%202011_18.08.2011.pdf",
+      "Malaysia: Malaysian Quarantine and Inspection Services Act 2011 (Act 728), English text filed by Malaysia with the WTO"
+     ]
+    ],
     "scen": [
      {
-      "when": "Meat, eggs, animal oils and fats, live fish",
-      "status": "warn",
-      "tag": "Restricted",
-      "lines": [
-       "The page lists eggs, live animals and their derivative products including meat, animal oils and fats, and live fish as restricted.",
-       "It does not say what permit is needed."
-      ]
-     }
-    ]
-   },
-   {
-    "id": "plants",
-    "label": "Plants & seeds",
-    "status": "warn",
-    "verdict": "Restricted",
-    "head": "Plants, soil and rice are restricted.",
-    "scen": [
-     {
-      "when": "Plants, fruit, vegetables and rooting media",
+      "when": "Meat, carcasses, fish and other animal products",
       "status": "warn",
       "tag": "Permit",
       "lines": [
-       "The airport quarantine page says an import permit from the Department of Agriculture and a phytosanitary certificate are needed, and they must be declared to plant quarantine inspectors."
+       "Section 11(1) lists animals, carcasses and fish among the items that need a permit, licence or certificate.",
+       "Section 14 makes it an offence to import any of them carrying pests, diseases or contaminants."
       ]
      }
     ]
    },
    {
-    "id": "banned",
-    "label": "Banned fruit & eggs",
+    "id": "penalty",
+    "label": "Penalty",
     "status": "stop",
-    "verdict": "Not allowed",
-    "head": "Cocoa pods, rambutans, pulasans, longans and nam nam fruit from the Philippines and Indonesia, and turtle eggs, are prohibited.",
+    "verdict": "Fine or prison",
+    "head": "Importing without a permit is a criminal offence.",
+    "official": true,
+    "src": [
+     [
+      "https://www.importlicensing.wto.org/sites/default/files/members/91/Act%20No.728%20-%20Malaysian%20Quarantine%20and%20Inspection%20Services%202011_18.08.2011.pdf",
+      "Malaysia: Malaysian Quarantine and Inspection Services Act 2011 (Act 728), English text filed by Malaysia with the WTO"
+     ]
+    ],
     "scen": [
      {
-      "when": "Those fruits and turtle eggs",
+      "when": "Importing without the permit",
       "status": "stop",
-      "tag": "Not allowed",
+      "tag": "Offence",
       "lines": [
-       "The page prohibits cocoa pods, rambutans, pulasans, longans and nam nam fruit from the Philippines and Indonesia.",
-       "It also prohibits turtle eggs."
+       "Section 11(3): a fine up to RM100,000 or up to six years in prison, or both. A repeat offence: up to RM150,000 or seven years.",
+       "Section 13: a false or misleading permit or document carries a fine up to RM50,000 or two years in prison."
       ]
      }
     ]
@@ -6682,21 +6661,27 @@
     "label": "Not covered",
     "status": "warn",
     "verdict": "Ask first",
-    "head": "The page leaves out some foods and shows no date.",
+    "head": "The Act sets no weights, banned-fruit list or duty-free food allowance.",
+    "official": true,
+    "src": [
+     [
+      "https://www.importlicensing.wto.org/sites/default/files/members/91/Act%20No.728%20-%20Malaysian%20Quarantine%20and%20Inspection%20Services%202011_18.08.2011.pdf",
+      "Malaysia: Malaysian Quarantine and Inspection Services Act 2011 (Act 728), English text filed by Malaysia with the WTO"
+     ]
+    ],
     "scen": [
      {
-      "when": "What the page does not say",
+      "when": "What the Act does not say",
       "status": "warn",
       "tag": "Ask first",
       "lines": [
-       "It lists no dairy products and refers to P.U. (A) 117/2023 for the full list. The page shows no update date.",
-       "Its own customs pages gave no readable food rule. Ask Malaysian customs before you bring any food."
+       "Which foods are banned, which are allowed with a permit, and any duty-free allowance are set in orders under the Act and by Customs, which we did not read.",
+       "Ask Malaysian customs or MAQIS before you bring any food."
       ]
      }
     ]
    }
-  ],
-  "unofficial": true
+  ]
  },
  "Bahrain": {
   "checked": "9 November 2026",
@@ -6818,15 +6803,15 @@
  },
  "Costa Rica": {
   "checked": "24 November 2026",
-  "answer": "Costa Rica's Ministry of Agriculture and Livestock (MAG) says, in a SENASA notice of 16 December 2025, that bringing in any pork product, from any country, in hand or checked baggage is prohibited under Resolution SENASA-DCA-R0029-2021, because of African swine fever. Raw, cured, cooked or processed pork, sausages, ham, bacon, salami, chorizo, canned goods, fat and lard are all covered, and the rule applies at airports, land borders and ports. Offenders have the goods seized at once and face penalties. The IATA Travel Centre page, which is undated, also lists 2 kg of candy and baby food.",
+  "answer": "Costa Rica's Ministry of Agriculture and Livestock (MAG) says, in a SENASA notice of 16 December 2025, that bringing in any pork product, from any country, in hand or checked baggage is prohibited under Resolution SENASA-DCA-R0029-2021, because of African swine fever. Raw, cured, cooked or processed pork, sausages, ham, bacon, salami, chorizo, canned goods, fat and lard are all covered, and the rule applies at airports, land borders and ports. Offenders have the goods seized at once and face penalties. Under the Phytosanitary Protection Law (7664), luggage is subject to plant inspection, plants need the State Phytosanitary Service's prior authorisation, and soil is banned. No official text we read sets a weight allowance for other foods.",
   "sources": [
    [
     "https://mag.go.cr/senasa-recuerda-prohibicion-de-ingreso-de-productos-porcinos/",
     "Costa Rica Ministry of Agriculture and Livestock: SENASA reminds of the ban on pork products (16 December 2025)"
    ],
    [
-    "https://infopages.traveldoc.aero/Customs/CRI/Plain",
-    "IATA Travel Centre — Costa Rica customs: prohibited and restricted goods (undated)"
+    "https://assets.ippc.int/static/media/files/reportingobligation/2016/12/14/Ley_7664_Protecci%C3%B3n_Fitosanitaria_2.pdf",
+    "Costa Rica: Ley 7664 de Protección Fitosanitaria (Spanish text on the IPPC site)"
    ]
   ],
   "faq": [
@@ -6835,16 +6820,12 @@
     "No. SENASA says all pork products and by-products, from any country, are prohibited in hand and checked baggage, including ham, chorizo, salami, bacon, canned and dried pork. They are seized at once."
    ],
    [
-    "Can I bring candy into Costa Rica?",
-    "The IATA page lists 2 kg of candy."
+    "Can I bring plants or soil into Costa Rica?",
+    "Plants need the State Phytosanitary Service's prior authorisation (Law 7664, Article 51) and soil may not be imported (Article 50). Luggage can be inspected for pests (Article 48)."
    ],
    [
-    "What about baby food?",
-    "The page lists baby food with no limit stated."
-   ],
-   [
-    "Are meat, fruit or plants covered?",
-    "The page has no line on them."
+    "Is there a limit on other food?",
+    "No official text we read sets one. Ask Costa Rican customs or the SFE."
    ]
   ],
   "topics": [
@@ -6868,36 +6849,42 @@
     ]
    },
    {
-    "id": "allowance",
-    "label": "Food in luggage",
-    "status": "go",
-    "verdict": "2 kg candy",
-    "head": "Candy up to 2 kg and baby food are listed.",
-    "scen": [
-     {
-      "when": "Candy and baby food",
-      "status": "go",
-      "tag": "Listed",
-      "lines": [
-       "The page lists \"2kg candy\" and \"Baby food\" with no limit stated for baby food."
-      ]
-     }
-    ]
-   },
-   {
-    "id": "fresh",
-    "label": "Meat, dairy, eggs & produce",
+    "id": "plants",
+    "label": "Plants, fruit & vegetables",
     "status": "warn",
-    "verdict": "Ask first",
-    "head": "The page gives no rule for meat, dairy, eggs, fruit or vegetables.",
+    "verdict": "Authorisation",
+    "head": "Luggage is subject to plant inspection; plants need prior authorisation and soil is banned.",
+    "official": true,
+    "src": [
+     [
+      "https://assets.ippc.int/static/media/files/reportingobligation/2016/12/14/Ley_7664_Protecci%C3%B3n_Fitosanitaria_2.pdf",
+      "Costa Rica: Ley 7664 de Protección Fitosanitaria (Spanish text on the IPPC site)"
+     ]
+    ],
     "scen": [
      {
-      "when": "Meat, dairy, eggs, fruit and vegetables",
+      "when": "Luggage and personal belongings",
       "status": "warn",
-      "tag": "Ask first",
+      "tag": "Inspected",
       "lines": [
-       "The IATA Travel Centre page does not say whether meat, dairy, eggs, fruit or vegetables are allowed.",
-       "Ask Costa Rican customs before you bring them."
+       "Article 48 puts passengers’ luggage and belongings under the control of the State Phytosanitary Service (SFE).",
+       "The service may inspect luggage for pests and seize plants (Article 7)."
+      ]
+     },
+     {
+      "when": "Plants and other plant material for agricultural use",
+      "status": "warn",
+      "tag": "Authorisation",
+      "lines": [
+       "Article 51: you need the SFE’s prior authorisation to import plants and similar material; it has 8 working days to answer."
+      ]
+     },
+     {
+      "when": "Soil",
+      "status": "stop",
+      "tag": "Not allowed",
+      "lines": [
+       "Article 50: soil may not be imported. Only lab samples with SFE permission are an exception."
       ]
      }
     ]
@@ -6907,21 +6894,27 @@
     "label": "Not covered",
     "status": "warn",
     "verdict": "Ask first",
-    "head": "The page leaves out some foods and shows no date.",
+    "head": "The documents give no allowance for meat, dairy, eggs, fruit or sweets.",
+    "official": true,
+    "src": [
+     [
+      "https://assets.ippc.int/static/media/files/reportingobligation/2016/12/14/Ley_7664_Protecci%C3%B3n_Fitosanitaria_2.pdf",
+      "Costa Rica: Ley 7664 de Protección Fitosanitaria (Spanish text on the IPPC site)"
+     ]
+    ],
     "scen": [
      {
-      "when": "What the page does not say",
+      "when": "What the documents do not say",
       "status": "warn",
       "tag": "Ask first",
       "lines": [
-       "It has no line on meat, dairy, eggs, fruit, vegetables, plants, seeds or other animal products. The page shows no update date.",
-       "Its own customs pages gave no readable food rule. Ask Costa Rican customs before you bring any food."
+       "The pork notice and the plant law set no traveller weights. Costa Rica excludes pork from any country, and the plant law leaves requirements and exceptions to a decree we did not read.",
+       "Airline guides mention a 2 kg candy and baby-food allowance; we found it in no Costa Rican official text, so ask Costa Rican customs or the SFE before you bring food."
       ]
      }
     ]
    }
-  ],
-  "unofficial": true
+  ]
  },
  "Cuba": {
   "checked": "28 November 2026",
@@ -7064,12 +7057,8 @@
  },
  "Ethiopia": {
   "checked": "9 November 2026",
-  "answer": "Ethiopia's own customs pages could not be used for a traveller food rule, so this comes from the IATA Travel Centre customs page for Ethiopia, which airlines use. Spices and butter are allowed up to 5 kg each. Seeds, cereals, teff, beans, raw coffee, seedlings and soil require permits from the Ministry of Agriculture and Natural Resources. It has no line on meat, dairy, eggs, fruit or vegetables. The page shows no date, so confirm with Ethiopian customs before you travel. Ethiopia's 1992 Plant Quarantine Regulation also asks for an import permit and a phytosanitary certificate for listed plants, including fresh fruit and vegetables and coffee, and bans soil and compost.",
+  "answer": "Ethiopia's Plant Quarantine Regulation No. 4/1992 (read in full on FAOLEX) says nobody may import the plants listed in Schedule I, which include fresh fruit and vegetables, coffee, citrus, potatoes, rice, wheat, maize and sesame, without an import permit from the agriculture minister. They must come with a phytosanitary certificate. Schedule II bans soil, compost, live pests and risky packing such as banana leaves and cereal straw. The minister may change the lists, and we did not check for later changes. The regulation says nothing about meat, dairy or eggs and sets no traveller allowance, so ask Ethiopian customs before you bring food.",
   "sources": [
-   [
-    "https://infopages.traveldoc.aero/Customs/ETH/Plain",
-    "IATA Travel Centre — Ethiopia customs: prohibited and restricted goods (undated)"
-   ],
    [
     "https://faolex.fao.org/docs/pdf/eth4524.pdf",
     "Ethiopia: Plant Quarantine Council of Ministers Regulation No. 4/1992 (FAOLEX)"
@@ -7077,113 +7066,66 @@
   ],
   "faq": [
    [
-    "How much butter or spice can I bring into Ethiopia?",
-    "The IATA page allows spices and butter up to 5 kg each."
+    "Do I need a permit for fruit, vegetables or coffee?",
+    "Yes. Article 4 of Regulation No. 4/1992 requires an import permit for the plants in Schedule I, which include fresh fruit and vegetables and coffee."
    ],
    [
-    "Do seeds and coffee need a permit?",
-    "Yes: seeds, cereals, teff, beans, raw coffee, seedlings and soil require permits."
+    "Can I bring soil?",
+    "No. Schedule II prohibits soil and compost."
    ],
    [
-    "Are meat and dairy covered?",
-    "The page has no line on them."
-   ],
-   [
-    "Can I bring fresh fruit or vegetables into Ethiopia?",
-    "Regulation No. 4/1992 lists fresh fruit and vegetables as restricted: they need an import permit and a phytosanitary certificate."
-   ],
-   [
-    "Can I bring soil or compost into Ethiopia?",
-    "No. Schedule II of the regulation prohibits compost and soil, whether alone or attached to plants."
+    "Is there a food allowance?",
+    "No official text we read sets one. Ask Ethiopian customs."
    ]
   ],
   "topics": [
    {
-    "id": "allowance",
-    "label": "Spices & butter",
-    "status": "go",
-    "verdict": "5 kg each",
-    "head": "Spices and butter are allowed up to 5 kg each.",
-    "scen": [
-     {
-      "when": "Spices and butter",
-      "status": "go",
-      "tag": "Up to 5 kg",
-      "lines": [
-       "The page lists spices and butter to a maximum of 5 kg each."
-      ]
-     }
-    ]
-   },
-   {
-    "id": "plants",
-    "label": "Plants & seeds",
-    "status": "warn",
-    "verdict": "Permit",
-    "head": "Seeds, cereals, teff, beans, raw coffee, seedlings and soil need permits.",
-    "scen": [
-     {
-      "when": "Seeds, cereals, teff, beans, raw coffee, seedlings, soil",
-      "status": "warn",
-      "tag": "Permit",
-      "lines": [
-       "The page says they require permits from the Ministry of Agriculture and Natural Resources.",
-       "No quantity limit is stated."
-      ]
-     }
-    ]
-   },
-   {
-    "id": "fresh",
-    "label": "Meat, dairy, eggs & produce",
-    "status": "warn",
-    "verdict": "Ask first",
-    "head": "The page gives no rule for meat, dairy, eggs, fruit or vegetables.",
-    "scen": [
-     {
-      "when": "Meat, dairy, eggs, fruit and vegetables",
-      "status": "warn",
-      "tag": "Ask first",
-      "lines": [
-       "The IATA Travel Centre page does not say whether meat, dairy, eggs, fruit or vegetables are allowed.",
-       "Ask Ethiopian customs before you bring them.",
-       "For fruit and vegetables, see the plant quarantine law card: the 1992 regulation lists them as needing a permit."
-      ]
-     }
-    ]
-   },
-   {
     "id": "law",
-    "label": "Plant quarantine law",
+    "label": "Fruit, vegetables & produce",
     "status": "warn",
     "verdict": "Permit",
-    "head": "Ethiopia's 1992 plant quarantine regulation asks for an import permit for listed plants and bans soil.",
+    "head": "Fruit, vegetables and coffee on the permit list need an import permit and a phytosanitary certificate.",
     "scen": [
      {
-      "when": "Fresh fruit, vegetables, coffee and other listed plants",
+      "when": "Fresh fruit and vegetables, coffee, citrus, dates, potatoes",
       "status": "warn",
       "tag": "Permit",
       "lines": [
-       "Article 4 of Regulation No. 4/1992 says no one may import the plants in Schedule I without an import permit from the agriculture minister.",
-       "Schedule I names, among others, fresh fruit and vegetables, coffee, the tea plant, citrus, dates, potatoes, rice, wheat, maize and sesame. Several entries leave out seeds.",
-       "Article 6 says listed plants must come with a phytosanitary certificate, with a copy fixed to the outside of the container."
+       "Article 4 of Regulation No. 4/1992: no one may import the plants in Schedule I without an import permit from the agriculture minister. Schedule I names fresh fruit and vegetables, coffee, the tea plant, citrus, dates and potatoes among others.",
+       "Article 6: listed plants must come with a phytosanitary certificate.",
+       "We read the Negarit Gazeta text of 2 October 1992 on FAO's FAOLEX database. The minister may change the lists and we did not check for later changes."
+      ]
+     }
+    ],
+    "src": [
+     [
+      "https://faolex.fao.org/docs/pdf/eth4524.pdf",
+      "Ethiopia: Plant Quarantine Council of Ministers Regulation No. 4/1992 (FAOLEX)"
+     ]
+    ],
+    "official": true
+   },
+   {
+    "id": "seeds",
+    "label": "Seeds, rice & grain",
+    "status": "warn",
+    "verdict": "Permit",
+    "head": "Seeds, rice, wheat, maize and sesame need a permit; soil and compost are banned.",
+    "scen": [
+     {
+      "when": "Seeds, rice, wheat, maize and sesame",
+      "status": "warn",
+      "tag": "Permit",
+      "lines": [
+       "Schedule I of Regulation 4/1992 lists these plants, several without seeds. No one may import them without an import permit from the agriculture minister (Article 4), and they need a phytosanitary certificate (Article 6)."
       ]
      },
      {
-      "when": "Soil, compost and plant packing",
+      "when": "Soil and compost",
       "status": "stop",
       "tag": "Not allowed",
       "lines": [
-       "Schedule II prohibits compost, soil (alone or stuck to plants), live plant pests and snails, listed weeds, and risky plant packing such as banana leaves, cereal straw, coffee hulls and rice hulls."
-      ]
-     },
-     {
-      "when": "Inspection",
-      "status": "warn",
-      "tag": "Inspected",
-      "lines": [
-       "All imported plants that could carry pests are subject to quarantine. Infected items are treated, sent back or destroyed at the owner's cost.",
-       "We read the Negarit Gazeta text of 2 October 1992 on FAO's FAOLEX database. The minister may change the lists and we did not check for later changes. It says nothing about meat or dairy."
+       "Schedule II prohibits soil (alone or stuck to plants), compost, live plant pests and risky packing such as banana leaves, cereal straw and coffee hulls."
       ]
      }
     ],
@@ -7200,21 +7142,27 @@
     "label": "Not covered",
     "status": "warn",
     "verdict": "Ask first",
-    "head": "The page leaves out some foods and shows no date.",
+    "head": "The regulation says nothing about meat, dairy, eggs or traveller allowances.",
+    "official": true,
+    "src": [
+     [
+      "https://faolex.fao.org/docs/pdf/eth4524.pdf",
+      "Ethiopia: Plant Quarantine Council of Ministers Regulation No. 4/1992 (FAOLEX)"
+     ]
+    ],
     "scen": [
      {
-      "when": "What the page does not say",
+      "when": "What the regulation does not say",
       "status": "warn",
       "tag": "Ask first",
       "lines": [
-       "It has no line on meat, dairy, eggs, fruit or vegetables. The page shows no update date.",
-       "Its own customs pages gave no readable food rule. Ask Ethiopian customs before you bring any food."
+       "It covers plants only: no meat, dairy, eggs or traveller weight allowance.",
+       "Airline guides mention a 5 kg allowance for spices and butter; we found it in no Ethiopian official text, so ask Ethiopian customs before you bring food."
       ]
      }
     ]
    }
   ],
-  "unofficial": true,
   "lawNote": "The plant quarantine law card was read on 26 November 2026 in the gazette text on FAOLEX."
  },
  "Fiji": {
@@ -7749,42 +7697,62 @@
   ]
  },
  "Nigeria": {
-  "checked": "9 November 2026",
-  "answer": "Nigeria's own customs pages could not be used for a traveller food rule, so this comes from the IATA Travel Centre customs page for Nigeria, which airlines use. Import prohibited: live or dead birds including frozen poultry, pork and beef, bird eggs. Plants and seeds must be declared or checked in advance with the Plant Quarantine Service. It lists no dairy items and has no quantity limits except a reasonable amount of Zamzam water for pilgrims. The page shows no date, so confirm with Nigerian customs before you travel.",
+  "checked": "25 December 2026",
+  "answer": "Nigeria's food and plant border agency, NAQS (part of the Federal Ministry of Agriculture), publishes a prohibition list. It bans fresh meat and carcasses, frozen poultry, poultry eggs, soil, cassava cuttings, biocontrol agents and genetically modified organisms. Plants and plant products need an import permit from NAQS, and animal products need a health certificate, lab results and a permit. NAQS says the list changes with pest and disease risk, and that its own list is separate from the national prohibition list kept by Customs, so contact NAQS before you bring any agricultural item.",
   "sources": [
    [
-    "https://infopages.traveldoc.aero/Customs/NGA/Plain",
-    "IATA Travel Centre — Nigeria customs: prohibited and restricted goods (undated)"
+    "https://naqs.gov.ng/wp-content/uploads/2020/08/Press-Release.-Prohibition-List-1.pdf",
+    "NAQS (Nigeria Agricultural Quarantine Service): Prohibition List press release, 27 June 2018"
+   ],
+   [
+    "https://naqs.gov.ng/plant_quarantine",
+    "NAQS: Plant Quarantine department page"
+   ],
+   [
+    "https://naqs.gov.ng/faq/",
+    "NAQS: Frequently Asked Questions"
    ]
   ],
   "faq": [
    [
-    "Can I bring meat into Nigeria?",
-    "The IATA page lists pork, beef and frozen poultry as prohibited."
+    "Can I bring fresh meat into Nigeria?",
+    "No. NAQS lists fresh meat and carcasses as prohibited."
    ],
    [
-    "Are eggs allowed?",
-    "Bird eggs are prohibited."
+    "Can I bring eggs or frozen chicken?",
+    "No. NAQS lists poultry eggs and frozen poultry as prohibited."
    ],
    [
-    "Do I declare plants?",
-    "Plants and seeds must be declared or checked in advance with the Plant Quarantine Service."
+    "Do I need a permit for plants or fruit?",
+    "NAQS says plant products and soil need an import permit from its Plant Quarantine department. Soil is on the prohibition list."
+   ],
+   [
+    "Is the list fixed?",
+    "No. NAQS says the list changes regularly with pests, diseases and trade considerations."
    ]
   ],
   "topics": [
    {
     "id": "meat",
-    "label": "Meat & poultry",
+    "label": "Meat, poultry & fish",
     "status": "stop",
     "verdict": "Not allowed",
-    "head": "Pork, beef and frozen poultry are prohibited.",
+    "head": "Fresh meat, carcasses and frozen poultry are prohibited.",
+    "official": true,
+    "src": [
+     [
+      "https://naqs.gov.ng/wp-content/uploads/2020/08/Press-Release.-Prohibition-List-1.pdf",
+      "NAQS (Nigeria Agricultural Quarantine Service): Prohibition List press release, 27 June 2018"
+     ]
+    ],
     "scen": [
      {
-      "when": "Pork, beef, and live or dead birds including frozen poultry",
+      "when": "Fresh meat and carcasses; frozen poultry",
       "status": "stop",
       "tag": "Not allowed",
       "lines": [
-       "The page lists them as prohibited imports."
+       "NAQS lists fresh meat/carcass and frozen poultry as currently prohibited from entering Nigeria.",
+       "It also prohibits poisonous fish of the families Tetraodontidae, Molidae, Diodontidae and Canthigasteridae, fish containing biotoxins, and radioactive fish."
       ]
      }
     ]
@@ -7794,48 +7762,62 @@
     "label": "Eggs",
     "status": "stop",
     "verdict": "Not allowed",
-    "head": "Bird eggs are prohibited.",
+    "head": "Poultry eggs are prohibited.",
+    "official": true,
+    "src": [
+     [
+      "https://naqs.gov.ng/wp-content/uploads/2020/08/Press-Release.-Prohibition-List-1.pdf",
+      "NAQS (Nigeria Agricultural Quarantine Service): Prohibition List press release, 27 June 2018"
+     ]
+    ],
     "scen": [
      {
-      "when": "Bird eggs",
+      "when": "Poultry eggs",
       "status": "stop",
       "tag": "Not allowed",
       "lines": [
-       "The page lists bird eggs as prohibited."
+       "NAQS lists poultry eggs on its prohibition list."
       ]
      }
     ]
    },
    {
     "id": "plants",
-    "label": "Plants & seeds",
+    "label": "Plants, seeds & soil",
     "status": "warn",
-    "verdict": "Declare",
-    "head": "Plants and seeds must be declared or checked with Plant Quarantine.",
+    "verdict": "Permit",
+    "head": "Plants and plant products need an NAQS import permit; soil and cassava cuttings are prohibited.",
+    "official": true,
+    "src": [
+     [
+      "https://naqs.gov.ng/wp-content/uploads/2020/08/Press-Release.-Prohibition-List-1.pdf",
+      "NAQS (Nigeria Agricultural Quarantine Service): Prohibition List press release, 27 June 2018"
+     ],
+     [
+      "https://naqs.gov.ng/plant_quarantine",
+      "NAQS: Plant Quarantine department page"
+     ],
+     [
+      "https://naqs.gov.ng/faq/",
+      "NAQS: Frequently Asked Questions"
+     ]
+    ],
     "scen": [
      {
-      "when": "Plants and seeds",
+      "when": "Plants, seeds and other plant products",
       "status": "warn",
-      "tag": "Declare",
+      "tag": "Permit",
       "lines": [
-       "The page says they must be declared or checked in advance with the Plant Quarantine Service."
+       "The Plant Quarantine department issues import permits for plant products. NAQS says an import permit takes 5 working days.",
+       "Contact NAQS before you bring any plant item. The pages give no allowance for personal amounts."
       ]
-     }
-    ]
-   },
-   {
-    "id": "other",
-    "label": "Sugar, noodles & drinks",
-    "status": "stop",
-    "verdict": "Not allowed",
-    "head": "Sugar, cocoa products, noodles and some drinks are prohibited.",
-    "scen": [
+     },
      {
-      "when": "Cane or beet sugar, cocoa butter and powder, spaghetti and noodles, retail fruit juice, sweetened water, retail tomato paste, refined vegetable oils",
+      "when": "Soil and cassava cuttings",
       "status": "stop",
       "tag": "Not allowed",
       "lines": [
-       "The page lists them all as prohibited imports."
+       "Both are on the NAQS prohibition list. NAQS also lists biocontrol agents and genetically modified organisms."
       ]
      }
     ]
@@ -7845,21 +7827,31 @@
     "label": "Not covered",
     "status": "warn",
     "verdict": "Ask first",
-    "head": "The page leaves out some foods and shows no date.",
+    "head": "Other foods are not on the NAQS list.",
+    "official": true,
+    "src": [
+     [
+      "https://naqs.gov.ng/wp-content/uploads/2020/08/Press-Release.-Prohibition-List-1.pdf",
+      "NAQS (Nigeria Agricultural Quarantine Service): Prohibition List press release, 27 June 2018"
+     ],
+     [
+      "https://naqs.gov.ng/faq/",
+      "NAQS: Frequently Asked Questions"
+     ]
+    ],
     "scen": [
      {
-      "when": "What the page does not say",
+      "when": "Dairy, cooked food, packaged food, fruit and vegetables",
       "status": "warn",
       "tag": "Ask first",
       "lines": [
-       "It lists no dairy items and has no quantity limits except a reasonable amount of Zamzam water for pilgrims. The page shows no update date.",
-       "Its own customs pages gave no readable food rule. Ask Nigerian customs before you bring any food."
+       "The NAQS list names no dairy, cooked or packaged food, and states no traveller allowance. NAQS says it changes the list from time to time.",
+       "NAQS also says a separate national prohibition list sits with Nigeria Customs; we could not read it. Airline guides say it covers items such as sugar, cocoa products and noodles, so ask before you bring them."
       ]
      }
     ]
    }
-  ],
-  "unofficial": true
+  ]
  },
  "Seychelles": {
   "checked": "25 December 2026",
@@ -8234,193 +8226,132 @@
   "unofficial": true
  },
  "Russia": {
-  "checked": "9 November 2026",
-  "answer": "We could not read a traveller food rule on Russian official pages, so this comes from a Meduza explainer for travellers. It says you can bring in no more than 5 kg of plant-based food and 5 kg of animal-based products, the latter in factory packaging, and that a Rosselkhoznadzor directive bans meat and dairy from the European Union even for personal use, still in force as of August 2025. The explainer shows no date of its own and does not mention fruit or vegetables separately, so check Russian customs and Rosselkhoznadzor before you travel.",
-  "sources": [
-   [
-    "https://meduza.io/en/cards/jewelry-medicine-books-oh-my",
-    "Meduza — what you can and cannot bring into Russia (explainer, undated; EU ban stated as in force August 2025)"
-   ]
-  ],
-  "faq": [
-   [
-    "How much food can I bring into Russia?",
-    "Meduza says no more than 5 kg of plant-based food and 5 kg of animal-based products, the latter in factory packaging."
-   ],
-   [
-    "Can I bring meat or dairy from the EU?",
-    "Meduza says a Rosselkhoznadzor directive bans meat and dairy from the European Union even for personal use, and that it was still in force as of August 2025."
-   ],
-   [
-    "Does this come from an official page?",
-    "No. It is a news explainer, so check Russian customs and Rosselkhoznadzor before you travel."
-   ]
-  ],
-  "topics": [
-   {
-    "id": "allowance",
-    "label": "Food in luggage",
-    "status": "warn",
-    "verdict": "5 kg + 5 kg",
-    "head": "Up to 5 kg of plant-based food and 5 kg of animal-based products.",
-    "scen": [
-     {
-      "when": "Food for your own use",
-      "status": "warn",
-      "tag": "Up to 5 kg each",
-      "lines": [
-       "No more than 5 kg of plant-based food and 5 kg of animal-based products.",
-       "The animal-based products must be in factory packaging."
-      ]
-     }
-    ]
-   },
-   {
-    "id": "eu",
-    "label": "Meat & dairy from the EU",
-    "status": "stop",
-    "verdict": "Banned",
-    "head": "Meat and dairy from the European Union are banned, even for personal use.",
-    "scen": [
-     {
-      "when": "Meat and dairy products coming from the EU",
-      "status": "stop",
-      "tag": "Not allowed",
-      "lines": [
-       "Meduza reports a Rosselkhoznadzor directive banning them, still in force as of August 2025.",
-       "Check the Rosselkhoznadzor site for the country you travel from."
-      ]
-     }
-    ]
-   },
-   {
-    "id": "fresh",
-    "label": "Meat, dairy, eggs & produce",
-    "status": "warn",
-    "verdict": "Ask first",
-    "head": "Fruit, vegetables and eggs are not named separately.",
-    "scen": [
-     {
-      "when": "Fruit, vegetables and eggs",
-      "status": "warn",
-      "tag": "Ask first",
-      "lines": [
-       "The explainer does not say whether fruit and vegetables fall under the plant-based limit.",
-       "Ask Russian customs before you bring them."
-      ]
-     }
-    ]
-   },
-   {
-    "id": "notread",
-    "label": "Not covered",
-    "status": "warn",
-    "verdict": "Ask first",
-    "head": "This is a news explainer, not an official page, and it shows no date.",
-    "scen": [
-     {
-      "when": "What we could not confirm",
-      "status": "warn",
-      "tag": "Ask first",
-      "lines": [
-       "Russian customs and Rosselkhoznadzor pages could not be read for this. Rules change by departure country and over time.",
-       "Check both before you travel."
-      ]
-     }
-    ]
-   }
-  ],
-  "unofficial": true
- },
- "Jordan": {
   "checked": "25 December 2026",
-  "answer": "Jordan's Civil Aviation Regulatory Commission (AIP GEN 1.3, read 25 December 2026) says samples of all kinds of food arriving at Jordanian airports are inspected by the appropriate authorities, and gives no quantities. The Customs Department home page has no food rule and its passenger guide could not be opened, so the detail comes from the EntryBrief guide to Jordanian customs, last reviewed 1 October 2026. It says pork and anything containing it is prohibited, fresh fruit, vegetables, seeds and plants are generally banned or need a phytosanitary certificate, and meat and dairy from non-approved countries are banned. Sealed snacks and canned goods are usually fine in small amounts.",
+  "answer": "Russia's veterinary and plant service, Rosselkhoznadzor, says (Decision 317 of the Customs Union) you may bring in up to 5 kg of ready animal products per person without a permit or vet certificate, but only in factory packaging, and only from countries free of animal disease. Raw (not heat-treated) animal products need a Rosselkhoznadzor permit and an exporting-country vet certificate in any quantity. Plant products and seeds carried in luggage must be shown for plant-quarantine inspection: up to 5 kg of high-risk plant products, 3 bouquets and one melon, watermelon or pumpkin of each kind need no certificate, while seeds, planting material and potatoes always do. Illegal imports are sent back or destroyed at the owner's cost. The pages we read are from 2021 and an undated FAQ, and the service may restrict individual countries, so check its site for your departure country.",
   "sources": [
    [
-    "https://www.carc.gov.jo/sites/default/files/inline-files/GEN_1.3_Entry_Transit_and_Departure_of_Passengers_and_Crew.pdf",
-    "Jordan Civil Aviation Regulatory Commission: AIP GEN 1.3, agricultural quarantine requirements"
+    "https://10.fsvps.gov.ru/news/o-pravilah-vvoza-produkcii-zhivotnovodstva-i-rastenievodstva-v-rossijskuju-federaciju/",
+    "Rosselkhoznadzor (Severomorskoe regional office): rules for importing livestock and plant products into Russia (6 June 2021, in Russian)"
    ],
    [
-    "https://entrybrief.com/customs/jordan/",
-    "EntryBrief — Jordan customs guide (last reviewed 1 October 2026; not an official page)"
+    "https://05.fsvps.gov.ru/chasto-zadavaemye-voprosy/",
+    "Rosselkhoznadzor (Republic of Dagestan office): frequently asked questions (in Russian)"
    ]
   ],
   "faq": [
    [
-    "Is pork allowed in Jordan?",
-    "The guide lists pork and any food containing pork among prohibited items."
+    "How much cheese, canned meat or other ready animal products can I bring into Russia?",
+    "Up to 5 kg per person, in factory packaging, from a country free of animal disease, without a permit or vet certificate (Decision 317, as explained by Rosselkhoznadzor)."
    ],
    [
-    "What about fresh fruit and vegetables for a trip to Petra?",
-    "The guide says fresh fruit, vegetables, meat and dairy are not fine to carry: declare them or leave them behind. Sealed snacks such as protein bars and packaged nuts are generally fine in small amounts."
+    "Can I bring raw meat or milk?",
+    "Only with a Rosselkhoznadzor permit and an exporting-country vet certificate, in any quantity."
    ],
    [
-    "Which meat and dairy are banned?",
-    "Meat and dairy from non-approved countries. The guide does not say which countries are approved."
+    "Can I bring homemade or unpacked animal products?",
+    "No. Products without factory packaging and labelling are not allowed in, whatever the amount."
    ],
    [
-    "What happens if I forget to declare food?",
-    "The guide says undeclared agricultural items can mean fines and confiscation."
+    "Can I bring fruit, flowers or seeds?",
+    "Plant items must be shown for inspection. Without a certificate you may bring up to 5 kg of high-risk plant products, 3 bouquets and one melon, watermelon or pumpkin of each kind. Seeds, planting material (including potted plants) and potatoes need a phytosanitary certificate."
+   ],
+   [
+    "What happens to goods brought in against the rules?",
+    "They are returned to the country of departure or destroyed at the owner's cost."
    ]
   ],
   "topics": [
    {
-    "id": "pork",
-    "label": "Pork",
-    "status": "stop",
-    "verdict": "Not allowed",
-    "head": "The guide treats pork as a prohibited item.",
+    "id": "animal",
+    "label": "Meat, dairy & fish",
+    "status": "warn",
+    "verdict": "Up to 5 kg",
+    "head": "Ready animal products: up to 5 kg in factory packaging. Raw products need a permit.",
+    "official": true,
+    "src": [
+     [
+      "https://10.fsvps.gov.ru/news/o-pravilah-vvoza-produkcii-zhivotnovodstva-i-rastenievodstva-v-rossijskuju-federaciju/",
+      "Rosselkhoznadzor (Severomorskoe regional office): rules for importing livestock and plant products into Russia (6 June 2021, in Russian)"
+     ],
+     [
+      "https://05.fsvps.gov.ru/chasto-zadavaemye-voprosy/",
+      "Rosselkhoznadzor (Republic of Dagestan office): frequently asked questions (in Russian)"
+     ]
+    ],
     "scen": [
      {
-      "when": "Pork and pork-containing foods",
-      "status": "stop",
-      "tag": "Not allowed",
+      "when": "Ready products: cheese, yogurt, canned food, heat-treated meat and fish",
+      "status": "go",
+      "tag": "Up to 5 kg",
       "lines": [
-       "Listed with the prohibited goods for Jordan.",
-       "Pack nothing that contains it."
+       "Up to 5 kg per person without a permit or vet certificate, in hand or checked luggage.",
+       "They must be in factory packaging with labelling, and come from a country free of animal disease."
+      ]
+     },
+     {
+      "when": "Raw, unpacked or homemade animal products",
+      "status": "stop",
+      "tag": "Permit",
+      "lines": [
+       "Raw (not heat-treated) products need a Rosselkhoznadzor permit and an exporting-country vet certificate, in any quantity.",
+       "Products without factory packaging and labelling are not allowed in, whatever the amount."
       ]
      }
     ]
    },
    {
-    "id": "fresh",
-    "label": "Meat, dairy, eggs & produce",
-    "status": "stop",
-    "verdict": "Not allowed",
-    "head": "Fresh produce, meat and dairy are mostly out.",
+    "id": "plants",
+    "label": "Fruit, vegetables & plants",
+    "status": "warn",
+    "verdict": "Show for inspection",
+    "head": "Plant items must be shown for plant-quarantine inspection; small amounts need no certificate.",
+    "official": true,
+    "src": [
+     [
+      "https://10.fsvps.gov.ru/news/o-pravilah-vvoza-produkcii-zhivotnovodstva-i-rastenievodstva-v-rossijskuju-federaciju/",
+      "Rosselkhoznadzor (Severomorskoe regional office): rules for importing livestock and plant products into Russia (6 June 2021, in Russian)"
+     ]
+    ],
     "scen": [
      {
-      "when": "Fresh fruit, vegetables, seeds, plants",
+      "when": "Fresh produce and other plant products for your own use",
+      "status": "warn",
+      "tag": "Up to 5 kg",
+      "lines": [
+       "You must show quarantine plant material in your luggage for inspection at the border.",
+       "Without a certificate: high-risk plant products up to 5 kg in total, up to 3 bouquets, and one melon, watermelon or pumpkin of each kind."
+      ]
+     },
+     {
+      "when": "Seeds, planting material and potatoes",
       "status": "stop",
       "tag": "Certificate",
       "lines": [
-       "Generally prohibited, or need a phytosanitary certificate."
-      ]
-     },
-     {
-      "when": "Meat and dairy from non-approved countries",
-      "status": "stop",
-      "tag": "Not allowed",
-      "lines": [
-       "Banned, and the guide does not list the approved countries."
+       "Seeds, planting material (including potted plants) and seed or food potatoes in hand luggage need a phytosanitary certificate."
       ]
      }
     ]
    },
    {
-    "id": "packaged",
-    "label": "Packaged food",
-    "status": "warn",
-    "verdict": "Declare it",
-    "head": "Canned goods and packaged snacks are usually tolerated in small quantities.",
+    "id": "penalty",
+    "label": "Seizure",
+    "status": "stop",
+    "verdict": "Returned or destroyed",
+    "head": "Goods brought in against the rules are sent back or destroyed.",
+    "official": true,
+    "src": [
+     [
+      "https://10.fsvps.gov.ru/news/o-pravilah-vvoza-produkcii-zhivotnovodstva-i-rastenievodstva-v-rossijskuju-federaciju/",
+      "Rosselkhoznadzor (Severomorskoe regional office): rules for importing livestock and plant products into Russia (6 June 2021, in Russian)"
+     ]
+    ],
     "scen": [
      {
-      "when": "Canned goods, packaged snacks, protein bars, nuts",
-      "status": "warn",
-      "tag": "Declare it",
+      "when": "Animal products brought in against the rules",
+      "status": "stop",
+      "tag": "Seized",
       "lines": [
-       "Small personal quantities of processed, sealed food are usually permitted.",
-       "All food, plant and animal products must be declared."
+       "They are returned to the country of departure or destroyed at the owner’s cost."
       ]
      }
     ]
@@ -8430,99 +8361,227 @@
     "label": "Not covered",
     "status": "warn",
     "verdict": "Ask first",
-    "head": "The guide is silent on honey, eggs and baby food.",
+    "head": "The pages are from 2021 and do not cover country-specific bans.",
+    "official": true,
+    "src": [
+     [
+      "https://10.fsvps.gov.ru/news/o-pravilah-vvoza-produkcii-zhivotnovodstva-i-rastenievodstva-v-rossijskuju-federaciju/",
+      "Rosselkhoznadzor (Severomorskoe regional office): rules for importing livestock and plant products into Russia (6 June 2021, in Russian)"
+     ],
+     [
+      "https://05.fsvps.gov.ru/chasto-zadavaemye-voprosy/",
+      "Rosselkhoznadzor (Republic of Dagestan office): frequently asked questions (in Russian)"
+     ]
+    ],
     "scen": [
      {
       "when": "What we could not confirm",
       "status": "warn",
       "tag": "Ask first",
       "lines": [
-       "Nothing about honey, eggs, baby food or exact limits.",
-       "The Jordan Customs Department is the official place to ask."
+       "The news page is dated 6 June 2021 and the FAQ has no date. Rosselkhoznadzor can restrict animal products from individual countries; we could not read a current country list.",
+       "Check the Rosselkhoznadzor site for your departure country before you travel."
       ]
      }
     ]
    }
+  ]
+ },
+ "Jordan": {
+  "checked": "25 December 2026",
+  "answer": "Jordan's Law of Agriculture (Provisional Law 44/2002, the version on FAOLEX) bars plants and plant products from entering until plant quarantine procedures are complete (Article 26), and animals and animal products until veterinary quarantine is complete (Article 51). The Minister may bar imports from named countries for health reasons and sets the quarantine rules by directive; the law gives no traveller weights. The Civil Aviation Regulatory Commission's AIP says food samples arriving at Jordanian airports are inspected by the competent authorities. We could not read the Ministry of Agriculture's directives or a current Customs passenger guide, so ask Jordanian customs before you bring meat, dairy, fruit or plants.",
+  "sources": [
+   [
+    "https://faolex.fao.org/docs/pdf/jor46440E.pdf",
+    "Jordan: Provisional Law No. 44 of 2002, Law of Agriculture (English text of the Official Gazette, FAOLEX)"
+   ],
+   [
+    "https://www.carc.gov.jo/sites/default/files/inline-files/GEN_1.3_Entry_Transit_and_Departure_of_Passengers_and_Crew.pdf",
+    "Jordan Civil Aviation Regulatory Commission: AIP GEN 1.3, agricultural quarantine requirements"
+   ]
   ],
-  "unofficial": true
+  "faq": [
+   [
+    "Can I bring fruit, vegetables or plants into Jordan?",
+    "They may not enter until plant quarantine procedures are complete (Article 26 of the Law of Agriculture). The Minister can ban imports from particular countries."
+   ],
+   [
+    "Can I bring meat or dairy?",
+    "Animal products may not enter before veterinary quarantine is complete (Article 51). Details are set in ministry directives we did not read."
+   ],
+   [
+    "Is food checked at the airport?",
+    "Yes. The civil aviation AIP says food samples arriving at Jordanian airports are inspected by the competent authorities."
+   ],
+   [
+    "Is there a weight limit?",
+    "Neither the law nor the AIP gives one."
+   ]
+  ],
+  "topics": [
+   {
+    "id": "plants",
+    "label": "Fruit, vegetables & plants",
+    "status": "warn",
+    "verdict": "Quarantine",
+    "head": "Plants and plant products must clear plant quarantine before entry.",
+    "official": true,
+    "src": [
+     [
+      "https://faolex.fao.org/docs/pdf/jor46440E.pdf",
+      "Jordan: Provisional Law No. 44 of 2002, Law of Agriculture (English text of the Official Gazette, FAOLEX)"
+     ]
+    ],
+    "scen": [
+     {
+      "when": "Plants, fruit, vegetables and other plant products",
+      "status": "warn",
+      "tag": "Quarantine",
+      "lines": [
+       "Article 26(2): imported plants and plant products may not enter until plant quarantine procedures are complete.",
+       "The Minister can list countries from which they may not be imported, and exempt countries proven free of the pests."
+      ]
+     }
+    ]
+   },
+   {
+    "id": "animal",
+    "label": "Meat & dairy",
+    "status": "warn",
+    "verdict": "Quarantine",
+    "head": "Animals and animal products must clear veterinary quarantine before entry.",
+    "official": true,
+    "src": [
+     [
+      "https://faolex.fao.org/docs/pdf/jor46440E.pdf",
+      "Jordan: Provisional Law No. 44 of 2002, Law of Agriculture (English text of the Official Gazette, FAOLEX)"
+     ]
+    ],
+    "scen": [
+     {
+      "when": "Meat, dairy, eggs and other animal products",
+      "status": "warn",
+      "tag": "Quarantine",
+      "lines": [
+       "Article 51(1): animals and their products may not enter before veterinary quarantine is complete.",
+       "The Minister can ban them from named countries or areas for health reasons; the directives are not in the law and we did not read them."
+      ]
+     }
+    ]
+   },
+   {
+    "id": "airport",
+    "label": "Airport checks",
+    "status": "warn",
+    "verdict": "Inspected",
+    "head": "Food arriving at Jordanian airports is inspected.",
+    "official": true,
+    "src": [
+     [
+      "https://www.carc.gov.jo/sites/default/files/inline-files/GEN_1.3_Entry_Transit_and_Departure_of_Passengers_and_Crew.pdf",
+      "Jordan Civil Aviation Regulatory Commission: AIP GEN 1.3, agricultural quarantine requirements"
+     ]
+    ],
+    "scen": [
+     {
+      "when": "Food in your luggage",
+      "status": "warn",
+      "tag": "Inspected",
+      "lines": [
+       "The Civil Aviation Regulatory Commission’s AIP (GEN 1.3) says food samples of all kinds arriving at Jordanian airports are inspected by the appropriate authorities.",
+       "It gives no quantities."
+      ]
+     }
+    ]
+   },
+   {
+    "id": "notread",
+    "label": "Not covered",
+    "status": "warn",
+    "verdict": "Ask first",
+    "head": "No traveller weights or product lists are in what we read.",
+    "official": true,
+    "src": [
+     [
+      "https://faolex.fao.org/docs/pdf/jor46440E.pdf",
+      "Jordan: Provisional Law No. 44 of 2002, Law of Agriculture (English text of the Official Gazette, FAOLEX)"
+     ],
+     [
+      "https://www.carc.gov.jo/sites/default/files/inline-files/GEN_1.3_Entry_Transit_and_Departure_of_Passengers_and_Crew.pdf",
+      "Jordan Civil Aviation Regulatory Commission: AIP GEN 1.3, agricultural quarantine requirements"
+     ]
+    ],
+    "scen": [
+     {
+      "when": "What we could not read",
+      "status": "warn",
+      "tag": "Ask first",
+      "lines": [
+       "The law is the 2002 text; ministry directives and the Customs passenger guide could not be read. Airline and travel guides say pork is banned and sealed snacks pass in small amounts; we found that in no Jordanian official text.",
+       "Ask Jordanian customs before you bring food."
+      ]
+     }
+    ]
+   }
+  ]
  },
  "Oman": {
   "checked": "25 December 2026",
-  "answer": "Oman Customs' own traveller guide (Royal Oman Police, read 25 December 2026 from a saved copy) covers allowances and cash declarations but has no food or pork rule, so these rules come from EntryBrief's Oman guide, reviewed on 1 October 2026. It says fresh fruit, vegetables, meat and dairy are generally prohibited or need an import permit, pork and pork products are banned, and processed, packaged food may be allowed in small personal quantities. Live animals and plants need permits and health certificates.",
+  "answer": "Oman's Agricultural Quarantine Regulation (Ministerial Decision 32/2006, read in Arabic on the IPPC site) lets travellers bring plants and plant products through approved entry points without a phytosanitary certificate if they are inspected, free of pests, for personal use and not for propagation or sale, and weigh no more than 10 kg or number no more than 20 units, whichever is less, per consignment (Article 12). It bans shipments infested with listed pests (Article 9) and requires a prior agricultural permit and a certificate for ordinary imports (Articles 10 and 11). Plants arriving by air with a traveller up to 20 kg are exempt from the quarantine fee (Article 34). The regulation covers plants only, so ask Omani customs before you bring meat, dairy or pork.",
   "sources": [
    [
-    "https://entrybrief.com/customs/oman/",
-    "EntryBrief — Oman customs guide (last reviewed 1 October 2026; not an official page)"
+    "https://assets.ippc.int/static/media/files/reportingobligation/2017/04/11/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9_%D8%A7%D9%84%D8%AD%D8%AC%D8%B1_%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A.pdf",
+    "Oman: Executive Regulation of the Agricultural Quarantine Law, Ministerial Decision 32/2006 (Arabic, IPPC)"
    ]
   ],
   "faq": [
    [
-    "Can I bring fresh food to Oman?",
-    "Most fresh food, meat, dairy and plant products are prohibited or need a permit, according to the guide."
+    "How much fruit or other plant produce can I bring into Oman?",
+    "Up to 10 kg or 20 units, whichever is less, per consignment, for personal use, inspected and pest-free, without a phytosanitary certificate (Article 12 of the regulation)."
    ],
    [
-    "Is packaged food allowed?",
-    "It may be allowed in small quantities for personal use. The guide advises declaring any food to customs to avoid fines."
+    "Can I bring plants to grow or sell?",
+    "No. The traveller exemption excludes items meant for propagation or commercial use; those need a permit and phytosanitary certificate."
    ],
    [
-    "Are pork products banned?",
-    "Yes, the guide puts pork and pork products on the prohibited list."
+    "Do I pay a fee?",
+    "Plant consignments up to 20 kg that arrive with a traveller by air are exempt from the quarantine fee (Article 34)."
    ],
    [
-    "Do pets or plants need anything?",
-    "Live animals and plants require an import permit and health certificates, says the guide."
+    "Can I bring meat, dairy or pork?",
+    "The regulation covers plants only. Ask Omani customs first."
    ]
   ],
   "topics": [
    {
-    "id": "pork",
-    "label": "Pork",
-    "status": "stop",
-    "verdict": "Not allowed",
-    "head": "Pork and pork products are on the guide's prohibited list.",
+    "id": "plants",
+    "label": "Fruit, vegetables & plants",
+    "status": "warn",
+    "verdict": "10 kg or 20 units",
+    "head": "Personal plant items up to 10 kg or 20 units need no certificate if they pass inspection.",
+    "official": true,
+    "src": [
+     [
+      "https://assets.ippc.int/static/media/files/reportingobligation/2017/04/11/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9_%D8%A7%D9%84%D8%AD%D8%AC%D8%B1_%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A.pdf",
+      "Oman: Executive Regulation of the Agricultural Quarantine Law, Ministerial Decision 32/2006 (Arabic, IPPC)"
+     ]
+    ],
     "scen": [
      {
-      "when": "Pork and pork products",
-      "status": "stop",
-      "tag": "Not allowed",
+      "when": "Fruit, vegetables and other plant products with a traveller",
+      "status": "warn",
+      "tag": "10 kg / 20 units",
       "lines": [
-       "Do not carry them into Oman."
+       "Article 12: allowed through approved entry points without a phytosanitary certificate if inspected and pest-free, for personal use, and not more than 10 kg or 20 units (the lower) per consignment.",
+       "Infested items can be sent back or destroyed at the owner’s cost (Article 14)."
       ]
-     }
-    ]
-   },
-   {
-    "id": "fresh",
-    "label": "Meat, dairy, eggs & produce",
-    "status": "stop",
-    "verdict": "Not allowed",
-    "head": "Fresh food needs an import permit, if it is allowed at all.",
-    "scen": [
+     },
      {
-      "when": "Fresh fruit, vegetables, meat and dairy",
+      "when": "Plants for propagation or sale, or larger amounts",
       "status": "stop",
       "tag": "Permit",
       "lines": [
-       "Generally prohibited unless you hold an import permit.",
-       "The guide says most fresh food and plant products fall under this."
-      ]
-     }
-    ]
-   },
-   {
-    "id": "packaged",
-    "label": "Packaged food",
-    "status": "warn",
-    "verdict": "Declare it",
-    "head": "Processed, packaged food may pass in small amounts.",
-    "scen": [
-     {
-      "when": "Packaged food for personal use",
-      "status": "warn",
-      "tag": "Declare it",
-      "lines": [
-       "May be allowed in small quantities.",
-       "Failing to declare can mean fines and confiscation."
+       "They need a prior agricultural permit (Article 10) and a phytosanitary certificate (Article 11)."
       ]
      }
     ]
@@ -8532,133 +8591,119 @@
     "label": "Not covered",
     "status": "warn",
     "verdict": "Ask first",
-    "head": "No honey or egg rule appears in the guide.",
+    "head": "The regulation covers plants only.",
+    "official": true,
+    "src": [
+     [
+      "https://assets.ippc.int/static/media/files/reportingobligation/2017/04/11/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9_%D8%A7%D9%84%D8%AD%D8%AC%D8%B1_%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A.pdf",
+      "Oman: Executive Regulation of the Agricultural Quarantine Law, Ministerial Decision 32/2006 (Arabic, IPPC)"
+     ]
+    ],
     "scen": [
      {
-      "when": "What we could not confirm",
+      "when": "Meat, dairy, eggs, honey and pork",
       "status": "warn",
       "tag": "Ask first",
       "lines": [
-       "Honey, eggs and exact limits are not mentioned.",
-       "Royal Oman Police Customs is the official source to ask."
+       "The plant regulation sets no rule for them. Travel guides say fresh meat and dairy need a permit and pork is banned; we found none of that in an Omani official text we could read.",
+       "Ask Omani customs before you bring them."
       ]
      }
     ]
    }
-  ],
-  "unofficial": true
+  ]
  },
  "Egypt": {
   "checked": "25 December 2026",
-  "answer": "Egyptian Customs' own traveller guide (Arabic, read 25 December 2026) lists agricultural seeds as restricted goods that need clearance from the Ministry of Agriculture, and says nothing about food or pork. For the rest this page relies on EntryBrief's Egypt guide (reviewed 1 October 2026). It says fresh food, meat, dairy, fruit, vegetables, seeds and plants are generally prohibited or need an import permit from Egypt's agricultural quarantine authority, pork is banned under Egyptian law, and animal products from outbreak areas are banned. Packaged food in small amounts may pass if declared. The Qatar Embassy in Cairo (unofficial, another country's embassy page, read 25 December 2026), citing the Egyptian Ministry of Foreign Affairs, lists as not allowed on arrival: mango seeds, fruit saplings, cotton and general seeds, agricultural soil, honey and honey products, all kinds of citrus and date palms.",
+  "answer": "Egypt's Plant Quarantine Regulation (Decree 562/2019) says plant quarantine inspectors check goods that arrive with passengers. It exempts consignments for personal use from the import permit and phytosanitary certificate when the items are allowed to be imported and weigh no more than 50 kg, but not propagation material (seeds, seedlings, cuttings). Up to 50 g or 5 seeds of ornamental plants may come with a passenger if the Horticulture Research Institute approves. The Egyptian Customs passenger page lists agricultural seeds as restricted goods that need Ministry of Agriculture clearance. The decree covers plants only: it says nothing about meat, dairy, honey or pork, so ask Egyptian customs before you bring them.",
   "sources": [
+   [
+    "https://assets.ippc.int/static/media/files/reportingobligation/2021/09/24/eg3-2019-562pqreg_en.pdf",
+    "Egypt: Plant Quarantine Regulation, Ministerial Decree 562/2019 (English text on the IPPC site)"
+   ],
    [
     "https://customs.gov.eg/Legislations/TravelAndTourism?travelAndTourismId=1",
     "Egyptian Customs Authority: Travel and tourism, passengers (in Arabic)"
-   ],
-   [
-    "https://entrybrief.com/customs/egypt/",
-    "EntryBrief — Egypt customs guide (last reviewed 1 October 2026; not an official page)"
-   ],
-   [
-    "https://cairo.embassy.qa/en/egypt/travel-tips",
-    "Unofficial: Qatar Embassy in Cairo, Egypt travel tips (cites the Egyptian Ministry of Foreign Affairs list)"
    ]
   ],
   "faq": [
    [
-    "Who issues the permit for food in Egypt?",
-    "The guide names the Egyptian agricultural quarantine authority and advises checking with it before you travel with any food."
+    "Do passengers' bags get plant inspection in Egypt?",
+    "Yes. The decree makes plant quarantine inspect goods accompanying passengers to check they do not break the quarantine rules."
    ],
    [
-    "Is pork allowed in Egypt?",
-    "The guide says pork and pork products are banned under Egyptian law."
+    "Is there a weight limit for personal food or plant items?",
+    "The decree exempts personal-use consignments of allowed items from the import permit and phytosanitary certificate up to 50 kg, except propagation material."
    ],
    [
-    "Can I bring snacks?",
-    "Processed and packaged food may be allowed in small personal quantities, but it must be declared."
+    "Can I bring seeds or seedlings?",
+    "Customs lists agricultural seeds as restricted goods that need Ministry of Agriculture clearance. The decree allows up to 50 g or 5 seeds of ornamental plants with the Horticulture Research Institute's approval."
    ],
    [
-    "Are there bans linked to animal disease?",
-    "Yes. Animal products from areas with disease outbreaks are banned, and live birds from countries with avian influenza outbreaks."
-   ],
-   [
-    "Can I bring honey or citrus into Egypt?",
-    "The unofficial Qatar Embassy page, citing the Egyptian Foreign Ministry, lists honey and honey products and all kinds of citrus as not allowed on arrival."
+    "Can I bring meat, dairy or pork?",
+    "The decree does not cover them. Ask Egyptian customs first."
    ]
   ],
   "topics": [
    {
-    "id": "pork",
-    "label": "Pork",
-    "status": "stop",
-    "verdict": "Not allowed",
-    "head": "The guide says Egyptian law bans pork products.",
-    "scen": [
-     {
-      "when": "Pork and pork products",
-      "status": "stop",
-      "tag": "Not allowed",
-      "lines": [
-       "Banned under Egyptian law, as the guide states."
-      ]
-     }
-    ]
-   },
-   {
-    "id": "fresh",
-    "label": "Meat, dairy, eggs & produce",
-    "status": "stop",
-    "verdict": "Not allowed",
-    "head": "Fresh food mostly needs an agricultural quarantine permit.",
-    "scen": [
-     {
-      "when": "Fresh food, meat, dairy, fruit, vegetables, seeds, plants",
-      "status": "stop",
-      "tag": "Permit",
-      "lines": [
-       "Generally prohibited, or allowed only with a permit from the agricultural quarantine authority."
-      ]
-     },
-     {
-      "when": "Animal products from outbreak areas",
-      "status": "stop",
-      "tag": "Not allowed",
-      "lines": [
-       "Banned."
-      ]
-     },
-     {
-      "when": "Agricultural seeds",
-      "status": "warn",
-      "tag": "Permit",
-      "lines": [
-       "Egyptian Customs lists agricultural seeds among restricted goods that need clearance from the Ministry of Agriculture."
-      ]
-     },
-     {
-      "when": "Honey, citrus, fruit saplings, mango seeds, agricultural soil",
-      "status": "stop",
-      "tag": "Not allowed",
-      "lines": [
-       "The Qatar Embassy in Cairo, citing the Egyptian Foreign Ministry, lists these as not allowed on arrival. Unofficial source."
-      ]
-     }
-    ]
-   },
-   {
-    "id": "packaged",
-    "label": "Packaged food",
+    "id": "plants",
+    "label": "Plants, fruit & seeds",
     "status": "warn",
-    "verdict": "Declare it",
-    "head": "Small amounts of packaged food may be allowed.",
+    "verdict": "50 kg limit",
+    "head": "Personal-use plant items up to 50 kg skip the permit; seeds and propagation material do not.",
+    "official": true,
+    "src": [
+     [
+      "https://assets.ippc.int/static/media/files/reportingobligation/2021/09/24/eg3-2019-562pqreg_en.pdf",
+      "Egypt: Plant Quarantine Regulation, Ministerial Decree 562/2019 (English text on the IPPC site)"
+     ],
+     [
+      "https://customs.gov.eg/Legislations/TravelAndTourism?travelAndTourismId=1",
+      "Egyptian Customs Authority: Travel and tourism, passengers (in Arabic)"
+     ]
+    ],
     "scen": [
      {
-      "when": "Processed and packaged food",
+      "when": "Fruit, vegetables and other allowed plant items for personal use",
       "status": "warn",
-      "tag": "Declare it",
+      "tag": "Up to 50 kg",
       "lines": [
-       "Small personal quantities may be allowed, but you must declare them."
+       "Annex of Decree 562/2019: personal-use consignments of allowed items are exempt from the import permit and phytosanitary certificate up to 50 kg.",
+       "Plant quarantine still inspects goods that arrive with passengers."
+      ]
+     },
+     {
+      "when": "Seeds, seedlings and other propagation material",
+      "status": "stop",
+      "tag": "Restricted",
+      "lines": [
+       "The 50 kg exemption does not cover propagation material. Egyptian Customs lists agricultural seeds as restricted goods needing Ministry of Agriculture clearance.",
+       "Ornamental plant seeds up to 50 g or 5 seeds may travel with a passenger if the Horticulture Research Institute approves."
+      ]
+     }
+    ]
+   },
+   {
+    "id": "inspect",
+    "label": "Inspection",
+    "status": "warn",
+    "verdict": "Inspected",
+    "head": "Plant quarantine inspects what you carry and can refuse infested plants.",
+    "official": true,
+    "src": [
+     [
+      "https://assets.ippc.int/static/media/files/reportingobligation/2021/09/24/eg3-2019-562pqreg_en.pdf",
+      "Egypt: Plant Quarantine Regulation, Ministerial Decree 562/2019 (English text on the IPPC site)"
+     ]
+    ],
+    "scen": [
+     {
+      "when": "Bags of arriving passengers",
+      "status": "warn",
+      "tag": "Inspected",
+      "lines": [
+       "The regulation tasks plant quarantine with inspecting regulated plant consignments entering with passengers.",
+       "Plants and produce infested with the quarantine pests listed in its tables are refused entry."
       ]
      }
     ]
@@ -8668,21 +8713,27 @@
     "label": "Not covered",
     "status": "warn",
     "verdict": "Ask first",
-    "head": "Honey and eggs are not mentioned in the guide.",
+    "head": "The decree covers plants only.",
+    "official": true,
+    "src": [
+     [
+      "https://assets.ippc.int/static/media/files/reportingobligation/2021/09/24/eg3-2019-562pqreg_en.pdf",
+      "Egypt: Plant Quarantine Regulation, Ministerial Decree 562/2019 (English text on the IPPC site)"
+     ]
+    ],
     "scen": [
      {
-      "when": "What we could not confirm",
+      "when": "Meat, dairy, eggs, honey and pork",
       "status": "warn",
       "tag": "Ask first",
       "lines": [
-       "No rule on honey, eggs or an exact quantity.",
-       "Egyptian Customs and the agricultural quarantine authority are the official places to ask."
+       "The plant decree and the customs passenger page set no rule for them. Airline and travel guides say fresh meat and dairy need a permit, pork is banned and honey is restricted; we found none of that in an Egyptian official text.",
+       "Ask Egyptian customs before you bring them."
       ]
      }
     ]
    }
-  ],
-  "unofficial": true
+  ]
  },
  "Kuwait": {
   "checked": "25 December 2026",
@@ -9805,31 +9856,6 @@
       ]
      }
     ]
-   },
-   {
-    "id": "border",
-    "label": "Border checks",
-    "status": "warn",
-    "verdict": "Checked",
-    "head": "Bulgaria seizes animal products that lack papers.",
-    "scen": [
-     {
-      "when": "Kapitan Andreevo crossing, June 2026",
-      "status": "warn",
-      "tag": "Seized",
-      "lines": [
-       "Food safety inspectors working with customs found 206 kg of dairy products without the required documents in a Bulgarian-registered car.",
-       "The goods were seized and due to be destroyed."
-      ]
-     }
-    ],
-    "src": [
-     [
-      "https://bntnews.bg/news/bfsa-seizes-over-a-tonne-of-animal-products-without-documents-at-kapitan-andreevo-border-crossing-1398750news.html",
-      "Bulgarian National Television: animal products seized at Kapitan Andreevo (16 June 2026)"
-     ]
-    ],
-    "official": false
    }
   ]
  },
