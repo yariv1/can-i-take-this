@@ -1513,73 +1513,73 @@
  },
  "food/egypt": {
   "official": [
-   "tried 2026-11-09 and 2026-11-13: Egypt customs: read, no traveller food rule"
+   "read 2026-12-25 via curl customs.gov.eg home page: no traveller food rules on it"
   ],
   "reliable": [
-   "tried: IATA Travel Centre page silent for this country; FCDO page has no food line"
+   "tried: FCDO Egypt page has no food line"
   ],
   "other": [
-   "read 2026-12-25: EntryBrief Egypt page in the pane (live; named unofficial, not an official page): pork and pork products banned under Egyptian law; fresh food, meat, dairy, fruit, vegetables, seeds and plants generally prohibited or need a permit; no official Egyptian page found"
+   "read 2026-12-25: EntryBrief Egypt page (named unofficial)"
   ],
   "date": "2026-12-25"
  },
  "food/kuwait": {
   "official": [
-   "tried 2026-11-09 and 2026-11-13: Kuwait customs/ZATCA-type portal: blocked or silent"
+   "read 2026-12-25 via Wayback copy of customs.gov.kw home page: no traveller food rules on it; WebSearch found no official Kuwait food page"
   ],
   "reliable": [
-   "tried: IATA Travel Centre page silent for this country; FCDO page has no food line"
+   "tried: FCDO Kuwait entry page has no food line"
   ],
   "other": [
-   "read 2026-12-25: EntryBrief Kuwait page in the pane (live; named unofficial): pork and pork-derived products on prohibited list; fresh fruit, vegetables, meat, dairy and homemade food generally prohibited or heavily restricted; no official Kuwaiti page found"
+   "read 2026-12-25: EntryBrief Kuwait page (named unofficial); WebSearch guides agree pork banned and fresh food restricted or needs certificate"
   ],
   "date": "2026-12-25"
  },
  "food/lebanon": {
   "official": [
-   "tried 2026-11-09 and 2026-11-13: Lebanese customs: no reachable traveller food page"
+   "read 2026-12-25 via curl customs.gov.lb home page: no traveller food rules on it"
   ],
   "reliable": [
-   "tried: IATA Travel Centre page silent for this country; FCDO page has no food line"
+   "tried: FCDO Lebanon page has no food line"
   ],
   "other": [
-   "read 2026-12-25: EntryBrief Lebanon page in the pane (live; named unofficial): pork banned for religious reasons; fresh meat, dairy, fruit, vegetables prohibited or need an import permit; the page does not name the Ministry of Agriculture, so that wording was removed from the card"
+   "read 2026-12-25: EntryBrief Lebanon page (named unofficial)"
   ],
   "date": "2026-12-25"
  },
  "food/oman": {
   "official": [
-   "tried 2026-11-09 and 2026-11-13: customs.gov.om: does not resolve"
+   "read 2026-12-25 via Wayback copy (2025-10-09) of customs.gov.om traveller-services: official guide covers cash declaration 6000 OMR, allowances, GCC smuggling articles; it has no food, pork or plant line, so it cannot answer the cards"
   ],
   "reliable": [
-   "tried: IATA Travel Centre page silent for this country; FCDO page has no food line"
+   "tried: IATA Travel Centre silent; FCDO has no food line"
   ],
   "other": [
-   "read 2026-12-25: EntryBrief Oman page in the pane (live; named unofficial): pork and pork products prohibited; live animals and plants need import permit and health certificates; no official Omani page found"
+   "read 2026-12-25: EntryBrief Oman page in the pane (named unofficial) carries the food rules; WebSearch found no official Omani food page"
   ],
   "date": "2026-12-25"
  },
  "food/panama": {
   "official": [
-   "tried 2026-11-09 and 2026-11-13: MIDA: only says to inform yourself of sanitary requirements"
+   "tried 2026-12-25: ana.gob.pa returns an empty page, MIDA site has no traveller list in search; WebSearch only returned MIDA seizure news at Tocumen (dogs, incinerator), which confirms inspection but gives no list"
   ],
   "reliable": [
-   "tried: IATA Travel Centre page silent for this country; FCDO page has no food line"
+   "tried: IATA/FCDO silent"
   ],
   "other": [
-   "read 2026-12-25: EntryBrief Panama page in the pane (live; named unofficial): all food, plants, seeds, animal products must be declared; fresh fruit, vegetables, plants prohibited; packaged non-perishable snacks usually allowed if declared; no official Panamanian page found"
+   "read 2026-12-25: EntryBrief Panama page (named unofficial)"
   ],
   "date": "2026-12-25"
  },
  "food/jordan": {
   "official": [
-   "tried 2026-11-09 and 2026-11-13: Jordan customs: blocked or silent"
+   "read 2026-12-25 via Wayback copy of customs.gov.jo home page: no traveller food rules on it; WebSearch found no customs.gov.jo food page"
   ],
   "reliable": [
-   "tried: IATA Travel Centre page silent for this country; FCDO page has no food line"
+   "tried: FCDO Jordan entry page has no food line"
   ],
   "other": [
-   "read 2026-12-25: EntryBrief Jordan page in the pane (live; named unofficial): pork products and foods containing pork prohibited; fresh fruit, vegetables, seeds, plants prohibited or need a certificate; no official Jordanian page found"
+   "read 2026-12-25: EntryBrief Jordan page (named unofficial); WebSearch third-party guides agree food needs permit or phytosanitary certificate, pork conflicts by traveller religion (card says prohibited list per guide)"
   ],
   "date": "2026-12-25"
  },
@@ -2197,7 +2197,8 @@
  },
  "country/malaysia/plants-seeds": {
   "official": [
-   "tried 2026-11-16: customs.gov.my: connection refused, not read"
+   "tried 2026-11-16: customs.gov.my: connection refused, not read",
+   "tried 2026-12-25: customs.gov.my and doa.gov.my do not connect by curl; Wayback copies of customs.gov.my are JavaScript shells with no plant rules, the Passenger and DOA pages are not archived (404)"
   ],
   "reliable": [
    "read: Travel Doc customs information page for Malaysia (infopages.traveldoc.aero)"
@@ -2236,7 +2237,8 @@
  },
  "country/philippines/plants-seeds": {
   "official": [
-   "tried 2026-11-16: customs.gov.ph: HTTP 403, not read"
+   "tried 2026-11-16: customs.gov.ph: HTTP 403, not read",
+   "tried 2026-12-25: customs.gov.ph 403 by curl and by Wayback, customs.gov.ph/travelers 404, bpi.da.gov.ph not archived (410); not bypassed"
   ],
   "reliable": [
    "read: Travel Doc customs information page for the Philippines (infopages.traveldoc.aero)"
@@ -2554,7 +2556,8 @@
  },
  "country/south-korea/plants-seeds": {
   "official": [
-   "tried 2026-11-16: customs.go.kr home page read: no plant or seed rules on it"
+   "tried 2026-11-16: customs.go.kr home page read: no plant or seed rules on it",
+   "tried 2026-12-25: apqa.go.kr/eng returns a stub with no traveller list; the pop_travel image page needs a pane screenshot read"
   ],
   "reliable": [
    "read: Travel Doc customs information page for South Korea (infopages.traveldoc.aero)"
@@ -17607,7 +17610,8 @@
  },
  "country/romania/vaping": {
   "official": [
-   "read 2026-12-25: Law 201/2016 text on legeaz.net (curl, live, private copy): refill bottle max 10 ml, cartridge or tank max 2 ml, nicotine max 20 mg/ml; customs.ro traveller rule is behind a Cloudflare 403 and was not bypassed, so the card keeps its 'ask Romanian customs' wording and the global rule"
+   "read 2026-12-25: Law 201/2016 text on legeaz.net (curl, live, private copy): refill bottle max 10 ml, cartridge or tank max 2 ml, nicotine max 20 mg/ml; customs.ro traveller rule is behind a Cloudflare 403 and was not bypassed, so the card keeps its 'ask Romanian customs' wording and the global rule",
+   "tried 2026-12-25: customs.ro 403 by curl and Wayback; anaf.ro English home page read, no traveller vaping rule on it"
   ],
   "reliable": [
    "none needed: step 1 answered the question"
@@ -18920,7 +18924,8 @@
  },
  "country/malaysia/cash": {
   "official": [
-   "read 2026-11-28: card and page text aligned"
+   "read 2026-11-28: card and page text aligned",
+   "tried 2026-12-25: bnm.gov.my 403 by curl, Wayback copy is a script shell with no cross-border cash text; customs.gov.my not reachable"
   ],
   "date": "2026-11-28"
  },
