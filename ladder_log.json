@@ -19896,6 +19896,7 @@
  },
  "country/cuba/tobacco": {
   "official": [
+   "read 2026-12-25: aduana.gob.cu via Wayback (live site no response): Declaracion de Mercancias, Arancel No Comercial, Franquicias, Informacion al pasajero (liquids) pages open but hold no alcohol or tobacco allowance text (allowances sit in unreadable PDFs); pasajeros page not archived",
    "tried: official site not readable; see step 2"
   ],
   "reliable": [
@@ -19904,7 +19905,7 @@
   "other": [
    "not needed: step 1/2 answered the question"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-25"
  },
  "country/dominican-republic/tobacco": {
   "official": [
@@ -24757,6 +24758,14 @@
   "other": [
    "none needed: step 1 answered the question"
   ],
+  "date": "2026-12-25"
+ },
+ "country/cuba/alcohol": {
+  "official": [
+   "read 2026-12-25: aduana.gob.cu via Wayback (live site no response): Declaracion de Mercancias, Arancel No Comercial, Franquicias, Informacion al pasajero (liquids) pages open but hold no alcohol or tobacco allowance text (allowances sit in unreadable PDFs); pasajeros page not archived"
+  ],
+  "reliable": [],
+  "other": [],
   "date": "2026-12-25"
  }
 }
