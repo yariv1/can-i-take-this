@@ -2289,7 +2289,7 @@
   }
  },
  "Vietnam": {
-  "date": "English translation of Law 41/2013/QH13 read 22 October 2026",
+  "date": "English text of Law 41/2013/QH13 on the IPPC site, read 25 December 2026",
   "ttl": "Can You Bring Seeds & Plants into Vietnam? Permit Rules (2026)",
   "desc": "Bringing plants or seeds into Vietnam (2026): Do not bring plants or seeds without a permit.",
   "lead": "Vietnam's Law on Plant Protection and Quarantine says plant items carried in hand luggage or checked luggage must be declared and inspected. Plant items can only clear customs after the plant quarantine steps are done.",
@@ -2317,7 +2317,7 @@
   ],
   "notes": [
    "<strong>Not read:</strong> the law leaves the details to ministry rules, so it does not say which fruits, seeds or plants are allowed in hand luggage, whether a phytosanitary certificate is needed, or what the fines are.",
-   "<strong>Source:</strong> this is a private publisher's English translation of the Official Gazette, not the ministry's page, so treat the Vietnamese text as the version that counts."
+   "<strong>Source:</strong> the English text of the law that Vietnam lodged with the International Plant Protection Convention (IPPC); the Vietnamese Official Gazette text is the version that counts."
   ],
   "faq": [
    [
@@ -2331,12 +2331,12 @@
   ],
   "src": [
    [
-    "https://english.luatvietnam.vn/law-no-41-2013-qh13-of-the-national-assembly-on-plant-protection-and-quarantine-83382-doc1.html",
-    "LuatVietnam: English translation of Vietnam's Law on Plant Protection and Quarantine (Law 41/2013/QH13)"
+    "https://www.ippc.int/static/media/files/reportingobligation/2015/09/01/PQ_LAW_41_QH_13.pdf",
+    "Vietnam: Law on Plant Protection and Quarantine 41/2013/QH13 (English text, IPPC official reporting-obligation library)"
    ]
   ],
   "keepSchema": true,
-  "unofficial": true,
+  "unofficial": false,
   "card": {
    "status": "warn",
    "head": "Declare plants, seeds and fresh produce.",
@@ -2613,7 +2613,7 @@
   }
  },
  "Ukraine": {
-  "date": "English copy of the Law on Plant Quarantine (version with amendments up to 2003) read 22 October 2026",
+  "date": "Ukrainian text of the Law on Plant Quarantine (IPPC copy, amended to 2015) and an English copy of an older version, read 25 December 2026",
   "ttl": "Can You Bring Seeds & Plants into Ukraine? Permit Rules (2026)",
   "desc": "Bringing plants or seeds into Ukraine (2026): Do not bring plants or seeds without a permit.",
   "lead": "Ukraine's Law on Plant Quarantine says the plant quarantine inspectorate checks quarantine-liable materials arriving from abroad, including those in baggage and passenger hand luggage. It puts the duty to follow the quarantine rules on citizens as well as businesses.",
@@ -2637,11 +2637,27 @@
    [
     "Penalty for citizens (Article 16)",
     "Liability under Ukrainian legislation; fines through the courts are set for entrepreneurs bringing in quarantine materials"
+   ],
+   [
+    "Customs and border points (Article 38)",
+    "Plant quarantine control of regulated objects entering the customs territory is done by state phytosanitary inspectors at plant quarantine points at the border crossings"
+   ],
+   [
+    "Detention (Article 10)",
+    "Inspectors may detain regulated objects moved without the proper phytosanitary documents, for inspection and expert examination"
+   ],
+   [
+    "Banned imports (Article 35)",
+    "Regulated objects that are infested with quarantine pests, or could bring them in, may not be imported"
+   ],
+   [
+    "Consignments (Article 36)",
+    "Import consignments must be free of quarantine organisms and come with the original phytosanitary certificates"
    ]
   ],
   "notes": [
-   "<strong>Not read:</strong> the list of quarantine-liable materials sits in a separate Cabinet of Ministers regulation, and this copy predates later amendments, so it does not say whether fruit or plants in personal luggage are allowed, or in what amounts.",
-   "<strong>Source:</strong> a copy by a research institute, not the State Service's own page."
+   "<strong>Not read:</strong> the law does not say which fruits, seeds or plants a traveller may carry, and the list of regulated objects sits in separate Cabinet regulations. The law may have been amended or replaced since the IPPC copy, so ask the border inspectors.",
+   "<strong>Source:</strong> the Ukrainian text of the law lodged with the International Plant Protection Convention (IPPC) by Ukraine, plus the English translation we first read; the Ukrainian text is the version that counts."
   ],
   "faq": [
    [
@@ -2655,12 +2671,16 @@
   ],
   "src": [
    [
+    "https://assets.ippc.int/static/media/files/reportingobligation/2016/02/02/The_Law_of_Ukraine.docx",
+    "Ukraine: Law on Plant Quarantine (Ukrainian text lodged with the IPPC)"
+   ],
+   [
     "https://www.vertic.org/media/National%20Legislation/Ukraine/UA_Law_Plant_Quarantine.pdf",
     "VERTIC copy (English) of Ukraine's Law on Plant Quarantine"
    ]
   ],
   "keepSchema": true,
-  "unofficial": true,
+  "unofficial": false,
   "card": {
    "status": "warn",
    "head": "Plants in luggage are inspected.",

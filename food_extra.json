@@ -6331,16 +6331,12 @@
   "lawNote": "The plant quarantine law card was read on 26 November 2026 in an English translation on the IPPC site."
  },
  "Cambodia": {
-  "checked": "9 November 2026",
-  "answer": "Cambodia's customs manual (GDCE, read 25 December 2026) lists live plants (phytosanitary certificate), seeds (seed import permit), animal and animal products (transport permit certificate) and fish products as goods needing Ministry of Agriculture documents, and gives no traveller food quantities. The rest comes from the IATA Travel Centre customs page for Cambodia, which airlines use. Live plants require a phytosanitary certificate from the Ministry of Agriculture, Forestry and Fishery, and seeds are subject to regulation by the relevant agriculture authorities. It has no line on food, meat, dairy, eggs, fruit or vegetables and no quantity limits. The page shows no date, so confirm with Cambodian customs before you travel. Cambodia's 2003 phytosanitary sub-decree also says plant material brought in must be declared at the first point of entry and inspected.",
+  "checked": "25 December 2026",
+  "answer": "Cambodia's customs manual (GDCE, read 25 December 2026) lists live plants (phytosanitary certificate), seeds (seed import permit), animal and animal products (transport permit certificate) and fish products as goods needing Ministry of Agriculture, Forestry and Fisheries documents, and gives no traveller food quantities. Sub-Decree No. 15 of 2003 (English translation on the IPPC site) says plant material brought in, including plant products not certified pest-free and soil, must be declared and inspected at the first point of entry. Neither source gives a rule for meat, dairy, eggs, fruit or vegetables carried by a traveller, so ask Cambodian customs before you bring them.",
   "sources": [
    [
     "https://tools.customs.gov.kh/documents/reader/17709/17373560374410226/Manual%20on%20Customs%20Procedures%20in%20Cambodia%20%28English%29",
     "GDCE: Manual on Customs Procedures in Cambodia (English), restricted goods list"
-   ],
-   [
-    "https://infopages.traveldoc.aero/Customs/KHM/Plain",
-    "IATA Travel Centre — Cambodia customs: prohibited and restricted goods (undated)"
    ],
    [
     "https://www.ippc.int/static/media/files/reportingobligation/2015/03/30/1115267545020_PQ_S.Decree__English__2013042321-17En.pdf",
@@ -6350,15 +6346,15 @@
   "faq": [
    [
     "Do I need a certificate for plants in Cambodia?",
-    "The IATA page says live plants require a phytosanitary certificate from the Ministry of Agriculture, Forestry and Fishery."
+    "The GDCE manual lists live plants as restricted goods that need a phytosanitary certificate from the Ministry of Agriculture, Forestry and Fisheries."
    ],
    [
     "What about seeds?",
-    "The page says seeds are subject to regulation by the relevant agriculture authorities."
+    "The manual says seeds need a seed import permit."
    ],
    [
-    "Is food covered?",
-    "The page has no line on food."
+    "Is meat or dairy covered?",
+    "The manual lists animal and animal products as needing a permit certificate, but gives no traveller allowance."
    ],
    [
     "Do I have to declare plant products on arrival in Cambodia?",
@@ -6373,39 +6369,46 @@
    {
     "id": "plants",
     "label": "Plants & seeds",
-    "status": "warn",
+    "head": "Live plants need a phytosanitary certificate; seeds need an import permit.",
     "verdict": "Certificate",
-    "head": "Live plants need a phytosanitary certificate; seeds are regulated.",
     "scen": [
      {
       "when": "Live plants and seeds",
       "status": "warn",
       "tag": "Certificate",
       "lines": [
-       "Live plants require a phytosanitary certificate from the Ministry of Agriculture, Forestry and Fishery.",
-       "Seeds are subject to regulation by the relevant agriculture authorities."
+       "The GDCE manual lists live plants as restricted goods needing a phytosanitary certificate.",
+       "It lists seeds as needing a seed import permit."
       ]
      }
-    ]
+    ],
+    "status": "warn"
    },
    {
     "id": "fresh",
     "label": "Meat, dairy, eggs & produce",
-    "status": "warn",
+    "head": "Animal products need a permit; no traveller food rule is published.",
     "verdict": "Ask first",
-    "head": "The page gives no rule for food, meat, dairy, fruit or vegetables.",
     "scen": [
      {
-      "when": "Meat, dairy, eggs, fruit and vegetables",
+      "when": "Animal and animal products, fish products",
+      "status": "warn",
+      "tag": "Permit",
+      "lines": [
+       "The GDCE manual lists animal and animal products and fish products as restricted goods needing Ministry of Agriculture permits.",
+       "It gives no quantity for a traveller's own food."
+      ]
+     },
+     {
+      "when": "Fruit, vegetables, dairy, eggs",
       "status": "warn",
       "tag": "Ask first",
       "lines": [
-       "The IATA Travel Centre page does not say whether food, meat, dairy, fruit or vegetables are allowed.",
-       "Ask Cambodian customs before you bring them.",
-       "For plant products such as fresh produce, see the plant inspection law card: uncertified plant products must be declared and inspected."
+       "Neither the manual nor the plant sub-decree gives a traveller rule. For plant products, see the plant inspection law card."
       ]
      }
-    ]
+    ],
+    "status": "warn"
    },
    {
     "id": "law",
@@ -6462,24 +6465,22 @@
    {
     "id": "notread",
     "label": "Not covered",
-    "status": "warn",
+    "head": "No traveller food allowance is published.",
     "verdict": "Ask first",
-    "head": "The page leaves out some foods and shows no date.",
     "scen": [
      {
-      "when": "What the page does not say",
+      "when": "What the sources do not say",
       "status": "warn",
       "tag": "Ask first",
       "lines": [
-       "It has no line on food, meat, dairy, eggs, fruit or vegetables and no quantity limits. The page shows no update date.",
-       "Its own customs pages gave no readable food rule. Ask Cambodian customs before you bring any food."
+       "The GDCE manual and the sub-decree give no allowance for food carried by a traveller, no rule for cooked or packaged food, and no quantity limits.",
+       "Ask Cambodian customs before you bring any food."
       ]
      }
-    ]
+    ],
+    "status": "warn"
    }
-  ],
-  "unofficial": true,
-  "lawNote": "The plant inspection law card was read on 26 November 2026 in an English translation on the IPPC site."
+  ]
  },
  "Morocco": {
   "checked": "28 November 2026",
@@ -7861,63 +7862,69 @@
   "unofficial": true
  },
  "Seychelles": {
-  "checked": "9 November 2026",
-  "answer": "The Seychelles Revenue Commission's Customs Instructions for Passengers (read 25 December 2026) gives allowances only and no food or plant rule; restricted or prohibited goods go through the red channel. The food detail comes from the IATA Travel Centre customs page for Seychelles, which airlines use. Plants, fruit and vegetables, and meat including seafood products need import permission from the Ministry of Environment, Natural Resources and Transport. Palm plants and fur skins are prohibited. It does not mention dairy, eggs or seeds and states no quantity limits. The page shows no date, so confirm with Seychelles customs before you travel.",
+  "checked": "25 December 2026",
+  "answer": "Seychelles' Customs Management (Prohibited and Restricted Goods) Regulations 2023 (S.I. 87 of 2023, read 25 December 2026) make meat and edible offal, fish and shellfish, birds' eggs, live plants, fresh vegetables, fresh fruit and fresh spices restricted goods: they need the written prior approval of the Department of Agriculture before import. Palm plants are covered by the Plant Protection (Aleurotrochelus Atratus) Regulations 2007. The Seychelles Revenue Commission's Customs Instructions for Passengers gives allowances only and no food rule. Neither document mentions milk, cheese, cooked food or sealed packaged food, and there are no quantity limits for travellers, so ask Seychelles customs before you bring them.",
   "sources": [
+   [
+    "https://src.gov.sc/wp-content/uploads/2023/11/SI-87-Customs-Management-Prohibited-and-Restricted-Goods-Regulations-2023.pdf",
+    "Seychelles: Customs Management (Prohibited and Restricted Goods) Regulations 2023 (S.I. 87 of 2023)"
+   ],
    [
     "https://src.gov.sc/wp-content/uploads/2024/12/Customs-Instructions-for-Passengers.pdf",
     "Seychelles Revenue Commission: Customs Instructions for Passengers"
-   ],
-   [
-    "https://infopages.traveldoc.aero/Customs/SYC/Plain",
-    "IATA Travel Centre — Seychelles customs: prohibited and restricted goods (undated)"
    ]
   ],
   "faq": [
    [
-    "Can I bring fruit or vegetables into Seychelles?",
-    "The IATA page says plants and plant products, including fruit and vegetables, require import permission."
+    "Do I need approval to bring meat or fish to Seychelles?",
+    "Yes. The 2023 regulations list meat, fish and shellfish as restricted goods that need the written prior approval of the Department of Agriculture."
    ],
    [
-    "What about meat and seafood?",
-    "They also require import permission."
+    "Can I bring fruit and vegetables to Seychelles?",
+    "Fresh fruit, fresh vegetables and fresh spices such as ginger are restricted goods that need the Department of Agriculture's prior written approval."
    ],
    [
-    "Are palm plants allowed?",
-    "No, palm plants are prohibited."
+    "What about plants and palms?",
+    "Live plants need the same approval, and all palm plants are covered by the Plant Protection (Aleurotrochelus Atratus) Regulations 2007."
+   ],
+   [
+    "Is there a quantity limit for food?",
+    "The regulations give none: the approval is needed whatever the quantity."
    ]
   ],
   "topics": [
    {
     "id": "produce",
-    "label": "Fruit & vegetables",
+    "label": "Plants, fruit & vegetables",
     "status": "warn",
-    "verdict": "Permission",
-    "head": "Plants, fruit and vegetables need import permission.",
+    "verdict": "Approval",
+    "head": "Live plants, fresh fruit, vegetables and fresh spices need prior written approval.",
     "scen": [
      {
-      "when": "Plants and plant products, including fruit and vegetables",
+      "when": "Live plants, edible vegetables, roots and tubers, fresh fruit and nuts, fresh ginger and other fresh spices",
       "status": "warn",
-      "tag": "Permission",
+      "tag": "Approval",
       "lines": [
-       "The page says they require import permission from the Ministry of Environment, Natural Resources and Transport."
+       "The 2023 regulations list them as restricted goods: the Department of Agriculture must approve in writing before you import them.",
+       "The regulations state no quantity, so the approval applies to personal amounts too."
       ]
      }
     ]
    },
    {
     "id": "meat",
-    "label": "Meat & seafood",
+    "label": "Meat, fish & eggs",
     "status": "warn",
-    "verdict": "Permission",
-    "head": "Meat and seafood products need import permission.",
+    "verdict": "Approval",
+    "head": "Meat, fish and shellfish and birds' eggs need prior written approval.",
     "scen": [
      {
-      "when": "Meat and meat products, including seafood products",
+      "when": "Fresh, chilled or frozen meat and offal, fish, crustaceans, molluscs, and birds' eggs",
       "status": "warn",
-      "tag": "Permission",
+      "tag": "Approval",
       "lines": [
-       "The page says they require import permission from the same Ministry."
+       "They are restricted goods needing the written approval of the Department of Agriculture before import.",
+       "The list covers fresh, chilled, frozen, salted, dried and smoked meat and fish, and eggs in shell or not."
       ]
      }
     ]
@@ -7925,16 +7932,17 @@
    {
     "id": "palm",
     "label": "Palm plants",
-    "status": "stop",
-    "verdict": "Not allowed",
-    "head": "Palm plants are prohibited.",
+    "status": "warn",
+    "verdict": "Special rules",
+    "head": "Palm plants fall under their own plant protection regulations.",
     "scen": [
      {
       "when": "Palm plants",
-      "status": "stop",
-      "tag": "Not allowed",
+      "status": "warn",
+      "tag": "Special rules",
       "lines": [
-       "The page lists palm plants as prohibited imports."
+       "The 2023 regulations list all palm plants covered by the Plant Protection (Aleurotrochelus Atratus) Regulations 2007 (S.I. 17 of 2007) as restricted goods needing Department of Agriculture approval.",
+       "We have not read the 2007 regulations, so ask the Department of Agriculture before you bring any palm."
       ]
      }
     ]
@@ -7944,21 +7952,20 @@
     "label": "Not covered",
     "status": "warn",
     "verdict": "Ask first",
-    "head": "The page leaves out some foods and shows no date.",
+    "head": "Dairy, cooked and packaged food are not listed.",
     "scen": [
      {
-      "when": "What the page does not say",
+      "when": "What the documents do not say",
       "status": "warn",
       "tag": "Ask first",
       "lines": [
-       "It does not mention dairy, eggs or seeds and states no quantity limits. The page shows no update date.",
-       "Its own customs pages gave no readable food rule. Ask Seychelles customs before you bring any food."
+       "Neither the 2023 regulations nor the passenger instructions mention milk, cheese, cooked food or sealed packaged food, and neither gives a traveller allowance.",
+       "Ask Seychelles customs (Seychelles Revenue Commission) before you bring any food."
       ]
      }
     ]
    }
-  ],
-  "unofficial": true
+  ]
  },
  "Ukraine": {
   "checked": "24 November 2026",

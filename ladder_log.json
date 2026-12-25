@@ -1278,6 +1278,7 @@
  },
  "food/cambodia": {
   "official": [
+   "read 2026-12-25: GDCE Manual on Customs Procedures section 2 restricted goods + Sub-Decree 15/2003: permits for plants, seeds, animal products; no traveller food allowance",
    "read 2026-12-25: GDCE Manual on Customs Procedures in Cambodia, restricted goods (Ministry of Agriculture documents for live plants, seeds, animal products, fish); no traveller food quantities",
    "tried 2026-11-09 (session 43-45): official customs/agriculture portal of cambodia blocked, silent or no traveller food rule",
    "read 2026-11-26: Cambodia: Sub-Decree No. 15 on Phytosanitary Inspection (English translation on IPPC), https://www.ippc.int/static/media/files/reportingobligation/2015/03/30/1115267545020_PQ_S.Decree__English__2013042321-17En.pdf"
@@ -1481,6 +1482,7 @@
  },
  "food/seychelles": {
   "official": [
+   "read 2026-12-25: S.I. 87/2023 Customs Management (Prohibited and Restricted Goods) Regulations, Second Schedule: Department of Agriculture approval for meat, fish, eggs, plants, vegetables, fruit, fresh spices, palm plants",
    "read 2026-12-25: src.gov.sc Customs Instructions for Passengers PDF: allowances only (alcohol, tobacco, goods value); no food or plant rule; restricted/prohibited goods go through red channel",
    "tried 2026-11-09 (session 43-45): official customs/agriculture portal of seychelles blocked, silent or no traveller food rule"
   ],
@@ -19955,6 +19957,7 @@
  },
  "country/ethiopia/tobacco": {
   "official": [
+   "read 2026-12-25: Ministry of Finance Directive 923/2014 full English text, 200 g cigarettes, 250 g loose tobacco",
    "tried: official site not readable; see step 2"
   ],
   "reliable": [
@@ -19963,7 +19966,7 @@
   "other": [
    "not needed: step 1/2 answered the question"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-25"
  },
  "country/fiji/tobacco": {
   "official": [
@@ -20292,6 +20295,7 @@
  },
  "country/vietnam/tobacco": {
   "official": [
+   "read 2026-12-25: Decree 134/2016/ND-CP Article 6 (FAOLEX English text): 200 cigarettes / 250 g / 20 cigars",
    "tried 2026-12-24: kv16.customs.gov.vn unreachable from this network; no archived copy"
   ],
   "reliable": [
@@ -20300,7 +20304,7 @@
   "other": [
    "not needed: step 2 answered the question"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-25"
  },
  "country/austria/tobacco": {
   "official": [
@@ -21020,7 +21024,9 @@
   "date": "2026-12-25"
  },
  "country/ethiopia/alcohol": {
-  "official": [],
+  "official": [
+   "read 2026-12-25: Ministry of Finance Directive 923/2014 full English text (published on ethiopianairlines.com), 2 litres"
+  ],
   "reliable": [
    "read 2026-12-25: source text fetched from ethiopianairlines.com (live); every figure on the page (2, 500, 1, 200, 250) was found in that text"
   ],
@@ -21030,7 +21036,9 @@
   "date": "2026-12-25"
  },
  "country/ethiopia/cash": {
-  "official": [],
+  "official": [
+   "read 2026-12-25: NBE Foreign Exchange Directive FXD/01/2024 Article 22 (nbe.gov.et PDF): 3,000 birr, USD 10,000 declaration"
+  ],
   "reliable": [
    "read 2026-12-25: source text fetched from ethiopianairlines.com (live); every figure on the page (no numeric limits) was found in that text"
   ],
@@ -21458,7 +21466,9 @@
   "date": "2026-12-25"
  },
  "country/kuwait/cash": {
-  "official": [],
+  "official": [
+   "read 2026-12-25: Kuwait Law 106/2013 Articles 20 and 37 (moj.gov.kw Arabic PDF, English copy for wording): disclose to customs; threshold not in law"
+  ],
   "reliable": [
    "read 2026-12-25: source text fetched from gov.uk (live); every figure on the page (no numeric limits) was found in that text"
   ],
@@ -22140,7 +22150,9 @@
   "date": "2026-12-25"
  },
  "country/ukraine/plants-seeds": {
-  "official": [],
+  "official": [
+   "read 2026-12-25: Law of Ukraine on Plant Quarantine, Ukrainian text on assets.ippc.int (amended to 2015): Articles 10, 35, 36, 38; no traveller allowance"
+  ],
   "reliable": [
    "read 2026-12-25: source text fetched from vertic.org (live); every figure on the page (no numeric limits) was found in that text"
   ],
@@ -22258,7 +22270,9 @@
   "date": "2026-12-25"
  },
  "country/vietnam/alcohol": {
-  "official": [],
+  "official": [
+   "read 2026-12-25: Decree 134/2016/ND-CP Article 6 (FAOLEX English text): 1.5 L / 2 L / 3 L, under-18 excluded"
+  ],
   "reliable": [
    "read 2026-12-25: source text fetched from vietnamlawmagazine.vn (live); every figure on the page (1.5, 2, 3, 1) was found in that text"
   ],
@@ -22281,7 +22295,9 @@
   "date": "2026-12-25"
  },
  "country/vietnam/plants-seeds": {
-  "official": [],
+  "official": [
+   "read 2026-12-25: Law 41/2013/QH13 English text on ippc.int (Vietnam reporting obligation), Article 29 para 3: luggage declared and inspected"
+  ],
   "reliable": [
    "read 2026-12-25: source text fetched from english.luatvietnam.vn (live); every figure on the page (no numeric limits) was found in that text"
   ],
