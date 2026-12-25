@@ -8548,9 +8548,13 @@
   "unofficial": true
  },
  "Egypt": {
-  "checked": "14 November 2026",
-  "answer": "Egyptian Customs' pages did not give a readable food rule, so this page relies on EntryBrief's Egypt guide (reviewed 1 October 2026). It says fresh food, meat, dairy, fruit, vegetables, seeds and plants are generally prohibited or need an import permit from Egypt's agricultural quarantine authority, pork is banned under Egyptian law, and animal products from outbreak areas are banned. Packaged food in small amounts may pass if declared.",
+  "checked": "25 December 2026",
+  "answer": "Egyptian Customs' own traveller guide (Arabic, read 25 December 2026) lists agricultural seeds as restricted goods that need clearance from the Ministry of Agriculture, and says nothing about food or pork. For the rest this page relies on EntryBrief's Egypt guide (reviewed 1 October 2026). It says fresh food, meat, dairy, fruit, vegetables, seeds and plants are generally prohibited or need an import permit from Egypt's agricultural quarantine authority, pork is banned under Egyptian law, and animal products from outbreak areas are banned. Packaged food in small amounts may pass if declared.",
   "sources": [
+   [
+    "https://customs.gov.eg/Legislations/TravelAndTourism?travelAndTourismId=1",
+    "Egyptian Customs Authority: Travel and tourism, passengers (in Arabic)"
+   ],
    [
     "https://entrybrief.com/customs/egypt/",
     "EntryBrief — Egypt customs guide (last reviewed 1 October 2026; not an official page)"
@@ -8613,6 +8617,14 @@
       "tag": "Not allowed",
       "lines": [
        "Banned."
+      ]
+     },
+     {
+      "when": "Agricultural seeds",
+      "status": "warn",
+      "tag": "Permit",
+      "lines": [
+       "Egyptian Customs lists agricultural seeds among restricted goods that need clearance from the Ministry of Agriculture."
       ]
      }
     ]

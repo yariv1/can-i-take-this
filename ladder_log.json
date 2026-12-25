@@ -1513,8 +1513,8 @@
  },
  "food/egypt": {
   "official": [
-   "read 2026-12-25 via curl customs.gov.eg home page: no traveller food rules on it",
-   "WebSearch 2026-12-25 for plant quarantine traveller rules: only commercial rules and a Qatari embassy travel page; no official personal-baggage list"
+   "read 2026-12-25: Egyptian Customs Authority traveller page (customs.gov.eg, Arabic, curl): restricted goods list names agricultural seeds (Ministry of Agriculture clearance), allowances EGP 15,000; no food or pork rule",
+   "WebSearch 2026-12-25 for plant quarantine traveller rules: only commercial rules"
   ],
   "reliable": [
    "tried: FCDO Egypt page has no food line"
@@ -1527,7 +1527,8 @@
  "food/kuwait": {
   "official": [
    "read 2026-12-25 via Wayback copy of customs.gov.kw home page: no traveller food rules on it; WebSearch found no official Kuwait food page",
-   "WebSearch 2026-12-25 for customs traveller rules: no official page found"
+   "WebSearch 2026-12-25 for customs traveller rules: no official page found",
+   "tried 2026-12-25: Wayback of customs.gov.kw procedure guide is a script shell; unified guide PDF is for ports of entry cargo"
   ],
   "reliable": [
    "tried: FCDO Kuwait entry page has no food line"
