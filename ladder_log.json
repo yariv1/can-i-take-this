@@ -2197,16 +2197,15 @@
  },
  "country/malaysia/plants-seeds": {
   "official": [
-   "tried 2026-11-16: customs.gov.my: connection refused, not read",
-   "tried 2026-12-25: customs.gov.my and doa.gov.my do not connect by curl; Wayback copies of customs.gov.my are JavaScript shells with no plant rules, the Passenger and DOA pages are not archived (404)"
+   "read 2026-12-25: klia2 quarantine regulations page (airport operator, reproduces Department of Agriculture rules): import permit + phytosanitary certificate, declaration, form PQ8, RM15; customs.gov.my and doa.gov.my do not connect"
   ],
   "reliable": [
-   "read: Travel Doc customs information page for Malaysia (infopages.traveldoc.aero)"
+   "read 2026-11-16: Travel Doc page (restricted, permit)"
   ],
   "other": [
-   "none needed: step 2a answered the question"
+   "none needed: step 1 answered the question"
   ],
-  "date": "2026-11-16"
+  "date": "2026-12-25"
  },
  "country/philippines/alcohol": {
   "official": [
@@ -2237,16 +2236,15 @@
  },
  "country/philippines/plants-seeds": {
   "official": [
-   "tried 2026-11-16: customs.gov.ph: HTTP 403, not read",
-   "tried 2026-12-25: customs.gov.ph 403 by curl and by Wayback, customs.gov.ph/travelers 404, bpi.da.gov.ph not archived (410); not bypassed"
+   "read 2026-12-25: Bureau of Plant Industry notice 4 June 2026 (buplant.da.gov.ph, Wayback copy): declare, clearances, phytosanitary certificates; no quantities; customs.gov.ph 403 not bypassed"
   ],
   "reliable": [
-   "read: Travel Doc customs information page for the Philippines (infopages.traveldoc.aero)"
+   "read 2026-11-16: Travel Doc page (restricted, phytosanitary certificate; kept on card labelled unofficial)"
   ],
   "other": [
-   "none needed: step 2a answered the question"
+   "none needed: step 1 answered the question"
   ],
-  "date": "2026-11-16"
+  "date": "2026-12-25"
  },
  "country/argentina/alcohol": {
   "official": [
@@ -2556,16 +2554,15 @@
  },
  "country/south-korea/plants-seeds": {
   "official": [
-   "tried 2026-11-16: customs.go.kr home page read: no plant or seed rules on it",
-   "tried 2026-12-25: apqa.go.kr/eng returns a stub with no traveller list; the pop_travel image page needs a pane screenshot read"
+   "read 2026-12-25: Incheon Airport Corporation Animal and Plant Quarantine page (airport.kr, reproduces APQA rules): declaration, phytosanitary certificate for cultivation plants, fresh fruit prohibited, fines, kimchi/rice cakes exempt; apqa.go.kr/eng stub has no list"
   ],
   "reliable": [
-   "read: Travel Doc customs information page for South Korea (infopages.traveldoc.aero)"
+   "read 2026-11-16: Travel Doc page (5 kg/40 kg limits kept on card, labelled unofficial)"
   ],
   "other": [
-   "none needed: step 2a answered the question"
+   "none needed: step 1 answered the question"
   ],
-  "date": "2026-11-16"
+  "date": "2026-12-25"
  },
  "country/peru/plants-seeds": {
   "official": [
@@ -18925,7 +18922,8 @@
  "country/malaysia/cash": {
   "official": [
    "read 2026-11-28: card and page text aligned",
-   "tried 2026-12-25: bnm.gov.my 403 by curl, Wayback copy is a script shell with no cross-border cash text; customs.gov.my not reachable"
+   "tried 2026-12-25: bnm.gov.my 403 by curl, Wayback copy is a script shell with no cross-border cash text; customs.gov.my not reachable",
+   "tried 2026-12-25: bnm.gov.my Cloudflare 403 in pane and curl (not bypassed), Wayback not archived; card figure USD 10,000 matches BNM notice quoted in search result and FCDO read 2026-11-16"
   ],
   "date": "2026-11-28"
  },
