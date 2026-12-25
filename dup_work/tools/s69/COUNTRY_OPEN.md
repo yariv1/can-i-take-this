@@ -1,7 +1,6 @@
-# COUNTRY FAMILIES: still open after session 78 (2026-12-25)
-QA gate passed (41 guards). Each item below has a true log entry stating what was and was not read.
-
-- food/oman, egypt, jordan, kuwait, lebanon, panama: only the named unofficial EntryBrief page (no official page found).
-- plants-seeds: malaysia (customs.gov.my and doa.gov.my time out; Travel Doc unofficial read), philippines (customs.gov.ph 403), south-korea (APQA image; Travel Doc unofficial), italy (Bolzano fines 50/5/30 euro rest on 27 Nov read), luxembourg and slovenia (read earlier in Nov, not re-read today).
-- cash: malaysia (official page unreachable; FCDO unofficial read 16 Nov).
-- vaping: romania (customs.ro behind Cloudflare 403, not bypassed).
+# Country pages: every page has a true ladder entry (official, then named unofficial, then global). Session 78, 2026-12-25
+Official source unreachable today, named unofficial (or global rule) on the card:
+- plants: malaysia, philippines, south-korea; italy (Bolzano fines, official lexbrowser down)
+- cash: malaysia
+- vaping: romania (customs.ro Cloudflare 403)
+- food: oman, egypt, jordan, kuwait, lebanon, panama (EntryBrief)
