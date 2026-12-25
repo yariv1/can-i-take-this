@@ -1543,7 +1543,8 @@
  "food/lebanon": {
   "official": [
    "read 2026-12-25: Lebanese Customs traveller guide (customs.gov.lb Page.aspx?Item_Id=6, Arabic, curl): arrivals allowances, cash USD 15,000, banned arms/drugs/antiquities; no food rule; restrictions table is HS-code based and for ministry controls",
-   "WebSearch in Arabic and English 2026-12-25: no ministry traveller food list"
+   "WebSearch in Arabic and English 2026-12-25: no ministry traveller food list",
+   "tried 2026-12-25: FAOLEX copy of the Lebanese plant health law is a scanned image with unreadable text"
   ],
   "reliable": [
    "tried: FCDO Lebanon page has no food line"
@@ -17622,7 +17623,8 @@
    "read 2026-12-25: Law 201/2016 text on legeaz.net (curl, live, private copy): refill bottle max 10 ml, cartridge or tank max 2 ml, nicotine max 20 mg/ml; customs.ro traveller rule is behind a Cloudflare 403 and was not bypassed, so the card keeps its 'ask Romanian customs' wording and the global rule",
    "tried 2026-12-25: customs.ro 403 by curl and Wayback; anaf.ro English home page read, no traveller vaping rule on it",
    "WebSearch 2026-12-25 for customs.ro/anaf.ro traveller e-cigarette rule: no official page returned",
-   "tried 2026-12-25: ANAF OAVR 1613/2026 read (static.anaf.ro): covers occasional intra-EU excise goods register only, no vaping/travel rule"
+   "tried 2026-12-25: ANAF OAVR 1613/2026 read (static.anaf.ro): covers occasional intra-EU excise goods register only, no vaping/travel rule",
+   "tried 2026-12-25: customs.ro in the pane shows a Cloudflare security check (403), not bypassed"
   ],
   "reliable": [
    "none needed: step 1 answered the question"
