@@ -24581,7 +24581,7 @@
  "pets/ethiopia": {
   "official": [],
   "reliable": [
-   "read 2026-12-25: PetTravel.com Ethiopia pet import requirements page (pane and curl, named unofficial, live): microchip, rabies vaccine 30 days to 12 months before entry, titre test for high-rabies origins, health certificate, import permit from the Ministry of Agriculture; no Ethiopian government page found. The site's source-state guard does not allow an unofficial source on pet cards, so the card stays on global rules and the unofficial page is logged here only"
+   "read 2026-12-25: PetTravel.com Ethiopia pet import page (pane and curl, named unofficial, live): microchip, rabies 30 days to 12 months before entry, titre test for high-rabies origins, health certificate, Ministry of Agriculture import permit; no Ethiopian government page found; card now shows this source labelled unofficial"
   ],
   "other": [
    "none needed: step 1 answered the question"
@@ -24626,7 +24626,7 @@
  },
  "food/united-states": {
   "official": [
-   "read 2026-12-25: USDA APHIS traveling from another country page, fruits and vegetables page (screenshot after expanding: fresh/frozen prohibited incl. airplane or cruise ship; canned allowed if declared, home-canned not, dried list), milk/dairy/eggs page (declare statement) and meats, poultry and seafood page (expanded: disease list, proof of origin, more than 50 pounds is commercial, cured hams from France/Germany/Italy/Spain) in the pane (live, Jan-Mar 2026); the meats page link was added to the card"
+   "read 2026-12-25: USDA APHIS another-country, fruits and vegetables, milk/dairy/eggs (expanded: FMD countries, three exceptions, proof of origin, butter and hard cheese exempt, eggs from avian-flu countries) and meats/poultry/seafood pages in the pane (live, Jan-Mar 2026); meats link added to the card"
   ],
   "reliable": [
    "none needed: step 1 answered the question"
