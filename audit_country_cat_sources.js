@@ -11,6 +11,8 @@ const OK_SAME = { 'taiwan/vaping': 1, 'turkey/vaping': 1,
   'china/plants-seeds': 1,
   // read in full 2026-12-25: the ZATCA Restricted or Prohibited Goods page itself names guru fruits and nutmeg fruit and powder
   'saudi-arabia/plants-seeds': 1,
+  // read in full 2026-12-25: the DGA Manual del Viajero page itself says plants and farm products are regulated by the Agriculture Ministry and must be declared
+  'dominican-republic/plants-seeds': 1,
   // vaping pages read in full 2026-10-18: the cited customs page itself states the e-cigarette / vaping-liquid rule
   'canada/vaping': 1, 'south-korea/vaping': 1, 'switzerland/vaping': 1,
   // read in full 2026-11-19: the Autoridade Tributaria travellers guide PDF itself lists the 30 ml e-cigarette liquid allowance (row "Liquido para cigarros eletronicos")
