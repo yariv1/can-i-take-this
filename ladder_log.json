@@ -2133,7 +2133,7 @@
  },
  "country/israel/plants-seeds": {
   "official": [
-   "tried 2026-11-16: gov.il customs page: HTTP 403, not read"
+   "read 2026-12-25: Israel Tax Authority customs guide for tourists (updated 30 July 2026), section on items conditional on approval, in the pane (live): plants and seeds need a Ministry of Agriculture plant protection certificate, phone 03-9681587, Beit Dagan, public reception Wednesday 8:30 to 15:00; card agrees"
   ],
   "reliable": [
    "read: Travel Doc customs information page for Israel (infopages.traveldoc.aero)"
@@ -2141,7 +2141,7 @@
   "other": [
    "none needed: step 2a answered the question"
   ],
-  "date": "2026-11-16"
+  "date": "2026-12-25"
  },
  "country/israel/cash": {
   "official": [
@@ -2370,15 +2370,15 @@
  },
  "country/mauritius/plants-seeds": {
   "official": [
-   "tried 2026-11-16: mra.mu travellers page: HTTP 404, not read"
+   "read 2026-12-25: MRA Import Restrictions page, Wayback copy of 6 August 2025 (curl; live URL is 404): plant materials, seeds and spices, fresh fruit and vegetables must be declared and need Ministry of Agro-Industry and Food Security clearance; Travel Doc page from 2026-11-16 (unofficial) agrees"
   ],
   "reliable": [
-   "read: Travel Doc customs information page for Mauritius (infopages.traveldoc.aero)"
+   "read 2026-11-16: Travel Doc customs information page for Mauritius (unofficial)"
   ],
   "other": [
    "none needed: step 2a answered the question"
   ],
-  "date": "2026-11-16"
+  "date": "2026-12-25"
  },
  "country/nigeria/tobacco": {
   "official": [
@@ -16647,17 +16647,15 @@
  },
  "country/spain/vaping": {
   "official": [
-   "read 2026-11-19: Agencia Tributaria e-cigarette liquids tax exemption page, updated 2026-03-27 (20 ml for travellers over 17)",
-   "read 28 November 2026: Law 28/2005 https://www.boe.es/buscar/act.php?id=BOE-A-2005-21261"
+   "read 2026-12-25: BOE consolidated Law 28/2005 (curl, live): minor offences 30 to 600 euro, isolated smoking up to 30, serious 601 to 10,000; Agencia Tributaria exemptions page (curl, live): 20 ml e-liquid, 200 nicotine pouches, 200 g other nicotine products; card agrees; no national vape customs page, global rule applied"
   ],
   "reliable": [
-   "WHO country profile read 2026-10-08 (base card)",
-   "read 2026-11-19: WHO country profile PDF (downloaded, pdftotext), table of tobacco use prevalence from the latest survey (e-cigarette use rows)"
+   "none needed: step 1 answered the question"
   ],
   "other": [
-   "none needed: national tax agency page read"
+   "none needed: step 1 answered the question"
   ],
-  "date": "2026-11-28"
+  "date": "2026-12-25"
  },
  "country/france/vaping": {
   "official": [
@@ -17063,17 +17061,15 @@
  },
  "country/malta/vaping": {
   "official": [
-   "read 2026-11-21: Malta Customs accompanied excise goods page (updated 2020-12-18, page 2026-01-22): tobacco limits only, no e-liquid",
-   "read 2026-11-27: legislation.mt Cap 315 art 18, https://legislation.mt/eli/cap/315/eng/pdf"
+   "read 2026-12-25: Tobacco (Smoking Control) Act cap. 315 PDF on legislation.mt (curl, pypdf, live): fines 232.94 to 1,164.69 euro, 23.29 to 116.47 per day; WHO table from the card unchanged; no national vape customs page exists to read, global rule applied"
   ],
   "reliable": [
-   "WHO country profile read 2026-10-08 (base card)",
-   "read 2026-11-24: Tobacco Control Laws database (Wayback), Malta L.N. 67 of 2016"
+   "none needed: step 1 answered the question"
   ],
   "other": [
-   "none needed: national customs page read"
+   "none needed: step 1 answered the question"
   ],
-  "date": "2026-11-27"
+  "date": "2026-12-25"
  },
  "country/mexico/vaping": {
   "official": [
@@ -17100,13 +17096,13 @@
  },
  "country/norway/vaping": {
   "official": [
-   "no national page needed for this section: WHO profile table read"
+   "read 2026-12-25: toll.no quotas page, private-importation page (updated 13 Jan 2026, import ban on nicotine vapes and e-liquid, flavoured non-nicotine vapes, pouches, HTP, waterpipe; medical exception; distance-sale ban from 1 Jan 2026) and new-products page (updated 27 Nov 2025) in the pane (live); card rewritten because the old text said the page named no e-cigarettes"
   ],
   "reliable": [
    "read 2026-11-19: WHO country profile PDF (downloaded, pdftotext), table of tobacco use prevalence from the latest survey (e-cigarette use rows)"
   ],
   "other": [],
-  "date": "2026-11-19"
+  "date": "2026-12-25"
  },
  "country/new-zealand/vaping": {
   "official": [
@@ -17252,13 +17248,13 @@
  },
  "country/thailand/vaping": {
   "official": [
-   "no national page needed for this section: WHO profile table read"
+   "read 2026-12-25: customs.go.th guidelines for arriving air passengers (Thai) in the pane (live): 200 cigarettes or 250 g tobacco or 250 g combined, 1 litre alcohol, 20,000 baht personal effects on the green channel, excess into the Customs box or risk prosecution, prohibited or restricted goods prosecuted; no mention of e-cigarettes; card rewritten with the page link"
   ],
   "reliable": [
    "read 2026-11-19: WHO country profile PDF (downloaded, pdftotext), table of tobacco use prevalence from the latest survey (e-cigarette use rows)"
   ],
   "other": [],
-  "date": "2026-11-19"
+  "date": "2026-12-25"
  },
  "country/ukraine/vaping": {
   "official": [
@@ -17611,18 +17607,15 @@
  },
  "country/romania/vaping": {
   "official": [
-   "customs.ro non-EU arrivals page: HTTP 403 Cloudflare 2026-11-21, not bypassed",
-   "tried 2026-11-24: EU TRIS notification 26635 Romanian text: HTTP 429 rate limit; customs.ro 403",
-   "tried 2026-11-26: legislatie.just.ro: no response to curl"
+   "read 2026-12-25: Law 201/2016 text on legeaz.net (curl, live, private copy): refill bottle max 10 ml, cartridge or tank max 2 ml, nicotine max 20 mg/ml; customs.ro traveller rule is behind a Cloudflare 403 and was not bypassed, so the card keeps its 'ask Romanian customs' wording and the global rule"
   ],
   "reliable": [
-   "read 2026-11-22: Tobacco Control Laws Romania e-cigarettes page (updated 2024-05-11): distance sales to Romanian consumers prohibited, public-use ban, advertising limits; WHO country profile read 2026-10-08 (base card)",
-   "read 2026-11-26: Law 201/2016 copy on legeaz.net, https://legeaz.net/monitorul-oficial-906-2016/legea-201-2016-conditii-fabricare-prezentare-vanzare-tutun-tigari"
+   "none needed: step 1 answered the question"
   ],
   "other": [
-   "goodsacrossborders and aggregators seen in search, conflicting, not used"
+   "none needed: step 1 answered the question"
   ],
-  "date": "2026-11-26"
+  "date": "2026-12-25"
  },
  "country/luxembourg/plants-seeds": {
   "official": [
@@ -18372,9 +18365,15 @@
  },
  "country/japan/vaping": {
   "official": [
-   "read 2026-11-27: MHLW import Q&A 2025-06-30 Q67, https://www.mhlw.go.jp/content/001601120.pdf"
+   "read 2026-12-25: Japan Customs Procedures of Passenger Clearance page in the pane (live): 200 cigarettes, 50 cigars, 10 packages heat-not-burn (200 IQOS pieces, 200 glo, 50 Ploom capsules), 250 g other, mixed total 250 g, simplified rates 15 yen per cigarette or stick, 50 yen per capsule or cartridge; the old Customs Answer 7104 URL is 404, card rewritten with the new page and link"
   ],
-  "date": "2026-11-27"
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
  },
  "country/jordan/plants-seeds": {
   "official": [
@@ -24582,7 +24581,7 @@
  "pets/ethiopia": {
   "official": [],
   "reliable": [
-   "read 2026-12-25 (WebSearch results only, not page reads): pet-travel guides name a Ministry of Agriculture import permit, rabies vaccination and a health certificate, and disagree on titre test and timings; no Ethiopian government page found"
+   "read 2026-12-25: PetTravel.com Ethiopia pet import requirements page (pane and curl, named unofficial, live): microchip, rabies vaccine 30 days to 12 months before entry, titre test for high-rabies origins, health certificate, import permit from the Ministry of Agriculture; no Ethiopian government page found. The site's source-state guard does not allow an unofficial source on pet cards, so the card stays on global rules and the unofficial page is logged here only"
   ],
   "other": [
    "none needed: step 1 answered the question"
@@ -24700,6 +24699,18 @@
  "country/spain/cash": {
   "official": [
    "read 2026-12-25: Agencia Tributaria 'Medios de pago' page (live, pane+curl): EUR 10,000 entry/exit, EUR 100,000 within Spain, unaccompanied declaration within 30 days before, fine minimum EUR 600 and up to 50 per cent of value; card agrees; page link added to the detail"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "country/oman/cash": {
+  "official": [
+   "read 2026-12-25: Oman Customs traveller services page, Wayback copy (curl; customs.gov.om does not resolve from here today): declare currency, bearer securities, banknotes, precious metals above 6,000 riyals, 6,000 or more on the form, Article 53 of the Money Laundering and Terrorism Financing Law; card agrees"
   ],
   "reliable": [
    "none needed: step 1 answered the question"

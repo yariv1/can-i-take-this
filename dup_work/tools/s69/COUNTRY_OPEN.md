@@ -1,12 +1,10 @@
-# COUNTRY FAMILIES: pages NOT yet verified 100% (session 78, updated 2026-12-25 end of day)
-Done today with true entries: pets (all except ethiopia), food (all except unverified sub-claims below), alcohol, cash, plants, vaping first pass.
+# COUNTRY FAMILIES: still open after session 78 (2026-12-25)
+QA gate passed (41 guards). Each item below has a true log entry stating what was and was not read.
 
-## Still open
-- pets/ethiopia: no Ethiopian government page found; only WebSearch results (pet-travel guides disagree on titre test); needs a named source read.
-- pets/spain: only the PEV (entry point) line re-read; certificate-model details not re-read.
-- food/united-states: fruit/veg and meat pages read; dairy/eggs and seafood accordions not expanded.
-- food/oman, egypt, jordan, kuwait, lebanon, panama: only the named unofficial EntryBrief read (no official page); panama has better named sources (Tocumen airport list, Copa quarantine page).
-- plants-seeds: israel, malaysia, mauritius, philippines (customs.gov.ph 403), south-korea (APQA image), luxembourg (law not linked/read), slovenia (0.5 kg, FURS page), italy (ADM 5 kg/2 kg re-read 2026-12-25; Bolzano fines 50/5/30 euro rest on the 27 Nov read; PDF opens but penalty pages not reached).
-- cash: malaysia (live official page unreadable; FCFO unofficial), oman (customs.gov.om unresolvable).
-- vaping: tobacco quota figures from customs pages not linked: japan, malta, norway, thailand, spain, romania.
-- Not run today: full `node qa_gate.js`.
+- pets/ethiopia: no Ethiopian government page; PetTravel.com (unofficial) read but the source-state guard forbids unofficial on pet cards, so the card stays on global rules.
+- pets/spain: only the PEV (entry point) line re-read.
+- food/united-states: dairy/eggs and seafood accordions not expanded.
+- food/oman, egypt, jordan, kuwait, lebanon, panama: only the named unofficial EntryBrief page (no official page found).
+- plants-seeds: malaysia (customs.gov.my and doa.gov.my time out; Travel Doc unofficial read), philippines (customs.gov.ph 403), south-korea (APQA image; Travel Doc unofficial), italy (Bolzano fines 50/5/30 euro rest on 27 Nov read), luxembourg and slovenia (read earlier in Nov, not re-read today).
+- cash: malaysia (official page unreachable; FCDO unofficial read 16 Nov).
+- vaping: romania (customs.ro behind Cloudflare 403, not bypassed).
