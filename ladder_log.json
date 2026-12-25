@@ -1528,7 +1528,8 @@
   "official": [
    "read 2026-12-25 via Wayback copy of customs.gov.kw home page: no traveller food rules on it; WebSearch found no official Kuwait food page",
    "WebSearch 2026-12-25 for customs traveller rules: no official page found",
-   "tried 2026-12-25: Wayback of customs.gov.kw procedure guide is a script shell; unified guide PDF is for ports of entry cargo"
+   "tried 2026-12-25: Wayback of customs.gov.kw procedure guide is a script shell; unified guide PDF is for ports of entry cargo",
+   "WebSearch in Arabic 2026-12-25: no official Kuwait traveller food list; only Al-Rai/Gulf News reports of a customs ban on fresh food from Lebanon, Iraq, Syria (cholera), not a general rule"
   ],
   "reliable": [
    "tried: FCDO Kuwait entry page has no food line"
@@ -1541,7 +1542,8 @@
  "food/lebanon": {
   "official": [
    "read 2026-12-25 via curl customs.gov.lb home page: no traveller food rules on it",
-   "WebSearch 2026-12-25 for Ministry of Agriculture traveller rules: only commercial import and plant-health law; no personal-baggage list"
+   "WebSearch 2026-12-25 for Ministry of Agriculture traveller rules: only commercial import and plant-health law; no personal-baggage list",
+   "WebSearch in Arabic 2026-12-25: no customs or ministry traveller food list; only plant quarantine law text and news"
   ],
   "reliable": [
    "tried: FCDO Lebanon page has no food line"
@@ -1554,7 +1556,8 @@
  "food/oman": {
   "official": [
    "read 2026-12-25 via Wayback copy (2025-10-09) of customs.gov.om traveller-services: official guide covers cash declaration 6000 OMR, allowances, GCC smuggling articles; it has no food, pork or plant line, so it cannot answer the cards",
-   "WebSearch 2026-12-25 for Ministry of Agriculture traveller baggage rules: only commercial import rules (plant quarantine law, meat permit); no personal-baggage list"
+   "WebSearch 2026-12-25 for Ministry of Agriculture traveller baggage rules: only commercial import rules (plant quarantine law, meat permit); no personal-baggage list",
+   "WebSearch in Arabic 2026-12-25: customs.gov.om traveller guide read earlier (no food line); no ministry traveller food list"
   ],
   "reliable": [
    "tried: IATA Travel Centre silent; FCDO has no food line"
@@ -1579,7 +1582,8 @@
  "food/jordan": {
   "official": [
    "read 2026-12-25 via Wayback copy of customs.gov.jo home page: no traveller food rules on it; WebSearch found no customs.gov.jo food page",
-   "WebSearch 2026-12-25 for customs/agriculture traveller rules: no official page found"
+   "WebSearch 2026-12-25 for customs/agriculture traveller rules: no official page found",
+   "tried 2026-12-25: Arabic WebSearch found the customs.gov.jo passenger guide PDF (jobs.customs.gov.jo .../Passengers/4.pdf); host closes the connection by curl and in the pane, Wayback not archived"
   ],
   "reliable": [
    "tried: FCDO Jordan entry page has no food line"
