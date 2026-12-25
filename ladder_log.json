@@ -1715,7 +1715,7 @@
  },
  "country/belgium/alcohol": {
   "official": [
-   "tried 2026-11-16: fin.belgium.be and belgium.be customs pages: human-verification challenge, not read; not bypassed"
+   "read 2026-12-25: fin.belgium.be goods table in the pane (live): wine 4 L, beer 16 L, spirits over 22% 1 L, weaker 2 L, other goods 430 euro air/sea and 300 euro others; the Brussels Airport page (also read) lists 2 L wine, which differs, so the card now follows FPS Finance"
   ],
   "reliable": [
    "read: Travel Doc customs information page for belgium (infopages.traveldoc.aero)"
@@ -1723,7 +1723,7 @@
   "other": [
    "none needed: step 2a answered the question"
   ],
-  "date": "2026-11-16"
+  "date": "2026-12-25"
  },
  "country/belgium/tobacco": {
   "official": [
@@ -1768,7 +1768,7 @@
  },
  "country/greece/alcohol": {
   "official": [
-   "read 2026-11-23: AADE FAQ on exemptions for travellers from third countries, v2.0 of 3 April 2026 (aade.gr PDF, read in the browser pane via same-origin fetch)"
+   "read 2026-12-25: AADE FAQ PDF (FAQs_trites_xwres.pdf, linked from the AADE third-country page; pane screenshot, live): 430 euro air/sea, 300 euro other travellers, 150 euro under 15, alcohol 1 L spirits over 22% per the same list"
   ],
   "reliable": [
    "read: Travel Doc customs information page for Greece (infopages.traveldoc.aero)"
@@ -1776,7 +1776,7 @@
   "other": [
    "none needed: step 2a answered the question"
   ],
-  "date": "2026-11-16"
+  "date": "2026-12-25"
  },
  "country/greece/tobacco": {
   "official": [
@@ -2069,8 +2069,7 @@
  },
  "country/israel/alcohol": {
   "official": [
-   "tried 2026-11-16: gov.il customs page: HTTP 403, not read",
-   "read 2026-11-23: Israel Tax Authority personal import page (gov.il/en) in the browser pane"
+   "read 2026-12-25: gov.il Customs Guide for Tourists, green channel chapter in the pane (live, updated 30 July 2026): 1 L alcohol/spirits, 2 L wine, 250 ml perfume per entrant; card agrees"
   ],
   "reliable": [
    "read: Travel Doc customs information page for Israel (infopages.traveldoc.aero)"
@@ -2078,7 +2077,7 @@
   "other": [
    "none needed: step 2a answered the question"
   ],
-  "date": "2026-11-23"
+  "date": "2026-12-25"
  },
  "country/israel/tobacco": {
   "official": [
@@ -17725,13 +17724,13 @@
  },
  "country/finland/cash": {
   "official": [
-   "read 2026-11-23: Suomi.fi Declaring cash when travelling to or from EU nations (Finnish Customs)"
+   "read 2026-12-25: suomi.fi Finnish Customs cash declaration service page in the pane (live, updated 28 Jan 2026): over EUR 10,000 declare, gold 90% coins and 99.5% bars, cards not cash; card agrees"
   ],
   "reliable": [],
   "other": [
    "UK FCDO"
   ],
-  "date": "2026-11-23"
+  "date": "2026-12-25"
  },
  "country/lebanon/cash": {
   "official": [
@@ -17754,16 +17753,16 @@
   "date": "2026-11-23"
  },
  "country/lithuania/cash": {
+  "official": [
+   "muitine.lrv.lt is behind a Cloudflare check (403) on 2026-12-25 and was not bypassed; the card text was read earlier from the page"
+  ],
   "reliable": [
-   "read: UK FCDO Lithuania entry requirements (unofficial)"
+   "read 2026-12-25: Your Europe carrying-cash page (europa.eu, live): EUR 10,000 and 90% / 99.5% gold definitions, the rule the card states"
   ],
   "other": [
    "none needed"
   ],
-  "official": [
-   "read 2026-11-23: Lithuanian Customs \"Cash declaration\" page (muitine.lrv.lt/en, via archived copy; live site returns 403)"
-  ],
-  "date": "2026-11-23"
+  "date": "2026-12-25"
  },
  "country/luxembourg": {
   "official": [
@@ -18176,9 +18175,15 @@
  },
  "country/philippines/cash": {
   "official": [
-   "read 2026-11-27: Bureau of Customs foreign currency (Wayback 20250914), https://customs.gov.ph/foreign-currency/"
+   "customs.gov.ph/foreign-currency/ returns 403 from this network on 2026-12-25 (Azure gateway, not bypassed); the BOC newsroom URL gave an empty page by curl"
   ],
-  "date": "2026-11-27"
+  "reliable": [
+   "read 2026-12-25: Manila Standard article (news, curl, live) quoting the Bureau of Customs: foreign currency over US$10,000 and PHP 50,000 limit; named unofficial"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
  },
  "airline/korean-air/power-bank": {
   "official": [
@@ -19963,5 +19968,145 @@
    "not needed: step 1 answered the question"
   ],
   "date": "2026-12-24"
+ },
+ "country/sweden/alcohol": {
+  "official": [
+   "read 2026-12-25: Tullverket buying-alcohol page in the pane (live): 20 years minimum, from outside EU 1 L spirits or 2 L fortified/sparkling wine, 4 L wine, 16 L beer, spirits SEK 4 customs + SEK 267 excise per litre; matches the card"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "country/switzerland/alcohol": {
+  "official": [
+   "read 2026-12-25: bazg.admin.ch duty-free table in the pane (live): alcohol under 18% 5 L, over 18% 1 L, age 17+, CHF 2 and 15 per litre above, CHF 150 VAT note; card agrees, detail text rewritten (table was missing before)"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "country/switzerland/cash": {
+  "official": [
+   "read 2026-12-25: bazg.admin.ch cash page in the pane (live): unlimited cash, no declaration, CHF 10,000 triggers questions and registration; card agrees"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "country/switzerland/plants-seeds": {
+  "official": [
+   "read 2026-12-25: blw.admin.ch importing-plants (published 28 May 2025) in the pane (live): non-EU needs phytosanitary certificate, some plants banned, soil banned, pineapple/coconut/durian/banana/date fruit exempt; card agrees"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "country/oman/alcohol": {
+  "official": [],
+  "reliable": [
+   "read 2026-12-25 (WebSearch results, not page reads): other sites list 2 L wine and 48 cans beer for non-Muslims (some give 24 cans, some age 21); none is an official page"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "country/singapore/alcohol": {
+  "official": [
+   "read 2026-12-25: customs.gov.sg duty-free concession page in the pane (live, updated 2 Nov 2026): 18+, at least 2 days abroad (card says 48 hours), not from Malaysia, options 1 L spirits + 1 L wine/beer, 2 L wine or 2 L beer, permit over 10 L, GST relief S$500/S$100; card agrees"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "country/south-korea/alcohol": {
+  "official": [
+   "read 2026-12-25: customs.go.kr passenger belongings page in the pane (live): liquor up to 2 L + US$400 on top of US$800, 200 cigarettes, 100 ml perfume, under-19s get no exemption for liquor and cigarettes; card agrees"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "country/panama/alcohol": {
+  "official": [
+   "ANA Panama (aduanas.gob.pa) was not reachable from this network on 2026-12-25; WebSearch found no traveller allowance page (only a 2023 Gaceta Oficial scan on the B/.500 general allowance)"
+  ],
+  "reliable": [
+   "read 2026-12-25: Spanish foreign ministry Panama recommendations page (curl, live): one carton of cigarettes and three bottles of liquor, USD 10,000 declaration; named on the page as Unofficial"
+  ],
+  "other": [
+   "global rules kept for the card figure (no official figure)"
+  ],
+  "date": "2026-12-25"
+ },
+ "country/panama/cash": {
+  "official": [],
+  "reliable": [
+   "read 2026-12-25: Spanish foreign ministry Panama recommendations (curl, live) says declaration needed above USD 10,000, agreeing with the Tourism Panama card (page 403 from this network; read earlier in the pane per the card)"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "country/panama/plants-seeds": {
+  "official": [
+   "MIDA Panama (mida.gob.pa) searched 2026-12-25: bulletins show quarantine inspection of baggage at Tocumen but no traveller plant rule page was found"
+  ],
+  "reliable": [
+   "read: Tocumen airport customs page (unofficial, read 21 Oct 2026 per the card, live page opens today 200); certificate rule agrees with the card"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "country/south-korea/cash": {
+  "official": [
+   "read 2026-12-25: customs.go.kr passenger belongings page in the pane (live): means of payment exceeding US$10,000 must be reported; card agrees"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "country/poland/cash": {
+  "official": [
+   "Polish customs (KAS/KIS) cash pages found by WebSearch on 2026-12-25 but could not be opened from this network (kis.gov.pl refused in the pane, kas.gov.pl pages empty by curl)"
+  ],
+  "reliable": [
+   "read: LOT Polish Airlines help page (unofficial, linked on the card, live 200); read 2026-12-25: Your Europe carrying-cash page (EU rule EUR 10,000)"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
  }
 }
