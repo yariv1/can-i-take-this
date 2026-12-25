@@ -1586,7 +1586,8 @@
    "read 2026-12-25 via Wayback copy of customs.gov.jo home page: no traveller food rules on it; WebSearch found no customs.gov.jo food page",
    "WebSearch 2026-12-25 for customs/agriculture traveller rules: no official page found",
    "tried 2026-12-25: Arabic WebSearch found the customs.gov.jo passenger guide PDF (jobs.customs.gov.jo .../Passengers/4.pdf); host closes the connection by curl and in the pane, Wayback not archived",
-   "read 2026-12-25: customs.gov.jo FAQ page (Wayback copy) has no traveller food rule; passenger guide and comprehensive guide pages: Wayback returned 429 rate limit, host unreachable directly"
+   "read 2026-12-25: customs.gov.jo FAQ page (Wayback copy) has no traveller food rule; passenger guide and comprehensive guide pages: Wayback returned 429 rate limit, host unreachable directly",
+   "tried 2026-12-25: Arabic WebSearch for JFDA/Ministry of Agriculture traveller food rules: only institutional pages, no traveller rule; Wayback 429 again for customs.gov.jo guide pages"
   ],
   "reliable": [
    "read 2026-12-25: IATA Travel Centre / Travel Doc customs page (named unofficial): allowances and prohibited list, no food or pork line; FCDO entry page also silent"
