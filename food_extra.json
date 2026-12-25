@@ -8549,7 +8549,7 @@
  },
  "Egypt": {
   "checked": "25 December 2026",
-  "answer": "Egyptian Customs' own traveller guide (Arabic, read 25 December 2026) lists agricultural seeds as restricted goods that need clearance from the Ministry of Agriculture, and says nothing about food or pork. For the rest this page relies on EntryBrief's Egypt guide (reviewed 1 October 2026). It says fresh food, meat, dairy, fruit, vegetables, seeds and plants are generally prohibited or need an import permit from Egypt's agricultural quarantine authority, pork is banned under Egyptian law, and animal products from outbreak areas are banned. Packaged food in small amounts may pass if declared.",
+  "answer": "Egyptian Customs' own traveller guide (Arabic, read 25 December 2026) lists agricultural seeds as restricted goods that need clearance from the Ministry of Agriculture, and says nothing about food or pork. For the rest this page relies on EntryBrief's Egypt guide (reviewed 1 October 2026). It says fresh food, meat, dairy, fruit, vegetables, seeds and plants are generally prohibited or need an import permit from Egypt's agricultural quarantine authority, pork is banned under Egyptian law, and animal products from outbreak areas are banned. Packaged food in small amounts may pass if declared. The Qatar Embassy in Cairo (unofficial, another country's embassy page, read 25 December 2026), citing the Egyptian Ministry of Foreign Affairs, lists as not allowed on arrival: mango seeds, fruit saplings, cotton and general seeds, agricultural soil, honey and honey products, all kinds of citrus and date palms.",
   "sources": [
    [
     "https://customs.gov.eg/Legislations/TravelAndTourism?travelAndTourismId=1",
@@ -8558,6 +8558,10 @@
    [
     "https://entrybrief.com/customs/egypt/",
     "EntryBrief — Egypt customs guide (last reviewed 1 October 2026; not an official page)"
+   ],
+   [
+    "https://cairo.embassy.qa/en/egypt/travel-tips",
+    "Unofficial: Qatar Embassy in Cairo, Egypt travel tips (cites the Egyptian Ministry of Foreign Affairs list)"
    ]
   ],
   "faq": [
@@ -8576,6 +8580,10 @@
    [
     "Are there bans linked to animal disease?",
     "Yes. Animal products from areas with disease outbreaks are banned, and live birds from countries with avian influenza outbreaks."
+   ],
+   [
+    "Can I bring honey or citrus into Egypt?",
+    "The unofficial Qatar Embassy page, citing the Egyptian Foreign Ministry, lists honey and honey products and all kinds of citrus as not allowed on arrival."
    ]
   ],
   "topics": [
@@ -8625,6 +8633,14 @@
       "tag": "Permit",
       "lines": [
        "Egyptian Customs lists agricultural seeds among restricted goods that need clearance from the Ministry of Agriculture."
+      ]
+     },
+     {
+      "when": "Honey, citrus, fruit saplings, mango seeds, agricultural soil",
+      "status": "stop",
+      "tag": "Not allowed",
+      "lines": [
+       "The Qatar Embassy in Cairo, citing the Egyptian Foreign Ministry, lists these as not allowed on arrival. Unofficial source."
       ]
      }
     ]

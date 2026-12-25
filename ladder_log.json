@@ -1517,7 +1517,7 @@
    "WebSearch 2026-12-25 for plant quarantine traveller rules: only commercial rules"
   ],
   "reliable": [
-   "tried: FCDO Egypt page has no food line"
+   "read 2026-12-25: Qatar Embassy in Cairo travel tips (cairo.embassy.qa, named unofficial): list citing the Egyptian Foreign Ministry, honey/citrus/seeds/soil/saplings not allowed on arrival; FCDO silent"
   ],
   "other": [
    "read 2026-12-25: EntryBrief Egypt page (named unofficial)"
@@ -1547,10 +1547,10 @@
    "tried 2026-12-25: FAOLEX copy of the Lebanese plant health law is a scanned image with unreadable text"
   ],
   "reliable": [
-   "tried: FCDO Lebanon page has no food line"
+   "read 2026-12-25: IATA Travel Centre / Travel Doc customs page (named unofficial): allowances and prohibited list, no food or pork line; FCDO entry page also silent"
   ],
   "other": [
-   "read 2026-12-25: EntryBrief Lebanon page (named unofficial)"
+   "read 2026-12-25: EntryBrief Lebanon page (named unofficial) carries the food rules; global rule worded on the card"
   ],
   "date": "2026-12-25"
  },
@@ -1562,10 +1562,10 @@
    "tried 2026-12-25: Royal Decree 47/2004 plant quarantine law (decree.om page has metadata only; GCC model text copy at julius-kuehn.de is an HTML wrapper); passenger article not read"
   ],
   "reliable": [
-   "tried: IATA Travel Centre silent; FCDO has no food line"
+   "read 2026-12-25: IATA Travel Centre / Travel Doc customs page (named unofficial): allowances and prohibited list, no food or pork line; FCDO entry page also silent"
   ],
   "other": [
-   "read 2026-12-25: EntryBrief Oman page in the pane (named unofficial) carries the food rules; WebSearch found no official Omani food page"
+   "read 2026-12-25: EntryBrief Oman page (named unofficial) carries the food rules; global rule worded on the card"
   ],
   "date": "2026-12-25"
  },
@@ -1589,10 +1589,10 @@
    "read 2026-12-25: customs.gov.jo FAQ page (Wayback copy) has no traveller food rule; passenger guide and comprehensive guide pages: Wayback returned 429 rate limit, host unreachable directly"
   ],
   "reliable": [
-   "tried: FCDO Jordan entry page has no food line"
+   "read 2026-12-25: IATA Travel Centre / Travel Doc customs page (named unofficial): allowances and prohibited list, no food or pork line; FCDO entry page also silent"
   ],
   "other": [
-   "read 2026-12-25: EntryBrief Jordan page (named unofficial); WebSearch third-party guides agree food needs permit or phytosanitary certificate, pork conflicts by traveller religion (card says prohibited list per guide)"
+   "read 2026-12-25: EntryBrief Jordan page (named unofficial) carries the food rules; global rule worded on the card"
   ],
   "date": "2026-12-25"
  },
