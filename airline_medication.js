@@ -839,54 +839,52 @@ const NP = 'Not published on the pages we read';
 }
 
 // ---------------- TURKISH AIRLINES ----------------
-// Read 17 October 2026 on turkishairlines.com: Special Assistance Services for Passengers; Valuables (baggage information).
+// Read 17 October 2026, re-read 25 December 2026 (diabetes/allergy lines gone from the special-assistance page): Valuables page still says hand baggage + 100 ml (baggage information).
 {
   const SA = ['https://www.turkishairlines.com/en-es/any-questions/special-assistance-for-passengers/', 'Turkish Airlines: Special assistance services for passengers', 'Medications'];
   const VA = ['https://www.turkishairlines.com/en-us/any-questions/baggage-information/valuables/', 'Turkish Airlines: Valuables', 'Medicines in hand baggage'];
   add({
     slug: 'turkish-airlines', name: 'Turkish Airlines',
     h1: 'Turkish Airlines Medication Policy: Medicines in Hand Baggage, Diabetes & Liquids (2026)',
-    desc: 'Can you bring medication on Turkish Airlines? Yes, in your hand baggage. Passengers with diabetes can take their medication without a report; for other conditions keep your prescription. Checked 17 October 2026.',
-    answer: 'Yes. Turkish Airlines says to carry medicines you may need during or right after the flight in your hand baggage and to try to keep liquid medicine under 100 ml. Passengers with diabetes can take their medication without a report; passengers with other conditions must keep their prescriptions with them.',
-    srcNote: 'From Turkish Airlines\' own pages, last checked 17 October 2026. Rules change, so confirm with the airline before you fly.',
+    desc: 'Can you bring medication on Turkish Airlines? Yes, in your hand baggage, and it asks you to keep liquid medicine under 100 ml. Checked 25 December 2026.',
+    answer: 'Yes. Turkish Airlines says to carry medicines you may need during or right after the flight in your hand baggage and to try to keep liquid medicine under 100 ml. Its special-assistance page no longer carries the earlier lines on diabetes reports, prescriptions or epinephrine auto-injectors, so we do not state them.',
+    srcNote: 'From Turkish Airlines\' own pages, last checked 25 December 2026. Rules change, so confirm with the airline before you fly.',
     scen: [
       card('pills', 'Pills & tablets', 'go', 'Hand baggage', 'Carry them with you', 'Turkish Airlines says to carry medicines you may need during or right after your flight in your hand baggage.', [
         'Turkish Airlines: carry the medicines you may need during or right after your flight in your hand baggage so you can reach them whenever you need.',
-        'Passengers with medical conditions other than diabetes who must take medication during the flight must keep their prescriptions with them.'
-      ], [VA, SA], true),
+        'The airline\'s page does not say what paperwork to carry; keep the prescription or a doctor\'s note with you as a general precaution.'
+      ], [VA], true),
       card('liquids', 'Liquid medication', 'warn', 'Try to stay under 100 ml', 'Over 100 ml (3.4 oz)', 'Turkish Airlines asks you to try to keep liquid medicine under 100 ml.', [
         'Turkish Airlines: also try to limit the amount of your liquid medicine to under 100 ml.',
         'Its pages we read do not say what happens with larger medically necessary amounts, so check the security rules of the airport you fly from.'
       ], [VA]),
-      card('needles', 'Insulin & diabetes', 'go', 'No report needed', 'Passengers with diabetes', 'Passengers with diabetes may take their medication without producing a report.', [
-        'Turkish Airlines: passengers with diabetes may take their relevant medications without producing a report.',
-        'Turkish Airlines\' pages we read give no separate rule for syringes or needles.'
+      card('needles', 'Insulin & diabetes', 'warn', 'Not published', 'Passengers with diabetes', 'Turkish Airlines\' pages we read today give no rule on insulin, needles or syringes.', [
+        'The special-assistance page we read on 25 December 2026 no longer has a line on diabetes medication or reports. Carry insulin and needles in your hand baggage with a doctor\'s note, as general practice.'
       ], [SA]),
       card('cold', 'Cold medication', 'warn', 'Not published', 'Medication that must stay cold', 'Turkish Airlines\' pages we read do not say whether it can store medication cold.', [
         'The pages we read do not say whether crew can chill or store medication, so plan to carry your own cooling.'
       ], [VA]),
-      card('allergy', 'Allergy medication', 'warn', 'Carry your own', 'Epinephrine auto-injectors', 'Passengers must carry their own allergy medication with its prescription.', [
-        'Turkish Airlines: passengers must carry their own medication (for example an epinephrine auto-injector) along with the prescription.',
-        'Passengers at risk of a severe allergic reaction must travel with a companion who can help give medication in an emergency.'
+      card('allergy', 'Allergy medication', 'warn', 'Not published', 'Epinephrine auto-injectors', 'Turkish Airlines\' pages we read today give no rule on allergy medication.', [
+        'The special-assistance page we read on 25 December 2026 no longer has a line on epinephrine auto-injectors. Carry yours in your hand baggage with its prescription, as general practice.'
       ], [SA]),
       card('abroad', 'Flying abroad', 'warn', 'Check the destination', 'International flights', 'Your destination country sets its own medication rules.', ABROAD_LINES, [VA])
     ],
     faq: [
       ['Can I bring medication on a Turkish Airlines flight?', 'Yes. Turkish Airlines says to carry medicines you may need during or right after your flight in your hand baggage, and to try to keep liquid medicine under 100 ml.'],
-      ['Do I need a report for diabetes medication on Turkish Airlines?', 'No. Turkish Airlines says passengers with diabetes may take their relevant medications without producing a report. Passengers with other conditions who need medication during the flight must keep their prescriptions with them.'],
-      ['Should I carry an epinephrine auto-injector on Turkish Airlines?', 'Yes. Turkish Airlines says passengers must carry their own medication, such as an epinephrine auto-injector, together with the prescription, and passengers at risk of a severe allergic reaction must travel with a companion who can help.']
+      ['Do I need a report for diabetes medication on Turkish Airlines?', 'Turkish Airlines\' pages we read on 25 December 2026 do not say. Carry insulin in your hand baggage with a doctor\'s note and ask the airline.'],
+      ['Should I carry an epinephrine auto-injector on Turkish Airlines?', 'Turkish Airlines\' pages we read on 25 December 2026 do not say. Carry your own in your hand baggage with its prescription.']
     ],
     tableTitle: 'Turkish Airlines medication rules at a glance',
     tableNote: 'What Turkish Airlines\' own pages say. Where it is silent we say so.',
     rows: [
       ['Where should medication go?', 'Hand baggage'],
       ['Can it be over 100 ml?', 'Try to keep liquid medicine under 100 ml'],
-      ['Diabetes medication?', 'No report needed'],
-      ['Other conditions?', 'Keep the prescription with you'],
+      ['Diabetes medication?', NP],
+      ['Other conditions?', NP],
       ['Needles and syringes?', NP],
       ['Fridge or cooler on board?', NP]
     ],
-    extra: steps(['Put the medicines you may need in your hand baggage.', 'Keep your prescription with you if you take medication other than for diabetes.', 'Keep liquid medicine under 100 ml where you can.', 'Carry your own epinephrine auto-injector if you have a severe allergy.'])
+    extra: steps(['Put the medicines you may need in your hand baggage.', 'Keep your prescription or a doctor\'s note with you.', 'Keep liquid medicine under 100 ml where you can.', 'Ask Turkish Airlines about insulin, needles and auto-injectors before you fly.'])
   });
 }
 
@@ -1716,15 +1714,15 @@ const NP = 'Not published on the pages we read';
 }
 
 // ---------------- BRUSSELS AIRLINES ----------------
-// Read 17 October 2026 on brusselsairlines.com: Medication & Medical devices (special assistance).
+// Read 17 October 2026, re-read 25 December 2026 on brusselsairlines.com: Medication & Medical devices (special assistance).
 {
-  const PG = ['https://www.brusselsairlines.com/cv/en/special-care/special-assistance/medication-and-medical-devices', 'Brussels Airlines: Medication & Medical devices', 'Medication, CPAP, dialysis, oxygen'];
+  const PG = ['https://www.brusselsairlines.com/bg/en/special-care/special-assistance/medication-and-medical-devices', 'Brussels Airlines: Medication & Medical devices', 'Medication, CPAP, dialysis, oxygen'];
   add({
     slug: 'brussels-airlines', name: 'Brussels Airlines',
     h1: 'Brussels Airlines Medication Policy: Pills, Syringes, CPAP, Dialysis & Oxygen (2026)',
-    desc: 'Can you bring medication on Brussels Airlines? Yes: pills, syringes and small devices in your carry-on, with a doctor\'s note. On flights from Belgium the Cube refrigerated box keeps medication cool. Medical oxygen costs EUR 250 or 400. Checked 17 October 2026.',
+    desc: 'Can you bring medication on Brussels Airlines? Yes: pills, syringes and small devices in your carry-on, with a doctor\'s note. On flights from Belgium the Cube refrigerated box keeps medication cool. Medical oxygen costs EUR 250 or 400. Checked 25 December 2026.',
     answer: 'Yes. Brussels Airlines lets you carry small portable medical devices (such as an insulin tester) and medication (pills, syringes) in your carry-on if needed during the flight, and recommends a doctor\'s note. On flights from Belgium it offers the Cube, a refrigerated box, for medication that must stay cool.',
-    srcNote: 'From Brussels Airlines\' own page, last checked 17 October 2026. Rules change, so confirm with the airline before you fly.',
+    srcNote: 'From Brussels Airlines\' own page, last checked 25 December 2026. Rules change, so confirm with the airline before you fly.',
     scen: [
       card('pills', 'Pills & tablets', 'go', 'Carry-on, doctor\'s note', 'Pills, syringes', 'Medication and syringes are allowed in your carry-on if you need them during the flight.', [
         'Brussels Airlines: you may carry small, portable medical devices (for example an insulin tester) or medication (for example pills and syringes) in your carry-on baggage if needed during the flight.',

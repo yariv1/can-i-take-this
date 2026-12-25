@@ -92,7 +92,7 @@
  },
  "airline/air-france/medication": {
   "official": [
-   "read: Air France: Health and well-being; Air France: Liquids, creams; Air France: Aerosol products, toiletries and medication"
+   "read 2026-12-25 in browser pane: Air France popin 11 (liquids: 100 ml, 3.3 oz, 1 L bag; medication with prescription or doctor's statement exempt) and popin 1 (toiletries and non-radioactive medication 2 kg/2 L total, 0.5 kg/500 ml each); health page quote and French diabetes guide from earlier read"
   ],
   "reliable": [
    "read: Le diabète à l’aéroport (guide in French by the Fédération Française des Diabétiques with the DGAC and Aéroports de Paris, on ecologie.gouv.fr)"
@@ -100,7 +100,7 @@
   "other": [
    "none needed: the destination country sets the medicine rules, not the airline; covered by our per-country pages /medication/into/<country>/ (each read from that country authority or INCB filing) plus INCB travellers guidance"
   ],
-  "date": "2026-11-16"
+  "date": "2026-12-25"
  },
  "airline/air-india/medication": {
   "official": [
@@ -241,7 +241,7 @@
  },
  "airline/brussels-airlines/medication": {
   "official": [
-   "read: Brussels Airlines: Medication & Medical devices; Brussels Airlines: Medication and medical devices"
+   "read 2026-12-25 in browser pane: Brussels Airlines Medication & Medical devices page (bg/en version, the fuller one; cv/en version omits the CPAP text): carry-on medication and syringes, doctor's note, Cube from Belgium, CPAP 160 Wh, dialysis, oxygen 5.2 L/min and EUR 250/400 all matched; the 3 kg CPAP line seen only on the French regional page"
   ],
   "reliable": [
    "read: European Commission: Liquids, aerosols and gels; Your Europe: Airport and airline security FAQ"
@@ -249,7 +249,7 @@
   "other": [
    "none needed: the destination country sets the medicine rules, not the airline; covered by our per-country pages /medication/into/<country>/ (each read from that country authority or INCB filing) plus INCB travellers guidance"
   ],
-  "date": "2026-11-16"
+  "date": "2026-12-25"
  },
  "airline/cathay-pacific/medication": {
   "official": [
@@ -384,7 +384,7 @@
  },
  "airline/etihad-airways/medication": {
   "official": [
-   "read: Etihad: How to request special assistance"
+   "read 2026-12-25 in browser pane: Etihad special assistance FAQ, Flying with a medical condition (medication, diabetes, anaphylaxis 3 months letter) and Medical equipment (FAA label, 1.5 times flight duration battery); all matched"
   ],
   "reliable": [
    "read: Abu Dhabi Airport: FAQ"
@@ -392,7 +392,7 @@
   "other": [
    "none needed: the destination country sets the medicine rules, not the airline; covered by our per-country pages /medication/into/<country>/ (each read from that country authority or INCB filing) plus INCB travellers guidance"
   ],
-  "date": "2026-11-16"
+  "date": "2026-12-25"
  },
  "airline/eurowings/medication": {
   "official": [
@@ -409,7 +409,7 @@
  },
  "airline/finnair/medication": {
   "official": [
-   "read: Finnair: Can I take my medication along as carry-on baggage?; Finnair: I have diabetes, can I carry my medication on board?"
+   "read 2026-12-25 in browser pane: Finnair FAQ carry-on medication and diabetes pages; separate bag, English prescriptions, diabetes supplies in cabin, no aircraft refrigerator all matched"
   ],
   "reliable": [
    "read: European Commission: Liquids, aerosols and gels; Your Europe: Airport and airline security FAQ"
@@ -417,7 +417,7 @@
   "other": [
    "none needed: the destination country sets the medicine rules, not the airline; covered by our per-country pages /medication/into/<country>/ (each read from that country authority or INCB filing) plus INCB travellers guidance"
   ],
-  "date": "2026-11-16"
+  "date": "2026-12-25"
  },
  "airline/flydubai/medication": {
   "official": [
@@ -634,7 +634,7 @@
  },
  "airline/lot-polish/medication": {
   "official": [
-   "read: LOT Polish Airlines: Can I take medicine on a plane?"
+   "read 2026-12-25 in browser pane: LOT help center 'Can I take medicine on a plane?' (carry-on, original packaging, liquids outside 100 ml if declared verbally, checked baggage, PEN devices/pumps need no extra documents, staff do not inject); all matched"
   ],
   "reliable": [
    "read: Diabetes UK: Travelling with diabetes"
@@ -642,7 +642,7 @@
   "other": [
    "none needed: the destination country sets the medicine rules, not the airline; covered by our per-country pages /medication/into/<country>/ (each read from that country authority or INCB filing) plus INCB travellers guidance"
   ],
-  "date": "2026-11-16"
+  "date": "2026-12-25"
  },
  "airline/lufthansa/medication": {
   "official": [
@@ -780,7 +780,7 @@
  },
  "airline/ryanair/medication": {
   "official": [
-   "read: Ryanair: Essential Medical Supplies; Ryanair: What liquids are permitted on board?; Ryanair: Can I fly with diabetes?; Ryanair: Dialysis, CPAP or BiPAP machine; Ryanair: Adding a Medical Device"
+   "read 2026-12-25 in browser pane: Ryanair Help Centre Essential Medical Supplies, What liquids are permitted, Can I fly with diabetes, Dialysis/CPAP machine, Adding a Medical Device; every card figure and rule matched"
   ],
   "reliable": [
    "read: Diabetes UK: Travelling with diabetes"
@@ -788,7 +788,7 @@
   "other": [
    "none needed: the destination country sets the medicine rules, not the airline; covered by our per-country pages /medication/into/<country>/ (each read from that country authority or INCB filing) plus INCB travellers guidance"
   ],
-  "date": "2026-11-16"
+  "date": "2026-12-25"
  },
  "airline/sas/medication": {
   "official": [
@@ -902,7 +902,7 @@
  },
  "airline/transavia/medication": {
   "official": [
-   "read: Transavia: Bringing medication on board"
+   "read 2026-12-25 in browser pane: Transavia help pages medicines-on-board, hypodermic-needles, refrigerated-medication, liquid-medication (hand luggage 40x30x20, English prescription, 100 ml rule not applicable, crew may not inject, no refrigeration); all matched"
   ],
   "reliable": [
    "regulator/airport/health body of the airline home regime (see air_med_fill.js REG) and Diabetes UK, CDC Yellow Book: read 2026-10-20"
@@ -910,11 +910,11 @@
   "other": [
    "none needed: the destination country sets the medicine rules, not the airline; covered by our per-country pages /medication/into/<country>/ (each read from that country authority or INCB filing) plus INCB travellers guidance"
   ],
-  "date": "2026-11-16"
+  "date": "2026-12-25"
  },
  "airline/turkish-airlines/medication": {
   "official": [
-   "read: Turkish Airlines: Valuables; Turkish Airlines: Special assistance services for passengers"
+   "read 2026-12-25 in browser pane: Turkish Airlines Valuables page still says medicines in hand baggage and liquid medicine under 100 ml; special-assistance page (en-es, en-int, en-jp) no longer contains the diabetes-report, prescription or epinephrine lines, so those cards were changed to not published"
   ],
   "reliable": [
    "read: Diabetes UK: Travelling with diabetes"
@@ -922,7 +922,7 @@
   "other": [
    "none needed: the destination country sets the medicine rules, not the airline; covered by our per-country pages /medication/into/<country>/ (each read from that country authority or INCB filing) plus INCB travellers guidance"
   ],
-  "date": "2026-11-16"
+  "date": "2026-12-25"
  },
  "airline/united/medication": {
   "official": [
