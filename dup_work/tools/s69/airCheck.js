@@ -1,5 +1,5 @@
 const fs=require('fs'),crypto=require('crypto');
-const air=require('./.tmp_air.json');
+const air=JSON.parse(require('fs').readFileSync('.tmp_air.json','utf8'));
 const idx={};fs.readFileSync('.tmp_src/air/index.txt','utf8').split('\n').filter(Boolean).forEach(l=>{const p=l.split(' ');idx[p[4]]={h:p[0],code:p[1],src:p[2],len:+p[3]}});
 const txt=u=>{const i=idx[u];if(!i)return '';try{return fs.readFileSync('.tmp_src/air/'+i.h+'.txt','utf8').toLowerCase()}catch(e){return ''}};
 const norm=s=>s.toLowerCase().replace(/&#39;|’/g,"'").replace(/\s+/g,' ');
