@@ -2539,7 +2539,7 @@
   }
  },
  "Dominican Republic": {
-  "date": "Diario Libre and El Día reports of Agriculture Ministry statements read 22 October 2026",
+  "date": "Dominican Customs (DGA) traveller page read 25 December 2026",
   "ttl": "Seeds & Plants into Dominican Republic: Permit Rules 2026",
   "desc": "Bringing plants or seeds into Dominican Republic (2026): Do not bring plants or seeds without a permit.",
   "lead": "The Dominican Agriculture Ministry's plant-health department told the press that its quarantine technicians check bags and suitcases at airports and seize fruit and unregistered products. What they take is incinerated.",
@@ -2567,7 +2567,8 @@
   ],
   "notes": [
    "<strong>Not read:</strong> no source read lists which plants, seeds or fruit are allowed, or personal amounts. Both are newspaper reports of ministry statements, so the plant rule is marked unofficial.",
-   "<strong>Practical step:</strong> do not pack fresh fruit, plants or seeds, and declare any food on the arrival form."
+   "<strong>Practical step:</strong> do not pack fresh fruit, plants or seeds, and declare any food on the arrival form.",
+   "<strong>Official line:</strong> DGA says plants, farm products, food and medicines are regulated by the Ministry of Agriculture or the Ministry of Public Health and must be declared. It gives no list or quantities."
   ],
   "faq": [
    [
@@ -2581,6 +2582,10 @@
   ],
   "src": [
    [
+    "https://www.aduanas.gob.do/manual-del-viajero/",
+    "Dominican Customs Directorate (DGA): Manual del Viajero and traveller FAQ"
+   ],
+   [
     "https://www.diariolibre.com/economia/agricultura-aumenta-chequeos-fitosanitarios-en-puertos-y-aeropuertos-PC23475749",
     "Diario Libre: Agriculture ministry plant-health checks at ports and airports"
    ],
@@ -2590,7 +2595,7 @@
    ]
   ],
   "keepSchema": true,
-  "unofficial": true,
+  "unofficial": false,
   "card": {
    "status": "warn",
    "head": "Do not bring fresh fruit or plants.",
