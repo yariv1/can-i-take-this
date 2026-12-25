@@ -1529,7 +1529,8 @@
    "read 2026-12-25 via Wayback copy of customs.gov.kw home page: no traveller food rules on it; WebSearch found no official Kuwait food page",
    "WebSearch 2026-12-25 for customs traveller rules: no official page found",
    "tried 2026-12-25: Wayback of customs.gov.kw procedure guide is a script shell; unified guide PDF is for ports of entry cargo",
-   "WebSearch in Arabic 2026-12-25: no official Kuwait traveller food list; only Al-Rai/Gulf News reports of a customs ban on fresh food from Lebanon, Iraq, Syria (cholera), not a general rule"
+   "WebSearch in Arabic 2026-12-25: no official Kuwait traveller food list; only Al-Rai/Gulf News reports of a customs ban on fresh food from Lebanon, Iraq, Syria (cholera), not a general rule",
+   "read 2026-12-25: Kuwait Law 19/2009 (GCC Agricultural Quarantine Law, FAOLEX PDF, Arabic) art. 24: traveller-accompanied plant products not for planting may be exempt from phytosanitary certificate, must be inspected; no meat/pork rule found"
   ],
   "reliable": [
    "tried: FCDO Kuwait entry page has no food line"
@@ -1556,7 +1557,8 @@
   "official": [
    "read 2026-12-25 via Wayback copy (2025-10-09) of customs.gov.om traveller-services: official guide covers cash declaration 6000 OMR, allowances, GCC smuggling articles; it has no food, pork or plant line, so it cannot answer the cards",
    "WebSearch 2026-12-25 for Ministry of Agriculture traveller baggage rules: only commercial import rules (plant quarantine law, meat permit); no personal-baggage list",
-   "WebSearch in Arabic 2026-12-25: customs.gov.om traveller guide read earlier (no food line); no ministry traveller food list"
+   "WebSearch in Arabic 2026-12-25: customs.gov.om traveller guide read earlier (no food line); no ministry traveller food list",
+   "tried 2026-12-25: Royal Decree 47/2004 plant quarantine law (decree.om page has metadata only; GCC model text copy at julius-kuehn.de is an HTML wrapper); passenger article not read"
   ],
   "reliable": [
    "tried: IATA Travel Centre silent; FCDO has no food line"

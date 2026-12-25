@@ -8669,8 +8669,12 @@
  },
  "Kuwait": {
   "checked": "25 December 2026",
-  "answer": "Kuwait's customs administration home page has no food rule and its procedures guide covers cargo, so this one rests on EntryBrief's Kuwait guide (last reviewed 1 October 2026), which carries a note that it is for guidance only. It says fresh fruit, vegetables, meat, dairy and homemade food are generally prohibited or heavily restricted, pork and pork-derived products are prohibited, and sealed commercial food in small personal amounts is usually fine.",
+  "answer": "Kuwait's customs administration home page has no food rule and its procedures guide covers cargo, and Kuwait's Agricultural Quarantine Law 19/2009 (Arabic, read 25 December 2026) says plants and plant products accompanying a traveller and not meant for planting may be exempted from the phytosanitary certificate but must be inspected. For the rest this page rests on EntryBrief's Kuwait guide (last reviewed 1 October 2026), which carries a note that it is for guidance only. It says fresh fruit, vegetables, meat, dairy and homemade food are generally prohibited or heavily restricted, pork and pork-derived products are prohibited, and sealed commercial food in small personal amounts is usually fine.",
   "sources": [
+   [
+    "https://faolex.fao.org/docs/pdf/kuw162600.pdf",
+    "Kuwait Law 19/2009, Agricultural Quarantine Law of the GCC states, article 24 (Arabic, via FAOLEX)"
+   ],
    [
     "https://entrybrief.com/customs/kuwait/",
     "EntryBrief — Kuwait customs guide (last reviewed 1 October 2026; not an official page)"
@@ -8726,6 +8730,14 @@
       "lines": [
        "Generally prohibited or heavily restricted, and must be declared.",
        "The guide gives pest and disease protection as the reason."
+      ]
+     },
+     {
+      "when": "Plant products carried by a traveller, not for planting",
+      "status": "warn",
+      "tag": "Inspection",
+      "lines": [
+       "Law 19/2009, article 24, allows an exemption from the phytosanitary certificate for plants and plant products that accompany a traveller and are not for planting or propagation, but they must be inspected."
       ]
      }
     ]
