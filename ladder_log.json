@@ -1541,9 +1541,8 @@
  },
  "food/lebanon": {
   "official": [
-   "read 2026-12-25 via curl customs.gov.lb home page: no traveller food rules on it",
-   "WebSearch 2026-12-25 for Ministry of Agriculture traveller rules: only commercial import and plant-health law; no personal-baggage list",
-   "WebSearch in Arabic 2026-12-25: no customs or ministry traveller food list; only plant quarantine law text and news"
+   "read 2026-12-25: Lebanese Customs traveller guide (customs.gov.lb Page.aspx?Item_Id=6, Arabic, curl): arrivals allowances, cash USD 15,000, banned arms/drugs/antiquities; no food rule; restrictions table is HS-code based and for ministry controls",
+   "WebSearch in Arabic and English 2026-12-25: no ministry traveller food list"
   ],
   "reliable": [
    "tried: FCDO Lebanon page has no food line"
@@ -18935,11 +18934,15 @@
  },
  "country/malaysia/cash": {
   "official": [
-   "read 2026-11-28: card and page text aligned",
-   "tried 2026-12-25: bnm.gov.my 403 by curl, Wayback copy is a script shell with no cross-border cash text; customs.gov.my not reachable",
-   "tried 2026-12-25: bnm.gov.my Cloudflare 403 in pane and curl (not bypassed), Wayback not archived; card figure USD 10,000 matches BNM notice quoted in search result and FCDO read 2026-11-16"
+   "read 2026-12-25: Civil Aviation Authority of Malaysia advisory 18/2022 quoting Royal Malaysian Customs (Wayback copy): USD 10,000, Customs Form No. 7, Customs Act s.103, Regulations 2019 reg.55; bnm.gov.my Cloudflare 403 not bypassed"
   ],
-  "date": "2026-11-28"
+  "reliable": [
+   "read 2026-11-16: UK FCDO page (ringgit approval, penalty; labelled unofficial on card)"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
  },
  "country/slovakia/alcohol": {
   "official": [
