@@ -17639,12 +17639,11 @@
  },
  "country/slovenia/plants-seeds": {
   "official": [
-   "read 2026-11-22: gov.si personal consignments page (list of plants, certificate + inspection); page under construction",
-   "read 2026-11-24: Financial Administration of Slovenia (FURS) Import of plants and plant products page (fu.gov.si) via curl"
+   "read 2026-12-25: FURS import of plants and plant products page (curl, live): small quantities from European countries need no inspection: fruit and raw vegetables 5 kg, seeds in original packaging 0.5 kg, bulbs 5 kg, one bouquet, one rootless Christmas tree, 3 pot plants, 10 balcony plants; plus the gov.si personal consignments page read 2026-11-22; card agrees and now links the FURS page"
   ],
   "reliable": [],
   "other": [],
-  "date": "2026-11-24"
+  "date": "2026-12-25"
  },
  "country/romania/plants-seeds": {
   "official": [
@@ -24556,7 +24555,7 @@
  },
  "pets/spain": {
   "official": [
-   "read 2026-12-25: MAPA travelling with pets page in the pane (live): dogs, cats and ferrets must enter through a Traveller Entry Point (PEV); the certificate-model details further down the page were not re-read"
+   "read 2026-12-25: MAPA travelling with pets page (curl text + pane, live): entry only through a PEV, declare to the Guardia Civil Resguardo Fiscal or customs who read the chip, certificate model valid from 22 April 2026, microchip or pre-3 July 2011 tattoo, rabies vaccine, countries in Annex I of Regulation 2026/636 treated as EU, five animals and owner within five days; card agrees"
   ],
   "reliable": [
    "none needed: step 1 answered the question"
