@@ -2048,10 +2048,10 @@
   }
  },
  "Egypt": {
-  "date": "Cairo International Airport customs page read 21 October 2026",
+  "date": "Egyptian Customs traveller page and Cairo Airport page read 25 December 2026",
   "ttl": "Can You Bring Seeds & Plants into Egypt? Permit Rules (2026)",
   "desc": "Bringing plants or seeds into Egypt (2026): Do not bring plants or seeds without a permit.",
-  "lead": "Egypt’s own plant-health rule for a traveller’s bag could not be read. Cairo International Airport’s customs page for arriving passengers says it is prohibited to bring any seeds or agricultural seedlings, to prevent pests being brought in, and that the quarantine office deals with them.",
+  "lead": "Egyptian Customs' traveller page lists agricultural seeds as restricted goods that need clearance from the Ministry of Agriculture. Cairo International Airport's customs page says it is prohibited to bring any seeds or agricultural seedlings, to prevent pests being brought in, and that the quarantine office deals with them.",
   "rows": [
    [
     "Seeds",
@@ -2085,12 +2085,16 @@
   ],
   "src": [
    [
+    "https://customs.gov.eg/Legislations/TravelAndTourism?travelAndTourismId=1",
+    "Egyptian Customs Authority: Travel and tourism, passengers (Arabic)"
+   ],
+   [
     "https://www.cairo-airport.com/en-us/Services/Passenger-Guide/Customs-Regulations",
     "Cairo International Airport — Customs regulations for passengers arriving in Egypt"
    ]
   ],
   "keepSchema": true,
-  "unofficial": true,
+  "unofficial": false,
   "card": {
    "status": "stop",
    "head": "No seeds or agricultural seedlings.",
@@ -2275,7 +2279,7 @@
    ]
   ],
   "keepSchema": true,
-  "unofficial": true,
+  "unofficial": false,
   "card": {
    "status": "stop",
    "head": "Do not bring fresh produce, soil or plants.",
@@ -2474,10 +2478,10 @@
   }
  },
  "Kuwait": {
-  "date": "GCC Plant Quarantine Law (1424H / 2003) read 22 October 2026",
+  "date": "Law 19/2009 article 24 read 25 December 2026",
   "ttl": "Can You Bring Seeds & Plants into Kuwait? Permit Rules (2026)",
   "desc": "Bringing plants or seeds into Kuwait (2026): Do not bring plants or seeds without a permit.",
-  "lead": "Kuwait is a GCC member, and the Gulf Cooperation Council's common plant quarantine law has a rule for travellers. Plants carried by travellers can be exempt from a phytosanitary certificate unless they are for planting, but they are always subject to inspection, and failing to declare them is an offence.",
+  "lead": "Article 24 of Law 19/2009 (the GCC Agricultural Quarantine Law applied in Kuwait) says plant products that accompany a traveller and are not meant for planting may be exempted from the phytosanitary certificate but must be inspected. Anything meant for planting is not covered by the exemption. Kuwait gives no further traveller steps.",
   "rows": [
    [
     "Item",
@@ -2524,12 +2528,16 @@
   ],
   "src": [
    [
+    "https://faolex.fao.org/docs/pdf/kuw162600.pdf",
+    "Kuwait Law 19/2009 (GCC Agricultural Quarantine Law), article 24 (Arabic, FAO FAOLEX copy)"
+   ],
+   [
     "https://www.gcc-sg.org/en/MediaCenter/DigitalLibrary/Documents/1274263266.pdf",
     "GCC Secretariat: Plant Quarantine Law for the Cooperation Council for the Arab States of the Gulf (2003)"
    ]
   ],
   "keepSchema": true,
-  "unofficial": true,
+  "unofficial": false,
   "card": {
    "status": "warn",
    "head": "Declare plants; no planting material.",

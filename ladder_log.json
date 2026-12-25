@@ -1293,6 +1293,7 @@
  },
  "food/china": {
   "official": [
+   "read 2026-12-25: GACC Announcement 43/2025 (gov.cn PDF): declare animals, plants, products and infection-risk articles in writing",
    "tried 2026-11-09 (session 43-45): official customs/agriculture portal of china blocked, silent or no traveller food rule",
    "read 28 November 2026: carry-in ban list (beijing.gov.cn Word file; english.shanghai.gov.cn English text)"
   ],
@@ -1349,6 +1350,7 @@
  },
  "food/fiji": {
   "official": [
+   "read 2026-12-25: baf.com.fj what needs to be declared and personal travellers pages: declare all food, plant, animal products; allowed personal-use list; 10 kg limit for AU/NZ animal products; permits otherwise",
    "tried 2026-11-09 (session 43-45): official customs/agriculture portal of fiji blocked, silent or no traveller food rule"
   ],
   "reliable": [
@@ -1391,6 +1393,7 @@
  },
  "food/malaysia": {
   "official": [
+   "read 2026-12-25: klia2.com.my quarantine regulations (operator page): import permit and phytosanitary certificate for plant produce, declare to inspectors; MAQIS site not opened",
    "tried 2026-11-09 (session 43-45): official customs/agriculture portal of malaysia blocked, silent or no traveller food rule"
   ],
   "reliable": [
@@ -1404,6 +1407,7 @@
  },
  "food/maldives": {
   "official": [
+   "read 2026-12-25: customs.gov.mv tourist guide PDF: pork approval, animal health certificate, plant certificate; no other food rule",
    "tried 2026-11-09 (session 43-45): official customs/agriculture portal of maldives blocked, silent or no traveller food rule",
    "read 28 November 2026: https://www.customs.gov.mv/d/tourist.pdf"
   ],
@@ -1433,6 +1437,7 @@
  },
  "food/nepal": {
   "official": [
+   "read 2026-12-25: CAAN AIP GEN 1.3 (April 2024): foodstuffs NPR 5,000, fresh fruit NPR 2,000; Plant Protection Act 2007 permit",
    "tried 2026-11-09 (session 43-45): official customs/agriculture portal of nepal blocked, silent or no traveller food rule",
    "tried 2026-11-24: Nepal Customs Rules 2065 (faolex PDF, read: no food rule), Baggage Rules PDF (motac.gov.my): connection failed, lawcommission.gov.np 404; PQPMC plant quarantine pages not returned by search",
    "read 2026-11-26: Nepal: Plant Protection Act 2064 (2007), Nepal Gazette text (hosted by ADB), https://lpr.adb.org/sites/default/files/resource/%5Bnid%5D/nep100397.pdf"
@@ -1476,6 +1481,7 @@
  },
  "food/seychelles": {
   "official": [
+   "read 2026-12-25: src.gov.sc Customs Instructions for Passengers PDF: allowances only (alcohol, tobacco, goods value); no food or plant rule; restricted/prohibited goods go through red channel",
    "tried 2026-11-09 (session 43-45): official customs/agriculture portal of seychelles blocked, silent or no traveller food rule"
   ],
   "reliable": [
@@ -1840,10 +1846,12 @@
  },
  "country/romania/alcohol": {
   "official": [
+   "read 2026-12-25: EU Your Europe alcohol and tobacco allowances for entry from non-EU country (europa.eu): 4 L wine, 16 L beer, 1 L spirits or 2 L fortified/sparkling",
    "tried 2026-11-16: official customs page for Romania: HTTP 403 or connection refused, not read",
    "read 2026-11-27: Law 61/1991 (Wayback copy of legislatie.just.ro), https://legislatie.just.ro/Public/DetaliiDocument/1534"
   ],
   "reliable": [
+   "read: TAROM customs page and Travel Doc (labelled unofficial)",
    "read: Travel Doc customs information page for Romania (infopages.traveldoc.aero)",
    "read 2026-12-25: source text fetched from tarom.ro (live), legislatie.just.ro (archived copy); every figure on the page (4, 16, 1, 2) was found in that text"
   ],
@@ -20545,7 +20553,9 @@
   "date": "2026-12-25"
  },
  "country/panama/cash": {
-  "official": [],
+  "official": [
+   "read 2026-12-25: Panama Tourism Authority travel requirements page: declare over US$10,000, online affidavit; ana.gob.pa not archived"
+  ],
   "reliable": [
    "read 2026-12-25: Spanish foreign ministry Panama recommendations (curl, live) says declaration needed above USD 10,000, agreeing with the Tourism Panama card (page 403 from this network; read earlier in the pane per the card)"
   ],
@@ -20985,8 +20995,11 @@
   "date": "2026-12-25"
  },
  "country/egypt/plants-seeds": {
-  "official": [],
+  "official": [
+   "read 2026-12-25: customs.gov.eg traveller page: agricultural seeds restricted, Ministry of Agriculture clearance"
+  ],
   "reliable": [
+   "read: Cairo Airport passenger guide (seeds and seedlings prohibited)",
    "read 2026-12-25: source text fetched from cairo-airport.com (live); every figure on the page (no numeric limits) was found in that text"
   ],
   "other": [
@@ -21027,7 +21040,9 @@
   "date": "2026-12-25"
  },
  "country/ethiopia/plants-seeds": {
-  "official": [],
+  "official": [
+   "read 2026-12-25: Plant Quarantine Council of Ministers Regulation 4/1992 (FAOLEX copy of the official text): permit and phytosanitary certificate, Schedule I/II"
+  ],
   "reliable": [
    "read 2026-12-25: source text fetched from faolex.fao.org (live); every figure on the page (no numeric limits) was found in that text"
   ],
@@ -21453,7 +21468,9 @@
   "date": "2026-12-25"
  },
  "country/kuwait/plants-seeds": {
-  "official": [],
+  "official": [
+   "read 2026-12-25: Law 19/2009 article 24 via FAOLEX (traveller plant products exempt from certificate but inspected)"
+  ],
   "reliable": [
    "read 2026-12-25: source text fetched from gcc-sg.org (live); every figure on the page (no numeric limits) was found in that text"
   ],
@@ -22251,8 +22268,11 @@
   "date": "2026-12-25"
  },
  "country/vietnam/cash": {
-  "official": [],
+  "official": [
+   "read 2026-12-25: Viet Nam National Authority of Tourism customs page: declare USD 5,000 / VND 15m cash, VND 300m instruments; customs.gov.vn unreachable"
+  ],
   "reliable": [
+   "read 2023: Vietnam Law Magazine article on cash",
    "read 2026-12-25: source text fetched from vietnamlawmagazine.vn (live); every figure on the page (no numeric limits) was found in that text"
   ],
   "other": [
