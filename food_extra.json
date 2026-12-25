@@ -8867,54 +8867,63 @@
   "unofficial": true
  },
  "Panama": {
-  "checked": "14 November 2026",
-  "answer": "Panama's own customs and agriculture pages gave no traveller food list, so this page uses EntryBrief's Panama guide (reviewed 1 October 2026), which calls undeclared agricultural products Panama's biggest customs risk. It says fresh fruit, vegetables and plants are prohibited, and so are meat and dairy from countries with animal diseases. Packaged non-perishable snacks are usually allowed if declared. The guide does not mention pork.",
+  "checked": "25 December 2026",
+  "answer": "Panama's food safety authority (AUPSA), in Resolution AUPSA-DINAN-055-2016 published in the Gaceta Oficial of 21 July 2016, says only the foods in its annex may come in for personal use, up to 5 kg per person or 10 kg per family, declared on the traveller's sworn declaration form. The annex lists sealed, labelled factory-made food: cooked, cured or frozen meat products, pasteurised dairy and cheeses, pet food, and industrially processed plant foods such as canned goods, dried roasted nuts, chocolate and biscuits. Homemade food is not allowed. Anything not listed is seized and destroyed. We did not confirm that this 2016 text is still the current version. The unofficial EntryBrief guide (reviewed 1 October 2026) adds that fresh fruit, vegetables and plants are prohibited and plants and seeds need a phytosanitary certificate. It does not mention pork, honey or eggs.",
   "sources": [
    [
+    "https://faolex.fao.org/docs/pdf/pan164363.pdf",
+    "AUPSA Resolution DINAN-055-2016, Gaceta Oficial 28079 (21 July 2016), personal-use food rules, via FAOLEX"
+   ],
+   [
     "https://entrybrief.com/customs/panama/",
-    "EntryBrief — Panama customs guide (last reviewed 1 October 2026; not an official page)"
+    "Unofficial: EntryBrief — Panama customs guide (last reviewed 1 October 2026; not an official page)"
    ]
   ],
   "faq": [
    [
     "Can I bring an apple or a sandwich into Panama?",
-    "The guide warns that even a single apple or sandwich can mean a fine and confiscation, because fresh food is prohibited."
+    "Fresh produce is not in the AUPSA annex of allowed personal-use food, and anything not listed is seized and destroyed. The unofficial guide also says fresh food is prohibited."
    ],
    [
-    "Which meat and dairy are banned?",
-    "Meat and dairy from countries with animal diseases, per the guide."
+    "How much food can I bring?",
+    "Up to 5 kg per person or 10 kg per family, 3 kg per person of supplements and vitamins, declared on the sworn traveller declaration form."
    ],
    [
     "Are chips and chocolate fine?",
-    "Packaged, non-perishable snacks such as chocolate and chips are usually allowed, but you must declare them."
+    "Industrially processed, sealed and labelled foods such as chocolate, biscuits, roasted nuts and canned goods are on the annex. Homemade food is not allowed."
+   ],
+   [
+    "Can I bring meat or cheese?",
+    "Only sealed factory products listed in the annex: cooked, cured, smoked, dried, salted or frozen meat, and cheeses made from pasteurised milk. The resolution does not name countries."
    ],
    [
     "Do plants and seeds need anything?",
-    "Plants and seeds need a phytosanitary certificate according to the guide."
+    "They are not in the annex; the unofficial guide says a phytosanitary certificate is required."
    ]
   ],
   "topics": [
    {
     "id": "fresh",
     "label": "Meat, dairy, eggs & produce",
-    "status": "stop",
-    "verdict": "Not allowed",
-    "head": "Fresh food is prohibited, and so is meat and dairy from diseased areas.",
+    "status": "warn",
+    "verdict": "Sealed only",
+    "head": "Only sealed factory-made meat and dairy in the annex may come in; fresh produce is not listed.",
     "scen": [
+     {
+      "when": "Cooked, cured, frozen meat and pasteurised dairy in original sealed packs",
+      "status": "warn",
+      "tag": "Declare it",
+      "lines": [
+       "The annex lists cooked, cured, salted, smoked, dried or frozen meat, industrial cooked sausages and hams, pasteurised dairy and industrial cheeses, in sealed original factory packs.",
+       "Homemade food is not allowed. Declare it on the sworn traveller declaration form."
+      ]
+     },
      {
       "when": "Fresh fruit, vegetables and plants",
       "status": "stop",
       "tag": "Not allowed",
       "lines": [
-       "On the prohibited list."
-      ]
-     },
-     {
-      "when": "Meat and dairy from countries with animal diseases",
-      "status": "stop",
-      "tag": "Not allowed",
-      "lines": [
-       "Prohibited. The guide does not say which countries."
+       "Not in the annex, and anything not listed is seized and destroyed. The unofficial EntryBrief guide also lists fresh fruit, vegetables and plants as prohibited."
       ]
      }
     ]
@@ -8923,16 +8932,15 @@
     "id": "packaged",
     "label": "Packaged food",
     "status": "warn",
-    "verdict": "Declare it",
-    "head": "Non-perishable packaged snacks are usually allowed, if declared.",
+    "verdict": "Up to 5 kg",
+    "head": "Up to 5 kg per person or 10 kg per family of listed, sealed food, declared.",
     "scen": [
      {
-      "when": "Chocolate, chips and similar snacks",
+      "when": "Chocolate, biscuits, roasted nuts, canned goods and similar",
       "status": "warn",
       "tag": "Declare it",
       "lines": [
-       "Usually allowed, but you must declare them.",
-       "All food, plants, seeds and animal products must be declared."
+       "Industrially processed, sealed and labelled plant foods are on the annex, up to 5 kg per person (10 kg per family; supplements and vitamins 3 kg per person)."
       ]
      }
     ]
@@ -8942,15 +8950,14 @@
     "label": "Plants & seeds",
     "status": "warn",
     "verdict": "Certificate",
-    "head": "Plants and seeds need a phytosanitary certificate.",
+    "head": "Plants and seeds are not in the annex.",
     "scen": [
      {
       "when": "Plants and seeds",
       "status": "warn",
       "tag": "Certificate",
       "lines": [
-       "A phytosanitary certificate is required.",
-       "Soil is not mentioned in the guide."
+       "Not listed in the AUPSA annex. The unofficial EntryBrief guide says a phytosanitary certificate is required."
       ]
      }
     ]
@@ -8960,21 +8967,19 @@
     "label": "Not covered",
     "status": "warn",
     "verdict": "Ask first",
-    "head": "The guide never mentions pork, honey or eggs.",
+    "head": "The resolution does not name pork, honey or eggs; it is dated 2016.",
     "scen": [
      {
       "when": "What we could not confirm",
       "status": "warn",
       "tag": "Ask first",
       "lines": [
-       "No rule on pork, honey or eggs, and it advises confirming with Panama's customs authority (ANA).",
-       "The guide is for guidance only."
+       "The 2016 resolution is the text we read; we did not confirm it is still current, and neither source mentions pork, honey or eggs. Ask AUPSA or ANA before you travel."
       ]
      }
     ]
    }
-  ],
-  "unofficial": true
+  ]
  },
  "Denmark": {
   "checked": "14 November 2026",

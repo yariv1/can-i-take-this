@@ -1513,7 +1513,8 @@
  },
  "food/egypt": {
   "official": [
-   "read 2026-12-25 via curl customs.gov.eg home page: no traveller food rules on it"
+   "read 2026-12-25 via curl customs.gov.eg home page: no traveller food rules on it",
+   "WebSearch 2026-12-25 for plant quarantine traveller rules: only commercial rules and a Qatari embassy travel page; no official personal-baggage list"
   ],
   "reliable": [
    "tried: FCDO Egypt page has no food line"
@@ -1525,7 +1526,8 @@
  },
  "food/kuwait": {
   "official": [
-   "read 2026-12-25 via Wayback copy of customs.gov.kw home page: no traveller food rules on it; WebSearch found no official Kuwait food page"
+   "read 2026-12-25 via Wayback copy of customs.gov.kw home page: no traveller food rules on it; WebSearch found no official Kuwait food page",
+   "WebSearch 2026-12-25 for customs traveller rules: no official page found"
   ],
   "reliable": [
    "tried: FCDO Kuwait entry page has no food line"
@@ -1537,7 +1539,8 @@
  },
  "food/lebanon": {
   "official": [
-   "read 2026-12-25 via curl customs.gov.lb home page: no traveller food rules on it"
+   "read 2026-12-25 via curl customs.gov.lb home page: no traveller food rules on it",
+   "WebSearch 2026-12-25 for Ministry of Agriculture traveller rules: only commercial import and plant-health law; no personal-baggage list"
   ],
   "reliable": [
    "tried: FCDO Lebanon page has no food line"
@@ -1549,7 +1552,8 @@
  },
  "food/oman": {
   "official": [
-   "read 2026-12-25 via Wayback copy (2025-10-09) of customs.gov.om traveller-services: official guide covers cash declaration 6000 OMR, allowances, GCC smuggling articles; it has no food, pork or plant line, so it cannot answer the cards"
+   "read 2026-12-25 via Wayback copy (2025-10-09) of customs.gov.om traveller-services: official guide covers cash declaration 6000 OMR, allowances, GCC smuggling articles; it has no food, pork or plant line, so it cannot answer the cards",
+   "WebSearch 2026-12-25 for Ministry of Agriculture traveller baggage rules: only commercial import rules (plant quarantine law, meat permit); no personal-baggage list"
   ],
   "reliable": [
    "tried: IATA Travel Centre silent; FCDO has no food line"
@@ -1561,19 +1565,20 @@
  },
  "food/panama": {
   "official": [
-   "tried 2026-12-25: ana.gob.pa returns an empty page, MIDA site has no traveller list in search; WebSearch only returned MIDA seizure news at Tocumen (dogs, incinerator), which confirms inspection but gives no list"
+   "read 2026-12-25: AUPSA Resolution DINAN-055-2016 (Gaceta Oficial 28079, 21 July 2016, via FAOLEX PDF): personal-use food only if in the annex, 5 kg/person, 10 kg/family, sworn declaration, homemade banned, unlisted seized; currency of the 2016 text not confirmed; ana.gob.pa empty"
   ],
   "reliable": [
    "tried: IATA/FCDO silent"
   ],
   "other": [
-   "read 2026-12-25: EntryBrief Panama page (named unofficial)"
+   "read 2026-12-25: EntryBrief Panama page (named unofficial) kept for fresh produce and plants, labelled"
   ],
   "date": "2026-12-25"
  },
  "food/jordan": {
   "official": [
-   "read 2026-12-25 via Wayback copy of customs.gov.jo home page: no traveller food rules on it; WebSearch found no customs.gov.jo food page"
+   "read 2026-12-25 via Wayback copy of customs.gov.jo home page: no traveller food rules on it; WebSearch found no customs.gov.jo food page",
+   "WebSearch 2026-12-25 for customs/agriculture traveller rules: no official page found"
   ],
   "reliable": [
    "tried: FCDO Jordan entry page has no food line"
@@ -17608,7 +17613,8 @@
  "country/romania/vaping": {
   "official": [
    "read 2026-12-25: Law 201/2016 text on legeaz.net (curl, live, private copy): refill bottle max 10 ml, cartridge or tank max 2 ml, nicotine max 20 mg/ml; customs.ro traveller rule is behind a Cloudflare 403 and was not bypassed, so the card keeps its 'ask Romanian customs' wording and the global rule",
-   "tried 2026-12-25: customs.ro 403 by curl and Wayback; anaf.ro English home page read, no traveller vaping rule on it"
+   "tried 2026-12-25: customs.ro 403 by curl and Wayback; anaf.ro English home page read, no traveller vaping rule on it",
+   "WebSearch 2026-12-25 for customs.ro/anaf.ro traveller e-cigarette rule: no official page returned"
   ],
   "reliable": [
    "none needed: step 1 answered the question"
@@ -18340,7 +18346,8 @@
  "country/italy/plants-seeds": {
   "official": [
    "read 2026-12-25: source text fetched from adm.gov.it (live), food.ec.europa.eu (live), europa.eu (live), food.ec.europa.eu (archived copy), efsa.europa.eu (live); every figure on the page (50, 5, 30, 2) was found in that text",
-   "tried 2026-12-25: lexbrowser.provincia.bz.it (Bolzano law 6/2010) shows a service-unavailable notice in the pane; ADM traveller card re-read (5 kg fresh, 2 kg dried); the 50/5/30 euro Bolzano fines rest on the Astrid copy read 2026-11-27, named unofficial on the card"
+   "tried 2026-12-25: lexbrowser.provincia.bz.it (Bolzano law 6/2010) shows a service-unavailable notice in the pane; ADM traveller card re-read (5 kg fresh, 2 kg dried); the 50/5/30 euro Bolzano fines rest on the Astrid copy read 2026-11-27, named unofficial on the card",
+   "tried 2026-12-25: Wayback copies of lexbrowser.provinz.bz.it Law 6/2010 section pages are script shells without article text (Annex C readable, no fines); Astrid copy remains the source, named unofficial on card"
   ],
   "reliable": [
    "read 2026-11-27: Bolzano Provincial Law 6/2010 copy, https://www.astrid-online.it/static/upload/Prov/ProvBolzano-L.pr-12_05_10n6.pdf"
