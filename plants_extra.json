@@ -1874,52 +1874,60 @@
   }
  },
  "Saudi Arabia": {
-  "date": "UK government travel advice read 21 October 2026",
+  "date": "ZATCA prohibited goods page (updated 29 May 2025) read 25 December 2026",
   "ttl": "Seeds & Plants into Saudi Arabia: Permit Rules 2026",
   "desc": "Bringing plants or seeds into Saudi Arabia (2026): Do not bring plants or seeds without a permit.",
-  "lead": "Saudi Arabia’s own plant-health rule for a traveller’s bag could not be read. The UK government’s travel advice for Saudi Arabia lists agricultural seeds among the items you may need special approval to bring in, and says you must declare anything that may be prohibited or subject to tax or duty.",
+  "lead": "Saudi customs (ZATCA) lists the goods passengers may not carry in. Among plant items it names only guru fruits, and nutmeg fruit and its powder. It does not list fresh fruit, vegetables, seeds or live plants as prohibited, and its luggage page excludes anything on its prohibited or restricted lists from the personal-luggage exemption (value up to 3,000 SAR).",
   "rows": [
    [
+    "Guru fruits",
+    "Prohibited for passengers"
+   ],
+   [
+    "Nutmeg fruit and its powder",
+    "Prohibited for passengers"
+   ],
+   [
+    "Fresh fruit, vegetables, seeds, live plants",
+    "Not on the ZATCA prohibited list; ZATCA gives no separate rule"
+   ],
+   [
     "Agricultural seeds",
-    "You may need special approval to bring them in"
-   ],
-   [
-    "Live animals",
-    "Also listed as needing special approval"
-   ],
-   [
-    "Anything that may be prohibited or taxed",
-    "Must be declared; the advice says items may be examined"
+    "The UK government advice (unofficial) says you may need special approval"
    ]
   ],
   "notes": [
-   "<strong>Not read:</strong> the advice says nothing about live plants, cuttings or fresh fruit, so we do not state a rule for them. Ask the Ministry of Environment, Water and Agriculture before you pack plant material."
+   "<strong>Not read:</strong> ZATCA gives no steps for seeds or live plants. Ask the Ministry of Environment, Water and Agriculture before you pack plant material."
   ],
   "faq": [
    [
-    "Can I bring seeds into Saudi Arabia?",
-    "The UK government’s advice says you may need special approval to bring agricultural seeds into Saudi Arabia."
+    "Can I bring nutmeg into Saudi Arabia?",
+    "No. ZATCA lists nutmeg fruit and its powder among the items passengers may not carry in."
    ],
    [
-    "Do I declare plants at Saudi customs?",
-    "The advice says you must declare anything that may be prohibited or subject to tax or duty."
+    "Can I bring seeds into Saudi Arabia?",
+    "ZATCA gives no seed rule. The UK government advice, an unofficial source, says agricultural seeds may need special approval."
    ]
   ],
   "src": [
    [
+    "https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/customs_individual/Prohibited-goods.aspx",
+    "ZATCA — Restricted or prohibited goods (items carried by passengers)"
+   ],
+   [
     "https://www.gov.uk/foreign-travel-advice/saudi-arabia/entry-requirements",
-    "UK government (FCDO) — Saudi Arabia travel advice: entry requirements and customs rules"
+    "Unofficial: UK government (FCDO) — Saudi Arabia travel advice"
    ]
   ],
   "keepSchema": true,
-  "unofficial": true,
+  "unofficial": false,
   "card": {
    "status": "warn",
-   "head": "Seeds may need special approval.",
+   "head": "Nutmeg and guru fruits are banned.",
    "lines": [
-    "The UK government’s travel advice lists agricultural seeds among the items that may need special approval in Saudi Arabia.",
-    "Declare anything that may be prohibited or taxed.",
-    "The advice says nothing about live plants or fresh fruit."
+    "ZATCA lists guru fruits and nutmeg fruit and powder as prohibited for passengers.",
+    "It gives no separate rule for seeds or live plants: ask the agriculture ministry.",
+    "The UK advice (unofficial) says agricultural seeds may need special approval."
    ]
   }
  },
@@ -2444,7 +2452,7 @@
    ]
   ],
   "keepSchema": true,
-  "unofficial": true,
+  "unofficial": false,
   "card": {
    "status": "warn",
    "head": "Permit and certificate needed for seeds and soil.",

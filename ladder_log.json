@@ -1277,6 +1277,7 @@
  },
  "food/cambodia": {
   "official": [
+   "read 2026-12-25: GDCE Manual on Customs Procedures in Cambodia, restricted goods (Ministry of Agriculture documents for live plants, seeds, animal products, fish); no traveller food quantities",
    "tried 2026-11-09 (session 43-45): official customs/agriculture portal of cambodia blocked, silent or no traveller food rule",
    "read 2026-11-26: Cambodia: Sub-Decree No. 15 on Phytosanitary Inspection (English translation on IPPC), https://www.ippc.int/static/media/files/reportingobligation/2015/03/30/1115267545020_PQ_S.Decree__English__2013042321-17En.pdf"
   ],
@@ -1459,6 +1460,7 @@
  },
  "food/saudi-arabia": {
   "official": [
+   "read 2026-12-25: ZATCA Restricted or Prohibited Goods (Wayback): only guru fruits, nutmeg fruit/powder among food/plant items; no meat/dairy/fresh-produce rule",
    "tried 2026-11-09 (session 43-45): official customs/agriculture portal of saudi-arabia blocked, silent or no traveller food rule"
   ],
   "reliable": [
@@ -1730,14 +1732,13 @@
  },
  "country/finland/alcohol": {
   "official": [
-   "tried 2026-11-16: tulli.fi traveller-import pages: HTTP 403, not read"
+   "read 2026-12-25: tulli.fi Traveller imports of alcohol (Wayback copy, live site Cloudflare): 16 L beer, 4 L still wine, 1 L spirits or 2 L other, ages, time limits, Russia ban; matches old card figures"
   ],
   "reliable": [
-   "read: Finnish Customs leaflet 6/2021 as hosted copy on expat-finland.com (PDF)",
-   "read 2026-12-25: source text fetched from expat-finland.com (live); every figure on the page (4, 16, 1, 2, 72) was found in that text"
+   "none needed: step 1 answered the question"
   ],
   "other": [
-   "none needed: step 2a answered the question"
+   "none needed: step 1 answered the question"
   ],
   "date": "2026-12-25"
  },
@@ -20577,10 +20578,10 @@
  },
  "country/poland/cash": {
   "official": [
-   "Polish customs (KAS/KIS) cash pages found by WebSearch on 2026-12-25 but could not be opened from this network (kis.gov.pl refused in the pane, kas.gov.pl pages empty by curl)"
+   "read 2026-12-25: EU Your Europe, carrying cash (europa.eu): EUR 10,000, EU cash declaration form, definition of cash, penalties; powroty.gov.pl states same duty"
   ],
   "reliable": [
-   "read: LOT Polish Airlines help page (unofficial, linked on the card, live 200); read 2026-12-25: Your Europe carrying-cash page (EU rule EUR 10,000)"
+   "none needed: step 1 answered the question"
   ],
   "other": [
    "none needed: step 1 answered the question"
@@ -20696,9 +20697,11 @@
   "date": "2026-12-25"
  },
  "country/cambodia/alcohol": {
-  "official": [],
+  "official": [
+   "read 2026-12-25: GDCE Manual on Customs Procedures in Cambodia (English PDF, tools.customs.gov.kh) section 2.3: 2 L alcohol, 200 cigarettes, 350 ml perfume, under-18 exclusion"
+  ],
   "reliable": [
-   "read 2026-12-25: source text fetched from kos.cambodia-airports.aero (live), tourismcambodia.com (live); every figure on the page (2, 200, 350) was found in that text"
+   "none needed: step 1 answered the question"
   ],
   "other": [
    "none needed: step 1 answered the question"
@@ -20706,9 +20709,11 @@
   "date": "2026-12-25"
  },
  "country/cambodia/cash": {
-  "official": [],
+  "official": [
+   "read 2026-12-25: GDCE Manual on Customs Procedures in Cambodia (English PDF, tools.customs.gov.kh) section 2.3: USD 10,000 declaration, NBC export permit, fines 10%"
+  ],
   "reliable": [
-   "read 2026-12-25: source text fetched from kos.cambodia-airports.aero (live), tourismcambodia.com (live); every figure on the page (no numeric limits) was found in that text"
+   "none needed: step 1 answered the question"
   ],
   "other": [
    "none needed: step 1 answered the question"
@@ -21760,9 +21765,11 @@
   "date": "2026-12-25"
  },
  "country/romania/cash": {
-  "official": [],
+  "official": [
+   "read 2026-12-25: EU Your Europe, carrying cash (europa.eu): EUR 10,000, EU cash declaration form, definition of cash, penalties"
+  ],
   "reliable": [
-   "read 2026-12-25: source text fetched from tarom.ro (live); every figure on the page (10000) was found in that text"
+   "none needed: step 1 answered the question"
   ],
   "other": [
    "none needed: step 1 answered the question"
@@ -21782,9 +21789,11 @@
   "date": "2026-12-25"
  },
  "country/saudi-arabia/plants-seeds": {
-  "official": [],
+  "official": [
+   "read 2026-12-25: ZATCA Restricted or Prohibited Goods (Wayback, updated 29 May 2025): guru fruits, nutmeg fruit and powder; ZATCA luggage page: exemption excludes prohibited/restricted lists; no seeds/live plants rule"
+  ],
   "reliable": [
-   "read 2026-12-25: source text fetched from gov.uk (live); every figure on the page (no numeric limits) was found in that text"
+   "read 2026-11-16: UK FCDO Saudi Arabia page (agricultural seeds need approval; labelled unofficial)"
   ],
   "other": [
    "none needed: step 1 answered the question"

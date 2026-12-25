@@ -5905,8 +5905,12 @@
  },
  "Saudi Arabia": {
   "checked": "9 November 2026",
-  "answer": "We could not find a food rule on Saudi customs (ZATCA) pages, so this comes from the IATA Travel Centre customs page for Saudi Arabia, which airlines use. It lists plants, their derivative products, fertilisers and pesticides as restricted and subject to examination and quarantine by the Ministry of Environment, Water and Agriculture, and says edible eggs must carry the seal of the producing country. It gives no limits and no date, and says nothing about meat, dairy, fruit or vegetables, so ask Saudi customs before you bring them.",
+  "answer": "ZATCA's passenger prohibited-goods list (read 25 December 2026, updated 29 May 2025) names only guru fruits and nutmeg fruit and powder among food and plant items, and has no meat, dairy or fresh-produce rule. The rest comes from the IATA Travel Centre customs page for Saudi Arabia, which airlines use. It lists plants, their derivative products, fertilisers and pesticides as restricted and subject to examination and quarantine by the Ministry of Environment, Water and Agriculture, and says edible eggs must carry the seal of the producing country. It gives no limits and no date, and says nothing about meat, dairy, fruit or vegetables, so ask Saudi customs before you bring them.",
   "sources": [
+   [
+    "https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/customs_individual/Prohibited-goods.aspx",
+    "ZATCA: Restricted or prohibited goods (prohibited items carried by passengers)"
+   ],
    [
     "https://infopages.traveldoc.aero/Customs/SAU/Plain",
     "IATA Travel Centre — Saudi Arabia customs: prohibited and restricted goods (undated)"
@@ -6322,8 +6326,12 @@
  },
  "Cambodia": {
   "checked": "9 November 2026",
-  "answer": "Cambodia's own customs pages could not be used for a traveller food rule, so this comes from the IATA Travel Centre customs page for Cambodia, which airlines use. Live plants require a phytosanitary certificate from the Ministry of Agriculture, Forestry and Fishery, and seeds are subject to regulation by the relevant agriculture authorities. It has no line on food, meat, dairy, eggs, fruit or vegetables and no quantity limits. The page shows no date, so confirm with Cambodian customs before you travel. Cambodia's 2003 phytosanitary sub-decree also says plant material brought in must be declared at the first point of entry and inspected.",
+  "answer": "Cambodia's customs manual (GDCE, read 25 December 2026) lists live plants (phytosanitary certificate), seeds (seed import permit), animal and animal products (transport permit certificate) and fish products as goods needing Ministry of Agriculture documents, and gives no traveller food quantities. The rest comes from the IATA Travel Centre customs page for Cambodia, which airlines use. Live plants require a phytosanitary certificate from the Ministry of Agriculture, Forestry and Fishery, and seeds are subject to regulation by the relevant agriculture authorities. It has no line on food, meat, dairy, eggs, fruit or vegetables and no quantity limits. The page shows no date, so confirm with Cambodian customs before you travel. Cambodia's 2003 phytosanitary sub-decree also says plant material brought in must be declared at the first point of entry and inspected.",
   "sources": [
+   [
+    "https://tools.customs.gov.kh/documents/reader/17709/17373560374410226/Manual%20on%20Customs%20Procedures%20in%20Cambodia%20%28English%29",
+    "GDCE: Manual on Customs Procedures in Cambodia (English), restricted goods list"
+   ],
    [
     "https://infopages.traveldoc.aero/Customs/KHM/Plain",
     "IATA Travel Centre — Cambodia customs: prohibited and restricted goods (undated)"
