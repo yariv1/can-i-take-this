@@ -2802,3 +2802,7 @@ Live matches HEAD (4 pages checked), Pages build success. IndexNow: 848 URL(s) I
 ## 2026-12-22 - deploy aeec3ed341 (no new URLs)
 Changed: 4 drug bans (US government info); 191 repeated search descriptions made unique (written approval).
 Live matches HEAD (5 pages checked), Pages build success. IndexNow: 1044 URL(s) IndexNow -> HTTP 200 (200/202 = accepted) . No new GSC requests.
+
+## 2026-12-25 - deploy 97dffc8ca8 (90 new pages, 223 meta descriptions changed with written approval)
+Changed: Groups A-D medicine cards and intros (sudafed 73, cbd-oil 66, tramadol 63, adderall/codeine/ritalin 5 each, benadryl 4 descriptions); 86 tobacco pages re-read against sources (Panama card from a Mexican guide, Finland/Sweden age 18, Latvia age 20, Cambodia official source, Nigeria archived link, Romania text).
+Live matches HEAD (7 pages checked 200), Pages build success. IndexNow: 5 URL(s) sent by the script (it only sends the last commit's changes) -> HTTP 200. No new GSC requests; the 90 new pages are TO REQUEST.
