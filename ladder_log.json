@@ -20971,12 +20971,14 @@
   "date": "2026-12-25"
  },
  "country/egypt/cash": {
-  "official": [],
+  "official": [
+   "read 2026-12-25: customs.gov.eg traveller pages (Arabic) open but give no cash figures; Central Bank site not found in search; Rio Times report of customs video confirms Law 194/2020 art 213"
+  ],
   "reliable": [
-   "read 2026-12-25: source text fetched from gov.uk (live); every figure on the page (no numeric limits) was found in that text"
+   "read 2026-12-25: Andersen Egypt English translation of Law 194 of 2020, article 213 and penalties (unofficial translation of the law)"
   ],
   "other": [
-   "none needed: step 1 answered the question"
+   "none needed: step 2 answered the question"
   ],
   "date": "2026-12-25"
  },
