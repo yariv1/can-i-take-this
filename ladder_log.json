@@ -116,7 +116,7 @@
  },
  "airline/air-new-zealand/medication": {
   "official": [
-   "read: Air New Zealand: Flying with medical conditions"
+   "read 2026-12-26 in browser pane: airnewzealand.com medical conditions page; MEDA 3-14 days, pharmacy printed label, doctor's letter for liquids over 100 mL, no fridge storage by crew match the card"
   ],
   "reliable": [
    "regulator/airport/health body of the airline home regime (see air_med_fill.js REG) and Diabetes UK, CDC Yellow Book: read 2026-10-20"
@@ -124,7 +124,7 @@
   "other": [
    "none needed: the destination country sets the medicine rules, not the airline; covered by our per-country pages /medication/into/<country>/ (each read from that country authority or INCB filing) plus INCB travellers guidance"
   ],
-  "date": "2026-11-16"
+  "date": "2026-12-25"
  },
  "airline/alaska-airlines/medication": {
   "official": [
@@ -153,7 +153,7 @@
  },
  "airline/ana/medication": {
   "official": [
-   "read: ANA: Traveling with medication and medical equipment; ANA: Autoinjectors and portable medical devices"
+   "read 2026-12-26 in browser pane: ana.co.jp medication and medical equipment page (Bringing Medications section: each container max 0.5 kg or 0.5 L, 2 kg or 2 L total) and the autoinjector page (no advance notice or MEDIF for syringes and EpiPens, tell security, cabin crew cannot refrigerate, insulin pump or CGM notify Disability Desk, English cooling-pack note); all match the card"
   ],
   "reliable": [
    "regulator/airport/health body of the airline home regime (see air_med_fill.js REG) and Diabetes UK, CDC Yellow Book: read 2026-10-20"
@@ -161,7 +161,7 @@
   "other": [
    "none needed: the destination country sets the medicine rules, not the airline; covered by our per-country pages /medication/into/<country>/ (each read from that country authority or INCB filing) plus INCB travellers guidance"
   ],
-  "date": "2026-11-16"
+  "date": "2026-12-25"
  },
  "airline/arkia/medication": {
   "official": [
@@ -307,7 +307,7 @@
  },
  "airline/delta/medication": {
   "official": [
-   "read: Delta: Medical Devices and Medication; TSA: Medications (pills); TSA: Medications (liquid); TSA: Traveling with medication; TSA: Unused syringes; TSA: Insulin; TSA: Gel ice packs; TSA: Insulin supplies"
+   "read 2026-12-26 in browser pane: delta.com assistive devices and medication page (Traveling with Medication + IV sections expanded); carry-on not checked, no galley refrigeration, declare larger liquids to TSA, labels recommended, syringes with prescription label, 150% battery life, no marijuana all match the card"
   ],
   "reliable": [
    "regulator/airport/health body of the airline home regime (see air_med_fill.js REG) and Diabetes UK, CDC Yellow Book: read 2026-10-20"
@@ -315,7 +315,7 @@
   "other": [
    "none needed: the destination country sets the medicine rules, not the airline; covered by our per-country pages /medication/into/<country>/ (each read from that country authority or INCB filing) plus INCB travellers guidance"
   ],
-  "date": "2026-11-16"
+  "date": "2026-12-25"
  },
  "airline/easyjet/medication": {
   "official": [
@@ -559,8 +559,7 @@
  },
  "airline/jetblue/medication": {
   "official": [
-   "read: JetBlue: Medication; TSA: Medications (pills); TSA: Medications (liquid); TSA: Unused syringes; TSA: Insulin; TSA: Gel ice packs; TSA: Insulin supplies",
-   "read 28 November 2026: https://www.jetblue.com/help/medical-devices"
+   "read 2026-12-26 in browser pane: jetblue.com/help/medication; all medication in carry-on never checked, no limit on medical liquids but declare over 3.4 oz, syringes and sharps containers allowed once screened, no refrigerators, small insulated cooler all match the card"
   ],
   "reliable": [
    "regulator/airport/health body of the airline home regime (see air_med_fill.js REG) and Diabetes UK, CDC Yellow Book: read 2026-10-20"
@@ -568,7 +567,7 @@
   "other": [
    "none needed: the destination country sets the medicine rules, not the airline; covered by our per-country pages /medication/into/<country>/ (each read from that country authority or INCB filing) plus INCB travellers guidance"
   ],
-  "date": "2026-11-28"
+  "date": "2026-12-25"
  },
  "airline/kenya-airways/medication": {
   "official": [
@@ -720,7 +719,7 @@
  },
  "airline/philippine-airlines/medication": {
   "official": [
-   "read: Philippine Airlines: Medication and medical oxygen; Philippine Airlines: Senior citizens and PWD services"
+   "read 2026-12-26 in browser pane: PAL medication and medical oxygen page; medicinal articles 2 kg / 2 L total, 0.5 kg / 0.5 L each, checked or carried, POC/CPAP 48 hours notice match the card"
   ],
   "reliable": [
    "read: Diabetes UK: Travelling with diabetes"
@@ -728,7 +727,7 @@
   "other": [
    "none needed: the destination country sets the medicine rules, not the airline; covered by our per-country pages /medication/into/<country>/ (each read from that country authority or INCB filing) plus INCB travellers guidance"
   ],
-  "date": "2026-11-16"
+  "date": "2026-12-25"
  },
  "airline/qantas/medication": {
   "official": [
@@ -792,7 +791,7 @@
  },
  "airline/sas/medication": {
   "official": [
-   "read: SAS: Health & Medical Conditions"
+   "read 2026-12-26 in browser pane: flysas.com health-medical page; MEDIF up to 7 days approval, own oxygen 48 hours before, 5 kg / 115 cm tank, batteries 150% of flight time match the card"
   ],
   "reliable": [
    "read: European Commission: Liquids, aerosols and gels; Your Europe: Airport and airline security FAQ; Transportstyrelsen (Swedish Transport Agency): Medicin i vätskeform och sjukvårdsartiklar (page in Swedish)"
@@ -800,20 +799,19 @@
   "other": [
    "none needed: the destination country sets the medicine rules, not the airline; covered by our per-country pages /medication/into/<country>/ (each read from that country authority or INCB filing) plus INCB travellers guidance"
   ],
-  "date": "2026-11-16"
+  "date": "2026-12-25"
  },
  "airline/saudia/medication": {
   "official": [
-   "read: Saudia: Medical certificates (MEDIF); Saudia: Portable oxygen concentrator",
-   "read 28 November 2026: Saudia MEDIF page (archived August 2025) and health page (archived July 2023) https://www.saudia.com/pages/before-flying/special-assistance/medif"
+   "read 2026-12-26 in browser pane: saudia.com MEDIF page; medical requests 3 days before domestic and 7 days before international flights match; Saudia page has no liquid or insulin cold-chain rule so those cards stay on the named unofficial Diabetes UK source"
   ],
   "reliable": [
    "read: CDC Yellow Book: Travelers with chronic illnesses; Diabetes UK: Travelling with diabetes"
   ],
   "other": [
-   "none needed: the destination country sets the medicine rules, not the airline; covered by our per-country pages /medication/into/<country>/ (each read from that country authority or INCB filing) plus INCB travellers guidance"
+   "read: Diabetes UK travel page cited on the card"
   ],
-  "date": "2026-11-28"
+  "date": "2026-12-25"
  },
  "airline/singapore-airlines/medication": {
   "official": [
@@ -878,7 +876,7 @@
  },
  "airline/tap-air-portugal/medication": {
   "official": [
-   "read: TAP: Health problems and assistance; TAP Air Portugal: Frequently asked questions"
+   "read 2026-12-26 in browser pane: flytap.com health-problems page (MEDIF submitted up to 72h before travel, assistance request 48h) and flytap.com en-pt FAQ (refrigerated medication request at least 72 hours before); the 72 hours figures now confirmed on the airline's own pages"
   ],
   "reliable": [
    "read: European Commission: Liquids, aerosols and gels; Your Europe: Airport and airline security FAQ"
@@ -886,7 +884,7 @@
   "other": [
    "none needed: the destination country sets the medicine rules, not the airline; covered by our per-country pages /medication/into/<country>/ (each read from that country authority or INCB filing) plus INCB travellers guidance"
   ],
-  "date": "2026-11-16"
+  "date": "2026-12-25"
  },
  "airline/thai-airways/medication": {
   "official": [
@@ -926,7 +924,7 @@
  },
  "airline/united/medication": {
   "official": [
-   "read: United: Traveling with medication and medical equipment; TSA: Medications (pills); TSA: Medications (liquid); TSA: Traveling with medication; TSA: Unused syringes; TSA: Insulin; TSA: Gel ice packs; TSA: Insulin supplies"
+   "read 2026-12-26 in browser pane: united.com medication page; carry-on only, never checked, remove from gate-checked bag, no United fridge, 48 hours equipment check by Accessibility Desk all match the card"
   ],
   "reliable": [
    "regulator/airport/health body of the airline home regime (see air_med_fill.js REG) and Diabetes UK, CDC Yellow Book: read 2026-10-20"
@@ -934,7 +932,7 @@
   "other": [
    "none needed: the destination country sets the medicine rules, not the airline; covered by our per-country pages /medication/into/<country>/ (each read from that country authority or INCB filing) plus INCB travellers guidance"
   ],
-  "date": "2026-11-16"
+  "date": "2026-12-25"
  },
  "airline/vietnam-airlines/medication": {
   "official": [
@@ -950,7 +948,7 @@
  },
  "airline/virgin-atlantic/medication": {
   "official": [
-   "read: Virgin Atlantic: Bring your medication or medical equipment onboard; Virgin Atlantic: Dangerous or restricted items"
+   "read 2026-12-26 in browser pane: virginatlantic.com dangerous-or-restricted-items page confirms hypodermic syringes need a doctor's letter and a medication label; the medication page the card was written from (flywith.virginatlantic.com, read from an Internet Archive copy) now redirects to a help-centre category page with no text, so the other card lines rest on that archived copy of the airline's page"
   ],
   "reliable": [
    "regulator/airport/health body of the airline home regime (see air_med_fill.js REG) and Diabetes UK, CDC Yellow Book: read 2026-10-20"
@@ -958,7 +956,7 @@
   "other": [
    "none needed: the destination country sets the medicine rules, not the airline; covered by our per-country pages /medication/into/<country>/ (each read from that country authority or INCB filing) plus INCB travellers guidance"
   ],
-  "date": "2026-11-16"
+  "date": "2026-12-25"
  },
  "airline/virgin-australia/medication": {
   "official": [
