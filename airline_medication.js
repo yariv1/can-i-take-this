@@ -1566,51 +1566,55 @@ const NP = 'Not published on the pages we read';
 // ---------------- AVIANCA ----------------
 // Read 17 October 2026 on ayuda.avianca.com: Can I bring medications on board?; Can I bring liquids in my carry-on baggage?
 {
-  const MD = ['https://ayuda.avianca.com/hc/en-us/articles/43737509334427-Can-I-bring-medications-on-board', 'Avianca Help Center: Can I bring medications on board?', 'Permitted medications, documents'];
-  const LQ = ['https://ayuda.avianca.com/hc/en-us/articles/13083098505627-Can-I-bring-liquids-in-my-carry-on-baggage', 'Avianca Help Center: Can I bring liquids in my carry-on baggage?', 'Liquids rule'];
+  const MD = ['https://www.avianca.com/en/my-booking/accesibility-and-assistance/medical-needs', 'Avianca: Medical needs', 'Medications, certificate, refrigeration'];
   add({
     slug: 'avianca', name: 'Avianca',
-    h1: 'Avianca Medication Policy: Tablets, Syrups, Insulin, Syringes & Controlled Medication (2026)',
-    desc: 'Can you bring medication on Avianca? Yes, in your carry-on. Insulin, syringes, liquids over 100 ml and controlled medication need a prescription or medical certificate. Crew cannot give you medication. Checked 17 October 2026.',
-    answer: 'Yes. Avianca says medication goes in your carry-on and must be for personal use. You need a prescription or medical certificate for insulin and other injectables, syringes and needles, liquid medication over 100 ml, controlled medication and medical devices used in flight. Avianca staff cannot help you give medication.',
-    srcNote: 'From Avianca\'s own help center, last checked 17 October 2026. Rules change, so confirm with the airline before you fly.',
+    h1: 'Avianca Medication Policy: Tablets, Syrups, Insulin, Syringes & Cold Medication (2026)',
+    desc: 'Can you bring medication on Avianca? Yes, in your carry-on, for personal use. Syrups may exceed 100 ml if medically required; insulin and injectables are allowed, with extra verification possible. Crew cannot give medication. Checked 26 December 2026.',
+    answer: 'Yes. Avianca says to keep medication in your carry-on, for personal use, and to show your medical certificate at security if required. Tablets, inhalers, syrups or liquids (which may exceed 100 ml if medically required), insulin and injectables, and syringes and needles in their original packaging are listed as allowed. Medication over 100 ml or injectable may need additional verification. Avianca staff cannot help you give medication.',
+    srcNote: 'From Avianca\'s own medical needs page, last checked 26 December 2026. Rules change, so confirm with the airline before you fly.',
     scen: [
       card('pills', 'Pills & tablets', 'go', 'Carry-on, personal use', 'Tablets, capsules, inhalers', 'Tablets, capsules, syrups and inhalers go in your carry-on, for personal use.', [
-        'Avianca: you can bring medication on the plane. Carry it in your carry-on baggage and, if applicable, show your prescription or medical certificate at security.',
-        'Avianca lists tablets or capsules, syrups or liquids (which may exceed 100 ml if for medical use) and inhalers or medical aerosols as permitted medications.',
-        'Avianca: medications must be for personal use. If they exceed 100 ml or are injectable, extra verification may be required.'
+        'Avianca: you may bring medications on board. Keep them in your carry-on bag and, if required, present your medical certificate at the security checkpoint.',
+        'Avianca lists tablets or capsules, inhalers or medical aerosols, and syrups or liquid medications (which may exceed 100 ml if medically required) as allowed.',
+        'Avianca: you may only bring medications for personal use. If they exceed 100 ml or are injectable, additional verification may be required.'
       ], [MD], true),
-      card('liquids', 'Liquid medication', 'warn', 'Prescription over 100 ml', 'Over 100 ml (3.4 oz)', 'Liquid medication over 100 ml is allowed for medical use, with a prescription or certificate.', [
-        'Avianca: syrups or liquids may exceed 100 ml if for medical use, and liquid medication over 100 ml needs a prescription or medical certificate.',
-        'Avianca\'s general liquids rule is 100 ml containers in one transparent bag of up to 1 litre, and its exceptions list covers medical needs. Airport security and customs rules vary by airport, including where you connect.'
-      ], [MD, LQ]),
-      card('needles', 'Insulin & syringes', 'warn', 'Prescription or certificate', 'Injectables, syringes, needles', 'Insulin, other injectables, syringes and needles need a prescription or medical certificate.', [
-        'Avianca: you need a prescription or medical certificate when you carry insulin or other injectable medications, and syringes or needles.',
-        'Avianca: its staff are not authorised to help give medication, carry out medical procedures or operate medical equipment during the flight.'
+      card('liquids', 'Liquid medication', 'warn', 'May exceed 100 ml if needed', 'Over 100 ml (3.4 oz)', 'Syrups and liquid medication may exceed 100 ml if medically required; extra verification may be asked.', [
+        'Avianca: syrups or liquid medications may exceed 100 ml if medically required.',
+        'Avianca: medications that exceed 100 ml or are injectable may need additional verification, so carry your medical certificate. Airport security and customs rules vary by airport, including where you connect.'
       ], [MD]),
-      card('controlled', 'Controlled medication', 'warn', 'Prescription or certificate', 'Controlled and special medication', 'Controlled medication needs a prescription or medical certificate.', [
-        'Avianca: you need a prescription or medical certificate when carrying controlled medications and medical devices you will use during the flight.',
-        'Avianca points to its page on medical certificates for the full details.'
+      card('needles', 'Insulin & syringes', 'warn', 'Original packaging', 'Injectables, syringes, needles', 'Insulin and injectable medication are allowed; syringes and needles must be in their original packaging.', [
+        'Avianca lists insulin and injectable medications, and syringes and needles in their original packaging, as allowed.',
+        'Avianca: injectable medication may need additional verification, and its team is not authorised to administer medication, perform medical procedures or help with medical devices, so you must be able to self-administer.'
+      ], [MD]),
+      card('cold', 'Cold medication', 'warn', 'Own cooler under the seat', 'Medication that must stay cold', 'Bring your own cooler with approved gel packs or dry ice, under the seat in front of you.', [
+        'Avianca: you can travel with medication that needs refrigeration if you keep it in your personal cooler with approved gel packs or dry ice, and the cooler fits under the seat in front of you.',
+        'Avianca: it cannot refrigerate or store medications on board.'
+      ], [MD]),
+      card('controlled', 'Medical certificate', 'warn', 'Issued within 10 days', 'If you carry a certificate', 'If you travel with a medical certificate it must list the diagnosis, treatment, date, your details and the physician\'s details, and be issued within 10 days of the flight.', [
+        'Avianca: a medical certificate must include the diagnosis, type of treatment, date and time of issue, the patient\'s full name and identification number, flight number and destination, any additional medical equipment required, and the physician\'s name, phone number, address, signature and medical stamp.',
+        'Avianca: certificates must be issued no more than 10 days before the flight and stay valid for the return flight for up to 1 month if the condition does not change.'
       ], [MD]),
       card('abroad', 'Flying abroad', 'warn', 'Check the destination', 'International flights', 'Your destination country sets its own medication rules.', ABROAD_LINES, [MD])
     ],
     faq: [
-      ['Can I bring medication on an Avianca flight?', 'Yes. Avianca says to carry medication in your carry-on baggage, for personal use, and to show your prescription or medical certificate at security if asked.'],
-      ['Do I need a prescription for insulin and syringes on Avianca?', 'Yes. Avianca says you need a prescription or medical certificate when carrying insulin or other injectable medications, and syringes or needles.'],
-      ['Can I bring liquid medication over 100 ml on Avianca?', 'Yes, if it is for medical use and you carry a prescription or medical certificate. Avianca lists syrups or liquids as allowed above 100 ml for medical use.'],
-      ['Will Avianca crew help me take my medication?', 'No. Avianca says its team is not authorised to assist with giving medication, medical procedures or operating medical equipment during the flight.']
+      ['Can I bring medication on an Avianca flight?', 'Yes. Avianca says to carry medication in your carry-on baggage, for personal use, and to present your medical certificate at security if required.'],
+      ['Can I bring insulin and syringes on Avianca?', 'Yes. Avianca lists insulin and injectable medications, and syringes and needles in their original packaging, as allowed. Injectables may need additional verification.'],
+      ['Can I bring liquid medication over 100 ml on Avianca?', 'Yes, if it is medically required. Avianca lists syrups or liquid medications as allowed above 100 ml, and says extra verification may be asked.'],
+      ['Can I keep medication cold on Avianca?', 'Yes, in your own cooler with approved gel packs or dry ice that fits under the seat in front of you. Avianca cannot refrigerate or store medications on board.'],
+      ['Will Avianca crew help me take my medication?', 'No. Avianca says its team is not authorised to administer medications, perform medical procedures or assist with medical devices.']
     ],
     tableTitle: 'Avianca medication rules at a glance',
-    tableNote: 'What Avianca\'s own help center says.',
+    tableNote: 'What Avianca\'s own medical needs page says.',
     rows: [
       ['Where should medication go?', 'Carry-on, for personal use'],
-      ['Can it be over 100 ml?', 'Yes for medical use, with a prescription or certificate'],
-      ['Insulin, syringes and needles?', 'Prescription or medical certificate'],
-      ['Controlled medication?', 'Prescription or medical certificate'],
+      ['Can it be over 100 ml?', 'Yes if medically required; extra verification possible'],
+      ['Insulin, syringes and needles?', 'Allowed; syringes and needles in original packaging'],
+      ['Medical certificate?', 'If required; issued within 10 days of the flight'],
       ['Help with medication on board?', 'Crew cannot assist'],
-      ['Fridge on board?', NP]
+      ['Fridge on board?', 'No; bring your own cooler with gel packs or dry ice']
     ],
-    extra: steps(['Carry medication in your carry-on and keep it for personal use.', 'Bring a prescription or medical certificate for insulin, syringes, liquids over 100 ml and controlled medication.', 'Check the security rules of every airport on your route, including connections.'])
+    extra: steps(['Carry medication in your carry-on and keep it for personal use.', 'Keep insulin, syringes and needles in their original packaging and carry a medical certificate in case security asks.', 'Check the security rules of every airport on your route, including connections.'])
   });
 }
 
@@ -1685,8 +1689,8 @@ const NP = 'Not published on the pages we read';
       card('needles', 'Insulin & syringes', 'warn', 'Medical certificate advised', 'Medication and syringes in hand luggage', 'Austrian advises a medical certificate for medication and syringes in your hand luggage.', [
         'Austrian Airlines: when you take medication and syringes in your hand luggage, it is advisable to carry a medical certificate confirming that it is your essential personal medication.'
       ], [PG]),
-      card('cold', 'Cold medication', 'warn', 'Cooling pack or dry ice', 'Medication that must stay cold', 'Austrian cannot refrigerate medication, but allows a cooling pack or dry ice.', [
-        'Austrian Airlines: your medication cannot be refrigerated on board. It can be cooled on board with a cooling pack or with dry ice.'
+      card('cold', 'Cold medication', 'warn', 'Not published', 'Medication that must stay cold', 'The Austrian page we read does not say whether it can keep medication cold.', [
+        'The Austrian page we read does not say whether crew can chill or store medication, so plan to carry your own cooling.'
       ], [PG]),
       card('lost', 'If you lose medication', 'warn', 'Carry a doctor\'s note', 'Lost medication', 'Carry a doctor\'s note with your blood type, doses and the generic name of your medication.', [
         'Austrian Airlines: in case your medication is lost on your trip or at your destination, get a note from your doctor with a summary of your blood type and other important health information, including the dosage of your medication and its generic (international non-proprietary) name.',
@@ -1696,7 +1700,7 @@ const NP = 'Not published on the pages we read';
     ],
     faq: [
       ['Can I bring medication on an Austrian Airlines flight?', 'Yes. Austrian Airlines recommends distributing your medication across different pieces of hand luggage and taking 1.5 to 2 times the amount you need.'],
-      ['Can I keep medication cold on Austrian Airlines?', 'Medication cannot be refrigerated on board, but Austrian says it can be cooled with a cooling pack or with dry ice.'],
+      ['Can I keep medication cold on Austrian Airlines?', 'The Austrian page we read does not say whether medication can be kept cold on board, so plan to carry your own cooling.'],
       ['Do I need a medical certificate for syringes on Austrian Airlines?', 'Austrian advises it: when taking medication and syringes in your hand luggage, carry a medical certificate confirming it is your essential personal medication.'],
       ['What should I carry in case I lose my medication?', 'A note from your doctor with your blood type and other key health information, the dose of your medication and its generic name, plus the documents you need to obtain a prescription abroad.']
     ],
@@ -1774,7 +1778,7 @@ const NP = 'Not published on the pages we read';
     slug: 'norwegian', name: 'Norwegian',
     h1: 'Norwegian Medication Policy: Medicines in Hand Baggage, Equipment & Allergies (2026)',
     desc: 'Can you bring medication on Norwegian? Yes: it strongly recommends hand baggage with the prescription and original packaging. Crew cannot give or cool your medication. Respirator, POC and CPAP users need 150% battery. Checked 17 October 2026.',
-    answer: 'Yes. Norwegian strongly recommends packing necessary medication in your hand baggage, with your prescription if relevant and in its original packaging if possible. Cabin crew cannot give your medication or store it in a cool place. Respirators, POCs and CPAP machines need enough battery for 150% of the flight.',
+    answer: 'Yes. Norwegian strongly recommends packing necessary medication in your hand baggage, with your prescription if relevant and in its original packaging if possible. Cabin crew cannot give your medication or store it in a cool place. Tell Norwegian\'s Contact Centre before the flight if you will use a respirator, ventilator, POC or CPAP machine on board.',
     srcNote: 'From Norwegian\'s own page (UK site), last checked 17 October 2026. Rules change, so confirm with the airline before you fly.',
     scen: [
       card('pills', 'Pills & tablets', 'go', 'Hand baggage with prescription', 'Keep it with you', 'Norwegian strongly recommends packing medication in your hand baggage.', [
@@ -1787,10 +1791,10 @@ const NP = 'Not published on the pages we read';
       card('needles', 'Insulin & syringes', 'warn', 'Not published', 'Needles, syringes, injections', 'The Norwegian page we read gives no rule for syringes or needles.', [
         'The page we read covers medication in general and does not mention needles or syringes. Security rules depend on the airports you fly from and to.'
       ], [PG]),
-      card('devices', 'Medical equipment', 'warn', 'Tell Norwegian, 150% battery', 'Respirator, ventilator, POC, CPAP', 'Tell Norwegian about a respirator, ventilator, POC or CPAP at the airport, and bring enough battery.', [
-        'Norwegian: tell the airport staff about your respirator, ventilator, portable oxygen concentrator or CPAP. If you will use the device on board you may need a medical certificate confirming you are fit to fly.',
-        'Norwegian: the certificate must be less than 10 days old and, on international flights, in English.',
-        'Norwegian: bring enough battery for 150% of the flight, because devices cannot be charged on board.'
+      card('devices', 'Medical equipment', 'warn', 'Tell Norwegian first', 'Respirator, ventilator, POC, CPAP', 'Tell Norwegian\'s Contact Centre before the flight if you will use a respirator, ventilator, POC or CPAP machine on board.', [
+        'Norwegian: inform its Contact Centre before your flight if you need to use a respirator, ventilator, POC or CPAP machine on board.',
+        'Norwegian: it requires a medical certificate if you need additional oxygen or use of medical equipment on board; carry it in your hand baggage, and on international flights it must be in English.',
+        'The Norwegian page we read gives no battery figure for these devices: ask Norwegian before you fly.'
       ], [PG]),
       card('allergy', 'Allergy medication', 'warn', 'Keep it easy to reach', 'Allergy medicine', 'Bring your allergy medicine on board in an easy-to-reach place.', [
         'Norwegian: bring your allergy medicine on board and keep it in an easy-to-access place in your hand luggage.',
@@ -1801,7 +1805,7 @@ const NP = 'Not published on the pages we read';
     faq: [
       ['Can I bring medication on a Norwegian flight?', 'Yes. Norwegian strongly recommends packing any necessary medication in your hand baggage, with your prescription if relevant and in its original packaging if possible.'],
       ['Will Norwegian cabin crew give me or cool my medication?', 'No. Norwegian says cabin crew cannot administer medication or store it in a cool place.'],
-      ['Can I use a CPAP or oxygen concentrator on Norwegian?', 'Tell the airport staff about the device. If you use it on board you may need a medical certificate less than 10 days old (in English on international flights), and enough battery for 150% of the flight, since it cannot be charged on board.']
+      ['Can I use a CPAP or oxygen concentrator on Norwegian?', 'Tell Norwegian\'s Contact Centre before the flight. Norwegian requires a medical certificate if you need additional oxygen or use medical equipment on board (in English on international flights). The page we read gives no battery figure.']
     ],
     tableTitle: 'Norwegian medication rules at a glance',
     tableNote: 'What Norwegian\'s own page says. Where Norwegian is silent we say so.',
@@ -1810,7 +1814,7 @@ const NP = 'Not published on the pages we read';
       ['Can it be over 100 ml?', NP],
       ['Needles and syringes?', NP],
       ['Fridge or cooler on board?', 'Crew cannot store medication in a cool place'],
-      ['Respirator, POC or CPAP?', 'Tell the airport; certificate under 10 days old; 150% battery']
+      ['Respirator, POC or CPAP?', 'Tell the Contact Centre before the flight; medical certificate required for medical equipment on board']
     ],
     extra: steps(['Pack your medication in your hand baggage with the prescription, in its original packaging.', 'Tell the airport staff about a respirator, ventilator, POC or CPAP.', 'Bring a medical certificate under 10 days old (English on international flights) and battery for 150% of the flight.', 'Keep allergy medicine somewhere easy to reach.'])
   });

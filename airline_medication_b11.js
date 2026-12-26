@@ -218,7 +218,7 @@ module.exports = function (X) {
         ], [P1], true),
         card('pills', 'Pills & tablets', 'warn', 'Documents if unwell', 'Medicine if you are ill or recovering', 'China Eastern publishes no pill rule, but its sick passenger notice asks for a doctor document within 48 hours of travel.', [
           'China Eastern sick passenger notice: passengers who cannot care for themselves in flight, or with conditions that need a flight risk acknowledgment, must show a fitness-to-fly certificate, Certificate of Diagnosis or post-operative certificate.',
-          'China Eastern: the certificate must be issued within 48 hours before travel by a Grade II or higher hospital in China, or an equivalent clinic or hospital overseas; Chinese hospitals add a stamp and doctor signature, overseas documents need only the signature.',
+          'China Eastern: the certificate must be issued within 48 hours before travel by a doctor at a Level II A or higher hospital in China, or an equivalent clinic or hospital overseas; it carries the medical institution\'s official seal, and a doctor\'s signature if the doctor works at an overseas hospital or clinic.',
           'China Eastern: arrive at least 120 minutes before departure to complete check-in; portable oxygen concentrator requests need 48 hours notice.'
         ], [P3]),
         gap('needles', 'Insulin & syringes', 'x', 'Needles, syringes, injections', P1, 'China Eastern', 'needles and syringes'),

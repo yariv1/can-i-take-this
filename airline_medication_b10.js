@@ -25,7 +25,7 @@ module.exports = function (X) {
           'Copa Airlines: show a doctor\'s note verifying your condition, or a prescription for the medication that needs syringes, at the counter.',
           'Copa: the medication must carry a pharmaceutical or professionally printed label identifying the medication or the manufacturer, whatever its form.',
           'Copa: syringes and vials must be in their original packaging or box and always accompanied by a prescription.',
-          'Copa: for insulin, a physician\'s notification is required to have it onboard; amounts over the maximum must be declared to the TSA or inspection personnel.'
+          'Copa: for insulin, a note from your doctor is needed to bring it on board; if your medication exceeds the maximum permitted quantity, declare it to the screening staff.'
         ], [P1, P2]),
         gap('cold', 'Cold medication', 'x', 'Medication that must stay cold', P1, 'Copa', 'keeping medication cold'),
         ab(P1)

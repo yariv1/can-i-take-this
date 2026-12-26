@@ -199,6 +199,7 @@ module.exports = function (X) {
   // ---------------- GOL ----------------
   {
     const P = ['https://www.voegol.com.br/en-us/information/special-assistance/medical-certificates-and-other-forms', 'GOL: Medical certificates and other forms', 'Medicines, needles and syringes'];
+    const P2 = ['https://www.voegol.com.br/en/informacoes/dicas-de-saude-em-viagem', 'GOL: Travel health tips (food allergy, medications)', 'Allergy medication, crew and injectables'];
     add({
       slug: 'gol', name: 'GOL',
       h1: 'GOL Medication Policy: Medicine, Insulin Syringes & Prescriptions on a GOL Flight (2026)',
@@ -210,12 +211,12 @@ module.exports = function (X) {
           'GOL: medicines can be taken in hand luggage, but you must also take a prescription.',
           'GOL recommends asking your doctor for an additional prescription and, if necessary, one in the language of the destination country; a doctor\'s report is also useful at airport security.',
           'GOL: pack food-allergy medication prescribed by your doctor in your carry-on.'
-        ], [P], true),
+        ], [P, P2], true),
         noLiq(P, 'GOL'),
         card('needles', 'Insulin & syringes', 'warn', 'Labelled + prescription', 'Needles, syringes, injections', 'GOL authorises needles and syringes with professionally labelled medication and a prescription.', [
           'GOL: needles and syringes on board are authorised as long as you have medication with professionally printed labels that identify the drug and the manufacturer or pharmaceutical company, in addition to a prescription.',
           'GOL: in an onboard emergency, crew members are not authorised to administer any injectable medication.'
-        ], [P]),
+        ], [P, P2]),
         card('cold', 'Cold medication', 'warn', 'Ask the maker', 'Insulin and cold medicines', 'GOL tells you to ask the manufacturer how to pack medication like insulin.', [
           'GOL: some medications, such as insulin, need proper transport; contact the manufacturer\'s laboratory about packaging during the flight.',
           'GOL: if dry ice is needed to store medicine, only up to 2.5 kg of dry ice is allowed, in hand luggage and checked baggage.'
