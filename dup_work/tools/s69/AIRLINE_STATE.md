@@ -8,3 +8,5 @@ Findings so far (82 pages, 173 unique source URLs):
 
 ## Session 79 update 2026-12-25 (true pane reads, entries logged)
 Verified against live pages + true log entries: air-france, ryanair, finnair, etihad-airways, brussels-airlines (now bg/en page), lot-polish, transavia. Turkish Airlines: diabetes/allergy lines gone from live page -> cards changed to "not published". Still to do: sunexpress (Cloudflare, SHGM sources official), air-india, aeromexico, eurowings, latam, arkia, egyptair, el-al, japan-airlines, volaris, + open: tap-air-portugal, virgin-atlantic, alaska-airlines, norwegian; then 57 vague 2026-11-16 entries.
+
+## Session 79 end (2026-12-26): see HANDOFF79.md section 3 for the full method and order. 8 done (air-france, ryanair, finnair, etihad-airways, turkish-airlines, brussels-airlines, lot-polish, transavia); ~74 left.

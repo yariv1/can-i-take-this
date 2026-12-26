@@ -1,0 +1,59 @@
+## SESSION 80 HANDOFF (written end of session 79, 2026-12-26) - READ FIRST, OVERRIDES EVERY OLDER BLOCK (older blocks below stay valid for tools, tricks and standing rules)
+
+### 0. FIRST REPLY OF THE NEXT SESSION
+One rules line + 3 Synced bullets (max 120 words together), NO question, NO offer of options. Whatever the first message is ("continue", "synced", anything): START AT ONCE. First tool call = `mcp__ccd_turn__update_plan` in the same message as the first real tool call. Then do section 3 (AIRLINE MEDICATION PAGES). Zero narration between tool calls. End every reply with "ADSENSE: not requested".
+
+Rules line: "I read: official -> NAMED unofficial -> global on EVERY page, 100%, 'blocked' is never a status; true log entries only; I say 'X is 100% finished' only when verified; no questions, no narration, short answers."
+
+Synced bullets:
+1. **State:** Medicine groups A-D + tobacco are LIVE (origin/main 9f39e69306). Sessions 78+79 work is committed LOCALLY on `s33-integrate` (HEAD = the handoff commit after f80525e181), NOT deployed. QA gate passed 41 guards at f80525e181. Country pages: 79 of 85-country families verified, 6 pages still on a named unofficial source (official sites blocked; the user said "we will deal with it tomorrow").
+2. **Now:** AIRLINE MEDICATION PAGES (82). 8 done (air-france, ryanair, finnair, etihad-airways, turkish-airlines, brussels-airlines, lot-polish, transavia), ~74 left (section 3).
+3. **Next:** continue the airline stream in big batches (10+ per turn) with true re-reads and true log entries; the 6 blocked country pages only if the user pastes text or says so (section 4).
+
+### 1. THE USER'S ORDERS (they repeat this 3-rule block EVERY turn; they have been furious many times; obey literally)
+1. NO NARRATION between tool calls, ever. A harness "user hasn't heard from you" notice = at most a few words, never chatty text.
+2. SHORT, PRECISE answers (max ~8 short bullets, no piles of text, no tables).
+3. SOURCE FALLBACK WORKFLOW, never violate: official -> NAMED unofficial (read it, label "Unofficial: ...") -> global rules worded per page. "Blocked"/"unreadable" is never a status or an ending.
+- NEVER ask questions, NEVER offer option menus ("should I continue / which next / paste?" = hard violation). Decide and do. Never stop with doable work left ("why did you stop??").
+- Quota orders: "do not dare to finish a run with less than 10 pages done" (country stream). Work in big chunks, never a few pages.
+- Never claim "100% finished" unless every page is verified; answer "is X 100%?" honestly with the short list (they caught me lying once: "so you lied to me!!!").
+- Never script-generate ladder entries; each entry = what was really read that day and what matched.
+- Standing: no hooks ever; one session only (no agents/sub-sessions); no noindex; never delete pages; never raise duplicate ceilings; keep every answer/info (never drop needed info, say what was removed); no layout/UX change without asking; never imply our info can't be trusted; NO JavaScript tool in the browser pane (navigate / find / get_page_text / read_page / computer click+screenshot only); never bypass Cloudflare / captcha / 403 / SSL errors; search snippets are not sources (read the page myself); pronouns they/them; cookie banners: Reject / Only necessary.
+- Commit trailer: `Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>`. Never `git add` untracked `.claude/`, `.tmp_*`, `.tmp_src/`, `dup_work/tools/s69/r/`; commit with `git add -A -- . ':!.claude' ':!.tmp_*' ':!dup_work/tools/s69/r'`.
+- DEPLOY ONLY on the word "deploy": first `node dup_work/tools/s69/seoScopeVsLive.js` (>40 changed descriptions needs written approval), `git pull --rebase --autostash origin main`, `node update_rates.js`, then push, then `gh run list` success check. NOT requested now.
+- Any turn that edits files / runs several commands: first tool call alongside `mcp__ccd_turn__update_plan`, end with `mcp__ccd_turn__wrap_up`, then a short closing message.
+
+### 2. EXACT STATE (checked at handoff)
+- Branch `s33-integrate`. Live = origin/main 9f39e69306. Sessions 78-79 commits local only (latest content commits: f80525e181 airline re-reads; 08938d8d9b, ebb70169c6, 8923b55fc3, 72e21e49ab country pages to official sources).
+- Last checks (at f80525e181): `node build.js` OK (2333 pages, airlines 82, countries 85); `node ladder_queue.js | head -1` = "0 of 1898 logged pages not finished"; `timeout 590 node qa_gate.js` PASSED 41 guards. The gate asks for a "QA:" browser-click line (local server on :8080 not running; click QA of changed page types NOT done).
+- Session 79 country result: unofficial pages 16 -> 6. Metric: `grep -l "UNOFFICIAL SOURCE" country/*/*/index.html country/*/index.html food/*/index.html pets/*/index.html` (should list the 6 below).
+- Session 79 airline result: 8 pages re-read against live airline pages in the pane, true log entries `airline/<slug>/medication` dated 2026-12-25 for air-france, ryanair, finnair, etihad-airways, turkish-airlines, brussels-airlines, lot-polish, transavia. Changes: Turkish Airlines diabetes + allergy cards -> "Not published" (live page no longer has diabetes-report / prescription / epinephrine lines; hand-baggage + liquid medicine under 100 ml line remains); Brussels source URLs switched to `https://www.brusselsairlines.com/bg/en/special-care/special-assistance/medication-and-medical-devices` (fuller text: CPAP 160 Wh, dialysis 80x60x40, oxygen 5.2 L/min, EUR 250 short-haul / 400 long-haul; the "up to 3 kg CPAP" line seen only on a French regional page).
+- Working tree: only untracked `.claude/`, `.tmp_*`, `.tmp_src/`, `dup_work/tools/s69/r/` (never add).
+
+### 3. NEXT: AIRLINE MEDICATION PAGES (~74 left). Method per airline
+Source of the page text: `airline_medication.js` (one `add({slug, name, h1, desc, answer, srcNote, scen:[card(...)], faq, tableTitle, tableNote, rows, extra})` block per airline; consts `NP` = not published, `PG`/`SA`/`VA` source arrays, `ABROAD_LINES`, `steps()`). Card text + sources per airline in `.tmp_air.json` (regenerate with `node dup_work/tools/s69/airExtract.js`); numbers-on-card-vs-source report `.tmp_aircheck.txt` (`airCheck.js`, `airMiss.js`); fetch helper `airFetch.sh`.
+Per airline: (1) open the airline's OWN page in the pane (navigate + get_page_text; accordions need find + click, reject cookie banner first via coordinate click on Reject All / Only necessary); (2) compare EVERY figure/rule on the cards (liquids ml, hours/days notice, doctor's letter, syringes, batteries Wh, oxygen, fees) with the live text; (3) if a card claim is not on the live page -> change it to "Not published" (`NP`) + global advice, never keep an unsupported claim; keep every answer that IS supported; (4) if the airline page cannot be read: named unofficial source (read it, label "Unofficial: ..."), else global rules; (5) write a TRUE entry via `node dup_work/tools/s69/logmany.js file.json` with `[[ "airline/<slug>/medication", "read 2026-12-26 in browser pane: <what matched/changed>", null, null ], ...]`; (6) after a batch: `node build.js`, `node ladder_queue.js | head -1`, `timeout 590 node qa_gate.js` (do not build while it runs), commit locally. Do 10+ airlines per turn.
+Order:
+1. Unreadable-card list still to do: sunexpress (Cloudflare 403 in pane - do NOT bypass; its SHGM sources are official and were read before; the SunExpress 2 L / 500 ml card needs another route: named unofficial or global wording), air-india, aeromexico, eurowings, latam, arkia, egyptair, el-al, japan-airlines, volaris.
+2. Unresolved: tap-air-portugal (72 hours not found on the health-problems page), virgin-atlantic (source URL now redirects to a help category page), alaska-airlines (HTTP 406 in pane; 48 hours unverified), norwegian (Cloudflare in pane - not bypassed).
+3. Numbers-missing list from `.tmp_aircheck.txt` (airlines whose card numbers were not found in fetched text): air-new-zealand, alaska (48 hours), indigo (72 hours), ana, avianca, azul, china-eastern, china-southern, copa, delta, gol, hawaiian, israir, ita, jetblue, kuwait-airways and others in the file.
+4. Everything else: replace the ~57 vague 2026-11-16 log entries ("read: <title>") with true re-read entries. Already pane-verified 2026-12-25 but with NO log change yet (write the entries after one quick re-read): United (48 hours), SAS (7 days, 48 hours, 150%), Air New Zealand (3-14 days), Philippine Airlines (48 hours), Saudia (MEDIF 3 days domestic / 7 international).
+5. When all 82 verified: say "Airline medication pages are 100% finished" only if true (verified list), then QA click check, then wait for "deploy".
+
+### 4. THE 6 COUNTRY PAGES STILL UNOFFICIAL (user: "we will deal with it tomorrow"; list in `dup_work/tools/s69/COUNTRY_OPEN.md`)
+- cuba/alcohol, cuba/tobacco: aduana.gob.cu refused, gacetaoficial.gob.cu 403.
+- egypt/cash: CBE Law 194/2020 PDF `https://www.cbe.org.eg/-/media/project/cbe/page-content/other-links/cbe-law-no,-d-,-194-of-2020.pdf` opens in the pane but the pane cannot text-read PDFs; curl gets a 269-byte html. Try reading by screenshots or a Wayback copy via `curl https://web.archive.org/web/2026/<url>`.
+- kuwait/alcohol: no official Kuwaiti text found (only UK FCDO + blogs; Penal Code Art 206 only via blogs).
+- panama/alcohol, panama/tobacco: Gaceta Oficial PDFs return a 212-byte block page; ANA traveller allowance table not found (Gaceta 29813-B 2023 reportedly changed the traveller franquicia 2000 -> 500 balboas).
+Work on these only (a) if the user pastes source text from their own browser (then compare, fix, log as "pasted"), or (b) as a short retry (Wayback/other-language) AFTER an airline batch. If still closed, leave the Unofficial card + global rule, true log line, and say it in ONE line. Never bypass blocks. Never ask the user to choose.
+
+### 5. TOOLS AND TRICKS (all in `dup_work/tools/s69/`; run from repo root, `cd "C:/Users/yariv/Utility Website/can-i-take-this"` first because the shell cwd drifts)
+- `logmany.js file.json`: ladder entries `[[key, official|null, reliable|null, other|null],...]`; keys `country/<slug>/<family>`, `country/<slug>`, `food/<slug>`, `pets/<slug>`, `airline/<slug>/medication`. `ladder_queue.js` counts an entry done only if it matches `/\b(read|pasted|saved copy|cross-check read|cited on the page|none needed)\b/`.
+- Food pages: `food_extra.json` (topics need `official:true`, `src`, `scen` with `status`; typeahead guard `audit_food_topics.js`). Guard `audit_source_label.js` flags the word "unofficial" in an OFFICIAL source label. Pets: `pet_add_country.js spec.json`. Plants: `plants_extra.json` + `CUSTOMS_CAT`/`NZS` in `canitakethis.html`; country cards `ctryEdit.js` (`E.get/E.set(family,slug,{h,p,src,link})`, family `vape` for Malta/Spain/Romania vaping).
+- Fetch tricks: curl `-A "Mozilla/5.0"`; FAOLEX PDFs `https://faolex.fao.org/docs/pdf/<id>.pdf`; helper `.tmp_getlaw.py <url> <name>` -> `.tmp_src/s80/<name>.txt`; Python needs `sys.stdout.reconfigure(encoding='utf8')`; Wayback `curl https://web.archive.org/web/2026/<url>`.
+- Pane: PDFs cannot be text-read (screenshots only); accordions need find + click (reject cookies first, banner can cover); regional variants of airline pages differ (try other country/language versions: e.g. Brussels bg/en has the full text, cv/en omits it); a second pane tab `tab-1` can exist.
+- Guards: `audit_frozen_desc.js` (frozen descriptions), `audit_duplicates.js` (never raise limits), `audit_source_state.js`.
+
+### 6. WHAT IS IMPORTANT NOW vs NOT
+Important: the 74 airline medication pages (true re-reads, true entries, big batches), then the 6 country pages when text is available.
+NOT important now: deploying (only on the word "deploy"), GSC indexing tracker, new features, blog, AdSense request (their decision; never bring it up), image prompts, UI work, 8080 click QA until the airline batch is done.
