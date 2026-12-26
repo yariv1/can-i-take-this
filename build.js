@@ -36,7 +36,7 @@ setTimeout(run, 300);
 function slug(s){return s.toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');}
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
 const BAGD=require('./baggage_detail.js');
-const BCARDS=Object.assign({},require('./baggage_cards1.js'),require('./baggage_cards2.js'),require('./baggage_cards3.js'));
+const BCARDS=Object.assign({},require('./baggage_cards1.js'),require('./baggage_cards2.js'),require('./baggage_cards3.js'),require('./baggage_cards4.js'));
 const FOODD=require('./food_detail.js');
 const TOPICS=require('./airline_topics.js');
 const CVAPE=require('./country_vape.js');

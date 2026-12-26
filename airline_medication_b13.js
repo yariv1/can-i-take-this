@@ -215,16 +215,17 @@ module.exports = function (X) {
     });
   }
 
-  // ---------------- AEROMEXICO (airport source, UNOFFICIAL) ----------------
+  // ---------------- AEROMEXICO (own page read 26 Dec 2026 + airport guides) ----------------
   {
+    const P0 = ['https://www.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-prohibido-restringido', 'Aeromexico: Equipaje prohibido y restringido (in Spanish)', 'Medicinal items with alcohol, medical equipment'];
     const P2 = ['https://www.aicm.com.mx/informacionalpasajero/Archivos/GuiaAICM2014.pdf', 'Mexico City International Airport (AICM): Información al pasajero (2014 security guide, in Spanish)', 'Medicines, liquids, diabetes, oxygen'];
     const P1 = ['https://www.aicm.com.mx/wp-content/uploads/2023/09/GuiaDelPasajero.pdf', 'Mexico City International Airport (AICM): Guía del pasajero (2023, in Spanish)', 'Syringes with needles'];
     add({
-      slug: 'aeromexico', name: 'Aeromexico', unofficial: true,
+      slug: 'aeromexico', name: 'Aeromexico',
       h1: 'Aeromexico Medication Policy: Medicine & Syringes in Hand Baggage at Mexico City Airport (2026)',
-      desc: 'Can you bring medication on Aeromexico? Aeromexico\'s own pages were not readable. Mexico City airport (AICM) allows syringes with needles only with a medical prescription for diabetes or allergies, together with the medicine. Checked 24 October 2026.',
-      answer: 'Partly, according to Mexico City International Airport. The AICM passenger guide says syringes with needles are allowed only with a medical prescription for diabetes or allergies, accompanied by the medicine. It gives no rule for ordinary pills or liquid medicine, so ask Aeromexico and check the security rules at your departure airport. This is the airport\'s rule, not an Aeromexico page.',
-      srcNote: 'From the AICM passenger guide (2023, in Spanish), not from Aeromexico, whose own pages blocked our reader, last checked 24 October 2026. Rules change, so confirm with the airline before you fly.',
+      desc: 'Can you bring medication on Aeromexico? Aeromexico lets medicinal items that contain alcohol go in hand baggage up to 100 ml each and 1 litre in total, and allows portable medical devices such as infusion pumps and insulin refrigerators. Mexico City airport (AICM) allows syringes with needles only with a prescription and the medicine. Checked 26 December 2026.',
+      answer: 'Partly. Aeromexico\'s own restricted-items page lists medicinal items that contain alcohol (up to 100 ml or 100 g each and 1 litre or 1 kg in total in hand baggage) and portable medical devices, but it has no page on syringes or ordinary pills. The AICM passenger guide says syringes with needles are allowed only with a medical prescription for diabetes or allergies, accompanied by the medicine. Check the security rules at your departure airport. The syringe rule is the airport\'s, not an Aeromexico page.',
+      srcNote: 'The medicinal-item and medical-device rules are from Aeromexico\'s own restricted-items page (in Spanish), the syringe, pill and oxygen rules from the Mexico City airport (AICM) guides, which are not Aeromexico pages, last checked 26 December 2026. Rules change, so confirm with the airline before you fly.',
       scen: [
         card('needles', 'Insulin & syringes', 'warn', 'Prescription needed', 'Needles, syringes, injections', 'AICM: syringes with needles are allowed only with a medical prescription for diabetes or allergies.', [
           'AICM passenger guide: syringes with needles are allowed only with a medical prescription for diabetes or allergies, accompanied by their respective medicine.',
@@ -235,24 +236,31 @@ module.exports = function (X) {
           'AICM 2014 security guide: medicines, baby milk and food, and special dietary products are allowed, and do not have to go in the resealable plastic bag if the quantity is reasonable for the passenger need and itinerary.',
           'This is the airport guide, not Aeromexico, and it is from 2014.'
         ], [P2]),
-        card('liquids', 'Liquid medication', 'go', 'Over 100 ml (3.4 oz)', 'Liquid medicine', 'AICM exempts medicines from the 100 ml and clear-bag rule in a reasonable quantity; other liquids over 100 ml must go in checked baggage.', [
+        card('liquids', 'Liquid medication', 'warn', 'Over 100 ml (3.4 oz)', 'Liquid medicine', 'Aeromexico: medicinal items with alcohol up to 100 ml each in hand baggage; AICM exempts medicines from the 100 ml and clear-bag rule in a reasonable quantity; other liquids over 100 ml must go in checked baggage.', [
+          'Aeromexico: medicinal, toiletry and personal-care items that contain alcohol (aerosol, gel, spray or liquid) may go in hand baggage at up to 100 ml or 100 g per item and 1 litre or 1 kg in total; in checked baggage up to 0.5 kg or litre per item and 2 kg or litres per person, with the aerosol valve protected.',
           'AICM 2014 security guide: people under medical treatment may carry liquids, aerosols and gels above 100 ml; ordinary cosmetic and hygiene liquids are limited to 100 ml containers in one resealable bag of up to 1 litre.',
           'AICM 2014 security guide: oxygen is allowed only as medical gaseous oxygen cylinders up to 5 kg gross with a prescription, or concentrators certified by the civil aviation authority with a prescription.'
-        ], [P2]),
+        ], [P0, P2]),
+        card('devices', 'Medical devices', 'warn', 'Allowed, approval needed', 'Infusion pumps, insulin fridges', 'Aeromexico lists portable medical devices, such as infusion pumps and insulin refrigerators, as allowed in hand and checked baggage with staff approval.', [
+          'Aeromexico: portable electronic medical devices (examples: infusion pumps, insulin refrigerators, humidifiers, defibrillators without sharps) may go in checked and hand baggage; they must contain no hazardous liquids or gases.',
+          'Aeromexico: lithium-ion batteries up to 160 Wh, lithium metal up to 8 g, non-spillable batteries 12 V or less and 100 Wh or less; the device needs approval from customer service agents, supervisors or airport managers.'
+        ], [P0]),
         gap('cold', 'Cold medication', 'x', 'Medication that must stay cold', P1, 'AICM', 'keeping medication cold'),
         ab(P1)
       ],
       faq: [
         ['Can I carry insulin and syringes on Aeromexico?', 'The Mexico City airport passenger guide says syringes with needles are allowed only with a medical prescription for diabetes or allergies, together with the medicine. This is the airport\'s rule, not an Aeromexico page.']
       ],
-      tableTitle: 'Aeromexico medication rules at a glance (Mexico City airport)',
-      tableNote: 'What the Mexico City airport guide says; Aeromexico\'s own page could not be read. Where the guide is silent we say so.',
+      tableTitle: 'Aeromexico medication rules at a glance',
+      tableNote: 'Aeromexico\'s own restricted-items page for medicinal liquids and medical devices; the Mexico City airport guides for syringes, pills and oxygen. Where they are silent we say so.',
       rows: [
         ['Syringes with needles?', 'Only with a medical prescription for diabetes or allergies, with the medicine'],
         ['Pills and liquid medicine (2014 AICM guide)?', 'Allowed in a reasonable quantity, outside the clear bag'],
+        ['Medicinal items with alcohol (Aeromexico)?', 'Hand baggage: 100 ml each, 1 litre in total'],
+        ['Infusion pumps, insulin fridges (Aeromexico)?', 'Allowed, with staff approval; battery limits apply'],
         ['Cold storage?', NP]
       ],
-      extra: steps(['Carry the prescription and the medicine together with the syringes.', 'Ask Aeromexico about its own rules.'])
+      extra: steps(['Carry the prescription and the medicine together with the syringes.', 'Ask Aeromexico for approval before you bring a medical device.'])
     });
   }
 

@@ -26,11 +26,10 @@
  },
  "airline/aeromexico/medication": {
   "official": [
-   "read 2026-12-26: page text fetched and compared line by line with the card; AICM Mexico City passenger guides (2023 and 2014 PDFs, read as text): syringes only with diabetes/allergy prescription and the medicine, medical-treatment liquids exempt in reasonable quantity, oxygen only as gaseous cylinders or certified concentrators with prescription match the card"
+   "read 2026-12-26 in browser pane: aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-prohibido-restringido (medicinal items with alcohol, medical equipment, insulin refrigerators, battery limits)"
   ],
   "reliable": [
-   "read: CDC Yellow Book: Travelers with chronic illnesses; Diabetes UK: Travelling with diabetes; Mexico City International Airport (AICM): Guía del pasajero (2023, in Spanish)",
-   "read 2026-11-24: AICM 2014 security guide (medicines, diabetes, oxygen)"
+   "read 2026-10-24: AICM passenger guides (syringes, pills, oxygen) cited on the page"
   ],
   "other": [
    "none needed: the destination country sets the medicine rules, not the airline; covered by our per-country pages /medication/into/<country>/ (each read from that country authority or INCB filing) plus INCB travellers guidance"
@@ -18387,7 +18386,7 @@
    "read 2026-11-27: UNEP-LEAP Resolution Z/24 of 2016, https://leap.unep.org/en/countries/jo/national-legislation/resolution-noz24-2016-identify-perennial-or-rare-trees-and-wild"
   ],
   "other": [
-   "none needed: step 1 answered the question"
+   "2026-12-26 attempt: WebSearch plus Jordan Customs trade portal and UK FCDO entry page read, only commercial import rules found (Ministry of Agriculture approval for planting seeds), no traveller rule; stays on UNEP-LEAP Resolution Z/24 plus global rule"
   ],
   "date": "2026-12-25"
  },
@@ -19889,7 +19888,7 @@
    "read 2026-12-24 (live): cuba.travel \"Accessories for traveling\": 400 cigarettes, 500 g pipe tobacco, 50 Cuban cigars per adult; tourism portal, labelled Unofficial on the card; Cuban Customs site unreadable (tried earlier)"
   ],
   "other": [
-   "not needed: step 1/2 answered the question"
+   "2026-12-26 attempt: aduana.gob.cu live site times out in the pane; Wayback copies of /pagina-basica/pasajeros and /franquicias read, no allowance text on them; stays on named unofficial source"
   ],
   "date": "2026-12-25"
  },
@@ -21436,7 +21435,7 @@
    "read 2026-12-25: source text fetched from gov.uk (live); every figure on the page (no numeric limits) was found in that text"
   ],
   "other": [
-   "none needed: step 1 answered the question"
+   "2026-12-26 attempt: customs.gov.kw Wayback copy of home and /en read, no traveller or prohibited-goods page found; stays on named unofficial source"
   ],
   "date": "2026-12-25"
  },
@@ -24782,7 +24781,43 @@
    "read 2026-12-25: aduana.gob.cu via Wayback (live site no response): Declaracion de Mercancias, Arancel No Comercial, Franquicias, Informacion al pasajero (liquids) pages open but hold no alcohol or tobacco allowance text (allowances sit in unreadable PDFs); pasajeros page not archived"
   ],
   "reliable": [],
-  "other": [],
+  "other": [
+   "2026-12-26 attempt: aduana.gob.cu live site times out in the pane; Wayback copies of /pagina-basica/pasajeros and /franquicias read, no allowance text on them; stays on named unofficial source"
+  ],
+  "date": "2026-12-25"
+ },
+ "airline/kuwait-airways/baggage-allowance": {
+  "official": [
+   "read 2026-12-26 in browser pane: kuwaitairways.com/en/is/free-baggage and /en/is/free-carry-on-baggage (cabin 7 kg economy, 11 kg business/first, 56x46x25; checked 2x23 economy, zero bag fare, 32 kg max); old fares card replaced by detail entry"
+  ],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "airline/middle-east-airlines/baggage-allowance": {
+  "official": [
+   "2026-12-26 attempt: mea.com.lb returns Cloudflare 1009 country block in the pane (not bypassed); archived copy of mea.com.lb/english/traveler-info/baggage-info read via Wayback: hand baggage 10 kg, 115 cm total"
+  ],
+  "reliable": [
+   "read 2026-12-26: baggage-allowance.info Middle East Airlines page (checked piece figures 23 kg economy, 30 kg business, infant 10 kg); labelled Unofficial on the page, route table not confirmed"
+  ],
+  "other": [
+   "none needed: step 1 answered the question"
+  ],
+  "date": "2026-12-25"
+ },
+ "airline/alaska-airlines/baggage-allowance": {
+  "official": [],
+  "reliable": [
+   "none needed: step 1 answered the question"
+  ],
+  "other": [
+   "2026-12-26 attempt: alaskaair.com checked-baggage page returns HTTP 406 in the pane again; stays on named unofficial LugLess guide"
+  ],
   "date": "2026-12-25"
  }
 }
