@@ -1,5 +1,10 @@
 # GSC request queue (updated 2026-10-14)
 
+## Status 2026-12-26
+- GSC requested (10, each inspected first; "Quota Exceeded" on the 11th): /airline/ westjet, air-france, alaska-airlines, british-airways, hawaiian-airlines, qantas, singapore-airlines, virgin-atlantic /wifi/connect/ (all 8 "not on Google"), /country/australia/alcohol/ (not on Google), /country/australia/tobacco/ (already on Google, requested anyway).
+- Next quota: /country/canada/alcohol/ first (Quota Exceeded today, not on Google), then canada/tobacco, ireland alcohol/tobacco, united-kingdom alcohol/tobacco/duty-free-from-eu, then the 5 blog pages of deploy f81c1e96d3.
+- Bing URL Submission: 100 sent (morocco to georgia/tobacco, country pages), "100 URLs submitted successfully".
+
 ## Status 2026-12-17
 - GSC requested: /airline/saudia/wifi/connect/ only, then Quota Exceeded.
 - Next quota: the 8 connect pages of deploy 6db7bdb0cf (westjet first), then the 11 bring-back pages of deploy f81c1e96d3.
