@@ -261,6 +261,7 @@ module.exports = function (X) {
     const P4 = ['https://www.alaskaair.com/content/travel-info/accessible-services/specialservices-oxygen', 'Alaska Airlines and Hawaiian Airlines: Oxygen and respiratory devices (read from an archived copy, 24 November 2026)', 'Portable oxygen concentrators'];
     const P3 = ['https://www.tsa.gov/travel/security-screening/whatcanibring/items/portable-oxygen-concentrators', 'TSA: Portable Oxygen Concentrators', 'Carry-on and checked bags'];
     const PA = ['https://www.alaskaair.com/content/travel-info/accessible-services/specialservices-other', 'Alaska Airlines and Hawaiian Airlines: Other services and information', 'Traveling with medication (read from an archived copy, 23 November 2026)'];
+    const PU = ['https://airlinepolicies.com/alaska-airlines-medical-equipment-policy/', 'Unofficial: airlinepolicies.com, Alaska Airlines medical equipment policy (independent guide, read 26 December 2026)', 'Carry-on, no onboard refrigerators'];
     add({
       slug: 'alaska-airlines', name: 'Alaska Airlines',
       h1: 'Alaska Airlines Medication Policy: Medicine, Liquids & Syringes on an Alaska Flight (2026)',
@@ -270,14 +271,16 @@ module.exports = function (X) {
       scen: [
         card('pills', 'Pills & tablets', 'go', 'Carry-on only', 'Never in checked baggage', 'Alaska says medication should always remain with the traveler in carry-on baggage, never in checked baggage.', [
           'Alaska Airlines: it does not provide medical services or administration of medication, but it helps safely transport medication.',
-          X.TSA_PILLS_LINE
-        ], [PA, X.TSA_PILLS], true),
+          X.TSA_PILLS_LINE,
+          'Unofficial: airlinepolicies.com, an independent guide, says to carry syringes and injection devices in your hand luggage, never in checked bags.'
+        ], [PA, PU, X.TSA_PILLS], true),
         card('liquids', 'Liquid medication', 'warn', 'Declare it', 'Over 100 ml (3.4 oz)', 'TSA allows medically necessary liquids over 3.4 oz if declared.', [X.TSA_LIQ_LINE, X.TSA_REMOVE, 'Alaska Airlines: questions about taking medication or medical supplies through a checkpoint are answered by TSA\'s standard screening procedures.'], [X.TSA_LIQ, X.TSA_FAQ, PA]),
         card('needles', 'Insulin & syringes', 'warn', 'Declare at security', 'Needles, syringes, injections', 'TSA allows unused syringes with injectable medication.', [X.TSA_SYR_LINE], [X.TSA_SYR]),
         card('cold', 'Cold medication', 'warn', 'No refrigerators on board', 'Plan your own cooling', 'Alaska says its aircraft are not equipped with refrigerators, so plan accordingly.', [
           'Alaska Airlines: plan for the whole flight, because crew cannot chill your medication.',
-          X.TSA_ICE_LINE
-        ], [PA, X.TSA_ICE]),
+          X.TSA_ICE_LINE,
+          'Unofficial: airlinepolicies.com, an independent guide, also says Alaska does not provide onboard refrigerators, so bring an insulated cooler and gel packs.'
+        ], [PA, PU, X.TSA_ICE]),
         card('devices', 'Drips and oxygen', 'warn', 'FAA-approved POC only', 'Intravenous devices, personal oxygen', 'Alaska accepts FAA-approved portable oxygen concentrators and respiratory devices on domestic and international flights if they carry the red FAA label; bring batteries for at least 150% of the flight and tell Alaska 48 hours ahead.', [
           'Alaska Airlines: it accepts oxygen concentrating devices on domestic and international flights provided each has a permanent label with a statement in red lettering that it meets FAA criteria; use the label on the device, not the kit name, to check the model.',
           'Alaska Airlines: bring fully charged batteries for no less than 150% of the flight plus ground connection time; spare batteries must go in the cabin, never in checked baggage, with terminals covered or each battery in its own pouch.',
