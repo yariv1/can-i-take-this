@@ -830,3 +830,92 @@ Object.assign(module.exports, {
     checked: '27 December 2026'
   }
 });
+
+Object.assign(module.exports, {
+  'air-new-zealand': {
+    ttl: 'Air New Zealand Baggage Fees 2026: Extra Bag and Overweight Prices',
+    desc: 'Air New Zealand baggage fees 2026: prepaid extra bags from USD 30 (domestic) to USD 80 and USD 135 (long-haul), airport extra bag USD 180 from the United States, overweight USD 180.',
+    verdict: { label: 'First bag free on most fares, extra bags cost', sub: 'Baggage fees' },
+    route: 'PER BAG, IN USD',
+    headline: 'Air New Zealand baggage fees 2026: what extra bags cost.',
+    intro: 'Most Air New Zealand fares include checked baggage, up to 23 kg per bag. Seat-only fares are carry-on only. Extra bags are cheaper prepaid online than at the airport.',
+    h2: '💶 Air New Zealand extra bag fees',
+    lead: 'Prepaid Extra Bags rates in US dollars, from Air New Zealand\'s Optional services and fees page, for flights operated by Air New Zealand when its baggage rules apply. You can pre-purchase up to three extra bags, online or through the Contact Centre (service fees apply), up to three hours before departure.',
+    head: ['Flights', '1st extra bag (prepaid)', '2nd extra bag (prepaid)'],
+    filters: [],
+    rows: [
+      ['checked', 'Domestic New Zealand', 'USD 30', 'USD 45'],
+      ['checked', 'New Zealand to Australia and the Pacific islands (not Perth, Honolulu, Bali)', 'USD 50', 'USD 80'],
+      ['checked', 'Long-haul flights', 'USD 80', 'USD 135']
+    ],
+    note: 'At the airport on departures from the United States, one extra bag is USD 180, two are USD 400 and three are USD 660; a bag over 23 kg and up to 32 kg, or oversize, is USD 180. For other departure countries the airport excess charges are in local currency on the Excess baggage page. Any bag over 32 kg must be repacked.',
+    sections: [],
+    tips: ['Prepay extra bags online: USD 80 for a long-haul first extra bag against USD 180 at the airport on US departures.', 'Keep each bag to 23 kg and 158 cm in total dimensions to avoid the overweight charge.', 'Check your ticket on mixed itineraries: a partner airline\'s baggage rules can apply instead.'],
+    faq: [
+      ['How much is an extra bag on Air New Zealand?', 'Prepaid, USD 80 for the first extra bag and USD 135 for the second on long-haul flights, USD 30 and 45 domestic in New Zealand.'],
+      ['How much is an extra bag at the airport?', 'On departures from the United States, USD 180 for one extra bag, USD 400 for two and USD 660 for three. Other countries are charged in local currency.'],
+      ['How heavy can a bag be?', 'Up to 23 kg and 158 cm in total dimensions. Over 23 kg and up to 32 kg is an overweight charge; over 32 kg is not accepted.']
+    ],
+    sources: [['https://www.airnewzealand.com/optional-fees', 'Air New Zealand &mdash; Optional services and fees']],
+    checked: '27 December 2026'
+  }
+});
+
+Object.assign(module.exports, {
+  'flydubai': {
+    ttl: 'flydubai Baggage Fees 2026: Airport Excess Baggage Rates per Kilo',
+    desc: 'flydubai baggage fees 2026: airport excess baggage from Dubai costs AED 50 to AED 90 per kilo depending on the destination zone. Full zone table.',
+    verdict: { label: 'Excess baggage is charged per kilo by zone', sub: 'Baggage fees' },
+    route: 'PER KILO, FROM DUBAI, IN AED',
+    headline: 'flydubai baggage fees 2026: what extra weight costs per kilo.',
+    intro: 'flydubai splits its destinations into 8 zones and charges excess baggage per kilo at the airport by the zone you fly to. Buying extra allowance in advance through Manage booking is the cheaper route.',
+    h2: '💶 flydubai airport baggage rates',
+    lead: 'Rate per kilo in UAE dirhams, travelling from Dubai (zone 1), by destination zone, from flydubai\'s Airport baggage rates page. From other airports different rates apply in local or another currency.',
+    head: ['Destination zone', 'Rate per kilo from Dubai'],
+    filters: [],
+    rows: [
+      ['checked', 'Zone 1: United Arab Emirates', 'Not listed'],
+      ['checked', 'Zone 2: GCC (Bahrain, Doha, Kuwait, Muscat, Salalah)', 'AED 60'],
+      ['checked', 'Zone 3: Saudi Arabia', 'AED 50'],
+      ['checked', 'Zone 4: Middle East', 'AED 60'],
+      ['checked', 'Zone 5: Africa', 'AED 50'],
+      ['checked', 'Zone 6: Subcontinent', 'AED 50'],
+      ['checked', 'Zone 7: Southeast Asia (Bangkok, Krabi)', 'AED 70'],
+      ['checked', 'Zone 8: Europe and CIS', 'AED 60']
+    ],
+    note: 'Excess baggage to or from Asmara is AED 250 per kilo. Rates differ when you start from a different airport, may vary with exchange rates, and some airports take cash only for excess baggage. Airport fees and service charges may apply.',
+    sections: [],
+    tips: ['Add baggage before you fly: flydubai\'s airport rate is charged for every extra kilo.', 'Check the rate for your departure airport: the table above is for flights from Dubai.', 'Carry cash for excess baggage at airports that only accept cash.'],
+    faq: [
+      ['How much is excess baggage on flydubai?', 'From Dubai, AED 50 to AED 70 per kilo at the airport depending on destination zone, for example AED 60 to Europe and CIS and AED 70 to Southeast Asia.'],
+      ['Is the rate the same from every airport?', 'No. The page rates apply when you travel from Dubai. From other airports different rates apply in local or another currency.']
+    ],
+    sources: [['https://www.flydubai.com/en/flying-with-us/baggage/airport-baggage-rates', 'flydubai &mdash; Airport baggage rates']],
+    checked: '27 December 2026'
+  },
+  'indigo': {
+    ttl: 'IndiGo Baggage Fees 2026: Prepaid and Airport Excess Baggage Prices',
+    desc: 'IndiGo baggage fees 2026: prepaid excess baggage from INR 2,250 for 3 kg to INR 30,000 for 40 kg, and INR 800 per kilo at the airport in India.',
+    verdict: { label: 'Prepaid slabs or per kilo at the airport', sub: 'Baggage fees' },
+    route: 'IN INR, FROM THE FEES AND CHARGES PAGE',
+    headline: 'IndiGo baggage fees 2026: what excess baggage costs.',
+    intro: 'IndiGo sells prepaid excess baggage in fixed slabs, and charges per kilo at the airport. Lite fares include no checked bag and can add a 15 kg bag.',
+    h2: '💶 IndiGo excess baggage rates',
+    lead: 'Excess baggage rates in Indian rupees from IndiGo\'s Fees and Charges page.',
+    head: ['Prepaid slab', 'Price (INR)'],
+    filters: [],
+    rows: [
+      ['checked', '3 kg', '2,250'], ['checked', '5 kg', '3,750'], ['checked', '10 kg', '7,500'], ['checked', '15 kg', '11,250'],
+      ['checked', '20 kg', '15,000'], ['checked', '25 kg', '18,750'], ['checked', '30 kg', '22,500'], ['checked', '40 kg', '30,000']
+    ],
+    note: 'At the airport excess baggage is INR 800 per kilo (USD 15, EUR 15, GBP 13, AED 60, SGD 22). Additional checked pieces: from INR 1,000 per piece pre-booked on domestic sectors, up to 2 pieces. Lite fare: a 15 kg checked bag is INR 2,000 pre-booked or at the airport.',
+    sections: [],
+    tips: ['Prepaid is INR 750 per kilo in a slab against INR 800 per kilo at the airport, and covers a fixed weight.', 'On a Lite fare add the 15 kg bag when you book: INR 2,000 either way.', 'Weigh your bag at home: the airport charges every extra kilo.'],
+    faq: [
+      ['How much is excess baggage on IndiGo?', 'INR 800 per kilo at the airport, or prepaid from INR 2,250 for 3 kg up to INR 30,000 for 40 kg.'],
+      ['How much is a checked bag on an IndiGo Lite fare?', 'INR 2,000 for 15 kg, the same pre-booked or at the airport.']
+    ],
+    sources: [['https://www.goindigo.in/information/fees-and-charges.html', 'IndiGo &mdash; Fees and Charges']],
+    checked: '27 December 2026'
+  }
+});
