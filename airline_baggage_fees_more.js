@@ -558,3 +558,32 @@ Object.assign(module.exports, {
     checked: '27 December 2026'
   }
 });
+
+Object.assign(module.exports, {
+  'klm': {
+    ttl: 'KLM Baggage Fees 2026: Extra, Oversized and Overweight Baggage',
+    desc: 'KLM baggage fees 2026: an extra checked bag costs EUR 20 to 70 in Europe and EUR 30 to 240 intercontinental, and oversized or overweight baggage EUR 75 to 300.',
+    verdict: { label: 'Extra baggage is paid, buying early is cheaper', sub: 'Baggage fees' },
+    route: 'PER PIECE',
+    headline: 'KLM baggage fees 2026: what extra and heavy baggage costs.',
+    intro: 'An extra checked bag of up to 23 kg bought at least 24 hours before departure is €20 to €70 within Europe and €30 to €240 intercontinental. Oversized or overweight baggage costs €75 to €300 depending on the route.',
+    h2: '💶 KLM extra, oversized and overweight baggage fees',
+    lead: 'Per piece, from KLM\'s Extra or oversized baggage page. The exact price depends on the route, the flight duration and the airline you fly with, and My Trip shows it.',
+    head: ['Bag or item', 'Within Europe', 'Intercontinental'],
+    filters: [],
+    rows: [
+      ['checked', 'Extra checked bag up to 23 kg, bought 24 hours or more before departure', '€20 to €70', '€30 to €240'],
+      ['checked', 'Oversized (over 158 cm) or overweight (over 23 kg) bag', '€75 to €100', '€100 to €300']
+    ],
+    note: 'Weight limit per piece: 23 kg in Economy and Premium Comfort, 32 kg in Business. A bag over 300 cm in total dimensions or over 32 kg cannot be checked and goes as cargo through KLM Cargo. You can bring up to 10 pieces of checked baggage per person, and KLM asks you to tell it in advance if you bring more than 3.',
+    sections: [],
+    tips: ['Add extra baggage in My Trip at least 24 hours before departure: within 24 hours of departure you can still buy it in My Trip, but you will often pay more, and at the airport you will often pay more as well.', 'Flying Blue Ultimate and Platinum members can bring 2 extra pieces of checked baggage free on KLM and Air France flights, and Gold and Silver members 1 extra piece.', 'Check your bag before you leave: oversized or overweight baggage costs €75 to €300, so keep it within 158 cm and 23 kg (32 kg in Business).'],
+    faq: [
+      ['How much is extra baggage on KLM?', 'An extra piece of up to 23 kg costs €20 to €70 on flights within Europe and €30 to €240 on intercontinental flights when bought at least 24 hours before departure. My Trip shows the exact price for your flight.'],
+      ['How much is oversized or overweight baggage on KLM?', 'It costs €75 to €100 on flights within Europe and €100 to €300 on intercontinental flights. Oversized means over 158 cm in total dimensions and overweight means over 23 kg.'],
+      ['How many bags can I check on KLM?', 'Up to 10 pieces of checked baggage per person, depending on the aircraft type. If you bring more than 3 pieces, tell KLM in advance so it can check that there is room on board.']
+    ],
+    sources: [['https://www.klm.com/information/baggage/extra-oversized-overweight-baggage', 'KLM &mdash; Extra or oversized baggage']],
+    checked: '27 December 2026'
+  }
+});
