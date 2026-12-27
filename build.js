@@ -179,7 +179,7 @@ ${blogReadByUrl(url)}
 </body></html>`;
 }
 
-function airShell({url,title,desc,a,fares}){
+function airShell({url,title,desc,a,fares,fee}){
   const canonical=BASE+url;
   const LOGOCOLORS=['#2E6BE6','#12A150','#B8412E','#7A5CFF','#D98A00','#0E7C86','#C0356B','#3A6E3A'];
   const col=LOGOCOLORS[a.iata.charCodeAt(0)%LOGOCOLORS.length];
@@ -187,9 +187,9 @@ function airShell({url,title,desc,a,fares}){
   const logo='<span class="logo" style="background:#fff"><span>'+esc(a.iata)+'</span><img class="logo-img" data-srcs="'+srcs.join('|')+'" data-i="0" src="'+srcs[0]+'" alt=""></span>';
   const NOTICE=/no checked bag|for a fee|not included|not sold|add one|add a|add 1/i;
   const BD=BAGD.DETAIL[a.name];
-  const faqLd={"@context":"https://schema.org","@type":"FAQPage","mainEntity":BD?BD.faq.map(q=>({"@type":"Question","name":q[0],"acceptedAnswer":{"@type":"Answer","text":q[1]}})):[{"@type":"Question","name":"What is "+a.name+"'s baggage allowance?","acceptedAnswer":{"@type":"Answer","text":a.name+" economy: "+fares[0].cabin+" "+fares[0].checked}}]};
+  const faqLd={"@context":"https://schema.org","@type":"FAQPage","mainEntity":fee?fee.faq.map(q=>({"@type":"Question","name":q[0],"acceptedAnswer":{"@type":"Answer","text":q[1]}})):BD?BD.faq.map(q=>({"@type":"Question","name":q[0],"acceptedAnswer":{"@type":"Answer","text":q[1]}})):[{"@type":"Question","name":"What is "+a.name+"'s baggage allowance?","acceptedAnswer":{"@type":"Answer","text":a.name+" economy: "+fares[0].cabin+" "+fares[0].checked}}]};
   const bread={"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":BASE+"/"},{"@type":"ListItem","position":2,"name":a.name+" baggage","item":canonical}]};
-  const _at=airTabs(slug(a.name),'baggage');
+  const _at=airTabs(slug(a.name),fee?'fees':'baggage');
   const tabsHtml=_at.tabHtml;
   const moreBlock=_at.moreBlock;
   const _oldBlocks=((BD&&BCARDS[a.name])||fares).map((fr,_i,_arr)=>{
@@ -310,7 +310,7 @@ function airShell({url,title,desc,a,fares}){
 +'<div class="airhead">'+logo+'<h2>'+esc(a.name)+' <span class="muted">Airline Rules</span></h2></div>\n'
 +'<nav class="tabs">'+tabsHtml+'</nav>\n'
 +moreBlock+'\n'
-+'<main>'+(BD?blocks+BAGD.render(a,BD,{cards:!!BCARDS[a.name]}):blocks)+'</main>\n'+blogReadBlock('baggage')
++'<main>'+(fee?AIRFEES.render(a,fee,BD,slug(a.name)):(BD?blocks+BAGD.render(a,BD,{cards:!!BCARDS[a.name]}):blocks))+'</main>\n'+blogReadBlock('baggage')
 +'<footer>Rules change and vary by nationality, route and fare. This is guidance, not legal advice \u2014 always confirm with the airline or the official customs authority before you travel. Updated 2026.<nav class="tlinks"><a href="/guides/">All Guides</a><a href="/guides/liquids/">Liquids 100ml Rule</a><a href="/guides/power-banks/">Power Bank Rules</a><a href="/guides/vapes/">Vape &amp; E-Cig Guide</a><a href="/blog/">Blog</a></nav><nav class="tlinks"><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav></footer>\n'
 +'</div>\n'
 +'<script>function advLogo(im){var l=(im.dataset.srcs||"").split("|"),i=parseInt(im.dataset.i||"0",10)+1;if(i<l.length){im.dataset.i=i;im.src=l[i];}else{im.style.display="none";}}document.querySelectorAll("img.logo-img").forEach(function(im){im.onerror=function(){advLogo(im);};if(im.complete&&im.naturalWidth===0)advLogo(im);});</scr'+'ipt>\n'
@@ -562,16 +562,18 @@ const AIRCS=require('./airline_customer_service.js');
 const AIRWIFI=require('./airline_wifi.js');
 const WCON=require('./wifi_connect.js');
 const AIRMED=require('./airline_medication.js');
+const AIRFEES=require('./airline_baggage_fees.js');
 function airTabs(sl, active){
   /* one horizontally scrollable row (YouTube-style filter chips): no 'All rules' tab (the header has Back), no 'Show more', Compensation second to last, Customer Service always LAST (user orders 2026-10-11) */
   var tabs=[
-    {t:'Baggage',u:'/airline/'+sl+'/baggage-allowance/',key:'baggage'},
+    {t:'Baggage',u:'/airline/'+sl+'/baggage-allowance/',key:'baggage'}
+  ].concat(AIRFEES.PAGES[sl]?[{t:'Baggage fees',u:'/airline/'+sl+'/baggage-fees/',key:'fees'}]:[]).concat([
     {t:'Liquids',u:'/airline/'+sl+'/liquids/',key:'liquids'},
     {t:'Power bank',u:'/airline/'+sl+'/power-bank/',key:'power'},
     {t:'Vape',u:'/airline/'+sl+'/vape-e-cigarette/',key:'vape'},
     {t:'Perfume',u:'/airline/'+sl+'/perfume-aerosols/',key:'perfume'},
     {t:'Alcohol',u:'/airline/'+sl+'/alcohol/',key:'alcohol'}
-  ].concat(AIRMED[sl]?[{t:'Medication',u:'/airline/'+sl+'/medication/',key:'medication'}]:[]).concat(AIRWIFI[sl]?[{t:'Wi-Fi',u:'/airline/'+sl+'/wifi/',key:'wifi'}]:[]).concat(WCON.PAGES[sl]?[{t:'Connect to Wi-Fi',u:'/airline/'+sl+'/wifi/connect/',key:'wifi-connect'}]:[]).concat(AIRCOMP[sl]?[{t:'Compensation',u:'/airline/'+sl+'/compensation/',key:'compensation'}]:[]).concat(AIRCS[sl]?[{t:'Customer Service',u:'/airline/'+sl+'/customer-service/',key:'customer-service'}]:[]);
+  ].concat(AIRMED[sl]?[{t:'Medication',u:'/airline/'+sl+'/medication/',key:'medication'}]:[]).concat(AIRWIFI[sl]?[{t:'Wi-Fi',u:'/airline/'+sl+'/wifi/',key:'wifi'}]:[]).concat(WCON.PAGES[sl]?[{t:'Connect to Wi-Fi',u:'/airline/'+sl+'/wifi/connect/',key:'wifi-connect'}]:[]).concat(AIRCOMP[sl]?[{t:'Compensation',u:'/airline/'+sl+'/compensation/',key:'compensation'}]:[]).concat(AIRCS[sl]?[{t:'Customer Service',u:'/airline/'+sl+'/customer-service/',key:'customer-service'}]:[]));
   var tabHtml=tabs.map(function(t){return '<a class="tab'+(t.key&&t.key===active?' on':'')+'" href="'+t.u+'">'+esc(t.t)+'</a>';}).join('');
   var moreBlock=tabRowBlock();
   return {tabHtml:tabHtml, moreBlock:moreBlock};
@@ -989,6 +991,12 @@ function run(){
       desc:BAGD.DETAIL[a.name]?BAGD.DETAIL[a.name].desc:desc, a, fares:f
     }));
     pages.push({url,changefreq:'weekly'});
+
+    if(AIRFEES.PAGES[slug(a.name)]){
+      const P=AIRFEES.PAGES[slug(a.name)], furl=`/airline/${slug(a.name)}/baggage-fees/`;
+      write(furl+'index.html', airShell({url:furl,title:P.ttl+' | canitakethis.co',desc:P.desc,a,fares:f,fee:P}));
+      pages.push({url:furl,changefreq:'weekly'});
+    }
 
     if(AIRCOMP[slug(a.name)]){
       const C=AIRCOMP[slug(a.name)], curl=`/airline/${slug(a.name)}/compensation/`;
