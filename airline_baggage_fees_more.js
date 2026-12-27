@@ -919,3 +919,674 @@ Object.assign(module.exports, {
     checked: '27 December 2026'
   }
 });
+
+Object.assign(module.exports, {
+  'kuwait-airways': {
+    ttl: 'Kuwait Airways Baggage Fees 2026: Extra Piece, Overweight and Oversize Charges',
+    desc: 'Kuwait Airways baggage fees 2026: extra pieces from KWD 25 (Kuwait to GCC) up to KWD 95, overweight or oversize pieces KWD 10 to 38, both KWD 20 to 76.',
+    verdict: { label: 'Extra bags are charged per piece by region', sub: 'Baggage fees' },
+    route: 'PER PIECE, IN KWD',
+    headline: 'Kuwait Airways baggage fees 2026: what extra bags cost.',
+    intro: 'Kuwait Airways charges extra baggage per additional piece, per passenger, by the regions you fly between. Over-sized or over-weight pieces are charged separately.',
+    h2: '💶 Kuwait Airways excess baggage rates',
+    lead: 'Rates in Kuwaiti dinars from Kuwait Airways\' Excess baggage rates page. Rates apply between the regions in both directions; this table shows flights from or to Kuwait.',
+    head: ['Kuwait to or from', 'Additional piece', 'Over-size or over-weight piece', 'Over-size and over-weight piece'],
+    filters: [],
+    rows: [
+      ['checked', 'GCC', 'KWD 25', 'KWD 10', 'KWD 20'],
+      ['checked', 'Middle East', 'KWD 30', 'KWD 12', 'KWD 24'],
+      ['checked', 'Indian Sub-Continent', 'KWD 40', 'KWD 16', 'KWD 32'],
+      ['checked', 'Europe', 'KWD 45', 'KWD 18', 'KWD 36'],
+      ['checked', 'Far East', 'KWD 55', 'KWD 22', 'KWD 44'],
+      ['checked', 'USA (New York)', 'KWD 65', 'KWD 26', 'KWD 52']
+    ],
+    note: 'Between other regions the page lists other rates, for example Europe to USA is KWD 95 for an additional piece, KWD 38 for over-size or over-weight and KWD 76 for both. Over-size and over-weight charges apply irrespective of your free allowance. Charges are paid at the check-in desk in local currency. Excess baggage is not permitted for infants.',
+    sections: [],
+    tips: ['Check the region pair for your route in the official table: the price changes a lot between regions.', 'Keep each piece within the weight and size limits: an over-size and over-weight piece costs double.', 'Your ticket shows your exact allowance: baggage allowances may vary by region.'],
+    faq: [
+      ['How much is an extra bag on Kuwait Airways?', 'From Kuwait, KWD 25 to the GCC, KWD 45 to Europe and KWD 65 to the USA per additional piece.'],
+      ['How much is an overweight bag on Kuwait Airways?', 'An over-size or over-weight piece from Kuwait is KWD 10 to GCC, KWD 18 to Europe and KWD 26 to the USA. A piece that is both costs twice as much.']
+    ],
+    sources: [['https://kuwaitairways.com/en/is/excess-baggage-rates', 'Kuwait Airways &mdash; Excess baggage rates']],
+    checked: '27 December 2026'
+  }
+});
+
+Object.assign(module.exports, {
+  'egyptair': {
+    ttl: 'EgyptAir Baggage Fees 2026: Extra Bag, Overweight and Oversize Prices',
+    desc: 'EgyptAir baggage fees 2026: extra 23 kg bag USD 30 domestic, USD 90 to 100 Cairo to Kuwait, USD 200 to the US and Canada, plus overweight and oversize supplements.',
+    verdict: { label: 'Extra bags are charged per bag by route', sub: 'Baggage fees' },
+    route: 'PER EXTRA 23 KG BAG, IN USD',
+    headline: 'EgyptAir baggage fees 2026: what extra bags cost.',
+    intro: 'An extra 23 kg bag on EgyptAir costs USD 30 on domestic flights and up to USD 200 between Cairo and the US or Canada. An overweight or oversized piece adds a supplement.',
+    h2: '💶 EgyptAir extra baggage examples',
+    lead: 'Examples in US dollars for each additional 23 kg bag, as listed by the camli.com guide for EgyptAir. They apply to flights marketed and operated by EgyptAir.',
+    head: ['Route', 'Extra bag at the airport', 'Extra bag via website or call center', 'Overweight or oversized supplement', 'Both supplement'],
+    filters: [],
+    rows: [
+      ['checked', 'Cairo and a domestic destination', 'USD 30', 'USD 30', 'USD 15', 'USD 30'],
+      ['checked', 'Cairo and US or Canada', 'USD 200', 'USD 200', 'USD 100', 'USD 200'],
+      ['checked', 'Cairo and Kuwait', 'USD 100', 'USD 90', 'USD 50', 'USD 100']
+    ],
+    note: 'A bag over 23 kg and up to 32 kg is overweight, and over 158 cm and up to 203 cm is oversized. A bag that is both pays the "both" supplement, added to the extra-piece price. The table is a set of examples, not the full EgyptAir tariff.',
+    sections: [],
+    tips: ['Keep each bag to 23 kg and 158 cm: the supplement is USD 15 to 100 per piece.', 'On Kuwait routes booking by website or call center is USD 10 cheaper than the airport.', 'Check the full EgyptAir table for your route on egyptair.com before you travel.'],
+    faq: [
+      ['How much is an extra bag on EgyptAir?', 'The examples run from USD 30 on domestic flights to USD 100 between Cairo and Kuwait and USD 200 between Cairo and the US or Canada.'],
+      ['How much is an overweight bag on EgyptAir?', 'The supplement in the examples is USD 15 domestic, USD 50 Cairo and Kuwait and USD 100 Cairo and the US or Canada, per piece.']
+    ],
+    unofficial: 'EgyptAir\'s own fee table could not be read by our reader, so these figures come from the camli.com guide for EgyptAir (a third-party guide, policy checked November 2026 on its page). We recommend you always check the fees on egyptair.com yourself.',
+    sources: [['https://camli.com/airlines/egyptair/baggage-policy', 'camli.com &mdash; EgyptAir (unofficial guide)']],
+    checked: '27 December 2026'
+  },
+  'copa-airlines': {
+    ttl: 'Copa Airlines Baggage Fees 2026: Overweight and Oversize Charges',
+    desc: 'Copa Airlines baggage fees 2026: international overweight USD 100 (24-32 kg) or USD 200 (33-45 kg), domestic USD 30 or 60, oversized bags USD 150.',
+    verdict: { label: 'Economy Basic has no bag, overweight is charged', sub: 'Baggage fees' },
+    route: 'PER BAG, IN USD',
+    headline: 'Copa Airlines baggage fees 2026: what heavy and oversized bags cost.',
+    intro: 'Copa Economy Basic includes no checked bag, Classic includes one 23 kg bag and Full includes two. Heavy and oversized bags pay a fixed charge per bag.',
+    h2: '💶 Copa Airlines excess baggage charges',
+    lead: 'Additional charge per bag in US dollars, as listed by the camli.com guide for Copa Airlines.',
+    head: ['Bag', 'Additional charge per bag'],
+    filters: [],
+    rows: [
+      ['checked', 'International overweight, 24 to 32 kg', 'USD 100'],
+      ['checked', 'International overweight, 33 to 45 kg', 'USD 200'],
+      ['checked', 'Domestic overweight, 24 to 32 kg', 'USD 30'],
+      ['checked', 'Domestic overweight, 33 to 45 kg', 'USD 60'],
+      ['checked', 'Oversized, 159 to 294 cm in total', 'USD 150']
+    ],
+    note: 'A bag that is both overweight and oversized can pay both charges. Copa does not accept a piece over 45 kg or over 294 cm. The price of a first or second bag depends on your route, fare and status and is shown in Copa\'s baggage calculator. You can prepay standard bags (up to 23 kg and 158 cm) in Web Check-In between 24 and 3 hours before departure.',
+    sections: [],
+    tips: ['Weigh your bag: an international bag over 23 kg adds USD 100.', 'Use the Copa baggage calculator for the price of your first and second bag.', 'Prepay in Web Check-In between 24 and 3 hours before departure for Copa-operated flights.'],
+    faq: [
+      ['How much is an overweight bag on Copa?', 'Internationally USD 100 for 24 to 32 kg and USD 200 for 33 to 45 kg. Domestically USD 30 and USD 60.'],
+      ['How much is an oversized bag on Copa?', 'USD 150 for a bag of 159 to 294 cm in total dimensions.']
+    ],
+    unofficial: 'copa.com\'s own fee tables could not be read by our reader, so these figures come from the camli.com guide for Copa Airlines (a third-party guide, policy checked November 2026 on its page). It does not quote a first or second bag price, and neither do we. We recommend you always check the fees on copa.com yourself.',
+    sources: [['https://camli.com/airlines/copa-airlines/baggage-policy', 'camli.com &mdash; Copa Airlines (unofficial guide)']],
+    checked: '27 December 2026'
+  }
+});
+
+Object.assign(module.exports, {
+ "korean-air": {
+  "filters": [],
+  "sections": [],
+  "checked": "27 December 2026",
+  "ttl": "Korean Air Baggage Fees 2026: Extra Bag, Overweight and Oversize Charges",
+  "desc": "Korean Air baggage fees 2026: second bag KRW 70,000 to 130,000 by region, third bag KRW 100,000 to 200,000, overweight KRW 50,000 to 200,000 per bag.",
+  "verdict": {
+   "label": "Free bag counts by cabin, extra bags by region",
+   "sub": "Baggage fees"
+  },
+  "route": "PER BAG, KRW OR THE SAME NUMBER IN USD",
+  "headline": "Korean Air baggage fees 2026: what extra and heavy bags cost.",
+  "intro": "Korean Air gives 1 free 23 kg bag in most economy fares outside the Americas, and charges extra bags and heavy bags per bag by region. Fees are in Korean won from Korea and in the same number of US dollars from the US.",
+  "h2": "💶 Korean Air extra baggage fees",
+  "lead": "Fees per bag in Korean won (the same number in USD or CAD when departing from the US or Canada), as listed by the baggage-allowance.info guide for Korean Air.",
+  "head": [
+   "Route region",
+   "Extra bag",
+   "Overweight 24 to 32 kg (economy)",
+   "Overweight 32 to 45 kg",
+   "Oversize 159 to 203 cm"
+  ],
+  "rows": [
+   [
+    "checked",
+    "Americas (not Brazil)",
+    "3rd bag onwards 200,000 (Economy Saver from the 2nd)",
+    "100,000",
+    "200,000",
+    "200,000"
+   ],
+   [
+    "checked",
+    "Europe, Middle East, Africa, Oceania",
+    "2nd bag 130,000; 3rd onwards 200,000",
+    "100,000",
+    "200,000",
+    "200,000"
+   ],
+   [
+    "checked",
+    "Korea to Japan, China, Hong Kong, Taiwan, Macau, Mongolia",
+    "2nd bag 70,000; 3rd onwards 100,000",
+    "50,000",
+    "100,000",
+    "100,000"
+   ],
+   [
+    "checked",
+    "Within Asia (including Guam and Palau)",
+    "2nd bag 100,000; 3rd onwards 150,000",
+    "75,000",
+    "150,000",
+    "150,000"
+   ]
+  ],
+  "note": "Brazil is charged separately at 175,000 per bag. Oversize 204 to 292 cm is 200,000 to 400,000 and only for approved special baggage such as sports equipment. Each bag may weigh at most 32 kg for ordinary bags and measure 158 cm in total.",
+  "tips": [
+   "Check the free bag count for your cabin and route first: in Prestige 2 bags of 32 kg are free.",
+   "Keep bags to 23 kg in economy: 24 to 32 kg adds KRW 50,000 to 100,000 per bag.",
+   "Korean Air shows the exact fee when you add baggage online or in the calculator on koreanair.com."
+  ],
+  "faq": [
+   [
+    "How much is a second bag on Korean Air?",
+    "Within Asia KRW 100,000 (or the same number in USD), to Japan or China KRW 70,000, and to Europe, the Middle East, Africa or Oceania KRW 130,000."
+   ],
+   [
+    "How much is an overweight bag on Korean Air?",
+    "A bag of 24 to 32 kg in economy is KRW 50,000 to 100,000 depending on the region; 32 to 45 kg is KRW 100,000 to 200,000."
+   ]
+  ],
+  "unofficial": "koreanair.com's excess baggage page did not give our reader a table, so these figures come from the baggage-allowance.info guide for Korean Air (a third-party guide, last updated 29 October 2026 on its page). We recommend you always check the fee on koreanair.com yourself.",
+  "sources": [
+   [
+    "https://www.baggage-allowance.info/airlines/korean-air/baggage-allowance",
+    "baggage-allowance.info &mdash; Korean Air (unofficial guide)"
+   ]
+  ]
+ },
+ "thai-airways": {
+  "filters": [],
+  "sections": [],
+  "checked": "27 December 2026",
+  "ttl": "Thai Airways Baggage Fees 2026: Prepaid Extra Piece Prices from Bangkok",
+  "desc": "Thai Airways baggage fees 2026: prepaid extra piece from Bangkok THB 630 domestic, THB 2,780 to Zone 1 up to THB 9,730 to Zone 7; third piece THB 1,260 to 16,680.",
+  "verdict": {
+   "label": "Extra pieces are paid by zone, prepaid is cheaper",
+   "sub": "Baggage fees"
+  },
+  "route": "PER EXTRA PIECE, FROM BANGKOK, IN THB",
+  "headline": "Thai Airways baggage fees 2026: what extra pieces cost.",
+  "intro": "Thai Airways counts checked baggage in pieces. Extra pieces are charged per piece by zone, and buying them in advance is cheaper than at the airport.",
+  "h2": "💶 Thai Airways prepaid extra piece prices from Bangkok",
+  "lead": "Prepaid price per extra piece in Thai baht, flying from Bangkok, as listed by the baggage-allowance.info guide for Thai Airways. Travel from 2 March 2026 until further notice.",
+  "head": [
+   "From Bangkok to",
+   "1st and 2nd extra piece",
+   "3rd extra piece"
+  ],
+  "rows": [
+   [
+    "checked",
+    "Thailand domestic",
+    "THB 630",
+    "THB 1,260"
+   ],
+   [
+    "checked",
+    "Zone 1 (Cambodia, Laos, Malaysia, Myanmar, Singapore, Vietnam, Bangladesh, Kunming)",
+    "THB 2,780",
+    "THB 5,560"
+   ],
+   [
+    "checked",
+    "Zone 2 (China, Hong Kong, Taiwan, India, Indonesia, Nepal, Philippines, Sri Lanka, Maldives)",
+    "THB 3,335",
+    "THB 6,670"
+   ],
+   [
+    "checked",
+    "Zone 3 (Perth, Japan, South Korea, Pakistan, UAE, Kuwait)",
+    "THB 4,170",
+    "THB 8,340"
+   ],
+   [
+    "checked",
+    "Zone 4 (eastern Australia, Israel, Turkey, Moscow, other Asia)",
+    "THB 5,560",
+    "THB 11,120"
+   ],
+   [
+    "checked",
+    "Zone 5 (Western Europe, New Zealand, UK)",
+    "THB 6,950",
+    "THB 13,900"
+   ],
+   [
+    "checked",
+    "Zone 6 (North and South America)",
+    "THB 7,645",
+    "THB 15,290"
+   ]
+  ],
+  "note": "Prepay online, by call centre or at a Thai ticket office no later than 24 hours before departure. Elsewhere than Thailand, rates are in US dollars: for example from Zone 1 to Bangkok USD 80 prepaid and USD 95 at the airport. An extra piece may weigh up to 23 kg in economy and must stay within 158 cm. Fees are not refundable.",
+  "tips": [
+   "Prepay at least 24 hours before departure: airport rates are higher than prepaid.",
+   "Check how many free pieces your fare includes: Saver has 1 piece and Standard 1 piece, Flexi 2 pieces on international flights.",
+   "Keep each piece to 23 kg and 158 cm."
+  ],
+  "faq": [
+   [
+    "How much is an extra piece on Thai Airways from Bangkok?",
+    "Prepaid, THB 630 domestic and THB 2,780 to Zone 1 up to THB 9,730 to Zone 7. A third piece costs double."
+   ],
+   [
+    "When can I prepay Thai Airways extra baggage?",
+    "Up to 24 hours before departure, online, by call centre or at a Thai ticket office."
+   ]
+  ],
+  "unofficial": "thaiairways.com's rate tables did not load in our reader, so these figures come from the baggage-allowance.info guide for Thai Airways (a third-party guide, last updated 29 October 2026 on its page). We recommend you always check the rates on thaiairways.com yourself.",
+  "sources": [
+   [
+    "https://www.baggage-allowance.info/airlines/thai-airways/baggage-allowance",
+    "baggage-allowance.info &mdash; Thai Airways (unofficial guide)"
+   ]
+  ]
+ },
+ "cathay-pacific": {
+  "filters": [],
+  "sections": [],
+  "checked": "27 December 2026",
+  "ttl": "Cathay Pacific Baggage Fees 2026: Extra, Overweight and Oversized Piece Prices",
+  "desc": "Cathay Pacific baggage fees 2026: extra piece from Hong Kong USD 100 to Zone 1, USD 130 to Zone 2/3, USD 150 to Zone 4 and USD 200 to Zone 5/6; oversized USD 200.",
+  "verdict": {
+   "label": "Extra pieces cost USD 100 to 260 by zone",
+   "sub": "Baggage fees"
+  },
+  "route": "PER PIECE, FROM HONG KONG, IN USD",
+  "headline": "Cathay Pacific baggage fees 2026: what extra and heavy bags cost.",
+  "intro": "Cathay Pacific counts checked baggage in pieces on all routes. An extra piece costs from USD 100 from Hong Kong, and heavy or oversized pieces are charged on top.",
+  "h2": "💶 Cathay Pacific extra baggage prices from Hong Kong",
+  "lead": "Per piece in US dollars, flying from Hong Kong, as listed by the baggage-allowance.info guide for Cathay Pacific. Cathay collects the equivalent in local currency plus tax.",
+  "head": [
+   "Hong Kong to",
+   "Extra piece",
+   "Overweight piece (23 to 32 kg)"
+  ],
+  "rows": [
+   [
+    "checked",
+    "Zone 1 (Mainland China, Taiwan, Japan, South Korea, Southeast Asia)",
+    "USD 100",
+    "USD 60"
+   ],
+   [
+    "checked",
+    "Zone 2 or 3 (South Asia, Middle East)",
+    "USD 130",
+    "USD 100"
+   ],
+   [
+    "checked",
+    "Zone 4 (Australia, New Zealand, Europe, South Africa)",
+    "USD 150",
+    "USD 130"
+   ],
+   [
+    "checked",
+    "Zone 5 or 6 (North and South America)",
+    "USD 200",
+    "USD 150"
+   ]
+  ],
+  "note": "An oversized piece (158 to 203 cm) is USD 200, on top of the extra piece charge if it is also over your piece count. A piece over 32 kg or 203 cm needs prior approval and costs about four times the extra baggage charge. Hong Kong to and from New Zealand: NZD 300 or HKD 1,720 per extra piece. Booking online at least 24 hours ahead on selected routes can be up to 10% cheaper.",
+  "tips": [
+   "Check the piece count for your fare first: Light has 1 piece, Essential and Flex 2.",
+   "Keep each economy piece to 23 kg: 23 to 32 kg adds USD 60 to 150.",
+   "Pre-purchase online at least 24 hours before departure on selected routes for up to 10% off."
+  ],
+  "faq": [
+   [
+    "How much is an extra bag on Cathay Pacific?",
+    "From Hong Kong USD 100 to Zone 1, USD 130 to Zone 2 or 3, USD 150 to Zone 4 and USD 200 to Zone 5 or 6."
+   ],
+   [
+    "How much is an oversized bag on Cathay Pacific?",
+    "USD 200 per piece for 158 to 203 cm in total dimension."
+   ]
+  ],
+  "unofficial": "cathaypacific.com's fee tables could not be read by our reader, so these figures come from the baggage-allowance.info guide for Cathay Pacific (a third-party guide, last updated 29 October 2026 on its page). Fees depend on where you start your journey. We recommend you always check the fee on cathaypacific.com yourself.",
+  "sources": [
+   [
+    "https://www.baggage-allowance.info/airlines/cathay-pacific/baggage-allowance",
+    "baggage-allowance.info &mdash; Cathay Pacific (unofficial guide)"
+   ]
+  ]
+ },
+ "air-china": {
+  "filters": [],
+  "sections": [],
+  "checked": "27 December 2026",
+  "ttl": "Air China Baggage Fees 2026: Excess, Overweight and Oversize Charges",
+  "desc": "Air China baggage fees 2026: overweight 23 to 28 kg USD 40 to 60, 28 to 32 kg USD 100 to 150, extra pieces USD 160 to 460 depending on the route.",
+  "verdict": {
+   "label": "Excess bags are charged per piece by route",
+   "sub": "Baggage fees"
+  },
+  "route": "PER PIECE, IN USD",
+  "headline": "Air China baggage fees 2026: what excess baggage costs.",
+  "intro": "On international routes Air China charges overweight, oversized and extra pieces by route chart, per segment. On domestic flights in China excess baggage is 1.5 percent of the economy fare per kilo.",
+  "h2": "💶 Air China international excess baggage charges",
+  "lead": "Per piece in US dollars, as listed by the baggage-allowance.info guide reproducing Air China's chart. Charges apply to each segment of the journey.",
+  "head": [
+   "Route and item",
+   "USD"
+  ],
+  "rows": [
+   [
+    "checked",
+    "Europe, Middle East, Africa, Asia, Southwest Pacific: overweight 23 to 28 kg",
+    "USD 40"
+   ],
+   [
+    "checked",
+    "Europe, Middle East, Africa, Asia, Southwest Pacific: overweight 28 to 32 kg",
+    "USD 100"
+   ],
+   [
+    "checked",
+    "Europe, Middle East, Africa, Asia, Southwest Pacific: first excess piece",
+    "USD 160"
+   ],
+   [
+    "checked",
+    "Europe, Middle East, Africa, Asia, Southwest Pacific: third excess piece and more",
+    "USD 230"
+   ],
+   [
+    "checked",
+    "Americas (not USA or Canada) to Europe, Africa, Middle East, Asia: overweight 23 to 28 kg",
+    "USD 60"
+   ],
+   [
+    "checked",
+    "Americas (not USA or Canada) to Europe, Africa, Middle East, Asia: overweight 28 to 32 kg",
+    "USD 150"
+   ],
+   [
+    "checked",
+    "Americas (not USA or Canada) to Europe, Africa, Middle East, Asia: first excess piece",
+    "USD 220"
+   ],
+   [
+    "checked",
+    "Americas (not USA or Canada) to Europe, Africa, Middle East, Asia: second excess piece",
+    "USD 310"
+   ],
+   [
+    "checked",
+    "Americas (not USA or Canada) to Europe, Africa, Middle East, Asia: third excess piece and more",
+    "USD 460"
+   ]
+  ],
+  "note": "Weight limits: economy 23 kg and first or business 32 kg per piece, up to 158 cm. Oversized (158 to 203 cm) is USD 150 on the Americas chart. Other charts exist for Canada and the USA. Domestic China: 1.5 percent of the full economy fare for each excess kilo.",
+  "tips": [
+   "Check which route chart your journey uses: the same bag costs very different amounts.",
+   "Excess charges apply to each segment of the journey.",
+   "Weigh your bag at home: 23 kg is the economy limit."
+  ],
+  "faq": [
+   [
+    "How much is overweight baggage on Air China?",
+    "On Europe and Asia routes USD 40 for 23 to 28 kg and USD 100 for 28 to 32 kg."
+   ],
+   [
+    "How much is excess baggage on Air China domestic flights?",
+    "1.5 percent of the full economy fare for each excess kilo."
+   ]
+  ],
+  "unofficial": "airchina.com's own charts were not read, so these figures come from the baggage-allowance.info guide for Air China (a third-party guide, which reproduces the airline's chart). The second excess piece for the Europe and Asia chart was not shown clearly and is left out. We recommend you always check the charges on airchina.com yourself.",
+  "sources": [
+   [
+    "https://www.baggage-allowance.info/airlines/air-china/baggage-allowance",
+    "baggage-allowance.info &mdash; Air China (unofficial guide)"
+   ]
+  ]
+ }
+});
+
+Object.assign(module.exports, {
+ "ana": {
+  "filters": [],
+  "sections": [],
+  "checked": "27 December 2026",
+  "ttl": "ANA Baggage Fees 2026: Extra Piece, Overweight and Oversize Charges",
+  "desc": "ANA baggage fees 2026: extra piece USD 200 between areas and USD 100 within an area, overweight 23 to 32 kg USD 60, 32 to 45 kg USD 200, oversize USD 200.",
+  "verdict": {
+   "label": "Extra and heavy bags are charged per piece",
+   "sub": "Baggage fees"
+  },
+  "route": "PER PIECE, PAID AT THE AIRPORT",
+  "headline": "ANA baggage fees 2026: what extra and heavy bags cost.",
+  "intro": "ANA charges excess baggage per piece at the airport check-in counter. The price depends on where you pay and whether you fly between areas or within one area.",
+  "h2": "💶 ANA excess baggage charges",
+  "lead": "Per piece, as listed by the baggage-allowance.info guide for ANA. The currency depends on where you pay: USD in the US, CAD in Canada, JPY in Japan, EUR in Germany, France, Belgium, Austria, Italy and Russia.",
+  "head": [
+   "Item",
+   "USD",
+   "JPY",
+   "EUR"
+  ],
+  "rows": [
+   [
+    "checked",
+    "Extra piece between areas (for example the US to Japan)",
+    "USD 200",
+    "JPY 20,000",
+    "EUR 150"
+   ],
+   [
+    "checked",
+    "Extra piece within one area",
+    "USD 100",
+    "JPY 10,000",
+    "EUR 75"
+   ],
+   [
+    "checked",
+    "Overweight 23 to 32 kg",
+    "USD 60",
+    "JPY 6,000",
+    "EUR 45"
+   ],
+   [
+    "checked",
+    "Overweight 32 to 45 kg",
+    "USD 200",
+    "JPY 20,000",
+    "EUR 150"
+   ],
+   [
+    "checked",
+    "Oversize 158 to 292 cm",
+    "USD 200",
+    "JPY 20,000",
+    "EUR 150"
+   ]
+  ],
+  "note": "Fees add up when more than one limit is exceeded. Within Japan on an international ticket an extra piece is JPY 5,000 and overweight 23 to 32 kg is JPY 1,000. On Japan domestic flights 23 to 32 kg is JPY 1,100 on all routes and a piece over your allowed number is JPY 5,500. Bags over 292 cm or 45 kg cannot be checked.",
+  "tips": [
+   "Keep bags to 23 kg: 23 to 32 kg adds USD 60 or JPY 6,000 per piece.",
+   "Use the check-in counter, not the self-service drop, if you must pay excess.",
+   "Excess baggage can be paid with miles on international flights."
+  ],
+  "faq": [
+   [
+    "How much is an extra bag on ANA?",
+    "USD 200 between areas such as the US and Japan, USD 100 within one area, per piece."
+   ],
+   [
+    "How much is an overweight bag on ANA?",
+    "USD 60 for 23 to 32 kg and USD 200 for 32 to 45 kg per piece."
+   ]
+  ],
+  "unofficial": "ana.co.jp's excess baggage page was not found by our reader, so these figures come from the baggage-allowance.info guide for ANA (a third-party guide, last updated 29 October 2026 on its page). We recommend you always check the fee on ana.co.jp yourself.",
+  "sources": [
+   [
+    "https://www.baggage-allowance.info/airlines/all-nippon-airlines/baggage-allowance",
+    "baggage-allowance.info &mdash; ANA (unofficial guide)"
+   ]
+  ]
+ },
+ "malaysia-airlines": {
+  "filters": [],
+  "sections": [],
+  "checked": "27 December 2026",
+  "ttl": "Malaysia Airlines Baggage Fees 2026: Extra Baggage Price per Kilo and per Piece",
+  "desc": "Malaysia Airlines baggage fees 2026: extra baggage from Malaysia USD 15 to 36 per kilo by zone, USD 280 per piece to the Americas and Africa, overweight USD 83.",
+  "verdict": {
+   "label": "Extra baggage is charged per kilo by zone",
+   "sub": "Baggage fees"
+  },
+  "route": "PER KILO FROM MALAYSIA, IN USD",
+  "headline": "Malaysia Airlines baggage fees 2026: what extra baggage costs.",
+  "intro": "On most routes Malaysia Airlines gives a total weight allowance and charges extra weight per kilo by distance zone. To and from the Americas and Africa it charges per piece. Buying online up to 24 hours before departure gives 20% off.",
+  "h2": "💶 Malaysia Airlines extra baggage prices from Malaysia",
+  "lead": "Price per kilo in US dollars flying from Malaysia (Zone 1), as listed by the baggage-allowance.info guide for Malaysia Airlines.",
+  "head": [
+   "From Malaysia to",
+   "Price per kg"
+  ],
+  "rows": [
+   [
+    "checked",
+    "Zone 1: Malaysia",
+    "USD 15"
+   ],
+   [
+    "checked",
+    "Zone 2: Singapore, Thailand, Indonesia, China, Hong Kong, Taiwan, Philippines, Vietnam, Cambodia, Myanmar, Saudi Arabia",
+    "USD 19"
+   ],
+   [
+    "checked",
+    "Zone 3: India, Japan, South Korea, Bangladesh, Nepal, Sri Lanka, Maldives, Qatar",
+    "USD 18"
+   ],
+   [
+    "checked",
+    "Zone 4: Australia and New Zealand",
+    "USD 30"
+   ],
+   [
+    "checked",
+    "Zone 5: United Kingdom and Europe",
+    "USD 36"
+   ],
+   [
+    "checked",
+    "North America, South America and Africa, per piece",
+    "USD 280"
+   ]
+  ],
+  "note": "To and from North America, South America and Africa an overweight economy bag up to 32 kg is USD 83. Online in Manage My Booking or through the call centre up to 24 hours before departure the extra baggage fee is 20% off; at check-in the normal rate applies. Unused purchased weight is lost and not refundable. A bag of 158 to 204 cm is oversized and may cost a surcharge.",
+  "tips": [
+   "Buy extra weight online up to 24 hours before departure for 20% off.",
+   "Check your free allowance: Economy Value 20 kg, Basic 25 kg, Flex 35 kg on weight routes.",
+   "Rates between other zones are higher, for example Zone 2 to Zone 2 is USD 38 per kilo."
+  ],
+  "faq": [
+   [
+    "How much is extra baggage on Malaysia Airlines from Malaysia?",
+    "USD 15 per kilo within Malaysia, USD 19 to Zone 2, USD 36 to the UK and Europe."
+   ],
+   [
+    "Is there a discount for buying early?",
+    "Yes, 20% off the extra baggage fee when bought online or by call centre up to 24 hours before departure."
+   ]
+  ],
+  "unofficial": "malaysiaairlines.com blocked our reader with a security page, so these figures come from the baggage-allowance.info guide for Malaysia Airlines (a third-party guide, last updated 29 October 2026 on its page). We recommend you always check the fee on malaysiaairlines.com yourself.",
+  "sources": [
+   [
+    "https://www.baggage-allowance.info/airlines/malaysia-airlines/baggage-allowance",
+    "baggage-allowance.info &mdash; Malaysia Airlines (unofficial guide)"
+   ]
+  ]
+ },
+ "kenya-airways": {
+  "filters": [],
+  "sections": [],
+  "checked": "27 December 2026",
+  "ttl": "Kenya Airways Baggage Fees 2026: Extra Piece and Overweight Charges",
+  "desc": "Kenya Airways baggage fees: extra piece USD 50 domestic and East Africa up to USD 300 for a third piece Africa to America or Europe, overweight USD 4 to 15 per kilo.",
+  "verdict": {
+   "label": "Extra pieces cost USD 50 to 300 by route",
+   "sub": "Baggage fees"
+  },
+  "route": "PER PIECE, IN USD",
+  "headline": "Kenya Airways baggage fees: what extra bags cost.",
+  "intro": "Kenya Airways charges extra pieces by route zone, and overweight bags per kilo. Charges are in US dollars, except on flights sold from Europe.",
+  "h2": "💶 Kenya Airways excess baggage charges",
+  "lead": "Per piece in US dollars, as listed by the baggage-allowance.info guide for Kenya Airways. That guide shows no update date for this table, so treat the amounts as a guide.",
+  "head": [
+   "Route",
+   "1st extra piece",
+   "2nd extra piece",
+   "3rd and more"
+  ],
+  "rows": [
+   [
+    "checked",
+    "Domestic and East Africa",
+    "USD 50",
+    "USD 50",
+    "USD 75"
+   ],
+   [
+    "checked",
+    "Intra-Africa 1 or 5th freedom sector",
+    "USD 75",
+    "USD 75",
+    "USD 100"
+   ],
+   [
+    "checked",
+    "Intra-Africa 2",
+    "USD 150",
+    "USD 150",
+    "USD 175"
+   ],
+   [
+    "checked",
+    "Africa 1 to Middle East or Asia",
+    "USD 175",
+    "USD 175",
+    "USD 175"
+   ],
+   [
+    "checked",
+    "Africa 2 to Middle East or Asia",
+    "USD 200",
+    "USD 200",
+    "USD 250"
+   ],
+   [
+    "checked",
+    "Africa to America or Europe",
+    "USD 200",
+    "USD 200",
+    "USD 300"
+   ]
+  ],
+  "note": "A bag over 23 kg and up to 32 kg is charged per excess kilo: USD 4 domestic, USD 6 intra-Africa, USD 8 Africa to Middle East or Asia, USD 15 Africa to America or Europe. Bags over 32 kg and up to 50 kg are USD 150 to 350 depending on the route. Sports equipment counts in the free allowance up to 300 cm.",
+  "tips": [
+   "Keep each bag to 23 kg: the per-kilo charge is highest to Europe and America.",
+   "Check which route zone your journey falls into before you pay.",
+   "Flights sold from Europe are charged in euro or pound."
+  ],
+  "faq": [
+   [
+    "How much is an extra bag on Kenya Airways?",
+    "USD 50 domestic and in East Africa, and USD 200 for the first extra piece from Africa to America or Europe."
+   ],
+   [
+    "How much is overweight on Kenya Airways?",
+    "USD 4 to 15 per excess kilo for a bag over 23 kg and up to 32 kg, depending on the route."
+   ]
+  ],
+  "unofficial": "kenya-airways.com's own fee page was not read, so these figures come from the baggage-allowance.info guide for Kenya Airways (a third-party guide; the page has no date on this table). We recommend you always check the fee on kenya-airways.com yourself.",
+  "sources": [
+   [
+    "https://www.baggage-allowance.info/airlines/kenya-airways/baggage-allowance",
+    "baggage-allowance.info &mdash; Kenya Airways (unofficial guide)"
+   ]
+  ]
+ }
+});
