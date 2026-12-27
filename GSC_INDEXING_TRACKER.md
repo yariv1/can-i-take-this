@@ -2810,3 +2810,4 @@ Live matches HEAD (7 pages checked 200), Pages build success. IndexNow: 5 URL(s)
 ## Baggage fees pages (82, deployed 2026-12-27, commit cc9cff985e)
 
 All 82 `/airline/<slug>/baggage-fees/` pages. Bing URL Submission (82) done 2026-12-27 and IndexNow (82, HTTP 200) done 2026-12-27. GSC: requested 10 per day, order in `.tmp`-free list below (highest demand first); the rest are TO REQUEST.
+2026-12-27: GSC "Quota Exceeded" on the first Request indexing (Delta, URL inspection said "URL is not on Google"). Tried once, all 82 baggage-fees pages stay TO REQUEST in GSC. Next session: request 10 per day, highest demand first (delta, united, american-airlines, southwest, jetblue, ryanair, british-airways, emirates, lufthansa, air-canada).
