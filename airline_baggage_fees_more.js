@@ -616,3 +616,38 @@ Object.assign(module.exports, {
     checked: '27 December 2026'
   }
 });
+
+Object.assign(module.exports, {
+  'easyjet': {
+    ttl: 'easyJet Baggage Fees 2026: Cabin Bag, Hold Luggage, Excess Weight, Sports Equipment',
+    desc: 'easyJet baggage fees 2026: large cabin bag and hold luggage at the gate or bag drop (£60), excess weight £12 per kilo, extra weight up to £15 per 3 kg and sports equipment.',
+    verdict: { label: 'Small bag free, other bags paid', sub: 'Baggage fees' },
+    route: 'PER BAG, PER FLIGHT',
+    headline: 'easyJet baggage fees 2026: what each bag costs.',
+    intro: 'The fare includes one small cabin bag of 45 x 36 x 20 cm. A large cabin bag or a hold bag bought online costs a price that varies with demand, route, date and time of booking, and £60 if you pay at the boarding gate or bag drop. Buying online is always cheaper than at the airport.',
+    h2: '💷 easyJet baggage fees',
+    lead: 'Per bag, per flight, in pounds, from easyJet\'s Fees and Charges page. Online prices vary with demand, route, flight date and time of booking, and you see the exact price when you buy.',
+    head: ['Bag or item', 'Booked online', 'At the airport'],
+    filters: [],
+    rows: [
+      ['cabin', 'Small cabin bag (max 45 x 36 x 20 cm, under the seat)', 'Free', 'Free'],
+      ['cabin', 'Large cabin bag (max 56 x 45 x 25 cm, overhead locker)', 'Price shown at booking', '£60 at the boarding gate'],
+      ['checked', 'Hold luggage, per item (15, 23, 26, 29 or 32 kg)', 'Price shown at booking', '£60 at the bag drop desk'],
+      ['extras', 'Additional weight for a pre-booked hold bag, up to 32 kg (per 3 kg)', 'Up to £15 per 3 kg', 'Not available'],
+      ['extras', 'Excess weight, per kilo, per item', 'Not available', '£12'],
+      ['extras', 'Small sports equipment (up to 20 kg)', '£45', '£52'],
+      ['extras', 'Large sports equipment (up to 32 kg)', '£55', '£60']
+    ],
+    filters: [['cabin', 'Cabin bag'], ['checked', 'Hold bag'], ['extras', 'Extras']],
+    note: 'The £60 bag drop charge applies per hold bag of up to 23 kg brought to the airport without being bought in advance. The most easyJet accepts per hold item is 32 kg. Extra weight can only be bought online in 3 kg steps, at booking or after, and a 15 kg hold bag can have weight added up to 27 kg after booking.',
+    sections: [],
+    tips: ['Buy online: easyJet says buying online is always cheaper than at the airport, where a hold bag or large cabin bag is £60.', 'Weigh your hold bag: weight over what you pre-booked costs £12 per kilo at the airport, against up to £15 per 3 kg online.', 'Keep your small cabin bag within 45 x 36 x 20 cm so it travels free: a bag that is larger goes in the hold and pays the airport bag fee.', 'Book sports equipment online: £45 against £52 for small items and £55 against £60 for large items.'],
+    faq: [
+      ['How much is a cabin bag on easyJet?', 'One small cabin bag up to 45 x 36 x 20 cm is free. A large cabin bag up to 56 x 45 x 25 cm has an online price that varies with demand, route and date, and costs £60 at the boarding gate.'],
+      ['How much is hold luggage on easyJet?', 'Hold bags of 15, 23, 26, 29 or 32 kg can be bought in advance at a price that varies by flight. A hold bag brought to the airport without being bought costs £60 at the bag drop desk.'],
+      ['How much is excess weight on easyJet?', 'It is £12 per kilo at the airport for weight over what you pre-booked, up to a maximum of 32 kg per item. Online you can add weight in 3 kg steps for up to £15 per step.']
+    ],
+    sources: [['https://www.easyjet.com/en/terms-and-conditions/fees', 'easyJet &mdash; Fees and charges']],
+    checked: '27 December 2026'
+  }
+});
