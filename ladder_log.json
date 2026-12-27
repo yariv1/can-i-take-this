@@ -24939,5 +24939,65 @@
    "none needed: step 2 answered the question"
   ],
   "date": "2026-12-27"
+ },
+ "airline/china-southern/baggage-fees": {
+  "official": [
+   "csair.com baggage pages did not load for our reader (27 Dec 2026)"
+  ],
+  "reliable": [
+   "read 27 December 2026: baggage-allowance.info guide for China Southern (named third-party guide), fee tables copied; labelled Unofficial on the page"
+  ],
+  "other": [
+   "none needed: step 2 answered the question"
+  ],
+  "date": "2026-12-27"
+ },
+ "airline/etihad-airways/baggage-fees": {
+  "official": [
+   "etihad.com baggage pages load but show no fee amounts to our reader (27 Dec 2026)"
+  ],
+  "reliable": [
+   "read 27 December 2026: baggage-allowance.info guide for Etihad Airways (named third-party guide), fee tables copied; labelled Unofficial on the page"
+  ],
+  "other": [
+   "none needed: step 2 answered the question"
+  ],
+  "date": "2026-12-27"
+ },
+ "airline/china-eastern/baggage-fees": {
+  "official": [
+   "ceair.com baggage pages load but show no fee amounts to our reader (27 Dec 2026)"
+  ],
+  "reliable": [
+   "read 27 December 2026: baggage-allowance.info guide for China Eastern (named third-party guide), fee tables copied; labelled Unofficial on the page"
+  ],
+  "other": [
+   "none needed: step 2 answered the question"
+  ],
+  "date": "2026-12-27"
+ },
+ "airline/singapore-airlines/baggage-fees": {
+  "official": [
+   "singaporeair.com baggage pages load but show no fee amounts to our reader (27 Dec 2026)"
+  ],
+  "reliable": [
+   "read 27 December 2026: baggage-allowance.info guide for Singapore Airlines (named third-party guide), fee tables copied; labelled Unofficial on the page"
+  ],
+  "other": [
+   "none needed: step 2 answered the question"
+  ],
+  "date": "2026-12-27"
+ },
+ "airline/latam/baggage-fees": {
+  "official": [
+   "latamairlines.com baggage pages did not give our reader a fee table (checked 27 Dec 2026)"
+  ],
+  "reliable": [
+   "read 27 December 2026: baggage-allowance.info guide for LATAM (named third-party guide); international and Brazil domestic tables copied; labelled Unofficial on the page"
+  ],
+  "other": [
+   "none needed: step 2 answered the question"
+  ],
+  "date": "2026-12-27"
  }
 }

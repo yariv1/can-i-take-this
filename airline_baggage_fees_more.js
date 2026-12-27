@@ -313,3 +313,218 @@ Object.assign(module.exports, {
     checked: '27 December 2026'
   }
 });
+
+Object.assign(module.exports, {
+  'china-southern': {
+    ttl: 'China Southern Baggage Fees 2026: Extra, Oversize and Overweight Pieces',
+    desc: 'China Southern baggage fees 2026: first and second extra piece, oversize and overweight charges by route area in yuan, euros and dollars, and domestic excess per kilo.',
+    verdict: { label: 'Extra and heavy pieces are paid', sub: 'Baggage fees' },
+    route: 'PER PIECE, INTERNATIONAL',
+    headline: 'China Southern baggage fees 2026: what extra pieces cost.',
+    intro: 'International and regional flights count baggage by pieces. A first extra piece costs from CNY 880 / $125 (Area 3) to CNY 1,380 / $180 (Area 1), and the charges add up if a bag breaks more than one limit. Domestic excess is 1.5% of the full economy fare per kilo.',
+    h2: '🧳 China Southern extra piece charges, Area 1 (Americas and Africa routes)',
+    lead: 'Per piece, charged at the airport counter or kiosk, in yuan, euros and US dollars. Area 1: mainland China, Hong Kong, Macau and Taiwan with the Americas and Africa; the Americas with Japan, South Korea, Southeast Asia, South Asia, Central and West Asia, Southwest Pacific, Europe, Middle East and Africa; Africa with most other regions.',
+    head: ['Piece', 'Yuan', 'Euro', 'US dollars'],
+    filters: [],
+    rows: [
+      ['checked', 'First extra piece (up to 23 kg, 158 cm)', 'CNY 1,380', '€175', '$180'],
+      ['checked', 'Second extra piece or more', 'CNY 2,000', '€250', '$285'],
+      ['checked', 'Oversize piece (159 to 203 cm)', 'CNY 1,000', '€130', '$145'],
+      ['checked', 'Overweight piece (23 to 28 kg)', 'CNY 500', '€65', '$75'],
+      ['checked', 'Overweight piece (28 to 32 kg)', 'CNY 1,010', '€130', '$145'],
+      ['checked', 'Overweight piece (32 to 45 kg)', 'CNY 3,000', '€370', '$420']
+    ],
+    note: 'If a bag breaks more than one limit (pieces, size, weight) the charges add up. Paying at the boarding gate is charged at the excess rate and free or prepaid baggage cannot be used there.',
+    sections: [{ h: '🧳 China Southern Area 2 and Area 3', p: 'Area 2: mainland China, Hong Kong, Macau and Taiwan with Europe, the Middle East, Southwest Pacific and Japan, and Europe, the Middle East and Southwest Pacific with Asia. Area 3: mainland China, Hong Kong, Macau and Taiwan with South Korea, Southeast Asia, South Asia (including India) and Central and West Asia, and any other itinerary. The 32 to 45 kg band is listed only for Area 1.', table: { head: ['Piece', 'Area 2', 'Area 3'], rows: [
+      ['First extra piece (up to 23 kg, 158 cm)', 'CNY 1,100 / €140 / $160', 'CNY 880 / $125'],
+      ['Second extra piece or more', 'CNY 2,000 / €250 / $285', 'CNY 1,430 / $200'],
+      ['Oversize piece (159 to 203 cm)', 'CNY 1,000 / €130 / $145', 'CNY 1,000 / $145'],
+      ['Overweight piece (23 to 28 kg)', 'CNY 500 / €65 / $75', 'CNY 390 / $60'],
+      ['Overweight piece (28 to 32 kg)', 'CNY 1,010 / €130 / $145', 'CNY 910 / $130']
+    ] } }],
+    tips: ['Keep each bag to 23 kg: an overweight piece of 23 to 28 kg costs CNY 390 to 500 (about $60 to $75), and 28 to 32 kg costs CNY 910 to 1,010.', 'Pay at the airport counter or kiosk, not the boarding gate: gate charges use the excess rate and free or prepaid baggage cannot be used there.', 'China Southern also sells prepaid luggage online before the trip; we have not read those prices, so check them when you book.'],
+    faq: [
+      ['How much is an extra bag on China Southern?', 'On international routes a first extra piece up to 23 kg is CNY 880 to 1,380 ($125 to $180) depending on the route area, and a second one is CNY 1,430 to 2,000 ($200 to $285).'],
+      ['How much is excess baggage on China Southern domestic flights?', 'Each excess kilogram is charged at 1.5 percent of the published full adult one-way economy fare on the day the excess baggage ticket is made out.']
+    ],
+    unofficial: UN('China Southern', '29 October 2026'),
+    sources: SRC('china-southern-airlines', 'China Southern'),
+    checked: '27 December 2026'
+  },
+  'etihad-airways': {
+    ttl: 'Etihad Baggage Fees 2026: Extra Baggage Prices by Region',
+    desc: 'Etihad Airways baggage fees 2026: what extra baggage costs per 5 kg block by region at the airport, and the Tunisia and Morocco extra bag prices.',
+    verdict: { label: 'Extra baggage is paid, advance is cheaper', sub: 'Baggage fees' },
+    route: 'PER 5 KG BLOCK OR PER BAG',
+    headline: 'Etihad baggage fees 2026: what extra baggage costs.',
+    intro: 'Etihad sells excess baggage in blocks of 5 kg on weight routes and per bag on piece routes. Buying online in advance saves up to 65% against the airport price.',
+    h2: '⚖️ Etihad extra baggage at the airport, per 5 kg block',
+    lead: 'US dollars per 5 kg block on weight routes, shown as a range because the price depends on the route. A single piece of extra baggage may not weigh more than 32 kg.',
+    head: ['Region', 'Per 5 kg block at the airport'],
+    filters: [],
+    rows: [
+      ['checked', 'Africa', '$26 to $75'],
+      ['checked', 'Asia', '$44 to $125'],
+      ['checked', 'Australia and the Southwest Pacific', '$70 to $200'],
+      ['checked', 'Europe', '$44 to $125'],
+      ['checked', 'Indian subcontinent', '$26 to $75'],
+      ['checked', 'Middle East and GCC', '$26 to $75']
+    ],
+    note: 'Tunisia and Morocco (piece routes, tickets issued on or after 29 July 2026): at the airport $260 per bag up to 23 kg and $300 per bag up to 32 kg. Prices for the USA and Canada are per bag and are shown in Manage my trip when you book.',
+    sections: [],
+    tips: ['Buy online in Manage my trip or through the call centre: Etihad says you save up to 65% against the airport price.', 'You can buy up to 4 hours before departure on weight routes and up to 30 hours before on piece routes.', 'You can also add baggage when you book, or during online or app check-in.'],
+    faq: [
+      ['How much is extra baggage on Etihad?', 'At the airport, extra baggage on weight routes is $26 to $75 per 5 kg block to Africa, the Indian subcontinent and the Middle East, and $44 to $125 to Asia and Europe.'],
+      ['Is extra baggage cheaper in advance on Etihad?', 'Yes. Etihad says buying online in advance saves up to 65% compared with the airport price.']
+    ],
+    unofficial: UN('Etihad Airways', '29 October 2026'),
+    sources: SRC('etihad-airways', 'Etihad Airways'),
+    checked: '27 December 2026'
+  },
+  'china-eastern': {
+    ttl: 'China Eastern Baggage Fees 2026: Extra, Oversize and Overweight Bags to North America',
+    desc: 'China Eastern baggage fees 2026 for the USA and Canada: first additional bag, oversize and overweight piece charges in US dollars, yuan and Canadian dollars.',
+    verdict: { label: 'Extra and heavy bags are paid', sub: 'Baggage fees' },
+    route: 'PER PIECE, TO AND FROM NORTH AMERICA',
+    headline: 'China Eastern baggage fees 2026: what extra pieces cost to North America.',
+    intro: 'To and from the USA and Canada, China Eastern charges $165 for a first additional bag, $165 for an overweight bag of 23 to 32 kg and $165 for an oversized bag of 158 to 203 cm. Heavier or larger pieces cost $445.',
+    h2: '🧳 China Eastern excess baggage, USA and Canada (piece routes)',
+    lead: 'Per piece, in US dollars, yuan and Canadian dollars where listed.',
+    head: ['Piece', 'US dollars', 'Yuan', 'Canadian dollars'],
+    filters: [],
+    rows: [
+      ['checked', 'Additional bag, 1st', '$165', 'CNY 1,000', 'Not listed'],
+      ['checked', 'Overweight, 23 to 32 kg', '$165', 'CNY 1,000', 'CAD 200'],
+      ['checked', 'Overweight, 33 to 45 kg', '$445', 'CNY 2,700', 'Not listed'],
+      ['checked', 'Oversized, 158 to 203 cm', '$165', 'CNY 1,000', 'Not listed'],
+      ['checked', 'Oversized, above 203 cm', '$445', 'CNY 2,700', 'Not listed']
+    ],
+    note: 'On other international routes the guide lists, per piece, oversized 158 to 203 cm CNY 1,000 and above 203 cm CNY 2,000; overweight 23 to 32 kg CNY 1,000; first additional bag CNY 1,000 and second CNY 2,000. It does not say which routes those cover, so check your route with China Eastern.',
+    sections: [],
+    tips: ['Keep each bag to 23 kg on Economy: the allowance to North America is 2 bags of 23 kg, and an overweight bag of 23 to 32 kg costs $165.', 'Eastern Miles Gold members get 1 additional bag of 32 kg, Silver members 1 additional bag of 23 kg, and SkyTeam Elite and Elite Plus members 1 more bag of up to 23 kg.'],
+    faq: [
+      ['How much is an extra bag on China Eastern to the USA?', 'A first additional bag is $165 on piece routes to and from the USA and Canada.'],
+      ['How much is an overweight bag on China Eastern to the USA?', 'A piece of 23 to 32 kg is $165 and a piece of 33 to 45 kg is $445.']
+    ],
+    unofficial: UN('China Eastern', ''),
+    sources: SRC('china-eastern-airlines', 'China Eastern'),
+    checked: '27 December 2026'
+  }
+});
+
+Object.assign(module.exports, {
+  'singapore-airlines': {
+    ttl: 'Singapore Airlines Baggage Fees 2026: Extra Baggage Per Kilo and Per Piece',
+    desc: 'Singapore Airlines baggage fees 2026: extra baggage per kilo from Singapore by band, pre-purchase vs airport, extra pieces to the Americas and extra 9 kg or oversize charges.',
+    verdict: { label: 'Extra baggage is paid, buying early is cheaper', sub: 'Baggage fees' },
+    route: 'PER KILO OR PER PIECE',
+    headline: 'Singapore Airlines baggage fees 2026: what extra baggage costs.',
+    intro: 'Extra baggage is cheaper the earlier you buy it: 25% off the airport price more than 48 hours before departure, 10% off between 48 and 6 hours, and full price within 6 hours. From Singapore it is $6 per kilo to Band 1 countries when pre-purchased.',
+    h2: '⚖️ Singapore Airlines extra weight per kilo, from Singapore',
+    lead: 'US dollars per kilo on weight routes. Band 1: Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, Philippines, Thailand, Vietnam. Band 2: China, Hong Kong, Macau, Taiwan, Mongolia, South Asia, Central Asia, Japan, Korea, Middle East. Band 3: Australia, New Zealand, Guam and Pacific islands. Band 4: Africa, Europe (Belgium, Denmark, France, Germany, Italy, Netherlands, Spain, Sweden, Switzerland, Turkey, United Kingdom) and Russia in Europe.',
+    head: ['Singapore and', 'Pre-purchase (more than 48 h)', 'Last-minute (48 to 6 h)', 'At the airport'],
+    filters: [],
+    rows: [
+      ['checked', 'Band 1', '$6', '$7.20', '$8'],
+      ['checked', 'Band 2', '$11.30', '$13.50', '$15'],
+      ['checked', 'Band 3', '$16.50', '$19.80', '$22'],
+      ['checked', 'Band 4', '$21', '$25.20', '$28']
+    ],
+    note: 'Extra weight is sold in blocks of 5 kg before the airport and in blocks of 1 kg within 6 hours of departure, up to 100 kg per flight. KrisFlyer members get extra discounts on pre-purchased baggage. Singapore Airlines also prices flights between two bands (for example Band 1 and Band 1 is $12 pre-purchase and $16 at the airport).',
+    sections: [{ h: '🧳 Singapore Airlines routes with the Americas, per piece', p: 'US dollars. An additional piece may weigh up to 23 kg in Economy and Premium Economy and 32 kg in Business, First and Suites.', table: { head: ['Band', 'Pre-purchase', 'Last-minute', 'At the airport'], rows: [
+      ['Band 1, additional piece', '$120', '$135', '$150'],
+      ['Band 2, additional piece', '$160', '$180', '$200'],
+      ['Band 3, additional piece', '$200', '$225', '$250'],
+      ['Band 4, additional piece', '$280', '$315', '$350']
+    ] } }, { h: '⚖️ Singapore Airlines extra 9 kg or oversize, per piece', p: 'The extra 9 kg charge is for a piece within your free allowance that exceeds the weight limit (up to 32 kg); the oversize charge is for a piece over the size limit.', table: { head: ['Band', 'Pre-purchase', 'Last-minute', 'At the airport'], rows: [
+      ['Band 1', '$80', '$90', '$100'],
+      ['Band 2', '$100', '$113', '$125'],
+      ['Band 3', '$140', '$158', '$175'],
+      ['Band 4', '$180', '$203', '$225'],
+      ['Other routes', '$80', '$90', '$100']
+    ] } }],
+    tips: ['Buy more than 48 hours before departure: Singapore Airlines gives 25% off the airport price, against 10% off between 48 and 6 hours and full price at the airport.', 'KrisFlyer members get extra discounts on pre-purchased baggage.', 'For routes with the Americas you can buy up to two extra pieces, 9 kg extra for each free piece over the weight limit, and oversize for each free piece.'],
+    faq: [
+      ['How much is extra baggage on Singapore Airlines?', 'From Singapore it is $6 to $21 per kilo pre-purchased, depending on the band, and $8 to $28 at the airport. Routes with the Americas are charged per piece, from $120 pre-purchased to $350 at the airport.'],
+      ['Is extra baggage cheaper in advance on Singapore Airlines?', 'Yes. Pre-purchase more than 48 hours before departure is 25% off the airport price, and 10% off between 48 and 6 hours.']
+    ],
+    unofficial: UN('Singapore Airlines', '29 October 2026'),
+    sources: SRC('singapore-airlines', 'Singapore Airlines'),
+    checked: '27 December 2026'
+  }
+});
+
+Object.assign(module.exports, {
+  'qantas': {
+    ttl: 'Qantas Baggage Fees 2026: Excess, Heavy and Extra Piece Charges',
+    desc: 'Qantas baggage fees 2026: airport charges for an extra piece or heavy bag on domestic and Americas flights, excess baggage per kilo by region, and pre-purchase limits.',
+    verdict: { label: 'Extra baggage is paid, pre-purchase is cheaper', sub: 'Baggage fees' },
+    route: 'PER PIECE OR PER KILO, AT THE AIRPORT',
+    headline: 'Qantas baggage fees 2026: what extra and heavy baggage costs.',
+    intro: 'Qantas says airport excess and heavy charges cost more than pre-purchasing additional baggage online, so it pays to plan ahead. On Australian domestic flights an extra piece is A$161 and a heavy piece over 23 kg is A$64.',
+    h2: '💵 Qantas excess and heavy baggage charges at the airport',
+    lead: 'Charges for Qantas-operated flights, in Australian dollars unless stated, from Qantas\'s additional baggage page.',
+    head: ['Flights', 'Charge'],
+    filters: [],
+    rows: [
+      ['checked', 'Australian domestic: each extra piece beyond your allowance', 'A$161'],
+      ['checked', 'Australian domestic: heavy charge for each piece over 23 kg (50 lb)', 'A$64'],
+      ['checked', 'To North and South America: each extra piece beyond your allowance', 'A$315'],
+      ['checked', 'From North and South America: each extra piece beyond your allowance', 'US$210'],
+      ['checked', 'Americas: heavy charge for a piece up to 32 kg (70 lb)', 'None'],
+      ['checked', 'Between Australia and Fiji, New Caledonia, New Zealand, Papua New Guinea, Samoa and Tonga', 'A$21 per kg'],
+      ['checked', 'Between Australia and Asia', 'A$37 per kg'],
+      ['checked', 'Between Asia, the United Kingdom and Europe', 'A$63 per kg'],
+      ['checked', 'Between Australia and Europe, South Africa and the United Kingdom', 'A$84 per kg']
+    ],
+    note: 'Airport charges apply when your baggage passes your allowance, your Frequent Flyer tier allowance or the baggage you pre-purchased. No single piece can exceed 32 kg (70 lb). The rates of the operating airline apply on codeshare flights.',
+    sections: [],
+    tips: ['Pre-purchase additional baggage online: Qantas says the airport charges cost more, and you can buy when booking or up to three hours before departure in Manage booking, with cash or Qantas Points.', 'On domestic flights you can pre-purchase up to five additional pieces; to and from the Americas up to five pieces of up to 32 kg; elsewhere up to 100 kg in 5, 10, 15, 25 or 35 kg increments.', 'Keep each piece to 23 kg: a piece over 23 kg may also cost a heavy charge at the airport (A$64 on domestic flights).'],
+    faq: [
+      ['How much is an extra bag on Qantas?', 'At the airport an extra piece on an Australian domestic flight is A$161. To North and South America it is A$315 and from North and South America US$210.'],
+      ['How much is excess baggage per kilo on Qantas?', 'It is A$21 per kilo between Australia and Fiji, New Zealand and nearby countries, A$37 to Asia, A$63 between Asia and Europe, and A$84 between Australia and Europe, South Africa or the UK.']
+    ],
+    sources: [['https://www.qantas.com/au/en/travel-info/baggage/additional-baggage.html', 'Qantas &mdash; Additional baggage and how to save on baggage charges']],
+    checked: '27 December 2026'
+  }
+});
+
+Object.assign(module.exports, {
+  'latam': {
+    ttl: 'LATAM Baggage Fees 2026: Extra Bags, Overweight and Oversized',
+    desc: 'LATAM baggage fees 2026: extra bag, overweight and oversized prices to and from the USA, Europe and within South America, and Brazil domestic prices early vs at the airport.',
+    verdict: { label: 'Extra bags are paid, buying early is cheaper', sub: 'Baggage fees' },
+    route: 'PER BAG, EACH WAY',
+    headline: 'LATAM baggage fees 2026: what extra bags cost.',
+    intro: 'LATAM charges extra bags and heavy bags by route. Between the USA and South America an extra bag up to 23 kg is $200 (Colombia $100, Ecuador $160). On Brazil domestic flights buying early is half the airport price: R$40 against R$80 for the first item.',
+    h2: '🧳 LATAM international extra bags, overweight and oversized',
+    lead: 'Per piece, in US dollars. A standard checked bag is up to 23 kg and 158 cm. "Does not apply" means LATAM does not accept that weight on the route.',
+    head: ['Route', 'Extra bag up to 23 kg', 'Excess weight 23 to 32 kg', 'Excess weight 32 to 45 kg', 'Oversized'],
+    filters: [],
+    rows: [
+      ['checked', 'USA and Colombia', '$100', '$50', '$100', '$100'],
+      ['checked', 'USA and Ecuador', '$160', '$80', '$160', '$100'],
+      ['checked', 'USA and South America (except Colombia and Ecuador)', '$200', '$100', '$200', '$100'],
+      ['checked', 'Between South American countries and the Caribbean', '$100', '$100', '$200', '$50'],
+      ['checked', 'South America and Europe (except Bolivia, Ecuador, Peru)', '$200', '$100', 'Does not apply', '$100'],
+      ['checked', 'Oceania and South America', '$200', '$100', 'Does not apply', '$100']
+    ],
+    note: 'LATAM lists separate prices for flights departing, arriving or connecting in Brazil, for Europe with Peru and Ecuador, and for other international flights. Check your exact route on LATAM.',
+    sections: [{ h: '💵 LATAM Brazil domestic flights', p: 'In Brazilian reais. Early purchase means buying baggage ahead of time up to 3 hours before the flight.', table: { head: ['Item', 'Early purchase', 'At the airport'], rows: [
+      ['First item', 'R$40', 'R$80'],
+      ['Second item', 'R$60', 'R$110'],
+      ['Third item and more', 'R$80', 'R$200'],
+      ['Weight 23 to 32 kg', 'Not available', 'R$80'],
+      ['Weight 32 to 45 kg', 'Not available', 'R$110'],
+      ['Oversized', 'Not available', 'R$110']
+    ] } }],
+    tips: ['Buy baggage ahead of time: on Brazil domestic flights an early first item is R$40 against R$80 at the airport, and a third item R$80 against R$200.', 'Keep each bag to 23 kg: on Brazil domestic flights heavier bags can only be paid at the airport (R$80 for 23 to 32 kg).', 'LATAM Pass Black, Black Signature and Platinum members get one additional check-in piece of 23 kg.'],
+    faq: [
+      ['How much is an extra bag on LATAM to the USA?', 'An extra bag up to 23 kg between the USA and South America is $200, except Colombia ($100) and Ecuador ($160).'],
+      ['How much is an extra bag on LATAM in Brazil?', 'On Brazil domestic flights the first item is R$40 bought early and R$80 at the airport, and the second is R$60 and R$110.']
+    ],
+    unofficial: UN('LATAM', ''),
+    sources: SRC('latam-airlines', 'LATAM'),
+    checked: '27 December 2026'
+  }
+});
