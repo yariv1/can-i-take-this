@@ -45,6 +45,9 @@ const CPLANT=require('./country_plants.js');
 const CDEP=require('./country_depth.js');
 const CALC=require('./country_alcohol.js');
 const BRING=require('./bring_back.js');
+const DECL=require('./declare_render.js');
+/* AIRLINE_DECLARE=false (2026-12-27, user decision): the airline 'What to declare' pages fail the duplicate limit (54% > 40%), so they are NOT built and have no tab. Country pages only. */
+const AIRLINE_DECLARE=false;
 const CUNIQ=(function(){try{return JSON.parse(fs.readFileSync(path.join(__dirname,'country_unique.json'),'utf8'));}catch(e){return {};}})();
 function CUMORE(e){return ((e&&e.more)||[]).map(function(m){return '<section class="bd-sec"><h2>'+m.h+'</h2>'+m.p.map(function(x){return '<p>'+x+'</p>';}).join('')+'<p class="bd-chk">'+m.src+'</p></section>'+'<div class="bd-src"><div class="h">'+(m.unofficial?'⚠ Unofficial source':'✓ Official source')+(m.side?' for this section':'')+'</div><a href="'+m.link[0]+'" target="_blank" rel="noopener noreferrer">'+m.link[1]+'</a></div>';}).join('');}
 const CUNIQ_URLS=new Set();Object.keys(CUNIQ).forEach(function(cat){Object.keys(CUNIQ[cat]).forEach(function(cn){CUNIQ_URLS.add('/country/'+cn+'/'+cat+'/');});});
@@ -346,6 +349,7 @@ function countryShell(o){/*data-country4*/
   var VLABEL={go:'Allowed',warn:'Some rules apply',stop:'Not allowed',info:'No clear answer'};
   /* one scrollable tab row, same as airline pages (DESIGN_SYSTEM.md): no 'All rules', no 'Show more' */
   var tabs=[
+    {t:'What to declare',u:'/country/'+sl+'/declare/',key:'declare'},
     {t:'Overview',u:'/country/'+sl+'/',key:'hub'},
     {t:'Food',u:'/food/'+sl+'/',key:'food'},
     {t:'Plants',u:'/country/'+sl+'/plants-seeds/',key:'plants'},
@@ -567,7 +571,7 @@ function airTabs(sl, active){
   /* one horizontally scrollable row (YouTube-style filter chips): no 'All rules' tab (the header has Back), no 'Show more', Compensation second to last, Customer Service always LAST (user orders 2026-10-11) */
   var tabs=[
     {t:'Baggage',u:'/airline/'+sl+'/baggage-allowance/',key:'baggage'}
-  ].concat(AIRFEES.PAGES[sl]?[{t:'Baggage fees',u:'/airline/'+sl+'/baggage-fees/',key:'fees'}]:[]).concat([
+  ].concat(AIRFEES.PAGES[sl]?[{t:'Baggage fees',u:'/airline/'+sl+'/baggage-fees/',key:'fees'}]:[]).concat(AIRLINE_DECLARE?[{t:'What to declare',u:'/airline/'+sl+'/declare/',key:'declare'}]:[]).concat([
     {t:'Liquids',u:'/airline/'+sl+'/liquids/',key:'liquids'},
     {t:'Power bank',u:'/airline/'+sl+'/power-bank/',key:'power'},
     {t:'Vape',u:'/airline/'+sl+'/vape-e-cigarette/',key:'vape'},
@@ -1220,6 +1224,38 @@ function run(){
     }));
     pages.push({url,changefreq:'monthly'});
   });
+
+  // ---------- 3e. WHAT TO DECLARE (country + airline) ----------
+  (function(){
+    const DE={w:w,slug:slug,OUT:OUT,CVAPE:CVAPE,CPLANT:CPLANT,FOODD:FOODD,AIRMED:AIRMED,EUM:EUM};
+    const DATA={},LIST=[];
+    COUNTRIES.forEach(c=>{
+      const cn=c.name,sl=slug(cn),rows=DECL.countryRows(DE,c);
+      DATA[c.code]=rows;LIST.push({n:cn,c:c.code});
+      const url=`/country/${sl}/declare/`;
+      write(url+'index.html', countryShell({
+        mode:'stack', url, c, cat:'declare', items:[], lead:'', detail:DECL.countryBody(cn,sl,rows),
+        title:`What to Declare When Travelling to ${cn} (2026) | canitakethis.co`,
+        desc:cutDesc(`What to declare in ${cn}: cash, alcohol, tobacco, food, plants, medication, vapes and pets, and when to declare: before you fly or on arrival. 2026.`),
+        h1:`What to declare when you travel to ${cn} (2026)`,
+        faqA:`In ${cn} you declare on arrival: `+rows.filter(r=>/Declare|declare/.test(r[4])).map(r=>r[1].toLowerCase()).join(', ')+`. Each row of the table links to the full rule.`
+      }));
+      pages.push({url,changefreq:'monthly'});
+    });
+    LIST.sort((x,y)=>x.n.localeCompare(y.n));
+    if(AIRLINE_DECLARE)write('/declare-data.json',JSON.stringify(DATA));
+    if(AIRLINE_DECLARE)AIRLINES.forEach(a=>{
+      if(!FARES[a.name]) return;
+      const sl=slug(a.name),url=`/airline/${sl}/declare/`,rows=DECL.airlineRows(DE,a);
+      write(url+'index.html', airPlaneShell({a:a,cat:'declare',url,hub:true,comp:true,
+        h1:`What to declare when you fly with ${a.name} (2026)`,
+        ttl:`${a.name}: What to Declare by Destination (2026)`,
+        desc:cutDesc(`What to declare when you fly ${a.name}: pick your destination for the customs rules on cash, alcohol, tobacco, food, plants, medication, vapes and pets, plus ${a.name}'s own cabin rules.`),
+        faq:null, vCarry:{status:'info',head:`Pick your destination to see what to declare.`,lines:[]},
+        extra:DECL.airlineBody(a.name,rows,LIST), readKey:'baggage'}));
+      pages.push({url,changefreq:'monthly'});
+    });
+  })();
 
   // ---------- 4. HOME, SITEMAP, ROBOTS ----------
   // display order on the homepage only (data arrays stay untouched): most popular first, American airlines first

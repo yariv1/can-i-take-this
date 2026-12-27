@@ -10,7 +10,7 @@ function walk(d){for(const f of fs.readdirSync(d,{withFileTypes:true})){if(["nod
   n++;
   const page="/"+path.relative(".",path.dirname(p)).split(path.sep).join("/")+"/";
   const isEU=/\/country\/european-union\//.test(tabs[0].href)||page.startsWith("/country/european-union/");
-  if(!isEU){ if(tabs[0].t!=="Overview")bad.push(p+" Overview not first"); else if(!fs.existsSync("."+tabs[0].href+"index.html"))bad.push(p+" hub missing "+tabs[0].href); }
+  if(!isEU){ var _o=tabs[0].t==="What to declare"?1:0; /* session 85: "What to declare" is the first tab, Overview second (user decision) */ if(tabs[_o].t!=="Overview")bad.push(p+" Overview not first (after What to declare)"); else if(!fs.existsSync("."+tabs[_o].href+"index.html"))bad.push(p+" hub missing "+tabs[_o].href); if(_o===1&&!fs.existsSync("."+tabs[0].href+"index.html"))bad.push(p+" declare page missing "+tabs[0].href); }
   const on=tabs.filter(t=>t.on);
   if(on.length>1)bad.push(p+" several tabs selected: "+on.map(t=>t.t).join(","));
   const own=tabs.find(t=>t.href===page);
