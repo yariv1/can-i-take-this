@@ -24855,5 +24855,89 @@
    "none needed: step 2 answered the question"
   ],
   "date": "2026-12-27"
+ },
+ "airline/united/baggage-fees": {
+  "official": [
+   "united.com checked bag and prepay pages did not load for our reader (timeout, 27 Dec 2026)"
+  ],
+  "reliable": [
+   "read 27 December 2026: baggage-allowance.info guide for United Airlines (named third-party guide), fee tables copied; labelled Unofficial on the page"
+  ],
+  "other": [
+   "none needed: step 2 answered the question"
+  ],
+  "date": "2026-12-27"
+ },
+ "airline/qatar-airways/baggage-fees": {
+  "official": [
+   "qatarairways.com excess baggage page did not load for our reader (no response, 27 Dec 2026)"
+  ],
+  "reliable": [
+   "read 27 December 2026: baggage-allowance.info guide for Qatar Airways (named third-party guide), fee tables copied; labelled Unofficial on the page"
+  ],
+  "other": [
+   "none needed: step 2 answered the question"
+  ],
+  "date": "2026-12-27"
+ },
+ "airline/lufthansa/baggage-fees": {
+  "official": [
+   "lufthansa.com excess baggage page returned 403 to our reader (27 Dec 2026)"
+  ],
+  "reliable": [
+   "read 27 December 2026: baggage-allowance.info guide for Lufthansa (named third-party guide), fee tables copied; labelled Unofficial on the page"
+  ],
+  "other": [
+   "none needed: step 2 answered the question"
+  ],
+  "date": "2026-12-27"
+ },
+ "airline/emirates/baggage-fees": {
+  "official": [
+   "emirates.com purchase-additional-baggage page redirected in a loop and gave no readable text (27 Dec 2026)"
+  ],
+  "reliable": [
+   "read 27 December 2026: baggage-allowance.info guide for Emirates (named third-party guide), fee tables copied; labelled Unofficial on the page"
+  ],
+  "other": [
+   "none needed: step 2 answered the question"
+  ],
+  "date": "2026-12-27"
+ },
+ "airline/swiss/baggage-fees": {
+  "official": [
+   "swiss.com checked baggage pages returned 403 to our reader (27 Dec 2026)"
+  ],
+  "reliable": [
+   "read 27 December 2026: baggage-allowance.info guide for SWISS (named third-party guide), fee tables copied; labelled Unofficial on the page"
+  ],
+  "other": [
+   "none needed: step 2 answered the question"
+  ],
+  "date": "2026-12-27"
+ },
+ "airline/vietnam-airlines/baggage-fees": {
+  "official": [
+   "vietnamairlines.com baggage pages load but show no fee amounts to our reader (27 Dec 2026)"
+  ],
+  "reliable": [
+   "read 27 December 2026: baggage-allowance.info guide for Vietnam Airlines (named third-party guide), fee tables copied; labelled Unofficial on the page"
+  ],
+  "other": [
+   "none needed: step 2 answered the question"
+  ],
+  "date": "2026-12-27"
+ },
+ "airline/air-india/baggage-fees": {
+  "official": [
+   "airindia.com baggage pages did not give our reader a fee table (checked 27 Dec 2026)"
+  ],
+  "reliable": [
+   "read 27 December 2026: baggage-allowance.info guide for Air India (named third-party guide); extra bag prices copied, per-kilo international table not copied because the page gives no currency; labelled Unofficial"
+  ],
+  "other": [
+   "none needed: step 2 answered the question"
+  ],
+  "date": "2026-12-27"
  }
 }
