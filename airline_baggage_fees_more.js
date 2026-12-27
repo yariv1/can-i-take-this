@@ -1590,3 +1590,849 @@ Object.assign(module.exports, {
   ]
  }
 });
+
+Object.assign(module.exports, {
+ "pegasus": {
+  "filters": [],
+  "sections": [],
+  "checked": "27 December 2026",
+  "ttl": "Pegasus Airlines Baggage Fees 2026: Extra Baggage Prices at the Airport",
+  "desc": "Pegasus baggage fees 2026: extra baggage at the airport from EUR 15 for 12 kg and EUR 30 for 20 kg to Germany, EUR 8 to 14 per kilo beyond 20 kg, cabin bag EUR 25.",
+  "verdict": {
+   "label": "Extra kilos are paid by destination, online is cheaper",
+   "sub": "Baggage fees"
+  },
+  "route": "AT THE AIRPORT, INTERNATIONAL FLIGHTS",
+  "headline": "Pegasus baggage fees 2026: what extra baggage costs.",
+  "intro": "Pegasus sells extra baggage in weight blocks and per kilo, and prices depend on the destination and when you buy. The website and app are the cheapest, airport prices are higher.",
+  "h2": "💶 Pegasus extra baggage prices at the airport",
+  "lead": "Airport purchase 0 to 12 hours before departure on international flights, as listed by the baggagepolicies.com guide for Pegasus.",
+  "head": [
+   "Destination",
+   "12 kg added",
+   "20 kg added",
+   "Per kg beyond 20 kg"
+  ],
+  "rows": [
+   [
+    "checked",
+    "Germany",
+    "€15",
+    "€30",
+    "€8"
+   ],
+   [
+    "checked",
+    "United Kingdom",
+    "€20",
+    "€35",
+    "€9"
+   ],
+   [
+    "checked",
+    "France",
+    "€20",
+    "€35",
+    "€9"
+   ],
+   [
+    "checked",
+    "UAE, Qatar, Bahrain",
+    "$25",
+    "$50",
+    "$14"
+   ],
+   [
+    "checked",
+    "Bulgaria, Romania",
+    "€16",
+    "€26",
+    "€6"
+   ],
+   [
+    "checked",
+    "Greece, Hungary",
+    "€20",
+    "€30",
+    "€11"
+   ],
+   [
+    "checked",
+    "Morocco",
+    "€20",
+    "€35",
+    "€13"
+   ]
+  ],
+  "note": "A cabin bag added on a Light fare at the airport is €25 on most international routes (€20 to Belgium, Czech Republic, the Netherlands and Croatia). Connecting international flights: €35 for 12 kg, €55 for 20 kg and €13 per kilo beyond. Domestic flights bought on the web or app 3 hours or more before departure: TRY 260 per kilo above 15 kg. The maximum weight per bag is 32 kg.",
+  "tips": [
+   "Buy extra baggage on flypgs.com or in the app: Pegasus says that is the lowest price.",
+   "On a Light fare no checked bag is included: add one when you book.",
+   "Weigh your bag at home: beyond 20 kg you pay per kilo."
+  ],
+  "faq": [
+   [
+    "How much is extra baggage on Pegasus at the airport?",
+    "For example to Germany €15 for 12 kg and €30 for 20 kg, to the UK €20 and €35, and to the UAE, Qatar or Bahrain $25 and $50."
+   ],
+   [
+    "What does a cabin bag cost on a Pegasus Light ticket at the airport?",
+    "€25 on most international routes, according to the guide."
+   ]
+  ],
+  "unofficial": "flypgs.com's price table did not render text in our reader, so these figures come from the baggagepolicies.com guide for Pegasus (a third-party guide with a 2026 date). We recommend you always check the price on flypgs.com yourself.",
+  "sources": [
+   [
+    "https://baggagepolicies.com/pegasus-airlines-baggage-policy/",
+    "baggagepolicies.com &mdash; Pegasus Airlines (unofficial guide)"
+   ]
+  ]
+ },
+ "air-europa": {
+  "filters": [],
+  "sections": [],
+  "checked": "27 December 2026",
+  "ttl": "Air Europa Baggage Fees 2026: Extra Bag and Overweight Prices by Route",
+  "desc": "Air Europa baggage fees 2026: first extra bag EUR 30 domestic Spain, EUR 40 Europe and EUR 120 South America in advance, EUR 60 to 140 at the airport.",
+  "verdict": {
+   "label": "Extra bags are paid, booking ahead is cheaper",
+   "sub": "Baggage fees"
+  },
+  "route": "PER BAG, ADVANCE OR AIRPORT, IN EUR",
+  "headline": "Air Europa baggage fees 2026: what extra and heavy bags cost.",
+  "intro": "Air Europa Economy Lite has no checked bag. Extra bags cost less when bought in advance than at the airport, and overweight bags are a flat fee by route.",
+  "h2": "💶 Air Europa extra baggage prices",
+  "lead": "Per bag in euros, advance purchase against airport, as listed by the baggagepolicies.com guide for Air Europa.",
+  "head": [
+   "Route",
+   "1st extra bag (advance / airport)",
+   "2nd bag (advance / airport)",
+   "Overweight 23 to 32 kg"
+  ],
+  "rows": [
+   [
+    "checked",
+    "Domestic Spain (not Canary Islands)",
+    "€30 / €60",
+    "€40 / €60",
+    "€60"
+   ],
+   [
+    "checked",
+    "Europe and Canary Islands",
+    "€40 / €65",
+    "€50 / €65",
+    "€60"
+   ],
+   [
+    "checked",
+    "South America",
+    "€120 / €140",
+    "€140 / €160",
+    "€100"
+   ]
+  ],
+  "note": "The overweight service can only be bought by phone or at the airport, not online. Bags over 158 cm are oversized and priced differently. Air Europa Suma Silver, Gold and Platinum members and SkyTeam Elite and Elite Plus members skip the fee for their first extra bag. Check live prices in My Trips.",
+  "tips": [
+   "Add the bag online in advance: €120 against €140 at the airport to South America.",
+   "Redistribute weight between bags: overweight is €60 to €100 per bag.",
+   "Check whether your Suma or SkyTeam status covers a first extra bag."
+  ],
+  "faq": [
+   [
+    "How much is an extra bag on Air Europa?",
+    "In advance €30 domestic in Spain, €40 in Europe and the Canary Islands and €120 to South America. At the airport €60, €65 and €140."
+   ],
+   [
+    "How much is an overweight bag on Air Europa?",
+    "€60 on Spanish and European routes and €100 on South American routes for 23 to 32 kg."
+   ]
+  ],
+  "unofficial": "aireuropa.com's price page did not render text in our reader, so these figures come from the baggagepolicies.com guide for Air Europa (a third-party guide with a 2026 date), which tells you to confirm the live price in My Trips. We recommend you always check the price on aireuropa.com yourself.",
+  "sources": [
+   [
+    "https://baggagepolicies.com/air-europa-baggage-policy/",
+    "baggagepolicies.com &mdash; Air Europa (unofficial guide)"
+   ]
+  ]
+ },
+ "royal-air-maroc": {
+  "filters": [],
+  "sections": [],
+  "checked": "27 December 2026",
+  "ttl": "Royal Air Maroc Baggage Fees 2026: Extra Piece, Overweight and Oversize Prices",
+  "desc": "Royal Air Maroc baggage fees 2026: prepaid first piece EUR 66 Europe and Maghreb, first extra piece EUR 100 at the airport, overweight EUR 77, oversize EUR 70.",
+  "verdict": {
+   "label": "Extra pieces are paid by zone, prepaying is cheaper",
+   "sub": "Baggage fees"
+  },
+  "route": "PER PIECE, BY ZONE",
+  "headline": "Royal Air Maroc baggage fees 2026: what extra bags cost.",
+  "intro": "Royal Air Maroc charges extra pieces by zone, cumulatively. Paying online at least 24 hours before departure is cheaper than at the counter.",
+  "h2": "💶 Royal Air Maroc excess baggage prices",
+  "lead": "Per piece, in the currency shown, as listed by the baggagepolicies.com guide for Royal Air Maroc.",
+  "head": [
+   "Charge",
+   "Domestic",
+   "Europe and Maghreb",
+   "Africa and Middle East"
+  ],
+  "rows": [
+   [
+    "checked",
+    "Prepaid 1st piece (24 h before)",
+    "560 MAD",
+    "€66 / 560 MAD",
+    "€155 / 1520 MAD"
+   ],
+   [
+    "checked",
+    "1st additional piece",
+    "705 MAD",
+    "€100 / 890 MAD",
+    "€100 to €210"
+   ],
+   [
+    "checked",
+    "2nd additional piece",
+    "1265 MAD",
+    "€200 / 1905 MAD",
+    "€320"
+   ],
+   [
+    "checked",
+    "3rd additional piece and more",
+    "1905 MAD",
+    "€200 / 1905 MAD",
+    "€450"
+   ],
+   [
+    "checked",
+    "Overweight 23 to 32 kg",
+    "705 MAD",
+    "€77 / 705 MAD",
+    "€135"
+   ],
+   [
+    "checked",
+    "Oversize 158 to 203 cm",
+    "640 MAD",
+    "€70 / 640 MAD",
+    "€120"
+   ]
+  ],
+  "note": "Routes between Turkey and Africa, to or from North America, Laayoune or Dakhla (via Las Palmas) and Saudi Arabia have their own rate tables, for example Morocco to Jeddah €140 for the 1st extra piece, €230 for the 2nd and €350 for the 3rd. Brazil is USD 135 for most items and USD 210 for a 3rd piece and more.",
+  "tips": [
+   "Prepay your first extra piece online 24 hours before departure: €66 against €100 at the counter on Europe routes.",
+   "Keep bags to 23 kg: 23 to 32 kg adds €77 on Europe routes.",
+   "Check your route in the special tables for Saudi Arabia and North America."
+  ],
+  "faq": [
+   [
+    "How much is an extra bag on Royal Air Maroc?",
+    "On Europe and Maghreb routes €100 for the first extra piece at the airport and €200 for the second. Prepaid first piece €66."
+   ],
+   [
+    "How much is an overweight bag on Royal Air Maroc?",
+    "€77 on Europe and Maghreb routes, 705 MAD domestic and €135 on Africa and Middle East routes."
+   ]
+  ],
+  "unofficial": "royalairmaroc.com's fee table was not read in this run, so these figures come from the baggagepolicies.com guide for Royal Air Maroc (a third-party guide with a 2026 date). We recommend you always check the price on royalairmaroc.com yourself.",
+  "sources": [
+   [
+    "https://baggagepolicies.com/royal-air-maroc-baggage-policy/",
+    "baggagepolicies.com &mdash; Royal Air Maroc (unofficial guide)"
+   ]
+  ]
+ },
+ "aegean": {
+  "filters": [],
+  "sections": [],
+  "checked": "27 December 2026",
+  "ttl": "Aegean Airlines Baggage Fees 2026: Extra and Overweight Baggage Prices",
+  "desc": "Aegean baggage fees 2026: overweight baggage EUR 13 to 42 online, EUR 25 to 70 at the airport and EUR 40 to 60 at the gate, extra baggage priced by fare and destination.",
+  "verdict": {
+   "label": "Online is cheapest, the gate is expensive",
+   "sub": "Baggage fees"
+  },
+  "route": "OVERWEIGHT 23 TO 32 KG, IN EUR",
+  "headline": "Aegean Airlines baggage fees 2026: what extra and heavy bags cost.",
+  "intro": "Aegean sets extra baggage fees by fare family, destination and date, and shows the exact price in its baggage calculator. Overweight baggage (23 to 32 kg) is cheapest bought online.",
+  "h2": "💶 Aegean overweight baggage fees",
+  "lead": "Price ranges for an overweight bag of 23 to 32 kg, as listed by the baggagepolicies.com guide for Aegean. Aegean's own page confirms online before check-in, up to 2 hours before departure, is the cheapest option.",
+  "head": [
+   "When you pay",
+   "Overweight bag"
+  ],
+  "rows": [
+   [
+    "checked",
+    "Online pre-purchase",
+    "€13 to €42"
+   ],
+   [
+    "checked",
+    "At the airport",
+    "€25 to €70"
+   ],
+   [
+    "checked",
+    "At the gate",
+    "€40 to €60"
+   ]
+  ],
+  "note": "Extra baggage is any bag above the free allowance of your fare (the first piece on Light or Flex, the second on ComfortFlex, the third in Business). Pre-purchased baggage on a Family fare has a 50% discount compared with Light. A call-centre purchase after ticketing adds an €8 service fee per passenger. Bags over 32 kg travel as cargo; bags up to 32 kg over 158 cm are special baggage. The exact cost is in the Aegean baggage calculator.",
+  "tips": [
+   "Add baggage online up to 2 hours before departure: it is the cheapest option.",
+   "Use the Aegean baggage calculator for your exact price.",
+   "Avoid buying by phone after ticketing: it adds €8 per passenger."
+  ],
+  "faq": [
+   [
+    "How much is an overweight bag on Aegean?",
+    "About €13 to €42 online and €25 to €70 at the airport, depending on route and booking, according to the guide."
+   ],
+   [
+    "When is extra baggage cheapest on Aegean?",
+    "Online before check-in and up to 2 hours before departure, according to Aegean."
+   ]
+  ],
+  "unofficial": "Aegean's own pages say the fee depends on fare, destination and date and send you to a calculator, with no price table. The ranges come from the baggagepolicies.com guide for Aegean (a third-party guide with a 2026 date), and the rules in the note come from aegeanair.com. We recommend you always check the price in the Aegean baggage calculator yourself.",
+  "sources": [
+   [
+    "https://en.aegeanair.com/travel-info/travelling-with-aegean/baggage/add-baggage/",
+    "Aegean &mdash; Extra baggage and overweight baggage"
+   ],
+   [
+    "https://baggagepolicies.com/aegean-airlines-baggage-policy/",
+    "baggagepolicies.com &mdash; Aegean (unofficial guide)"
+   ]
+  ]
+ },
+ "gulf-air": {
+  "filters": [],
+  "sections": [],
+  "checked": "27 December 2026",
+  "ttl": "Gulf Air Baggage Fees 2026: Extra Baggage Price Online and at the Airport",
+  "desc": "Gulf Air baggage fees 2026: extra 23 kg bag USD 135 online, USD 145 at a sales office and USD 170 at the airport.",
+  "verdict": {
+   "label": "Extra bags are cheapest online",
+   "sub": "Baggage fees"
+  },
+  "route": "PER EXTRA 23 KG BAG, IN USD",
+  "headline": "Gulf Air baggage fees 2026: what an extra bag costs.",
+  "intro": "Gulf Air Economy Light includes 1 bag of 23 kg, and Smart and Flex include 2. An extra bag is cheaper online than at the airport.",
+  "h2": "💶 Gulf Air extra baggage prices",
+  "lead": "Price per additional 23 kg bag in US dollars, as listed by the baggagepolicies.com guide for Gulf Air.",
+  "head": [
+   "Where you buy",
+   "Per additional 23 kg bag"
+  ],
+  "rows": [
+   [
+    "checked",
+    "Online",
+    "USD 135"
+   ],
+   [
+    "checked",
+    "Gulf Air sales office",
+    "USD 145"
+   ],
+   [
+    "checked",
+    "At the airport",
+    "USD 170"
+   ]
+  ],
+  "note": "The guide says online rates are not available at the airport counter. No single bag may exceed 32 kg. The guide does not say which routes these prices cover, so check the price for your route on gulfair.com.",
+  "tips": [
+   "Add the bag online: USD 35 cheaper per bag than at the airport.",
+   "Check your fare: Smart and Flex include 2 bags of 23 kg.",
+   "Keep each bag within 32 kg."
+  ],
+  "faq": [
+   [
+    "How much is an extra bag on Gulf Air?",
+    "USD 135 online, USD 145 at a sales office and USD 170 at the airport per additional 23 kg bag, according to the guide."
+   ]
+  ],
+  "unofficial": "gulfair.com's own rate page was not read in this run, so these figures come from the baggagepolicies.com guide for Gulf Air (a third-party guide dated July 2026 on its page), which does not name the routes. We recommend you always check the price on gulfair.com yourself.",
+  "sources": [
+   [
+    "https://baggagepolicies.com/gulf-air-baggage-policy/",
+    "baggagepolicies.com &mdash; Gulf Air (unofficial guide)"
+   ]
+  ]
+ }
+});
+
+Object.assign(module.exports, {
+ "arkia": {
+  "filters": [],
+  "sections": [],
+  "checked": "27 December 2026",
+  "ttl": "Arkia Baggage Fees 2026: Checked Suitcase, Cabin Trolley and Excess Weight",
+  "desc": "Arkia baggage fees 2026: 20 kg checked suitcase $50 in advance and $90 at non-EU airports, cabin trolley $25 in advance, excess weight $10 per kilo.",
+  "verdict": {
+   "label": "Checked bags are paid, advance is cheaper",
+   "sub": "Baggage fees"
+  },
+  "route": "PER DIRECTION, INTERNATIONAL FLIGHTS",
+  "headline": "Arkia baggage fees 2026: what bags cost.",
+  "intro": "Arkia does not include a checked bag in most international fares. A personal item is free, and trolley and suitcase are bought in advance or at the airport.",
+  "h2": "💶 Arkia baggage prices",
+  "lead": "Per direction, international flights, as listed by the baggagepolicies.com guide for Arkia.",
+  "head": [
+   "Item",
+   "In advance (website or call center)",
+   "Airport, non-EU",
+   "Airport, EU"
+  ],
+  "rows": [
+   [
+    "checked",
+    "Cabin trolley (8 kg)",
+    "$25",
+    "$30",
+    "€25"
+   ],
+   [
+    "checked",
+    "Checked suitcase (20 kg)",
+    "$50",
+    "$90",
+    "€85"
+   ],
+   [
+    "checked",
+    "Excess weight, per kilo",
+    "Not listed",
+    "$10",
+    "€10"
+   ]
+  ],
+  "note": "A trolley over 8 kg pays an excess weight fee, and over 12 kg Arkia sends it to the hold for an extra $30 on top of the excess charge. Flights to the USA and the Far East have their own prices. The personal item (20 x 30 x 40 cm) is free.",
+  "tips": [
+   "Buy the trolley and suitcase in advance: $50 against $90 for a suitcase at non-EU airports.",
+   "Keep the trolley to 8 kg to avoid the gate fee.",
+   "Check the price for USA and Far East flights, which differ."
+  ],
+  "faq": [
+   [
+    "How much is a checked bag on Arkia?",
+    "$50 per direction for a 20 kg suitcase bought in advance on international flights, $90 at non-EU airports and €85 at EU airports."
+   ],
+   [
+    "How much is excess weight on Arkia?",
+    "$10 per kilo at non-EU airports and Israel, €10 per kilo in EU countries."
+   ]
+  ],
+  "unofficial": "arkia.com's own fee page was not read in this run, so these figures come from the baggagepolicies.com guide for Arkia (a third-party guide with a 2026 date). We recommend you always check the price on arkia.com yourself.",
+  "sources": [
+   [
+    "https://baggagepolicies.com/arkia-baggage-policy/",
+    "baggagepolicies.com &mdash; Arkia (unofficial guide)"
+   ]
+  ]
+ },
+ "air-arabia": {
+  "filters": [],
+  "sections": [],
+  "checked": "27 December 2026",
+  "ttl": "Air Arabia Baggage Fees 2026: Pre-booked Checked Baggage Prices",
+  "desc": "Air Arabia baggage fees 2026: checked baggage is paid, from AED 15 from the UAE for 20 or 30 kg, from EUR 25 from Morocco and EGP 70 from Egypt.",
+  "verdict": {
+   "label": "No free checked bag, pre-book to save",
+   "sub": "Baggage fees"
+  },
+  "route": "PER PASSENGER, ONE WAY",
+  "headline": "Air Arabia baggage fees 2026: what checked baggage costs.",
+  "intro": "Air Arabia does not include a free checked bag on every fare. You pay by weight slab when you book, which Air Arabia says saves up to 90% against airport prices.",
+  "h2": "💶 Air Arabia pre-booked baggage prices",
+  "lead": "From prices per passenger one way, by country of departure, as listed by the baggage-allowance.info guide for Air Arabia. Air Arabia's own page says you can pre-book 20, 30 or 40 kg.",
+  "head": [
+   "Flying from",
+   "Weight",
+   "Price from"
+  ],
+  "rows": [
+   [
+    "checked",
+    "UAE",
+    "20 or 30 kg in 1 piece",
+    "AED 15"
+   ],
+   [
+    "checked",
+    "UAE",
+    "30 or 40 kg in 2 pieces",
+    "AED 20"
+   ],
+   [
+    "checked",
+    "Morocco",
+    "15 kg",
+    "€25"
+   ],
+   [
+    "checked",
+    "Morocco",
+    "20 kg",
+    "€30"
+   ],
+   [
+    "checked",
+    "Morocco",
+    "30 kg",
+    "€54"
+   ],
+   [
+    "checked",
+    "Morocco",
+    "40 kg",
+    "€79"
+   ],
+   [
+    "checked",
+    "Egypt",
+    "20 kg in 1 piece",
+    "EGP 70"
+   ],
+   [
+    "checked",
+    "Egypt",
+    "30 kg in 1 piece",
+    "EGP 100"
+   ],
+   [
+    "checked",
+    "Egypt",
+    "30 or 40 kg in up to 2 pieces",
+    "EGP 120"
+   ]
+  ],
+  "note": "These are \"from\" prices and vary by route and date. Each bag may weigh at most 32 kg. At the airport only a 20 kg allowance can be bought and extra weight is charged at excess baggage rates. Cabin baggage up to 10 kg (55 x 40 x 20 cm) is free.",
+  "tips": [
+   "Pre-book online, by call centre, at a sales office or through travel partners.",
+   "Choose the weight you need: prices rise from 20 kg to 40 kg.",
+   "Hand baggage above 10 kg must be checked and excess fees apply."
+  ],
+  "faq": [
+   [
+    "How much is checked baggage on Air Arabia?",
+    "From AED 15 from the UAE, from €25 for 15 kg from Morocco and from EGP 70 for 20 kg from Egypt, per passenger one way."
+   ],
+   [
+    "Is pre-booking cheaper on Air Arabia?",
+    "Yes, Air Arabia says pre-booking saves up to 90% of the charges at the airport."
+   ]
+  ],
+  "unofficial": "airarabia.com's Add Baggage page shows the weight options (20, 30 or 40 kg) and no price table, so the prices come from the baggage-allowance.info guide for Air Arabia (a third-party guide with no update date on this section). We recommend you always check the price in your booking on airarabia.com yourself.",
+  "sources": [
+   [
+    "https://www.airarabia.com/add-baggage",
+    "Air Arabia &mdash; Add baggage"
+   ],
+   [
+    "https://www.baggage-allowance.info/airlines/air-arabia/baggage-allowance",
+    "baggage-allowance.info &mdash; Air Arabia (unofficial guide)"
+   ]
+  ]
+ }
+});
+
+Object.assign(module.exports, {
+ "brussels-airlines": {
+  "filters": [],
+  "sections": [],
+  "checked": "27 December 2026",
+  "ttl": "Brussels Airlines Baggage Fees 2026: How Extra Baggage Is Priced",
+  "desc": "Brussels Airlines baggage fees 2026: no checked bag on Economy Basic and Light, extra bags cheapest on the website or Service Centre, higher at the airport, up to 2 hours before departure.",
+  "verdict": {
+   "label": "Buy extra baggage online, the airport costs more",
+   "sub": "Baggage fees"
+  },
+  "route": "CHECKED BAGGAGE, PRICE SHOWN AT BOOKING",
+  "headline": "Brussels Airlines baggage fees 2026: how extra baggage is priced.",
+  "intro": "Brussels Airlines does not publish an extra baggage price table on its checked baggage page. The price depends on your route and fare and is shown when you add the bag. What it does publish is where it is cheapest.",
+  "h2": "💶 Brussels Airlines extra baggage: where to buy",
+  "lead": "From Brussels Airlines' Checked baggage page, read on 27 December 2026.",
+  "head": [
+   "Where you buy",
+   "Price"
+  ],
+  "rows": [
+   [
+    "checked",
+    "brusselsairlines.com or the Service Centre",
+    "Cheapest price, shown when you add the bag"
+   ],
+   [
+    "checked",
+    "At the airport",
+    "Higher fees than online"
+   ],
+   [
+    "checked",
+    "Economy Basic and Light fares",
+    "No checked bag included"
+   ],
+   [
+    "checked",
+    "Economy Comfort, Comfort Green and Flex",
+    "1 bag, 23 kg included"
+   ],
+   [
+    "checked",
+    "Business Comfort and Comfort Green",
+    "1 bag, 32 kg included"
+   ],
+   [
+    "checked",
+    "Business Flex",
+    "2 bags, 32 kg each included"
+   ]
+  ],
+  "note": "Extra baggage can be bought up to 2 hours before departure and must be added before check-in. Bags that exceed weight, size or both can also be bought online, at the Service Center or at the airport. Each bag is at most 158 cm in total. To take more than 5 extra pieces you must register them with the Service Centre before departure.",
+  "tips": [
+   "Add the bag on brusselsairlines.com or through the Service Centre before check-in.",
+   "Choose Economy Comfort or Flex if you know you need a checked bag.",
+   "Register more than 5 extra pieces with the Service Centre."
+  ],
+  "faq": [
+   [
+    "How much is an extra bag on Brussels Airlines?",
+    "The price is not in a public table: it is shown when you add the bag and depends on route and fare."
+   ],
+   [
+    "Is it cheaper online?",
+    "Yes. Brussels Airlines says you get the cheapest price on its website or through its Service Centre and that airport fees are higher."
+   ]
+  ],
+  "sources": [
+   [
+    "https://www.brusselsairlines.com/us/en/extra-services/baggage/checked-baggage",
+    "Brussels Airlines &mdash; Checked baggage"
+   ]
+  ]
+ },
+ "lot-polish": {
+  "filters": [],
+  "sections": [],
+  "checked": "27 December 2026",
+  "ttl": "LOT Polish Airlines Baggage Fees 2026: Extra Baggage Price and Allowance",
+  "desc": "LOT baggage fees 2026: Economy Saver has no checked bag, Standard and Flex include 1 x 23 kg, and the price of extra baggage is shown at booking or in Manage my booking.",
+  "verdict": {
+   "label": "Saver has no bag, extra bag price shown at booking",
+   "sub": "Baggage fees"
+  },
+  "route": "CHECKED BAGGAGE, PRICE SHOWN AT BOOKING",
+  "headline": "LOT baggage fees 2026: how extra baggage is priced.",
+  "intro": "LOT does not publish an extra baggage price table. Its help centre says the price for additional baggage is visible at the time of booking, or in Manage my booking for a ticket you already hold.",
+  "h2": "💶 LOT checked baggage and extra baggage",
+  "lead": "From LOT's Help Center, read on 27 December 2026.",
+  "head": [
+   "Fare and route",
+   "Included checked baggage"
+  ],
+  "rows": [
+   [
+    "checked",
+    "Economy Saver, domestic and short-haul Europe and Middle East",
+    "No checked bag, price shown at booking"
+   ],
+   [
+    "checked",
+    "Economy Standard or Flex, domestic and short-haul",
+    "1 x 23 kg"
+   ],
+   [
+    "checked",
+    "Business, short-haul Europe and Middle East",
+    "2 x 32 kg"
+   ],
+   [
+    "checked",
+    "Economy Saver, Europe to the USA and Canada",
+    "No checked bag, price shown at booking"
+   ],
+   [
+    "checked",
+    "Economy Standard or Flex, Europe to the USA and Canada",
+    "1 x 23 kg"
+   ],
+   [
+    "checked",
+    "Premium Economy, mid-haul (UAE, Saudi Arabia, Uzbekistan, Kazakhstan)",
+    "2 x 23 kg"
+   ],
+   [
+    "checked",
+    "Business, Europe to the USA and Canada",
+    "3 x 32 kg"
+   ]
+  ],
+  "note": "Allowance depends on travel class and route, so check yours. The price of an extra bag is shown at the time of booking, or in Manage my booking if you already have a ticket. Special equipment such as sports gear has its own page.",
+  "tips": [
+   "Choose Economy Standard or Flex instead of Saver if you need a checked bag.",
+   "Check the price in Manage my booking after you buy.",
+   "Check the allowance for your route: long-haul tables differ by origin."
+  ],
+  "faq": [
+   [
+    "How much is an extra bag on LOT?",
+    "LOT shows the price at booking, or in Manage my booking after you buy. It does not publish a price table."
+   ],
+   [
+    "Does LOT Economy Saver include a checked bag?",
+    "No. Economy Saver includes no checked bag on domestic and short-haul flights or to the USA and Canada."
+   ]
+  ],
+  "sources": [
+   [
+    "https://www.lot.com/gb/en/help-center/baggage/what-is-the-cost-of-the-additional-baggage",
+    "LOT &mdash; How much does it cost to have extra baggage?"
+   ],
+   [
+    "https://www.lot.com/gb/en/help-center/baggage/baggage-allowance-according-to-travel-class",
+    "LOT &mdash; What is the checked baggage allowance?"
+   ]
+  ]
+ },
+ "ethiopian-airlines": {
+  "filters": [],
+  "sections": [],
+  "checked": "27 December 2026",
+  "ttl": "Ethiopian Airlines Baggage Fees 2026: Excess Baggage Charges",
+  "desc": "Ethiopian Airlines baggage fees: domestic ETB 50 per kg, Doha QAR 75 per kg, Kuwait, Muscat and Bahrain USD 18 per kg, extra piece USD 150 to 395 on piece routes.",
+  "verdict": {
+   "label": "Excess is per kilo or per piece by route",
+   "sub": "Baggage fees"
+  },
+  "route": "BY ROUTE",
+  "headline": "Ethiopian Airlines baggage fees: what excess baggage costs.",
+  "intro": "Ethiopian charges per kilo on some routes and per piece on piece-system routes. These figures come from a third-party guide, and the airline's own optional service charges page did not show the tables to our reader.",
+  "h2": "💶 Ethiopian Airlines excess baggage charges",
+  "lead": "As listed by the baggage-allowance.info guide for Ethiopian Airlines.",
+  "head": [
+   "Route",
+   "Charge"
+  ],
+  "rows": [
+   [
+    "checked",
+    "Domestic routes",
+    "ETB 50 per kg"
+   ],
+   [
+    "checked",
+    "From or to Doha",
+    "QAR 75 per kg"
+   ],
+   [
+    "checked",
+    "From or to Kuwait, Muscat or Bahrain",
+    "USD 18 per kg"
+   ],
+   [
+    "checked",
+    "Piece-system routes, 1 additional piece up to 23 kg",
+    "USD 150 to USD 395 per piece"
+   ],
+   [
+    "checked",
+    "Piece-system routes, bag over 23 kg and under 32 kg",
+    "USD 50 to USD 100"
+   ]
+  ],
+  "note": "The guide does not date these figures. Ethiopian's Optional Service Charges page lists \"Baggage allowance and excess baggage fees (per piece each way)\" but its tables were not shown in our reader.",
+  "tips": [
+   "Check your route in the Optional Service Charges page on ethiopianairlines.com.",
+   "Keep bags to 23 kg on piece routes: 23 to 32 kg adds USD 50 to 100.",
+   "Weigh bags at home on per-kilo routes."
+  ],
+  "faq": [
+   [
+    "How much is excess baggage on Ethiopian domestic flights?",
+    "ETB 50 per kg, according to the guide."
+   ],
+   [
+    "How much is an extra piece on Ethiopian?",
+    "USD 150 to USD 395 per piece up to 23 kg on piece-system routes, depending on the route, according to the guide."
+   ]
+  ],
+  "unofficial": "ethiopianairlines.com's Optional Service Charges page loaded but its baggage tables were not shown to our reader, so these figures come from the baggage-allowance.info guide for Ethiopian Airlines (a third-party guide, undated on this section). We recommend you always check the charges on ethiopianairlines.com yourself.",
+  "sources": [
+   [
+    "https://www.ethiopianairlines.com/KW/information/essential-information/optional-service-charges",
+    "Ethiopian Airlines &mdash; Optional Service Charges"
+   ],
+   [
+    "https://www.baggage-allowance.info/airlines/ethiopian-airlines/baggage-allowance",
+    "baggage-allowance.info &mdash; Ethiopian Airlines (unofficial guide)"
+   ]
+  ]
+ },
+ "saudia": {
+  "filters": [],
+  "sections": [],
+  "checked": "27 December 2026",
+  "ttl": "Saudia Baggage Fees 2026: Oversized Sports Equipment and Buying Extra Baggage",
+  "desc": "Saudia baggage fees: oversized sports equipment USD 100 for 158 to 205 cm and USD 167 for 205 to 300 cm, extra baggage up to 30% cheaper online than at the airport.",
+  "verdict": {
+   "label": "Extra bags cheaper online, oversize fees listed",
+   "sub": "Baggage fees"
+  },
+  "route": "OVERSIZED SPORTS EQUIPMENT",
+  "headline": "Saudia baggage fees 2026: what oversized and extra baggage costs.",
+  "intro": "The Saudia figures we could read are for oversized sports equipment. The price of an extra bag depends on route and is shown when you buy, and buying in advance on the website or app can save up to 30%.",
+  "h2": "💶 Saudia oversized sports equipment charges",
+  "lead": "Extra charge when sports equipment is bigger than 158 cm (length + width + height), as listed by the baggage-allowance.info guide for Saudia.",
+  "head": [
+   "Size",
+   "International",
+   "To or from Canada",
+   "Domestic"
+  ],
+  "rows": [
+   [
+    "checked",
+    "158 to 205 cm",
+    "USD 100",
+    "CAD 100",
+    "SAR 100"
+   ],
+   [
+    "checked",
+    "205 to 300 cm",
+    "USD 167 (USD 100 plus USD 67)",
+    "CAD 189 (CAD 100 plus CAD 89)",
+    "SAR 200 (SAR 100 plus SAR 100)"
+   ]
+  ],
+  "note": "Items over 300 cm, or heavier than 32 kg, must travel as cargo. Extra bags bought online or in the app can save up to 30% against the airport rate, are sold for certain destinations and sectors only, and are issued as a voucher valid for one year that cannot be refunded. You cannot buy extra baggage online on infant tickets.",
+  "tips": [
+   "Buy extra baggage in advance on the Saudia website or app: savings of up to 30%.",
+   "Measure sports equipment: over 158 cm adds a charge.",
+   "Use the airport counter only where pre-purchase is not offered on your route."
+  ],
+  "faq": [
+   [
+    "How much is oversized sports equipment on Saudia?",
+    "USD 100 for 158 to 205 cm and USD 167 for 205 to 300 cm on international flights."
+   ],
+   [
+    "Is extra baggage cheaper online on Saudia?",
+    "Yes, by up to 30%, for certain destinations and sectors, according to the guide."
+   ]
+  ],
+  "unofficial": "saudia.com's own baggage fee pages were not read in this run, so these figures come from the baggage-allowance.info guide for Saudia (a third-party guide, last updated 29 October 2026 on its page). It does not give a standard extra bag price. We recommend you always check the price on saudia.com yourself.",
+  "sources": [
+   [
+    "https://www.baggage-allowance.info/airlines/saudia-airlines/baggage-allowance",
+    "baggage-allowance.info &mdash; Saudia (unofficial guide)"
+   ]
+  ]
+ }
+});

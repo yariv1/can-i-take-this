@@ -25119,5 +25119,137 @@
       "none needed: step 2 answered the question"
     ],
     "date": "2026-12-27"
+  },
+  "airline/pegasus/baggage-fees": {
+    "official": [
+      "flypgs.com extra services price table and additional baggage page returned no text in our reader (checked 27 Dec 2026)"
+    ],
+    "reliable": [
+      "read 27 December 2026: baggagepolicies.com Pegasus Airlines guide (named third-party guide); labelled Unofficial on the page"
+    ],
+    "other": [
+      "none needed: step 2 answered the question"
+    ],
+    "date": "2026-12-27"
+  },
+  "airline/air-europa/baggage-fees": {
+    "official": [
+      "aireuropa.com checked baggage page returned no text in our reader (checked 27 Dec 2026)"
+    ],
+    "reliable": [
+      "read 27 December 2026: baggagepolicies.com Air Europa guide (named third-party guide); labelled Unofficial on the page"
+    ],
+    "other": [
+      "none needed: step 2 answered the question"
+    ],
+    "date": "2026-12-27"
+  },
+  "airline/royal-air-maroc/baggage-fees": {
+    "official": [
+      "royalairmaroc.com excess baggage page not opened in this run (checked 27 Dec 2026)"
+    ],
+    "reliable": [
+      "read 27 December 2026: baggagepolicies.com Royal Air Maroc guide (named third-party guide); labelled Unofficial on the page"
+    ],
+    "other": [
+      "none needed: step 2 answered the question"
+    ],
+    "date": "2026-12-27"
+  },
+  "airline/aegean/baggage-fees": {
+    "official": [
+      "aegeanair.com add-baggage page read in Chrome 27 Dec 2026: rules only, prices are in a calculator"
+    ],
+    "reliable": [
+      "read 27 December 2026: baggagepolicies.com Aegean Airlines guide (named third-party guide); labelled Unofficial on the page"
+    ],
+    "other": [
+      "none needed: step 2 answered the question"
+    ],
+    "date": "2026-12-27"
+  },
+  "airline/gulf-air/baggage-fees": {
+    "official": [
+      "gulfair.com baggage rate page not opened in this run (checked 27 Dec 2026)"
+    ],
+    "reliable": [
+      "read 27 December 2026: baggagepolicies.com Gulf Air guide (named third-party guide); labelled Unofficial on the page"
+    ],
+    "other": [
+      "none needed: step 2 answered the question"
+    ],
+    "date": "2026-12-27"
+  },
+  "airline/arkia/baggage-fees": {
+    "official": [
+      "arkia.com baggage fee page not opened in this run (checked 27 Dec 2026)"
+    ],
+    "reliable": [
+      "read 27 December 2026: baggagepolicies.com Arkia guide (named third-party guide); labelled Unofficial on the page"
+    ],
+    "other": [
+      "none needed: step 2 answered the question"
+    ],
+    "date": "2026-12-27"
+  },
+  "airline/air-arabia/baggage-fees": {
+    "official": [
+      "airarabia.com add-baggage page read in Chrome 27 Dec 2026: weight options only, no price table"
+    ],
+    "reliable": [
+      "read 27 December 2026: baggage-allowance.info Air Arabia guide (named third-party guide); labelled Unofficial on the page; section undated"
+    ],
+    "other": [
+      "none needed: step 2 answered the question"
+    ],
+    "date": "2026-12-27"
+  },
+  "airline/brussels-airlines/baggage-fees": {
+    "official": [
+      "brusselsairlines.com checked baggage page read in Chrome 27 Dec 2026: it states where extra baggage is cheapest but publishes no price table"
+    ],
+    "reliable": [
+      "not needed for the facts on this page; no price figures from third parties are used"
+    ],
+    "other": [
+      "none needed: step 2 answered the question"
+    ],
+    "date": "2026-12-27"
+  },
+  "airline/lot-polish/baggage-fees": {
+    "official": [
+      "lot.com help centre read in Chrome 27 Dec 2026: states the extra bag price is shown at booking, publishes no price table"
+    ],
+    "reliable": [
+      "not needed for the facts on this page; no price figures from third parties are used"
+    ],
+    "other": [
+      "none needed: step 2 answered the question"
+    ],
+    "date": "2026-12-27"
+  },
+  "airline/ethiopian-airlines/baggage-fees": {
+    "official": [
+      "ethiopianairlines.com optional service charges page read in Chrome 27 Dec 2026: baggage tables did not render"
+    ],
+    "reliable": [
+      "read 27 December 2026: baggage-allowance.info Ethiopian Airlines guide (named third-party guide); labelled Unofficial on the page; section undated"
+    ],
+    "other": [
+      "none needed: step 2 answered the question"
+    ],
+    "date": "2026-12-27"
+  },
+  "airline/saudia/baggage-fees": {
+    "official": [
+      "saudia.com baggage fee pages not opened in this run (checked 27 Dec 2026)"
+    ],
+    "reliable": [
+      "read 27 December 2026: baggage-allowance.info Saudia guide (named third-party guide); labelled Unofficial on the page; no standard extra bag price published there"
+    ],
+    "other": [
+      "none needed: step 2 answered the question"
+    ],
+    "date": "2026-12-27"
   }
 }
