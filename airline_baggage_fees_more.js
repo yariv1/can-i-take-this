@@ -796,3 +796,37 @@ Object.assign(module.exports, {
     checked: '27 December 2026'
   }
 });
+
+Object.assign(module.exports, {
+  'transavia': {
+    ttl: 'Transavia Baggage Fees 2026: Checked Bag Prices Online and at the Airport',
+    desc: 'Transavia baggage fees 2026: checked baggage from EUR 12.99 online for 15 kg up to EUR 63.99 for 50 kg, airport prices EUR 60 to 340 and EUR 15 per kilo of excess weight.',
+    verdict: { label: 'Checked bags are paid, online is much cheaper', sub: 'Baggage fees' },
+    route: 'ONE WAY, TOTAL CHECKED WEIGHT',
+    headline: 'Transavia baggage fees 2026: what checked baggage costs.',
+    intro: 'Transavia prices checked baggage by total weight: from €12.99 online for 15 kg, against €70 at the airport. Airport rates are higher than on the website, and the best price is when you book or later, before check-in and up to 2 hours before departure.',
+    h2: '💶 Transavia checked baggage fees',
+    lead: 'One way, in euros, for flights with a flight number starting with TO, from Transavia\'s Fees for checked baggage page. Prices depend on destination, flight and time of booking, and different rates apply if you booked through a travel agency.',
+    head: ['Total weight of checked baggage', 'Online (from)', 'At the airport (from)', 'At the airport to or from Senegal and Saudi Arabia (from)'],
+    filters: [],
+    rows: [
+      ['checked', '10 kg', 'Not sold online', '€60', 'Not listed'],
+      ['checked', '15 kg', '€12.99', '€70', '€160'],
+      ['checked', '20 kg', '€16.99', '€80', '€190'],
+      ['checked', '25 kg', '€18.99', '€100', '€210'],
+      ['checked', '30 kg', '€29.99', '€140', '€230'],
+      ['checked', '40 kg', '€51.99', '€160', '€275'],
+      ['checked', '50 kg', '€63.99', '€200', '€340']
+    ],
+    note: 'The 10 kg option exists at the airport only: Transavia offers a 10 kg checked allowance at the airport so you do not need to buy a cabin bag there. The 30, 40 and 50 kg online prices, and the 30, 40 and 50 kg prices to or from Senegal, are not available for travel to or from Saudi Arabia. At the airport, excess weight is charged at €15 per kilo.',
+    sections: [],
+    tips: ['Buy your checked bag on the website, in My Transavia, or during online check-in, up to 2 hours before departure: a 20 kg bag is from €16.99 online against €80 at the airport.', 'Weigh your bag before you leave: at the airport excess weight is €15 per kilo, which adds up quickly.', 'Choose the weight you need: the online price rises with total weight, from €12.99 for 15 kg to €63.99 for 50 kg.'],
+    faq: [
+      ['How much is a checked bag on Transavia?', 'Online it is from €12.99 for 15 kg, €16.99 for 20 kg and €18.99 for 25 kg, one way. The price depends on destination, flight and time of booking.'],
+      ['How much is a checked bag at the Transavia airport?', 'From €70 for 15 kg, €80 for 20 kg, €100 for 25 kg and up to €200 for 50 kg. Excess weight is €15 per kilo.'],
+      ['Is baggage cheaper online on Transavia?', 'Yes. Transavia says airport rates are higher than on its website and recommends adding the baggage at booking or before check-in.']
+    ],
+    sources: [['https://www.transavia.com/help/en-fr/baggage/checked-baggage/fares-hold-luggage', 'Transavia &mdash; Fees for checked baggage']],
+    checked: '27 December 2026'
+  }
+});
