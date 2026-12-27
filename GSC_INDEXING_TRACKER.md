@@ -2811,3 +2811,9 @@ Live matches HEAD (7 pages checked 200), Pages build success. IndexNow: 5 URL(s)
 
 All 82 `/airline/<slug>/baggage-fees/` pages. Bing URL Submission (82) done 2026-12-27 and IndexNow (82, HTTP 200) done 2026-12-27. GSC: requested 10 per day, order in `.tmp`-free list below (highest demand first); the rest are TO REQUEST.
 2026-12-27: GSC "Quota Exceeded" on the first Request indexing (Delta, URL inspection said "URL is not on Google"). Tried once, all 82 baggage-fees pages stay TO REQUEST in GSC. Next session: request 10 per day, highest demand first (delta, united, american-airlines, southwest, jetblue, ryanair, british-airways, emirates, lufthansa, air-canada).
+
+## What to declare pages (country), deployed 2026-12-27 (commit a1533b8ed2)
+85 URLs `https://canitakethis.co/country/<x>/declare/` (list: `dup_work/tools/s85/declare_urls.txt`).
+- IndexNow (Bing, Yandex etc.): all 85 submitted 2026-12-27, HTTP 200.
+- GSC REQUESTED 2026-12-27 (10 of 85): argentina, japan, canada, united-states, united-kingdom, australia, germany, france, italy, spain.
+- GSC TO REQUEST (75 left, ~10 per day, GSC quota): the rest of `declare_urls.txt` in file order, minus the 10 above.
