@@ -24999,5 +24999,17 @@
    "none needed: step 2 answered the question"
   ],
   "date": "2026-12-27"
+ },
+ "airline/aer-lingus/baggage-fees": {
+  "official": [
+   "aerlingus.com baggage pages did not give our reader a fee table (checked 27 Dec 2026)"
+  ],
+  "reliable": [
+   "read 27 December 2026: baggagepolicies.com Aer Lingus guide (named third-party guide); overweight and gate fees cross-checked against camli.com; labelled Unofficial on the page"
+  ],
+  "other": [
+   "none needed: step 2 answered the question"
+  ],
+  "date": "2026-12-27"
  }
 }

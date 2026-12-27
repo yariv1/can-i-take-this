@@ -528,3 +528,33 @@ Object.assign(module.exports, {
     checked: '27 December 2026'
   }
 });
+
+Object.assign(module.exports, {
+  'aer-lingus': {
+    ttl: 'Aer Lingus Baggage Fees 2026: Checked Bag Prices on European Flights',
+    desc: 'Aer Lingus baggage fees 2026: checked bag prices on European Saver fares by route distance, booking vs airport, the transatlantic overweight fee and the carry-on gate fee.',
+    verdict: { label: 'Checked bags are paid on Saver, booking is cheaper', sub: 'Baggage fees' },
+    route: 'PER BAG, ONE WAY, EUROPEAN FLIGHTS',
+    headline: 'Aer Lingus baggage fees 2026: what a checked bag costs.',
+    intro: 'On European Saver fares a checked bag costs €25 to €85 depending on route distance and when you pay. Adding it when you book is cheaper than the airport: for a 20 kg bag on a mid route €40 against €50.',
+    h2: '💶 Aer Lingus checked bag prices, European Saver fares',
+    lead: 'Per bag, one way, in euros, as listed by the baggagepolicies.com guide. Near is a short route such as Dublin to London, mid is Dublin to Barcelona and far is Dublin to Athens.',
+    head: ['Route distance', '20 kg bag at booking', '25 kg bag at booking', 'Two bags (40 kg) at booking', '20 kg bag at the airport'],
+    filters: [],
+    rows: [
+      ['checked', 'Near (Dublin to London)', '€25', '€30', '€65', '€35'],
+      ['checked', 'Mid (Dublin to Barcelona)', '€40', '€45', '€70', '€50'],
+      ['checked', 'Far (Dublin to Athens)', '€55', '€60', '€85', '€65']
+    ],
+    note: 'Weight beyond what you purchased costs €10 per kilo on European flights. On transatlantic flights a bag of 23 to 32 kg pays a flat overweight fee of €75 / $100 per direction. If your cabin bag is not in your booking or exceeds the limit, Aer Lingus charges €35 at the gate.',
+    sections: [],
+    tips: ['Add your checked bag when you book: for a 20 kg bag on a mid route it is €40, against €50 at the airport.', 'Choose the weight at booking: a 25 kg bag is only €5 more than a 20 kg bag on every route (for example €45 against €40 on a mid route), and extra weight beyond what you bought is €10 per kilo.', 'Pre-pay your cabin bag: a cabin bag that is not in your booking is charged €35 at the gate.'],
+    faq: [
+      ['How much is a checked bag on Aer Lingus Saver in Europe?', 'A 20 kg bag is €25 on near routes, €40 on mid routes and €55 on far routes when added at booking. At the airport it is €35, €50 and €65.'],
+      ['How much is an overweight bag on Aer Lingus?', 'On European flights weight beyond what you bought is €10 per kilo. On transatlantic flights a bag of 23 to 32 kg pays a flat €75 / $100 per direction.']
+    ],
+    unofficial: 'aerlingus.com could not be read by our reader, so these figures come from the baggagepolicies.com guide for Aer Lingus (a third-party guide; its page is marked updated in 2026). The overweight and gate fees also match a second guide, camli.com. Aer Lingus fees vary by route, fare and when and where you book.',
+    sources: [['https://baggagepolicies.com/aer-lingus-baggage-policy/', 'baggagepolicies.com &mdash; Aer Lingus (unofficial guide)']],
+    checked: '27 December 2026'
+  }
+});
