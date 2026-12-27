@@ -755,3 +755,44 @@ Object.assign(module.exports, {
     checked: '27 December 2026'
   }
 });
+
+Object.assign(module.exports, {
+  'sas': {
+    ttl: 'SAS Baggage Fees 2026: Extra Checked Bag Prices by Route and Booking Time',
+    desc: 'SAS baggage fees 2026: prepaid extra checked bags from EUR 18 on Light tickets within Scandinavia, EUR 30 to 45 to Europe, EUR 70 to Asia and North America, and EUR 55 to 120 in the last 22 hours.',
+    verdict: { label: 'Checked bags are paid on Light, book early', sub: 'Baggage fees' },
+    route: 'PER BAG, ONE WAY',
+    headline: 'SAS baggage fees 2026: what an extra checked bag costs.',
+    intro: 'Fees apply to any checked bag not included in your ticket, at a fixed rate per bag and per one-way flight. The price depends on the route, the number of bags and how long before departure you add them. In the last 22 hours it is €55 to €120 per bag on any route.',
+    h2: '💶 SAS prepaid extra checked bag fees',
+    lead: 'Per bag, one way, in euros, from SAS\'s Extra baggage fees page. The page also lists DKK, NOK, SEK, USD and CAD prices. Light tickets include no checked bag; Standard, Premium and Business tickets include the bag shown in your fare.',
+    head: ['Route and booking time', '1st bag', '2nd bag', '3rd bag and more'],
+    filters: [['light', 'Light tickets'], ['standard', 'Standard, Premium, Business'], ['late', 'Last 22 hours']],
+    rows: [
+      ['light', 'Light: within Denmark and Sweden and within Scandinavia, up to 22 hours before', '€20', '€30', '€35'],
+      ['light', 'Light: domestic Norway, up to 22 hours before', '€18', '€26', '€35'],
+      ['light', 'Light: Stockholm to or from Luleå, Umeå, Skellefteå, Kiruna, up to 22 hours before', '€21', '€31', '€36'],
+      ['light', 'Light: Scandinavia and Finland to, from and within Europe, up to 8 days before', '€30', '€45', '€50'],
+      ['light', 'Light: Scandinavia and Finland to, from and within Europe, 7 days to 22 hours before', '€35', '€50', '€55'],
+      ['light', 'Light: Beirut, Innsbruck, Nuuk, Salzburg, Turin, up to 14 days before', '€35', '€50', '€55'],
+      ['light', 'Light: Beirut, Innsbruck, Nuuk, Salzburg, Turin, 13 days to 22 hours before', '€40', '€50', '€55'],
+      ['light', 'Light: all destinations to or from Asia and North America, up to 22 hours before', '€70', '€90', '€95'],
+      ['standard', 'Standard, Premium, Business: within Denmark and Sweden and within Scandinavia, up to 22 days before', '€30', '€35', '€35'],
+      ['standard', 'Standard, Premium, Business: to or from Asia and North America, up to 22 hours before', '€90', '€95', '€95'],
+      ['late', 'Less than 22 hours before: domestic Denmark and Sweden, and domestic Norway', '€55', '€55', '€55'],
+      ['late', 'Less than 22 hours before: Denmark, Norway and Sweden to each other, and Scandinavia and Finland to Europe', '€75', '€75', '€75'],
+      ['late', 'Less than 22 hours before: Asia and North America', '€120', '€120', '€120'],
+      ['late', 'Less than 22 hours before: Beirut only', '€120', '€120', '€120']
+    ],
+    note: 'SAS lists Light and Standard, Premium and Business tables for each route group, and not every one is shown here: the full set, including Standard, Premium and Business prices for Europe, domestic Norway and Southern Europe, is on SAS\'s Extra baggage fees page. Carry-on bags over 55 x 40 x 23 cm or 8 kg are placed in the hold for a fee. Checked bags are up to 158 cm in total dimensions and 23 to 32 kg depending on ticket and destination.',
+    sections: [],
+    tips: ['Add your bag early: on Light tickets to Europe it is €30 up to 8 days before, €35 from 7 days before, and €75 in the last 22 hours.', 'Do not wait for the airport window: within 22 hours of departure every route is €55 to €120 per bag.', 'Add all your bags at once: the 2nd and 3rd bags usually cost a little more than the 1st when prepaid, but are the same flat price in the last 22 hours.'],
+    faq: [
+      ['How much is a checked bag on SAS Light?', 'Up to 22 hours before departure the first bag is €20 within Denmark, Sweden and Scandinavia, €18 within Norway, €30 to €35 to Europe and €70 to Asia and North America.'],
+      ['How much is a checked bag on SAS in the last 22 hours?', 'It is €55 on domestic Denmark, Sweden and Norway flights, €75 between the Scandinavian countries and to Europe, and €120 to Asia, North America and Beirut, per bag.'],
+      ['How many bags can I add on SAS?', 'SAS prices a 1st, 2nd and 3rd bag and more, and each extra bag is charged at a fixed rate per bag and per one-way flight.']
+    ],
+    sources: [['https://www.flysas.com/en/legal-info/optional-services-fees/extra-baggage-fees', 'SAS &mdash; Extra baggage fees']],
+    checked: '27 December 2026'
+  }
+});
