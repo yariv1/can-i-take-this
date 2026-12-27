@@ -687,3 +687,38 @@ Object.assign(module.exports, {
     checked: '27 December 2026'
   }
 });
+
+Object.assign(module.exports, {
+  'iberia': {
+    ttl: 'Iberia Baggage Fees 2026: Extra Bags, 32 kg Bags and Excess Weight by Zone',
+    desc: 'Iberia baggage fees 2026: extra 15, 23 and 32 kg bags online and at the airport by zone (Spain, Europe, America and Asia) and excess weight at EUR 12 to 15 per kilo.',
+    verdict: { label: 'Extra bags are paid, online is cheaper', sub: 'Baggage fees' },
+    route: 'PER BAG, BY ZONE',
+    headline: 'Iberia baggage fees 2026: what an extra bag costs.',
+    intro: 'Adding a bag on iberia.com or the app is cheapest at booking and dearest during check-in, and the highest online price is always below the airport price. A 23 kg first bag is from €18 to €57 within Spain, €20 to €95 in Europe and €50 to €135 to America and Asia when bought online.',
+    h2: '💶 Iberia extra bag prices by zone',
+    lead: 'Per bag, from Iberia\'s Checked baggage page. Prices vary with origin and destination, how and when you buy, and the season: they are higher in peak periods such as summer, Christmas and Easter. If your flight connects zones, the dearest zone applies.',
+    head: ['Bag or item', 'Spain', 'Europe, Israel, North Africa', 'America, Asia, Qatar'],
+    filters: [['online', 'Online'], ['airport', 'At the airport']],
+    rows: [
+      ['online', '15 kg extra bag, online', '€15 to €40', '€20 to €65', '€40 to €110'],
+      ['online', '23 kg first bag, online', '€18 to €57', '€20 to €95', '€50 to €135'],
+      ['online', '23 kg second bag or more, online', 'Same as first bag', 'Same as first bag', '€50 to €230'],
+      ['online', '32 kg bag, online', '€26 to €80', '€36 to €130', '€77 to €205'],
+      ['airport', '15 kg bag, at the airport', 'Not available', 'Not available', 'Not available'],
+      ['airport', '23 kg first bag, at the airport', '€42 to €83', '€45 to €110', '€70 to €164'],
+      ['airport', '23 kg second bag or more, at the airport', 'Same as first bag', 'Same as first bag', '€90 to €305'],
+      ['airport', '32 kg bag, at the airport', '€59 to €108', '€66 to €140', '€154 to €380']
+    ],
+    note: 'Dakar (23 kg bag): €105 to €163 online and €170 to €231 at the airport. Santo Domingo (23 kg bag): €150 to €220 online and €180 to €350 at the airport. An added bag cannot be cancelled or refunded. You can take up to 9 bags depending on your destination, including your allowance, and Iberia does not accept bags over 32 kg or over 158 cm in total dimensions.',
+    sections: [{ h: '⚖️ Excess weight per kilo', p: 'If your bag is over your allowance and under 32 kg, you pay a fixed amount per kilo at the airport, and an extra bag bought online may be cheaper. To or from America and Asia it is €15 per kilo in Economy and Premium Economy. Within Spain, Europe, North Africa and the Middle East it is €12 to €15 per kilo in Economy. Business Class has free excess baggage. Iberia Club Oro and Plata members in Economy or Premium Economy have free excess baggage on Iberia flights, and Infinita Prime, Infinita, Platino and Platino Prime members on all flights operated by the Iberia Group. That benefit does not apply to extra bags you add or to LEVEL flights.' }],
+    tips: ['Add the bag when you book: Iberia says that is the lowest price, and during online check-in it is the highest online price, though still below the airport price.', 'Pick the weight you need: a 15 kg bag costs less than a 23 kg or 32 kg bag, and it is only sold online.', 'Compare before paying excess weight: at €15 per kilo from America or Asia, an extra bag added online can be cheaper than a heavy one at the airport.', 'On a flight that crosses zones the dearest zone applies, so check the price in your booking.'],
+    faq: [
+      ['How much is an extra bag on Iberia?', 'Online, a 23 kg first bag is €18 to €57 within Spain, €20 to €95 in Europe, Israel and North Africa, and €50 to €135 to America, Asia and Qatar. A second bag on America and Asia routes is €50 to €230.'],
+      ['How much is excess weight on Iberia?', 'Between your allowance and 32 kg it is €15 per kilo to or from America and Asia, and €12 to €15 per kilo in Economy within Spain, Europe, North Africa and the Middle East.'],
+      ['Is it cheaper to add a bag online on Iberia?', 'Yes. Adding it at booking is the lowest price, check-in is the highest online price, and the airport price is higher than any online price.']
+    ],
+    sources: [['https://www.iberia.com/us/luggage/allowance-in-hold/', 'Iberia &mdash; Checked baggage']],
+    checked: '27 December 2026'
+  }
+});
