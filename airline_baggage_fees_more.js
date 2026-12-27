@@ -587,3 +587,32 @@ Object.assign(module.exports, {
     checked: '27 December 2026'
   }
 });
+
+Object.assign(module.exports, {
+  'turkish-airlines': {
+    ttl: 'Turkish Airlines Baggage Fees 2026: Extra, Heavy and Oversize Bags',
+    desc: 'Turkish Airlines baggage fees 2026: a 23 to 32 kg extra piece costs USD 100 or 120, an oversize bag USD 110 or 150 or TRY 1,000 domestic, and Northern Cyprus rates per kilo.',
+    verdict: { label: 'Extra and oversize bags are paid', sub: 'Baggage fees' },
+    route: 'PER PIECE, FLIGHTS TO AND FROM TÜRKIYE',
+    headline: 'Turkish Airlines baggage fees 2026: what extra and oversize bags cost.',
+    intro: 'On routes with the piece concept, an extra bag of 23 to 32 kg is USD 100 per piece on flights departing from or arriving in Türkiye and USD 120 on beyond flights. An oversize bag of 158 to 292 cm is USD 110 or USD 150, or TRY 1,000 on domestic flights.',
+    h2: '💵 Turkish Airlines extra and oversize baggage fees',
+    lead: 'Per piece, from Turkish Airlines\' Extra baggage page. Local flights depart from or arrive in Türkiye (for example Istanbul to Los Angeles). Beyond flights do not (for example Frankfurt to Los Angeles). Fares may vary with the flight route.',
+    head: ['Bag or item', 'Local flights (to or from Türkiye)', 'Beyond flights', 'Domestic flights'],
+    filters: [],
+    rows: [
+      ['checked', 'Extra baggage piece of 23 to 32 kg (piece-concept routes, apart from exceptional circumstances)', 'USD 100', 'USD 120', 'Not listed'],
+      ['checked', 'Oversize bag, 158 to 292 cm (width + height + depth, wheels excluded)', 'USD 110', 'USD 150', 'TRY 1,000']
+    ],
+    note: 'On routes with the piece concept the maximum weight of one piece is 23 kg in Economy and 32 kg in Business, and a 23 kg piece checked in as extra baggage is charged as extra baggage in both cabins. A single piece can never exceed 32 kg, and a bag over 292 cm is not accepted as checked baggage. Extra baggage fees on weight-concept routes depend on the destination: use Turkish Airlines\' baggage calculation tool.',
+    sections: [],
+    tips: ['Check your allowance on the ticket before you fly: on piece-concept routes a 23 kg piece counts as extra baggage and is charged.', 'An oversize bag pays the oversize fee whether it is part of your free allowance or your paid extra baggage, and each oversize piece is charged separately, so keep each bag under 158 cm.', 'Use the baggage calculation tool on the Turkish Airlines site to see the extra baggage fee for your destination, and pay at a sales office, at airport check-in or through the call center.'],
+    faq: [
+      ['How much is an extra bag on Turkish Airlines?', 'On flights to or from Türkiye an extra piece of 23 to 32 kg is USD 100 on piece-concept routes, and USD 120 on beyond flights such as Frankfurt to Los Angeles. Other destinations are shown in the baggage calculation tool.'],
+      ['How much is an oversize bag on Turkish Airlines?', 'A bag of 158 to 292 cm in total dimensions pays USD 110 on local flights, USD 150 on beyond flights and TRY 1,000 on domestic flights, in both Economy and Business.'],
+      ['What is the Turkish Airlines extra baggage fee to Northern Cyprus?', 'For soldiers of the Turkish Peace Force serving in the Turkish Republic of Northern Cyprus, and for passengers on the student discount fare, it is TRY 150 per kilo.']
+    ],
+    sources: [['https://www.turkishairlines.com/en-us/any-questions/excess-baggage/', 'Turkish Airlines &mdash; Extra baggage']],
+    checked: '27 December 2026'
+  }
+});
