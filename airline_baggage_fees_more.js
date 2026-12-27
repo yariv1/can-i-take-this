@@ -651,3 +651,39 @@ Object.assign(module.exports, {
     checked: '27 December 2026'
   }
 });
+
+Object.assign(module.exports, {
+  'norwegian': {
+    ttl: 'Norwegian Baggage Fees 2026: Cabin Bag, Checked Bags, Excess Weight',
+    desc: 'Norwegian baggage fees 2026: overhead cabin bag €14.90 to €31.90, first checked bag €17.90 to €45.90, second bag, airport prices €50 to €70 and €15 per kilo over 23 kg.',
+    verdict: { label: 'Bags are paid on LowFare, buy before check-in', sub: 'Baggage fees' },
+    route: 'PER BAG, PER FLIGHT',
+    headline: 'Norwegian baggage fees 2026: what each bag costs.',
+    intro: 'LowFare includes no checked bag and no overhead cabin bag. A first checked bag bought before check-in is €17.90 to €21.99 on domestic flights and €20.90 to €45.90 on international flights, and €50 to €70 once you are in or past check-in.',
+    h2: '💶 Norwegian baggage fees',
+    lead: 'Per item, per flight, in euros, from Norwegian\'s Optional service charges page. Rates vary with your itinerary; you see the exact fee in the booking process or in My Travels.',
+    head: ['Bag or item', 'Bought before check-in', 'During or after check-in, at the airport'],
+    rows: [
+      ['cabin', 'Overhead cabin bag, domestic (LowFare, max 55 x 40 x 23 cm)', '€14.90 to €17.90', 'Gate charge applies, amount not listed'],
+      ['cabin', 'Overhead cabin bag, international (LowFare)', '€16.90 to €31.90', 'Gate charge applies, amount not listed'],
+      ['checked', 'First checked bag, domestic', '€17.90 to €21.99', '€50 to €70 per item (direct flights)'],
+      ['checked', 'First checked bag, international', '€20.90 to €45.90', '€50 to €70 per item (direct flights)'],
+      ['checked', 'Second checked bag, domestic', '€29.90 to €39.90', '€50 to €70 per item (direct flights)'],
+      ['checked', 'Second checked bag, international', '€31.90 to €46.90', '€50 to €70 per item (direct flights)'],
+      ['checked', 'Any checked bag on a connecting flight', 'Sum of each flight\'s baggage fee', '€100 to €140 per item'],
+      ['extras', 'Small checked bag (max 10 kg, 55 x 40 x 23 cm), airport only', 'Not available', '€40 to €50'],
+      ['extras', 'Checked bag over 23 kg, per kilo, per leg', '€15', '€15']
+    ],
+    filters: [['cabin', 'Cabin bag'], ['checked', 'Checked bag'], ['extras', 'Extras']],
+    note: 'LowFare: no bags included. LowFare+: 1 x 23 kg. Flex: 2 x 23 kg. Each bag must weigh 2 to 32 kg and not exceed 300 cm in total measurement, and the total of your checked bags cannot weigh more than 74 kg. You can add checked baggage up to 4 hours before departure.',
+    sections: [],
+    tips: ['Buy the bag before check-in: the first checked bag is €17.90 to €45.90 then, against €50 to €70 during or after check-in, and €100 to €140 on connecting flights.', 'Keep each bag to 23 kg: every kilo above that is €15, per leg.', 'On LowFare you can buy an overhead cabin bag online for €14.90 to €31.90; a hand bag over your limits is stowed in the hold at the gate for a charge.', 'Your total hand baggage (under the seat plus the overhead locker) must not exceed 10 kg.'],
+    faq: [
+      ['How much is a checked bag on Norwegian?', 'Before check-in the first checked bag is €17.90 to €21.99 on domestic flights and €20.90 to €45.90 on international flights. The second is €29.90 to €39.90 domestic and €31.90 to €46.90 international.'],
+      ['How much is a checked bag at the airport on Norwegian?', 'A checked bag bought during or after check-in is €50 to €70 on direct flights and €100 to €140 on connecting flights, per item and per flight.'],
+      ['How much is excess weight on Norwegian?', 'A checked bag over 23 kg is charged €15 per kilo, per leg. A small bag over 10 kg counts as a regular checked bag.']
+    ],
+    sources: [['https://www.norwegian.com/nl/booking/booking-information/optional-charges/', 'Norwegian &mdash; Optional service charges']],
+    checked: '27 December 2026'
+  }
+});
