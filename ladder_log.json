@@ -25251,5 +25251,77 @@
       "none needed: step 2 answered the question"
     ],
     "date": "2026-12-27"
+  },
+  "airline/avianca/baggage-fees": {
+    "official": [
+      "avianca.com additional service fees page returned no text in our reader (checked 27 Dec 2026)"
+    ],
+    "reliable": [
+      "read 27 December 2026: baggagepolicies.com Avianca guide (named third-party guide); labelled Unofficial on the page"
+    ],
+    "other": [
+      "none needed: step 2 answered the question"
+    ],
+    "date": "2026-12-27"
+  },
+  "airline/asiana/baggage-fees": {
+    "official": [
+      "flyasiana.com excess baggage page not opened in this run (checked 27 Dec 2026)"
+    ],
+    "reliable": [
+      "read 27 December 2026: baggagepolicies.com Asiana Airlines guide (named third-party guide); labelled Unofficial on the page"
+    ],
+    "other": [
+      "none needed: step 2 answered the question"
+    ],
+    "date": "2026-12-27"
+  },
+  "airline/ita-airways/baggage-fees": {
+    "official": [
+      "ita-airways.com extra baggage terms read in Chrome 27 Dec 2026: rules only, prices shown at booking"
+    ],
+    "reliable": [
+      "not needed for the facts on this page; no price figures from third parties are used"
+    ],
+    "other": [
+      "none needed: step 2 answered the question"
+    ],
+    "date": "2026-12-27"
+  },
+  "airline/oman-air/baggage-fees": {
+    "official": [
+      "omanair.com extra baggage weight page read in Chrome 27 Dec 2026: rules only, rate tables sit behind tabs that did not render"
+    ],
+    "reliable": [
+      "not needed for the facts on this page; no price figures from third parties are used"
+    ],
+    "other": [
+      "none needed: step 2 answered the question"
+    ],
+    "date": "2026-12-27"
+  },
+  "airline/south-african-airways/baggage-fees": {
+    "official": [
+      "flysaa.com excess baggage page not opened in this run (checked 27 Dec 2026)"
+    ],
+    "reliable": [
+      "read 27 December 2026: baggage-allowance.info South African Airways guide (named third-party guide, quotes charges from 2 Nov 2015); labelled Unofficial on the page"
+    ],
+    "other": [
+      "none needed: step 2 answered the question"
+    ],
+    "date": "2026-12-27"
+  },
+  "airline/el-al/baggage-fees": {
+    "official": [
+      "elal.com checked baggage allowance page read in Chrome 27 Dec 2026: rules only, price shown when you add the bag"
+    ],
+    "reliable": [
+      "not needed for the facts on this page; no price figures from third parties are used"
+    ],
+    "other": [
+      "none needed: step 2 answered the question"
+    ],
+    "date": "2026-12-27"
   }
 }

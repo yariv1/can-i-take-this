@@ -2436,3 +2436,424 @@ Object.assign(module.exports, {
   ]
  }
 });
+
+Object.assign(module.exports, {
+ "avianca": {
+  "filters": [],
+  "sections": [],
+  "checked": "27 December 2026",
+  "ttl": "Avianca Baggage Fees 2026: Checked Bag Prices Bought in Advance",
+  "desc": "Avianca baggage fees 2026: international checked bag from USD 80 for the first bag in advance, USD 110 to 140 for the second, USD 140 to 200 for the third, depending on route.",
+  "verdict": {
+   "label": "Pre-purchase online, the airport costs more",
+   "sub": "Baggage fees"
+  },
+  "route": "PER BAG, ADVANCE PURCHASE, ECONOMY",
+  "headline": "Avianca baggage fees 2026: what checked bags cost.",
+  "intro": "Avianca Basic and Light fares include no checked bag. The price depends on route and is lower when bought online more than 48 hours before departure.",
+  "h2": "💶 Avianca checked bag prices, international routes",
+  "lead": "From prices in US dollars for Economy on Basic or Light fares, bought more than 48 hours before departure, as listed by the baggagepolicies.com guide for Avianca.",
+  "head": [
+   "Route",
+   "1st bag",
+   "2nd bag",
+   "3rd bag"
+  ],
+  "rows": [
+   [
+    "checked",
+    "South America, Central America, Caribbean",
+    "From USD 80",
+    "From USD 110",
+    "From USD 140"
+   ],
+   [
+    "checked",
+    "To or from North America",
+    "From USD 80",
+    "From USD 115",
+    "From USD 200"
+   ],
+   [
+    "checked",
+    "To or from Mexico",
+    "From USD 85",
+    "From USD 115",
+    "From USD 140"
+   ],
+   [
+    "checked",
+    "To or from Brazil",
+    "From USD 85",
+    "From USD 115",
+    "From USD 200"
+   ],
+   [
+    "checked",
+    "To Europe",
+    "From USD 95",
+    "From USD 140",
+    "From USD 170"
+   ]
+  ],
+  "note": "The guide gives the same route as EUR or GBP 95, 140 and 170 when flying from Europe. Domestic: within Colombia from COP 79,900 for the first bag online and from COP 140,000 at the airport; within Ecuador or Guatemala from USD 25. Overweight international bags are from USD 80 to 85 and oversized bags (158 to 230 cm) from USD 80 to 125. Bags over 230 cm are not accepted. The guide says airport prices are considerably higher.",
+  "tips": [
+   "Add the bag online more than 48 hours before departure.",
+   "Classic and Flex include 1 x 23 kg, Business 2 x 32 kg.",
+   "Weigh your bag: overweight is from USD 80."
+  ],
+  "faq": [
+   [
+    "How much is a checked bag on Avianca?",
+    "From USD 80 for the first international bag bought in advance on most routes, and from USD 95 to Europe."
+   ],
+   [
+    "Is it cheaper to buy online?",
+    "Yes, the guide gives USD 80 and 115 online against about USD 150 and 180 at the airport for New York to Bogotá."
+   ]
+  ],
+  "unofficial": "avianca.com's additional service fees page did not render text in our reader, so these figures come from the baggagepolicies.com guide for Avianca (a third-party guide with a 2026 date). They are \"from\" prices. We recommend you always check the price in your booking on avianca.com yourself.",
+  "sources": [
+   [
+    "https://baggagepolicies.com/avianca-airlines-baggage-policy/",
+    "baggagepolicies.com &mdash; Avianca (unofficial guide)"
+   ]
+  ]
+ },
+ "asiana": {
+  "filters": [],
+  "sections": [],
+  "checked": "27 December 2026",
+  "ttl": "Asiana Airlines Baggage Fees 2026: Extra, Overweight and Oversize Charges",
+  "desc": "Asiana baggage fees 2026: extra piece USD 200 on US routes, USD 60 to 140 on other international routes, overweight USD 100 to 400 on US routes, domestic KRW 2,000 per kilo.",
+  "verdict": {
+   "label": "Extra bags charged per piece by route",
+   "sub": "Baggage fees"
+  },
+  "route": "PER PIECE, USD OR THE SAME NUMBER IN KRW",
+  "headline": "Asiana Airlines baggage fees 2026: what extra and heavy bags cost.",
+  "intro": "Asiana charges for an extra piece, for weight and for size separately, and fees add up when a bag breaks more than one limit.",
+  "h2": "💶 Asiana Airlines excess baggage fees",
+  "lead": "Per piece in US dollars (the same number in Korean won), as listed by the baggagepolicies.com guide for Asiana.",
+  "head": [
+   "Route and violation",
+   "Fee (USD / KRW)"
+  ],
+  "rows": [
+   [
+    "checked",
+    "US routes: extra piece up to 23 kg",
+    "USD 200 / KRW 200,000"
+   ],
+   [
+    "checked",
+    "US routes: overweight 24 to 32 kg",
+    "USD 100 / KRW 100,000"
+   ],
+   [
+    "checked",
+    "US routes: overweight 33 to 45 kg (advance notice)",
+    "USD 400 / KRW 400,000"
+   ],
+   [
+    "checked",
+    "US routes: oversized 159 to 203 cm",
+    "USD 200 / KRW 200,000"
+   ],
+   [
+    "checked",
+    "Short-haul from Korea (within 1.5 hours): 1st extra piece",
+    "USD 60 / KRW 60,000"
+   ],
+   [
+    "checked",
+    "Korea to Japan, China, Hong Kong, Taiwan: 1st extra piece",
+    "USD 80 / KRW 80,000"
+   ],
+   [
+    "checked",
+    "Other routes within Asia: 1st extra piece",
+    "USD 110 / KRW 110,000"
+   ],
+   [
+    "checked",
+    "Asia to Europe, Middle East, Africa, Oceania: 1st extra piece",
+    "USD 140 / KRW 140,000"
+   ]
+  ],
+  "note": "Second and later extra pieces cost more: USD 90, 110, 160 and 210 on the four non-US route types above. On non-US routes overweight is USD 35 to 90 for 24 to 28 kg, USD 50 to 110 for 29 to 32 kg and USD 90 to 210 for 33 to 45 kg, depending on the route. Domestic flights in Korea: KRW 2,000 per kilogram. Brazil routes have reduced rates.",
+  "tips": [
+   "Check the route class for your trip: the same bag costs USD 60 to 200.",
+   "Keep bags to 23 kg: 24 to 32 kg adds USD 35 to 110.",
+   "Give advance notice for bags over 32 kg or 204 to 292 cm."
+  ],
+  "faq": [
+   [
+    "How much is an extra bag on Asiana?",
+    "USD 200 on US routes and USD 60 to 140 for the first extra piece on other international routes."
+   ],
+   [
+    "How much is overweight on Asiana?",
+    "USD 100 for 24 to 32 kg on US routes, USD 35 to 110 on other international routes."
+   ]
+  ],
+  "unofficial": "flyasiana.com's fee tables were not read in this run, so these figures come from the baggagepolicies.com guide for Asiana Airlines (a third-party guide with a 2026 date). We recommend you always check the fee on flyasiana.com yourself.",
+  "sources": [
+   [
+    "https://baggagepolicies.com/asiana-airlines-baggage-policy/",
+    "baggagepolicies.com &mdash; Asiana Airlines (unofficial guide)"
+   ]
+  ]
+ },
+ "ita-airways": {
+  "filters": [],
+  "sections": [],
+  "checked": "27 December 2026",
+  "ttl": "ITA Airways Baggage Fees 2026: How Extra Baggage Is Priced",
+  "desc": "ITA Airways baggage fees 2026: Economy Light has no free checked bag with a reduced price on the first bag, up to 2 additional items can be booked, and online is cheaper than at the airport.",
+  "verdict": {
+   "label": "Light has no bag, book extra baggage online",
+   "sub": "Baggage fees"
+  },
+  "route": "ADDITIONAL BAGGAGE, PRICE SHOWN AT BOOKING",
+  "headline": "ITA Airways baggage fees 2026: how extra baggage is priced.",
+  "intro": "ITA Airways does not publish one price table for extra baggage. Prices depend on the route and when you buy, are shown in your booking and are charged in the currency of the country you depart from.",
+  "h2": "💶 ITA Airways extra baggage: the rules",
+  "lead": "From ITA Airways' Additional item of baggage terms and conditions, read on 27 December 2026.",
+  "head": [
+   "Situation",
+   "Rule"
+  ],
+  "rows": [
+   [
+    "checked",
+    "Economy Light fare",
+    "No free checked bag; reduced price on the first bag (23 kg, 158 cm)"
+   ],
+   [
+    "checked",
+    "Flights to or from the USA, Canada, Mexico and Central America",
+    "Reduced rate for a second bag (23 kg, 158 cm) on ITA Airways Economy fares"
+   ],
+   [
+    "checked",
+    "Booking online",
+    "Up to 2 additional items, up to 1 hour before departure"
+   ],
+   [
+    "checked",
+    "At the airport",
+    "Higher price than online"
+   ],
+   [
+    "checked",
+    "Infants under 2",
+    "Extra baggage cannot be booked"
+   ]
+  ],
+  "note": "Prices depend on the route and when you bought the service, and are per single route (outbound or return). The booking fee is charged in the currency of the country you depart from. Additional baggage is not refundable unless ITA Airways cannot carry it. It applies to flights operated by ITA Airways (and, on Economy Light continental flights, Lufthansa, SWISS, Austrian and Brussels Airlines).",
+  "tips": [
+   "Add the bag online: it is cheaper than at the airport.",
+   "On long-haul to North America, check the reduced second-bag rate in your booking.",
+   "Keep the receipt: ITA asks for it with the card at check-in."
+  ],
+  "faq": [
+   [
+    "How much is an extra bag on ITA Airways?",
+    "The price depends on route and booking time and is shown in your booking. ITA publishes no single table."
+   ],
+   [
+    "Is a checked bag included on ITA Economy Light?",
+    "No. ITA offers a reduced price on the first bag instead."
+   ]
+  ],
+  "sources": [
+   [
+    "https://www.ita-airways.com/gb/en/manage-my-bookings/extra-services/extra-baggage/extra-baggage-terms-and-conditions",
+    "ITA Airways &mdash; Additional baggage terms and conditions"
+   ]
+  ]
+ },
+ "oman-air": {
+  "filters": [],
+  "sections": [],
+  "checked": "27 December 2026",
+  "ttl": "Oman Air Baggage Fees 2026: How Excess Baggage Is Charged",
+  "desc": "Oman Air baggage fees 2026: excess baggage is weight-based from 1 kg and varies by region, with extra weight sold online in 10 kg and 20 kg amounts and a higher price at the airport.",
+  "verdict": {
+   "label": "Excess is weight-based by region",
+   "sub": "Baggage fees"
+  },
+  "route": "AIRPORT EXCESS BAGGAGE FEES",
+  "headline": "Oman Air baggage fees 2026: how excess baggage is charged.",
+  "intro": "Oman Air charges excess baggage by weight, and rates depend on the region you fly between. The rate tables are on its Extra Baggage Weight page behind tabs for standard, sport and large special baggage.",
+  "h2": "💶 Oman Air excess baggage rules",
+  "lead": "From Oman Air's Extra Baggage Weight page, read on 27 December 2026. The rate tables did not appear in our reader.",
+  "head": [
+   "Item",
+   "Rule"
+  ],
+  "rows": [
+   [
+    "checked",
+    "Standard baggage",
+    "Airport excess baggage fee by region"
+   ],
+   [
+    "checked",
+    "Special or sport baggage",
+    "Own rates"
+   ],
+   [
+    "checked",
+    "Large special baggage",
+    "Own rates"
+   ],
+   [
+    "checked",
+    "Buying extra weight in advance online",
+    "10 kg and 20 kg options within the standard baggage specification"
+   ],
+   [
+    "checked",
+    "Flights operated by other airlines",
+    "Different baggage rules may apply"
+   ]
+  ],
+  "note": "The rates and conditions apply to Oman Air operated flights only. Charges vary according to region. Check the Extra Baggage Weight page on omanair.com for your region pair.",
+  "tips": [
+   "Buy extra weight online in advance rather than at the airport.",
+   "Check the page for your region pair before you fly.",
+   "On a codeshare, the operating airline's rules may apply."
+  ],
+  "faq": [
+   [
+    "How much is excess baggage on Oman Air?",
+    "It is weight-based and varies by region. The figures are on the Extra Baggage Weight page on omanair.com."
+   ]
+  ],
+  "sources": [
+   [
+    "https://omanair.com/en/extra-bags-weight",
+    "Oman Air &mdash; Extra baggage weight"
+   ]
+  ]
+ },
+ "south-african-airways": {
+  "filters": [],
+  "sections": [],
+  "checked": "27 December 2026",
+  "ttl": "South African Airways Baggage Fees: Domestic Excess Baggage Charges",
+  "desc": "South African Airways excess baggage: domestic ZAR 250 per piece in economy and ZAR 350 in business, international charges depend on origin and destination.",
+  "verdict": {
+   "label": "Extra pieces are charged per piece",
+   "sub": "Baggage fees"
+  },
+  "route": "PER PIECE, DOMESTIC",
+  "headline": "South African Airways baggage fees: what extra bags cost.",
+  "intro": "The only SAA figures we could read are from a third-party guide quoting charges applicable from 2 November 2015, so they may be out of date. International charges depend on origin and destination.",
+  "h2": "💶 SAA excess baggage charges",
+  "lead": "Per piece in South African rand, as listed by the baggage-allowance.info guide for South African Airways, quoting charges from 2 November 2015.",
+  "head": [
+   "Cabin",
+   "Domestic flights, per extra piece"
+  ],
+  "rows": [
+   [
+    "checked",
+    "Economy",
+    "ZAR 250"
+   ],
+   [
+    "checked",
+    "Business",
+    "ZAR 350"
+   ]
+  ],
+  "note": "For international flights the charges differ by origin and destination city and the guide gives none. Up to 3 bags can be carried beyond the free allowance, with exceptions.",
+  "tips": [
+   "Check the current charges on flysaa.com: this guide quotes 2015.",
+   "International charges depend on the cities you fly between."
+  ],
+  "faq": [
+   [
+    "How much is an extra bag on SAA domestic flights?",
+    "ZAR 250 per piece in economy and ZAR 350 in business, according to a guide quoting 2015 charges."
+   ]
+  ],
+  "unofficial": "flysaa.com's own page was not read in this run, so these figures come from the baggage-allowance.info guide for South African Airways, which says the charges applied from 2 November 2015, so they may have changed. We recommend you always check the charges on flysaa.com yourself.",
+  "sources": [
+   [
+    "https://www.baggage-allowance.info/airlines/south-african-airways/baggage-allowance",
+    "baggage-allowance.info &mdash; South African Airways (unofficial guide)"
+   ]
+  ]
+ }
+});
+
+Object.assign(module.exports, {
+ "el-al": {
+  "filters": [],
+  "sections": [],
+  "checked": "27 December 2026",
+  "ttl": "El Al Baggage Fees 2026: How Extra Baggage Is Priced",
+  "desc": "El Al baggage fees 2026: extra bags are added in Manage Your Booking up to three hours before the flight, the price depends on destination and date and is shown when you add it.",
+  "verdict": {
+   "label": "Extra bag price depends on route and date",
+   "sub": "Baggage fees"
+  },
+  "route": "ADDITIONAL CHECKED BAGGAGE",
+  "headline": "El Al baggage fees 2026: how extra baggage is priced.",
+  "intro": "El Al does not publish one price table for extra checked bags. The allowance depends on travel class and destination, and you can add pieces in Manage Your Booking up to three hours before the flight.",
+  "h2": "💶 El Al extra baggage: the rules",
+  "lead": "From El Al's checked baggage allowance page, read on 27 December 2026.",
+  "head": [
+   "Topic",
+   "Rule"
+  ],
+  "rows": [
+   [
+    "checked",
+    "Your allowance",
+    "Depends mainly on travel class and destination country, shown on your ticket and in Manage Your Booking"
+   ],
+   [
+    "checked",
+    "Adding extra pieces",
+    "Online in Manage Your Booking, up to three hours before the flight"
+   ],
+   [
+    "checked",
+    "Oversized or overweight baggage",
+    "Taken to a designated location after check-in; takes longer and may delay you reaching the gate"
+   ],
+   [
+    "checked",
+    "Sundor scheduled flights",
+    "Same baggage policy as El Al"
+   ]
+  ],
+  "note": "The price of an extra bag is shown when you add it and varies by destination and flight. Oversized and overweight baggage is any bag above the authorised dimensions or weight; the page gives no fee for it.",
+  "tips": [
+   "Add the bag in Manage Your Booking at least three hours before the flight.",
+   "Pack within the permitted size and weight to avoid the oversized baggage queue.",
+   "Check your ticket for the number and weight of included bags."
+  ],
+  "faq": [
+   [
+    "How much is an extra bag on El Al?",
+    "The price is shown when you add the bag in Manage Your Booking and depends on destination and flight. El Al does not publish a single table."
+   ],
+   [
+    "Until when can I add a bag on El Al?",
+    "Up to three hours before the flight, through Manage Your Booking."
+   ]
+  ],
+  "sources": [
+   [
+    "https://www.elal.com/eng/baggage/baggage-allowance",
+    "El Al &mdash; How many checked bags can you bring?"
+   ]
+  ]
+ }
+});
