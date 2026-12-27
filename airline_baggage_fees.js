@@ -298,10 +298,11 @@ function feeTable(P) {
 
 /* source block = DESIGN_SYSTEM.md 8.31, same markup as the baggage page cards (baggage_detail.js srcBlock) */
 function srcCard(a, d, P) {
-  const src = (d && d.sources) || [];
+  const un = (P && P.unofficial) || (d && d.unofficial);
+  const src = (P && P.sources) || (d && d.sources) || [];
   if (!src.length) return '';
-  return '<div class="help"><div class="help-h">Helpful sources</div>' + src.map(x => '<a class="hitem" href="' + esc(x[0]) + '" target="_blank" rel="noopener"><span class="hi-ic">\uD83C\uDF10</span><span class="hi-l">' + x[1] + '<small>Official guidance</small></span><span class="hi-go">\u2197</span></a>').join('') + '</div>' +
-    (d && d.unofficial ? '<div class="src"><b class="src-un">\u26A0 UNOFFICIAL SOURCE</b> ' + esc(d.unofficial) + ' We recommend you always check the current fee with ' + esc(a.name) + ' yourself before you fly.</div>' : '<div class="src"><b class="src-ok">\u2713 OFFICIAL SOURCE</b> We always recommend confirming with the links above, as they are the source. From ' + esc(a.name) + '\'s own published baggage fees, checked ' + (P.checked || (d && d.checked) || BD.CHECKED) + '. Fees change, so confirm with the airline before you fly.</div>');
+  return '<div class="help"><div class="help-h">Helpful sources</div>' + src.map(x => '<a class="hitem" href="' + esc(x[0]) + '" target="_blank" rel="noopener"><span class="hi-ic">\uD83C\uDF10</span><span class="hi-l">' + x[1] + '<small>' + (un ? 'Unofficial guidance' : 'Official guidance') + '</small></span><span class="hi-go">\u2197</span></a>').join('') + '</div>' +
+    (un ? '<div class="src"><b class="src-un">\u26A0 UNOFFICIAL SOURCE</b> ' + esc(un) + ' We recommend you always check the current fee with ' + esc(a.name) + ' yourself before you fly.</div>' : '<div class="src"><b class="src-ok">\u2713 OFFICIAL SOURCE</b> We always recommend confirming with the links above, as they are the source. From ' + esc(a.name) + '\'s own published baggage fees, checked ' + (P.checked || (d && d.checked) || BD.CHECKED) + '. Fees change, so confirm with the airline before you fly.</div>');
 }
 
 /* main content for one airline's fee page. d = that airline's baggage_detail entry (sources, checked date). */

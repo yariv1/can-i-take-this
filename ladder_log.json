@@ -24843,5 +24843,17 @@
    "none needed: step 2 answered the question"
   ],
   "date": "2026-12-27"
+ },
+ "airline/british-airways/baggage-fees": {
+  "official": [
+   "britishairways.com baggage essentials page could not be read by our reader (blocked), see the British Airways baggage entry"
+  ],
+  "reliable": [
+   "read 27 December 2026: baggage-allowance.info British Airways guide (third party, page says last updated 29 October 2026): extra bag prices online and at the airport from London, overweight £65; labelled Unofficial"
+  ],
+  "other": [
+   "none needed: step 2 answered the question"
+  ],
+  "date": "2026-12-27"
  }
 }

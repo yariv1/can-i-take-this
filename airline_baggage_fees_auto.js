@@ -163,6 +163,7 @@ EXTRA['middle-east-airlines'] = {
   ],
   checked: '27 December 2026'
 };
+Object.assign(EXTRA, require('./airline_baggage_fees_more.js'));
 const out = {};
 for (const k of Object.keys(BD.DETAIL)) { const g = gen(k, BD.DETAIL[k]); if (g && !HOLD.includes(slug(k)) && TIPS[slug(k)]) { g.tips = TIPS[slug(k)]; out[slug(k)] = g; } }
 for (const k of Object.keys(EXTRA)) out[k] = EXTRA[k];
