@@ -2806,3 +2806,7 @@ Live matches HEAD (5 pages checked), Pages build success. IndexNow: 1044 URL(s) 
 ## 2026-12-25 - deploy 97dffc8ca8 (90 new pages, 223 meta descriptions changed with written approval)
 Changed: Groups A-D medicine cards and intros (sudafed 73, cbd-oil 66, tramadol 63, adderall/codeine/ritalin 5 each, benadryl 4 descriptions); 86 tobacco pages re-read against sources (Panama card from a Mexican guide, Finland/Sweden age 18, Latvia age 20, Cambodia official source, Nigeria archived link, Romania text).
 Live matches HEAD (7 pages checked 200), Pages build success. IndexNow: 5 URL(s) sent by the script (it only sends the last commit's changes) -> HTTP 200. No new GSC requests; the 90 new pages are TO REQUEST.
+
+## Baggage fees pages (82, deployed 2026-12-27, commit cc9cff985e)
+
+All 82 `/airline/<slug>/baggage-fees/` pages. Bing URL Submission (82) done 2026-12-27 and IndexNow (82, HTTP 200) done 2026-12-27. GSC: requested 10 per day, order in `.tmp`-free list below (highest demand first); the rest are TO REQUEST.
