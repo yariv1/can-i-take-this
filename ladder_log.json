@@ -24819,5 +24819,29 @@
    "2026-12-26 attempt: alaskaair.com checked-baggage page returns HTTP 406 in the pane again; stays on named unofficial LugLess guide"
   ],
   "date": "2026-12-25"
+ },
+ "airline/alaska-airlines/baggage-fees": {
+  "official": [
+   "alaskaair.com baggage fee page could not be read by our reader (recorded in the Alaska baggage entry, read October 2026), so step 2 used the named LugLess baggage-fee guide for Alaska (lugless.com), labelled Unofficial on the page"
+  ],
+  "reliable": [
+   "read: LugLess baggage-fee guide for Alaska (lugless.com), a luggage-shipping company; shows no date"
+  ],
+  "other": [
+   "none needed: step 2 answered the question"
+  ],
+  "date": "2026-12-27"
+ },
+ "airline/middle-east-airlines/baggage-fees": {
+  "official": [
+   "mea.com.lb is blocked for our reader; an archived copy of MEA Baggage Info (web.archive.org) was read on 26 December 2026 and has the hand baggage rule but no extra-bag prices"
+  ],
+  "reliable": [
+   "read 26 December 2026: baggage-allowance.info Middle East Airlines guide (unofficial); piece-system extra bag charges from Beirut copied, reverse-direction table not copied"
+  ],
+  "other": [
+   "none needed: step 2 answered the question"
+  ],
+  "date": "2026-12-27"
  }
 }

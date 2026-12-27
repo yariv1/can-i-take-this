@@ -297,24 +297,27 @@ function feeTable(P) {
 }
 
 /* source block = DESIGN_SYSTEM.md 8.31, same markup as the baggage page cards (baggage_detail.js srcBlock) */
-function srcCard(a, d) {
+function srcCard(a, d, P) {
   const src = (d && d.sources) || [];
   if (!src.length) return '';
   return '<div class="help"><div class="help-h">Helpful sources</div>' + src.map(x => '<a class="hitem" href="' + esc(x[0]) + '" target="_blank" rel="noopener"><span class="hi-ic">\uD83C\uDF10</span><span class="hi-l">' + x[1] + '<small>Official guidance</small></span><span class="hi-go">\u2197</span></a>').join('') + '</div>' +
-    '<div class="src"><b class="src-ok">\u2713 OFFICIAL SOURCE</b> We always recommend confirming with the links above, as they are the source. From ' + esc(a.name) + '\'s own published baggage fees, checked ' + ((d && d.checked) || BD.CHECKED) + '. Fees change, so confirm with the airline before you fly.</div>';
+    (d && d.unofficial ? '<div class="src"><b class="src-un">\u26A0 UNOFFICIAL SOURCE</b> ' + esc(d.unofficial) + ' We recommend you always check the current fee with ' + esc(a.name) + ' yourself before you fly.</div>' : '<div class="src"><b class="src-ok">\u2713 OFFICIAL SOURCE</b> We always recommend confirming with the links above, as they are the source. From ' + esc(a.name) + '\'s own published baggage fees, checked ' + (P.checked || (d && d.checked) || BD.CHECKED) + '. Fees change, so confirm with the airline before you fly.</div>');
 }
 
 /* main content for one airline's fee page. d = that airline's baggage_detail entry (sources, checked date). */
 function render(a, P, d, sl) {
   const sources = (d && d.sources) || [];
   return CSS + EXTRA_CSS +
-    '<div class="pass warn print"><div class="strip"><div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">' + WARN + '</svg></div><div><div class="verdict">' + esc(P.verdict.label) + '</div><div class="vsub">' + esc(P.verdict.sub) + '</div></div></div><div class="perf"></div><div class="body"><div class="route"><span>&#9992; <b>' + esc(a.name) + '</b></span><span>' + esc(P.route) + '</span></div><p class="headline">' + esc(P.headline) + '</p><p style="font-weight:300">' + esc(P.intro) + '</p>' + srcCard(a, d) + '</div></div>' +
+    '<div class="pass warn print"><div class="strip"><div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">' + WARN + '</svg></div><div><div class="verdict">' + esc(P.verdict.label) + '</div><div class="vsub">' + esc(P.verdict.sub) + '</div></div></div><div class="perf"></div><div class="body"><div class="route"><span>&#9992; <b>' + esc(a.name) + '</b></span><span>' + esc(P.route) + '</span></div><p class="headline">' + esc(P.headline) + '</p><p style="font-weight:300">' + esc(P.intro) + '</p>' + srcCard(a, d, P) + '</div></div>' +
     '<section class="bd-sec"><h2>' + P.h2 + '</h2><p>' + esc(P.lead) + '</p>' + chipsHtml(P) + feeTable(P) + (P.note ? '<p class="bd-chk">' + esc(P.note) + '</p>' : '') + '</section>' +
     (P.sections || []).map(s => '<section class="bd-sec"><h2>' + s.h + '</h2>' + (s.p ? '<p>' + esc(s.p) + '</p>' : '') + table(s.table) + '</section>').join('') +
     '<div class="callout"><div class="callout-icon">💡</div><div><strong>How to pay less</strong><ul>' + P.tips.map(t => '<li>' + esc(t) + '</li>').join('') + '</ul></div></div>' +
     '<section class="bd-faq"><h2>❓ Quick answers</h2>' + P.faq.map(q => '<h3>' + esc(q[0]) + '</h3><p>' + esc(q[1]) + '</p>').join('') + '</section>' +
-    '<p class="bd-chk">Checked ' + ((d && d.checked) || BD.CHECKED) + (d && d.unofficial ? ' on an unofficial source, named below.' : ' on the airline\'s own pages.') + ' Fees change by route, fare and date: the price in your booking is the one that applies. Sizes and allowances are on the <a href="/airline/' + sl + '/baggage-allowance/" style="color:var(--accent)">' + esc(a.name) + ' baggage allowance</a> page.</p>' +
+    '<p class="bd-chk">Checked ' + (P.checked || (d && d.checked) || BD.CHECKED) + (d && d.unofficial ? ' on an unofficial source, named below.' : ' on the airline\'s own pages.') + ' Fees change by route, fare and date: the price in your booking is the one that applies. Sizes and allowances are on the <a href="/airline/' + sl + '/baggage-allowance/" style="color:var(--accent)">' + esc(a.name) + ' baggage allowance</a> page.</p>' +
     (P.filters && P.filters.length ? FILTER_JS : '');
 }
+
+const AUTO = require('./airline_baggage_fees_auto.js').PAGES;
+for (const k of Object.keys(AUTO)) if (!PAGES[k]) PAGES[k] = AUTO[k];
 
 module.exports = { PAGES, render };
