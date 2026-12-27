@@ -722,3 +722,36 @@ Object.assign(module.exports, {
     checked: '27 December 2026'
   }
 });
+
+Object.assign(module.exports, {
+  'austrian': {
+    ttl: 'Austrian Airlines Baggage Fees 2026: Additional, Overweight and Oversized Bags',
+    desc: 'Austrian Airlines baggage fees 2026: discounted first checked bag from EUR 20, additional bags booked on austrian.com by zone, and overweight and oversized baggage prices.',
+    verdict: { label: 'Extra bags are paid, booking online is cheaper', sub: 'Baggage fees' },
+    route: 'PER BAG, EACH DIRECTION, BY ZONE',
+    headline: 'Austrian Airlines baggage fees 2026: what an extra bag costs.',
+    intro: 'On a basic fare on short and medium-haul routes, or a Light fare, your first checked bag can be added at a discounted rate: €20 to €35 within Austria and €35 to €50 within Europe when bought on austrian.com, against €55 and €65 at check-in. Additional, overweight and oversized bags are priced by zone.',
+    h2: '💶 Austrian Airlines additional and heavy baggage, booked on austrian.com',
+    lead: 'Per bag, in euros, for Economy and Premium Economy, from Austrian Airlines\' Excess baggage page. Fees depend on the flight route and your baggage allowance, and an additional ticket service fee may be charged. The page also lists Swiss franc, dollar and Canadian dollar prices.',
+    head: ['Zone', 'Additional standard bag (max 23 kg, 158 cm)', 'Overweight or oversized (over 23 kg or 158 cm)', 'Overweight and oversized (both)'],
+    filters: [],
+    rows: [
+      ['checked', 'Within Austria', '€55 to €70', '€110 to €115', '€150 to €155'],
+      ['checked', 'Europe', '€65 to €80', '€130 to €135', '€180 to €185'],
+      ['checked', 'Levant and North Africa', '€80 to €100', '€175 to €180', '€250 to €255'],
+      ['checked', 'Short-haul intercontinental', '€120 to €140', '€250 to €255', '€350 to €355'],
+      ['checked', 'Medium-haul intercontinental', '€160 to €180', '€320 to €325', '€440 to €445'],
+      ['checked', 'Long-haul intercontinental', '€200 to €220', '€400 to €405', '€550 to €555']
+    ],
+    note: 'Business and First Class: the additional standard bag (up to 32 kg and 158 cm) and the oversized bag (over 158 cm, up to 32 kg) cost the same as the first two columns above. Bags up to 32 kg are included in Business, but count as excess baggage if over 158 cm. Bags over 32 kg or over 292 cm are not accepted at check-in. Tell Austrian by phone in advance (+43 51766 1000) if you bring more than five extra bags.',
+    sections: [{ h: '🧳 First checked bag at a discounted rate', p: 'On a basic fare on short and medium-haul routes, or a Light fare, you can add your first checked bag at a discount. The fee is per direction and bag. Buying on austrian.com is cheaper than paying at check-in.', table: { head: ['Where you buy', 'Within Austria', 'Europe', 'Intercontinental (USA and Canada)', 'Intercontinental'], rows: [['On austrian.com', '€20 to €35', '€35 to €50', '€80', '€70 to €85'], ['At check-in', '€55', '€65', '€80', '€105']] } }],
+    tips: ['Add your first bag on austrian.com: within Europe it is €35 to €50 against €65 at check-in.', 'Keep each bag to 23 kg and 158 cm: a bag that is overweight or oversized costs about double an additional standard bag, and one that is both costs more again.', 'Add extra bags online, by phone or at the Austrian counter, and register by phone first if you bring more than five extra bags.'],
+    faq: [
+      ['How much is an extra bag on Austrian Airlines?', 'Booked on austrian.com in Economy, an additional standard bag is €55 to €70 within Austria, €65 to €80 in Europe and €200 to €220 long-haul. A discounted first bag on basic and Light fares is €20 to €50 in Europe.'],
+      ['How much is an overweight or oversized bag on Austrian Airlines?', 'A bag over 23 kg or over 158 cm costs €110 to €115 within Austria, €130 to €135 in Europe and €400 to €405 long-haul. A bag that is both costs €150 to €555 depending on the zone.'],
+      ['What is the maximum size of a checked bag on Austrian?', 'Austrian does not accept bags over 32 kg or over 292 cm in total dimensions at check-in.']
+    ],
+    sources: [['https://www.austrian.com/us/en/excess-baggage', 'Austrian Airlines &mdash; Excess baggage']],
+    checked: '27 December 2026'
+  }
+});
