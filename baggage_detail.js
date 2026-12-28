@@ -288,7 +288,9 @@ function pickerBag(a, cards, sources, unofficial) {
     t.scen.map(x => '<div class="fsc"><div class="fsc-h"><span class="fsc-b fsc-' + x.status + '">' + esc(x.tag) + '</span><span>' + esc(x.when) + '</span></div><ul class="detail">' + x.lines.map(l => '<li>' + esc(l) + '</li>').join('') + '</ul></div>').join('') + srcBlock + '</div></div></div>';
   const css = '<style>.cc[hidden]{display:none}.fsc{border-top:1px solid var(--line);margin-top:14px;padding-top:12px}.fsc-h{display:flex;align-items:center;gap:10px;font-weight:700;margin-bottom:6px;flex-wrap:wrap}.fsc-b{font-size:.85rem;font-weight:700;padding:3px 10px;border-radius:8px;color:#08111f}.fsc-go{background:#2FCF9B}.fsc-warn{background:#F5B841}.fsc-stop{background:#FF6B6B}</style>';
   const script = '<script>(function(){var cs=document.querySelectorAll(".cc-picker button"),cc=document.querySelectorAll(".cc");function go(id){[].forEach.call(cc,function(x){x.hidden=x.id!=="cc-"+id;});[].forEach.call(cs,function(x){x.classList.toggle("on",x.dataset.c===id);});}[].forEach.call(cs,function(b){b.onclick=function(){go(b.dataset.c);};});var h=location.hash.slice(1);if(h&&document.getElementById("cc-"+h))go(h);})();</scr' + 'ipt>';
-  return css + '<div class="slab">Where in your bags?</div><div class="bag2 cc-picker">' + chips + '</div>' + topics.map(card).join('') + script;
+  const _sl = a.name.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  const _fit = require('./bag_fit.js').bagFitHtml(a, _sl);
+  return css + _fit + '<div class="slab">' + (_fit ? 'Or see the general rules' : 'Where in your bags?') + '</div><div class="bag2 cc-picker">' + chips + '</div>' + topics.map(card).join('') + script;
 }
 
 Object.assign(DETAIL, require('./baggage_detail2.js'));
