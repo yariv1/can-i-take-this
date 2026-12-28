@@ -1,3 +1,5 @@
+> **UPDATE 2026-12-28:** only the 85 COUNTRY pages were built and deployed (commit a1533b8ed2). The AIRLINE pages are HELD (duplicate share 54% > 40% limit, `AIRLINE_DECLARE=false` in build.js). Everything below about airline pages is NOT live and not approved to build. Tab label is "What to declare" (first tab on country pages).
+
 # Declare tab: rollout plan (written session 85, awaiting written approval)
 
 Tab name and position decided session 85: "What to declare"; country = first tab, airline = after Baggage fees.
