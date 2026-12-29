@@ -791,5 +791,28 @@ module.exports = {
       { k: 'all', n: 'Economy and Business', carry: 1, checked: 'varies', tag: 'Free', rule: '1 piece of hand baggage up to 10 kg, three sides adding up to no more than 115 cm. Checked baggage depends on your route (piece or weight system).' }
     ], checked: 'December 2026'
   }
-
+,
+  'Cathay Pacific': {
+    pers: [40, 30, 15], persWhere: 'A small handbag, laptop bag, small backpack or camera bag.', carry: [56, 36, 23], carryKg: 7, varyRoute: true,
+    heavyNote: 'Checked allowance depends on your cabin, route and Cathay membership tier; use the Cathay baggage calculator.',
+    fares: [
+      { k: 'eco', n: 'Economy (Light, Essential, Flex)', carry: 1, checked: 'free', holdKg: 23, tag: 'Free', rule: '1 cabin bag up to 7 kg, 56 x 36 x 23 cm, plus 1 small item. Light: 1 checked piece of 23 kg. Essential and Flex: 2 checked pieces of 23 kg each.' }
+    ], checked: 'December 2026'
+  },
+  'Copa Airlines': {
+    pers: [43, 25, 22], persWhere: 'Must fit under the seat in front of you.', carry: [56, 36, 26], carryKg: 10, varyRoute: true,
+    heavyNote: 'Checked bags on Main Cabin fares are 23 kg each.',
+    fares: [
+      { k: 'basic', n: 'Economy Basic', carry: 1, checked: 'paid', holdKg: 23, tag: 'Free', rule: '1 carry-on up to 10 kg plus a personal item. No checked bag included; the first and second bag of 23 kg each cost extra.' },
+      { k: 'classic', n: 'Economy Classic', carry: 1, checked: 'free', holdKg: 23, tag: 'Free', rule: '1 carry-on up to 10 kg plus a personal item. 1 checked bag of 23 kg.' },
+      { k: 'full', n: 'Economy Full', carry: 1, checked: 'free', holdKg: 23, tag: 'Free', rule: '1 carry-on up to 10 kg plus a personal item. 2 checked bags of 23 kg each.' }
+    ], checked: 'December 2026'
+  },
+  'Gulf Air': {
+    carry: [45, 40, 30], carryKg: 6, maxKg: 32, holdSum: 158, varyRoute: true,
+    heavyNote: 'Falcon Gold (Business) passengers may bring a larger bag of 55 x 40 x 30 cm and 9 kg. Checked allowance depends on fare, Falconflyer status and destination; use the Gulf Air baggage calculator.',
+    fares: [
+      { k: 'eco', n: 'Economy', carry: 1, checked: 'varies', tag: 'Free', rule: '1 cabin bag up to 6 kg, 45 x 40 x 30 cm. Checked bags depend on your fare family, Falconflyer status and destination; no bag over 32 kg or 158 cm.' }
+    ], checked: 'December 2026'
+  }
 };

@@ -51,6 +51,7 @@ module.exports = {
   },
   "Copa Airlines": {
     checked: "14 October 2026",
+    unofficial: "Copa's baggage pages are blocked for our reader (HTTP 401), so the carry-on size (56 x 36 x 26 cm) and personal item size (43 x 25 x 22 cm) come from the Wise carry-on guide (unofficial), read on 29 December 2026; the 10 kg and checked figures are from Copa's own help center.",
     title: "Copa Airlines Baggage Allowance 2026: Carry-on 10 kg, Checked Bag 23 kg by Fare (Basic, Classic, Full)",
     desc: "Copa Airlines baggage allowance 2026 for Main Cabin fares: 10 kg carry-on on every fare, Economy Basic no free checked bag, Economy Classic 1 x 23 kg, Economy Full 2 x 23 kg.",
     answer: "Every Copa Airlines Main Cabin fare includes one 10 kg carry-on bag. Checked baggage depends on the fare: Economy Basic includes none (fees apply to the first and second checked bags of 23 kg each), Economy Classic includes one 23 kg checked bag and Economy Full includes two of 23 kg each. These figures come from Copa's help center page on fare classes; its baggage pages with sizes and fees did not load for us, so the carry-on size, Business Class and fees are not shown.",
@@ -67,17 +68,19 @@ module.exports = {
           ["Economy Classic", "1 bag, 10 kg", "1 bag of 23 kg"],
           ["Economy Full", "1 bag, 10 kg", "2 bags of 23 kg each"] ] },
         list: ["<strong>Fare classes are not cabins:</strong> Copa says fare classes show how flexible your ticket is (charges, changes, cancellation, refunds), not the cabin you sit in.",
-          "<strong>Not on the page:</strong> carry-on dimensions, checked-bag size limit, the fee amounts, Business Class allowances, routes with a different rule and frequent-flyer extras. Check your ticket or Copa's baggage section before you fly." ] }
+          "<strong>Sizes (unofficial):</strong> the Wise guide lists the carry-on at 56 × 36 × 26 cm (22 × 14 × 10 in) and the personal item at 43 × 25 × 22 cm. Copa's own baggage page is blocked for our reader, so confirm before you fly.",
+          "<strong>Not on the page:</strong> checked-bag size limit, the fee amounts, Business Class allowances, routes with a different rule and frequent-flyer extras. Check your ticket or Copa's baggage section before you fly." ] }
     ],
     faq: [
       ["What is the Copa Airlines carry-on weight?", "One carry-on bag of 10 kg on Economy Basic, Classic and Full."],
       ["Does Copa Economy Basic include a checked bag?", "No. Fees apply to the first and second checked bags of 23 kg each."],
       ["How many checked bags does Copa Economy Classic include?", "One bag of 23 kg."],
       ["How many checked bags does Copa Economy Full include?", "Two bags of 23 kg each."],
-      ["What does this page not cover?", "Carry-on size, checked-bag size, fee amounts and Business Class were not stated on the page we could read."]
+      ["What does this page not cover?", "Checked-bag size, fee amounts and Business Class were not stated on the page we could read. The carry-on size (56 × 36 × 26 cm) is from an unofficial guide."]
     ],
     sources: [
-      ["https://help.copaair.com/hc/en-us/articles/360051189074-What-are-the-fare-classes-Copa-Airlines-offers", "Copa Airlines Help Center &mdash; Fare classes (undated)"]
+      ["https://help.copaair.com/hc/en-us/articles/360051189074-What-are-the-fare-classes-Copa-Airlines-offers", "Copa Airlines Help Center &mdash; Fare classes (undated)"],
+      ["https://wise.com/gb/hub/airline/copa-airlines/carry-on-baggage", "Wise &mdash; Copa Airlines carry-on size (unofficial guide)"]
     ]
   }
 };

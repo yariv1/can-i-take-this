@@ -25323,5 +25323,41 @@
       "none needed: step 2 answered the question"
     ],
     "date": "2026-12-27"
+  },
+  "airline/cathay-pacific/baggage-allowance": {
+    "official": [
+      "2026-12-29 attempt: Cathay baggage calculator page read (no cabin bag size); cabin-baggage URLs on cathaypacific.com and flights.cathaypacific.com return 404; FAQ pages read earlier give 7 kg only, no size"
+    ],
+    "reliable": [
+      "read 2026-12-29: LOJEL Cathay Pacific carry-on guide (cabin bag 56 x 36 x 23 cm, small item 40 x 30 x 15 cm); labelled Unofficial on the page, single source"
+    ],
+    "other": [
+      "none needed: step 2 answered the question"
+    ],
+    "date": "2026-12-29"
+  },
+  "airline/copa-airlines/baggage-allowance": {
+    "official": [
+      "2026-12-29 attempt: copaair.com carry-on page returns HTTP 401 in the pane in en-us, en-gb and es-pa (not bypassed); curl returned nothing; help.copaair.com read earlier gives 10 kg only"
+    ],
+    "reliable": [
+      "read 2026-12-29: Wise Copa Airlines carry-on guide (carry-on 56 x 36 x 26 cm, personal item 43 x 25 x 22 cm, 10 kg); labelled Unofficial on the page"
+    ],
+    "other": [
+      "none needed: step 2 answered the question"
+    ],
+    "date": "2026-12-29"
+  },
+  "airline/gulf-air/baggage-allowance": {
+    "official": [
+      "2026-12-29 attempt: gulfair.com /baggage/hand-baggage and /flying-with-us/baggage return 404; the baggage-information page read earlier lists no cabin bag size"
+    ],
+    "reliable": [
+      "read 2026-12-29: Wise Gulf Air guide (Economy 45 x 40 x 30 cm, 6 kg) and baggage-allowance.info Gulf Air page (Economy 45 x 40 x 30 cm, 6 kg; Falcon Gold 55 x 40 x 30 cm, 9 kg); two sources agree; labelled Unofficial on the page"
+    ],
+    "other": [
+      "none needed: step 2 answered the question"
+    ],
+    "date": "2026-12-29"
   }
 }
