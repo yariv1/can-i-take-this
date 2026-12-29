@@ -1,5 +1,10 @@
 # GSC request queue (updated 2026-10-14)
 
+## Status 2026-12-29
+- GSC requested (10, each inspected first, all "not on Google"): /country/ canada/alcohol, ireland/alcohol, ireland/tobacco, united-kingdom/alcohol, united-kingdom/tobacco; /airline/ emirates, saudia, flydubai, finnair, qatar-airways baggage-fees. Already on Google, skipped: canada/tobacco, united-kingdom/duty-free-from-eu.
+- Next quota: remaining 72 /airline/<slug>/baggage-fees/ pages (0 crawled yet), in impression order, then the 3 new checker pages (cathay-pacific, copa-airlines, gulf-air baggage-allowance).
+- Bing URL Submission: NOT done, the Chrome profile was signed out of Bing Webmaster Tools (needs the user to sign in). IndexNow: 3 URLs sent (HTTP 200).
+
 ## Status 2026-12-26
 - GSC requested (10, each inspected first; "Quota Exceeded" on the 11th): /airline/ westjet, air-france, alaska-airlines, british-airways, hawaiian-airlines, qantas, singapore-airlines, virgin-atlantic /wifi/connect/ (all 8 "not on Google"), /country/australia/alcohol/ (not on Google), /country/australia/tobacco/ (already on Google, requested anyway).
 - Next quota: /country/canada/alcohol/ first (Quota Exceeded today, not on Google), then canada/tobacco, ireland alcohol/tobacco, united-kingdom alcohol/tobacco/duty-free-from-eu, then the 5 blog pages of deploy f81c1e96d3.
