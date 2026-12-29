@@ -266,6 +266,7 @@ See Step 5 above. Always delivered in same message as preview. Always one entry 
 | Slug | Title | Category | Images |
 |------|-------|----------|--------|
 | `power-bank-rules-2026-crackdown` | Power Banks on Planes: What Actually Changed in 2026 | Batteries & Electronics | hero + wh-tiers |
+| `power-bank-rules-by-airline-2026` | Power Bank Rules by Airline (2027): 35 Airlines Compared (refreshed 29 Dec 2026, slug kept) | Batteries & Electronics | hero + inArticle-1 + inArticle-2 + card (replacement prompts pending), 3 inline SVGs |
 | `liquids-100ml-rule-2026` | How Many ml Can You Take on a Plane? The 100ml Liquids Rule (2026) | Liquids & Packing | hero + bag-rule |
 
 ### Placeholder cards (hub)

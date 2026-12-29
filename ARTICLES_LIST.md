@@ -29,13 +29,13 @@ Generated 2026-10-02 from the built `blog/<slug>/index.html` pages (39 articles)
 | 23 | Customs & Money | Duty-Free Tobacco Allowance by Country (2026): Cigarettes, Cigars & Heated Tobacco | `/blog/duty-free-tobacco-allowance-by-country-2026/` | 2026-10-01 | 1666 |
 | 24 | Food & Agriculture | Food You Can Take on a Plane: Full List for TSA & International Flights (2026) | `/blog/food-you-can-take-on-a-plane-list-2026/` | 2026-10-01 | 2326 |
 | 25 | Customs & Money | Japan Customs Declaration (2026): Visit Japan Web QR Code or Paper Form? | `/blog/japan-customs-declaration-2026/` | 2026-10-01 | 1043 |
-| 26 | Batteries & Electronics | Power Bank Rules by Airline (2026): 33 Airlines Compared | `/blog/power-bank-rules-by-airline-2026/` | 2026-10-01 | 2512 |
+| 26 | Batteries & Electronics | Power Bank Rules by Airline (2027): 35 Airlines Compared | `/blog/power-bank-rules-by-airline-2026/` | 2026-10-01 | 2512 |
 
 ## By category
 
 **Batteries & Electronics (2)**
 - Can You Bring a Power Bank on a Plane? TSA & Airline Rules (2026) (`power-bank-rules-2026-crackdown`)
-- Power Bank Rules by Airline (2026): 33 Airlines Compared (`power-bank-rules-by-airline-2026`)
+- Power Bank Rules by Airline (2027): 35 Airlines Compared (`power-bank-rules-by-airline-2026`)
 
 **Liquids & Packing (1)**
 - How Many ml Can You Take on a Plane? The 100ml Liquids Rule (2026) (`liquids-100ml-rule-2026`)
