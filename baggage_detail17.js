@@ -63,7 +63,7 @@ module.exports = {
           ["1 piece, max 32 kg / 70 lb", "Listed; the page's route labels did not load"],
           ["1 piece, max 23 kg / 50 lb", "Listed; the page's route labels did not load"],
           ["+1 additional piece", "Asante members: 23 kg in Economy, 32 kg in Business"] ] },
-        list: ["<strong>Piece pooling:</strong> you can pool the number of bags, not the weight per piece (with 2 pieces of 23 kg you cannot bring one bag of 18 kg and another of 26 kg).",
+        list: ["<strong>Size:</strong> each checked piece can measure up to 158 cm (62 in) in total, length + width + height.", "<strong>Piece pooling:</strong> you can pool the number of bags, not the weight per piece (with 2 pieces of 23 kg you cannot bring one bag of 18 kg and another of 26 kg).",
           "<strong>Operated by other airlines:</strong> interline and codeshare journeys can apply a different allowance.",
           "<strong>Over 23 kg:</strong> motorized wheelchairs and special sporting equipment may be accepted above 23 kg under special conditions or authorization.",
           "<strong>Not read:</strong> the route labels of the allowance table did not load, so check your route and any excess baggage fee on kenya-airways.com." ] }
@@ -89,6 +89,11 @@ module.exports = {
       ["3 pieces", "most you can bring in total, with fees above your allowance"]
     ],
     sections: [
+      { h: "🎒 Hand baggage",
+        table: { head: ["Class", "Hand baggage", "Maximum size", "Personal item"], rows: [
+          ["Economy", "1 piece, up to 8 kg", "56 × 36 × 23 cm", "1 small handbag or slim laptop bag, up to 30 × 40 × 10 cm"],
+          ["Business", "2 pieces, up to 8 kg each", "56 × 36 × 23 cm", "1 small handbag or slim laptop bag, up to 30 × 40 × 10 cm"] ] },
+        list: ["<strong>Too big:</strong> SAA says hand baggage that does not meet the size limit may be denied carriage in the cabin."] },
       { h: "🧳 Checked baggage",
         table: { head: ["System", "Allowance printed on SAA's page"], rows: [
           ["Piece system, Business", "2 pieces not exceeding 32 kg (70 lb) per piece, 158 cm each"],
@@ -107,6 +112,7 @@ module.exports = {
       ["How many bags can I bring on South African Airways in total?", "Up to 3 pieces per passenger; once you exceed your carry-on and checked free allowance, excess baggage charges apply."]
     ],
     sources: [
+      ["https://www.flysaa.com/manage-fly/baggage/hand-baggage", "South African Airways &mdash; Hand baggage"],
       ["https://www.flysaa.com/manage-fly/baggage/checked-baggage", "South African Airways &mdash; Checked baggage"]
     ]
   }

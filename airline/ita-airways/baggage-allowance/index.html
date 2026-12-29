@@ -193,7 +193,7 @@ footer{margin-top:2.4em;color:var(--muted);font-size:14px;border-top:1px solid v
     else if (fh) { hold = true; cls = 'warn'; title = 'Costs extra: too big for the cabin'; msg = 'It must be checked in the hold.' + ((F.holdSum || L.holdSum) || L.holdDims ? ' It is within the ' + holdTxt + ' hold limit.' : ''); }
     else if (over) { cls = 'warn'; title = 'Costs extra: oversize bag'; msg = 'It is over the ' + holdTxt + ' standard checked-bag size.' + (L.holdOver === 'open' ? ' ' + L.airline + ' can often take it for an oversize charge if there is space.' : ' It is accepted up to ' + L.holdOver + ' cm, for an oversize fee.'); cost = (L.overCost || 'Oversize bags pay an extra fee.') + ' '; tagOver = 'Costs extra'; }
     else { cls = 'stop'; title = 'Too big, even for the hold'; msg = L.holdDims ? 'It is over the ' + L.holdDims.join(' x ') + ' cm maximum size.' : 'Width + height + depth is ' + sum + ' cm, over the ' + (typeof L.holdOver === 'number' ? L.holdOver : (F.holdSum || L.holdSum)) + ' cm maximum.'; }
-    if (hold && kg && kg > L.maxKg + 0.02) { cls = 'stop'; title = 'Too heavy for the hold'; msg = r1(kg) + ' kg is over the ' + L.maxKg + ' kg maximum. ' + (L.heavyNote || L.airline + ' says anything heavier can go as air cargo.'); tooHeavy = true; hold = false; }
+    if ((hold || title === 'Costs extra: oversize bag') && kg && kg > L.maxKg + 0.02) { cls = 'stop'; title = 'Too heavy for the hold'; msg = r1(kg) + ' kg is over the ' + L.maxKg + ' kg maximum. ' + (L.heavyNote || L.airline + ' says anything heavier can go as air cargo.'); tooHeavy = true; hold = false; }
     if (hold) {
       var why = (heavy && fc && F.carry > 0) ? 'It is too heavy for carry-on (' + cKg + ' kg), so it goes in the hold.' : (nc ? 'It goes in the hold on this fare.' : 'Too big for the cabin, so it goes in the hold.');
       if (F.checked === 'free') {
@@ -240,14 +240,14 @@ footer{margin-top:2.4em;color:var(--muted);font-size:14px;border-top:1px solid v
   IDS.forEach(function (i) {
     $(i).addEventListener('input', function () {
       var v = $(i).value.replace(',', '.').replace(/[^0-9.]/g, ''); if ($(i).value !== v) $(i).value = v;
-      $(i).parentNode.querySelector('.tclear').classList.toggle('on', !!v); exact = anyv(); draw();
+      $(i).parentNode.querySelector('.tclear').classList.toggle('on', !!v); if (v) $(i).dataset.cn = String(i === 'bfk' ? toKg(v) : toCm(v)); exact = anyv(); draw();
     });
   });
   $('bfex').addEventListener('toggle', function () { exact = $('bfex').open ? anyv() : false; draw(); });
   window.addEventListener('citt-units-change', function (ev) {
     var from = window.__bfMode || (ev.detail === 'met' ? 'imp' : 'met'), to = ev.detail;
     if (from !== to) {
-      IDS.forEach(function (i) { var v = parseFloat($(i).value); if (!isNaN(v)) { var k = i === 'bfk' ? (to === 'imp' ? 2.2046226 : 1 / 2.2046226) : (to === 'imp' ? 1 / 2.54 : 2.54); $(i).value = String(Math.round(v * k * 10) / 10); } });
+      IDS.forEach(function (i) { var v = parseFloat($(i).value); if (!isNaN(v)) { var cn = parseFloat($(i).dataset.cn); if (!isNaN(cn)) { var k0 = i === 'bfk' ? (to === 'imp' ? 2.2046226 : 1) : (to === 'imp' ? 1 / 2.54 : 1); $(i).value = String(Math.round(cn * k0 * 10) / 10); } else { var k = i === 'bfk' ? (to === 'imp' ? 2.2046226 : 1 / 2.2046226) : (to === 'imp' ? 1 / 2.54 : 2.54); $(i).value = String(Math.round(v * k * 10) / 10); } } });
     }
     window.__bfMode = to; labels(); draw();
   });

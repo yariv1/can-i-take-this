@@ -191,8 +191,8 @@ module.exports = {
     carry: [55, 40, 25], carrySum: 115, carryKg: 10, kgNote: 'The 10 kg covers your personal item too.',
     holdSum: 203, overCost: 'Bags over the free weight pay an excess fee.',
     fares: [
-      { k: 'eco', n: 'Economy / Premium Economy (international, not to or from the USA and Canada)', carry: 1, checked: 'free', holdKg: 23, tag: 'Free', rule: 'One bag W55 x H40 x D25 cm, 115 cm in total, plus a personal item that fits under the seat, 10 kg in total. 2 free checked pieces of 23 kg.' },
-      { k: 'biz', n: 'Business / First (international, not to or from the USA and Canada)', carry: 1, checked: 'free', holdKg: 32, tag: 'Free', rule: 'One bag W55 x H40 x D25 cm, 115 cm in total, plus a personal item, 10 kg in total. 3 free checked pieces of 32 kg.' }
+      { k: 'eco', n: 'Economy / Premium Economy (international, not to or from the USA and Canada)', carry: 1, checked: 'free', holdKg: 23, tag: 'Free', rule: 'One bag 55 x 40 x 25 cm (width, height, depth), 115 cm in total, plus a personal item that fits under the seat, 10 kg in total. 2 free checked pieces of 23 kg.' },
+      { k: 'biz', n: 'Business / First (international, not to or from the USA and Canada)', carry: 1, checked: 'free', holdKg: 32, tag: 'Free', rule: 'One bag 55 x 40 x 25 cm (width, height, depth), 115 cm in total, plus a personal item, 10 kg in total. 3 free checked pieces of 32 kg.' }
     ], checked: 'October 2026'
   },
   'Norwegian': {
@@ -689,6 +689,107 @@ module.exports = {
       { k: 'pro', n: 'Fly Pro', carry: 1, checked: 'paid', add: 'from EUR 10 online for 15 kg', tag: 'Free', rule: 'Underseat bag plus the overhead bag 55 x 40 x 20 cm, 10 kg. Checked bag costs extra.' },
       { k: 'grande', n: 'Fly Grande', carry: 1, checked: 'free', holdKg: 25, tag: 'Free', rule: 'Underseat bag, overhead bag 55 x 40 x 20 cm, 10 kg, and 1 checked bag of 25 kg.' }
     ], checked: 'October 2026'
+  },
+  'Pegasus': {
+    pers: [40, 30, 15], persWhere: 'Up to 3 kg, under the seat in front.', carry: [55, 40, 23], carryKg: 8, varyRoute: true,
+    gate: 'EUR 50 per extra or oversize piece at boarding',
+    noCarryMsg: 'The Light Package includes only the underseat bag (40 x 30 x 15 cm). A cabin bag is an add-on.',
+    noCarryCost: 'A cabin bag can be added when the flight has a cabin bag limit. At boarding, a piece over the limit costs EUR 50 and goes in the hold.',
+    fares: [
+      { k: 'light', n: 'Light (international and North Cyprus)', carry: 0, checked: 'paid', add: 'check-in baggage can be added from 12 kg on flypgs.com', tag: 'Personal item only', rule: 'One underseat bag 40 x 30 x 15 cm, 3 kg. No cabin bag and no checked bag.' },
+      { k: 'saver', n: 'Saver, Saver Plus or Comfort Flex (international and North Cyprus)', carry: 1, checked: 'free', holdKg: 20, tag: 'Free', rule: 'Underseat bag, a cabin bag 55 x 40 x 23 cm up to 8 kg, and a 20 kg check-in allowance.' },
+      { k: 'dom', n: 'Domestic flights, every package', carry: 1, checked: 'varies', tag: 'Free', rule: 'One cabin bag 55 x 40 x 23 cm is included in every package. The checked allowance depends on the package.' }
+    ], checked: 'December 2026'
+  },
+  'Kenya Airways': {
+    pers: [40, 30, 15], persWhere: 'Handbag, backpack, briefcase, camera or laptop bag.', carry: [55, 35, 25], carryKg: 10, kgNote: 'Economy cabin weight is 12 kg on flights to or from the EU, US and UK, and 10 kg on other routes.',
+    holdSum: 158, maxKg: 32, varyRoute: true, heavyNote: 'A checked piece is 23 kg in Economy and 32 kg in Business, depending on the route.',
+    fares: [
+      { k: 'eco', n: 'Economy', carry: 1, checked: 'varies', holdKg: 23, tag: 'Free', rule: '1 cabin piece plus 1 accessory. 1 or 2 checked pieces of 23 kg, depending on the route.' },
+      { k: 'biz', n: 'Business', carry: 2, checked: 'varies', holdKg: 32, tag: 'Free', rule: '2 cabin pieces, 18 kg in total, plus 1 accessory. 1 or 2 checked pieces of 32 kg, depending on the route.' }
+    ], checked: 'December 2026'
+  },
+  'South African Airways': {
+    pers: [40, 30, 10], persWhere: 'A small handbag or slimline laptop bag.', carry: [56, 36, 23], carryKg: 8, holdSum: 158, maxKg: 32, varyRoute: true,
+    heavyNote: 'A bag over 32 kg must be checked in as cargo and is charged the SAA cargo rate.',
+    fares: [
+      { k: 'eco', n: 'Economy', carry: 1, checked: 'free', holdKg: 23, tag: 'Free', rule: '1 hand bag up to 8 kg, 56 x 36 x 23 cm, plus a small handbag. 1 checked piece of 23 kg; some routes give 2 or 3 pieces.' },
+      { k: 'biz', n: 'Business', carry: 2, checked: 'free', holdKg: 32, tag: 'Free', rule: '2 hand bags up to 8 kg each, 56 x 36 x 23 cm, plus a small handbag. 2 checked pieces of 32 kg.' }
+    ], checked: 'December 2026'
+  },
+  'Israir': {
+    pers: [40, 30, 20], persWhere: 'Under the seat in front.', carry: [55, 40, 25], carryKg: 10, varyRoute: true,
+    gate: 'a bag over the limit is sent to the hold and charged as checked baggage',
+    noCarryMsg: 'International tickets include only the personal item (40 x 30 x 20 cm). The trolley is an add-on.',
+    noCarryCost: 'A trolley costs $30 each way when bought in advance. Cabin space is limited to about 50 bags per flight.',
+    fares: [
+      { k: 'intl', n: 'International (3-digit flight numbers)', carry: 0, checked: 'paid', add: '$65 each way for the first bag, booked online', tag: 'Personal item only', rule: 'Personal item 40 x 30 x 20 cm only. Trolley and checked bag cost extra.' },
+      { k: 'nyeco', n: 'New York, Economy', carry: 1, checked: 'free', holdKg: 23, tag: 'Free', rule: 'Personal item, 1 carry-on and 1 checked bag of 23 kg.' },
+      { k: 'nybiz', n: 'New York, Business', carry: 2, checked: 'free', holdKg: 32, tag: 'Free', rule: 'Personal item, 2 carry-ons and 2 checked bags of 32 kg.' },
+      { k: 'dom', n: 'Domestic', carry: 1, checked: 'paid', add: '20 NIS each way for the first bag', tag: 'Free', rule: 'Personal item and a free trolley. First checked bag of 23 kg costs extra.' }
+    ], checked: 'December 2026'
+  },
+  'Arkia': {
+    pers: [40, 30, 20], persWhere: 'Under the seat in front or in the compartment above.', carry: [56, 45, 25], carryKg: 8, varyRoute: true,
+    gate: 'a bag over the cabin limit is sent to the hold and charged as checked baggage',
+    noCarryMsg: 'This ticket includes only the hand bag (40 x 30 x 20 cm) unless your reservation says the trolley is included.',
+    noCarryCost: 'A bag over the cabin size or weight limit is sent to the hold and charged as checked baggage.',
+    fares: [
+      { k: 'intl', n: 'International (most flights)', carry: 0, checked: 'paid', tag: 'Personal item only', rule: 'Hand bag 40 x 30 x 20 cm. Trolley and checked bag are not included unless your reservation says so.' },
+      { k: 'us', n: 'Flights to the U.S.', carry: 1, checked: 'free', holdKg: 23, tag: 'Free', rule: 'Hand bag, an 8 kg trolley (tickets ordered from 21 February 2025) and 1 checked bag of 23 kg.' },
+      { k: 'dom', n: 'Domestic', carry: 0, checked: 'varies', holdKg: 20, tag: 'Personal item only', rule: 'Hand bag 40 x 30 x 20 cm. Trolley and checked bag are included only on a ticket bought at the maximum regulated price; no bag over 20 kg.' }
+    ], checked: 'December 2026'
+  },
+  'Eurowings': {
+    pers: [40, 30, 25], persWhere: 'Laptop bag, purse or small backpack.', carry: [55, 40, 23], carryKg: 8, maxKg: 32,
+    heavyNote: 'A checked bag is up to 23 kg, or up to 32 kg on BIZclass and with the 32 kg bag option.',
+    gate: 'on full flights a cabin bag may be checked, free if it meets the size and weight limits',
+    noCarryMsg: 'Basic includes only the small underseat bag (40 x 30 x 25 cm). The large cabin bag is an add-on.',
+    noCarryCost: 'The large cabin bag can be booked as an add-on, from EUR 21 depending on the route.',
+    fares: [
+      { k: 'basic', n: 'Basic', carry: 0, checked: 'paid', add: 'from EUR 18 for 23 kg, booked online', tag: 'Personal item only', rule: 'Small underseat bag 40 x 30 x 25 cm only. Cabin bag and checked bag cost extra.' },
+      { k: 'smart', n: 'Smart', carry: 1, checked: 'free', holdKg: 23, tag: 'Free', rule: 'Underseat bag, a large cabin bag 55 x 40 x 23 cm up to 8 kg, and 1 checked bag of 23 kg.' },
+      { k: 'biz', n: 'BIZclass', carry: 2, checked: 'free', holdKg: 32, tag: 'Free', rule: 'Underseat bag, 2 large cabin bags, and 2 checked bags of 32 kg.' }
+    ], checked: 'December 2026'
+  },
+  'Philippine Airlines': {
+    pers: [45, 35, 20], persWhere: 'A laptop with case, or another listed personal item.', carry: [56, 36, 23], carryKg: 7, maxKg: 32, varyRoute: true,
+    heavyNote: 'A single checked piece should weigh no more than 32 kg.',
+    fares: [
+      { k: 'us', n: 'United States, Economy', carry: 1, checked: 'free', holdKg: 23, tag: 'Free', rule: '1 carry-on up to 7 kg, 56 x 36 x 23 cm, plus a personal item. 2 checked pieces of 23 kg.' },
+      { k: 'usbiz', n: 'United States, Business', carry: 1, checked: 'free', holdKg: 32, tag: 'Free', rule: '1 carry-on up to 7 kg plus a personal item. 2 checked pieces of 32 kg.' },
+      { k: 'asia', n: 'Asia and other routes', carry: 1, checked: 'varies', tag: 'Free', rule: '1 carry-on up to 7 kg plus a personal item. The checked allowance is a weight that depends on the destination and fare.' }
+    ], checked: 'December 2026'
+  },
+  'El Al': {
+    carry: [56, 45, 25], carrySum: 115, carryKg: 8, kgNote: 'Gold and Platinum frequent flyers 12 kg; Business 16 kg.', varyRoute: true,
+    heavyNote: 'Economy checked pieces are up to 23 kg each; Business up to 32 kg.',
+    fares: [
+      { k: 'lite', n: 'Economy Lite', carry: 1, checked: 'paid', tag: 'Free', rule: '1 hand piece up to 8 kg, 56 x 45 x 25 cm, 115 cm in total. A 23 kg checked bag is paid on Lite.' },
+      { k: 'classic', n: 'Economy Classic or Flex', carry: 1, checked: 'free', holdKg: 23, tag: 'Free', rule: '1 hand piece up to 8 kg, 56 x 45 x 25 cm, and 1 checked bag of 23 kg.' },
+      { k: 'prem', n: 'Premium', carry: 1, checked: 'free', holdKg: 23, tag: 'Free', rule: '1 hand piece plus a laptop, and 2 checked bags of 23 kg.' },
+      { k: 'biz', n: 'Business', carry: 1, checked: 'free', holdKg: 32, carryKg: 16, tag: 'Free', rule: '1 hand piece up to 16 kg plus a laptop, and 2 checked bags of 32 kg.' }
+    ], checked: 'December 2026'
+  },
+  'United': {
+    pers: [43, 25, 22], persWhere: 'Purse, backpack or laptop bag, under the seat in front.', carry: [56, 35, 23], holdSum: 158, holdOver: 292,
+    overCost: 'A bag over 62 in (158 cm) is charged as oversized. United does not accept anything over 115 in (292 cm).', maxKg: 32, varyRoute: true,
+    heavyNote: 'Economy and Premium Economy bags are 50 lb (23 kg); Business, First, Polaris and Premier members 70 lb (32 kg). United does not accept a bag over 100 lb (45 kg).',
+    gate: 'a carry-on checked on a Basic Economy ticket costs from $50 in the lobby and $75 at the gate',
+    noCarryMsg: 'Basic Economy includes only a personal item. A carry-on is checked for a fee.',
+    noCarryCost: 'A carry-on checked on Basic Economy starts at $50 in the airport lobby and $75 at the gate.',
+    fares: [
+      { k: 'basic', n: 'Basic Economy', carry: 0, checked: 'paid', tag: 'Personal item only', rule: 'Personal item only. A carry-on is checked for a fee, and so is any checked bag.' },
+      { k: 'eco', n: 'Economy and Premium Economy', carry: 1, checked: 'varies', holdKg: 23, tag: 'Free', rule: '1 carry-on 56 x 35 x 23 cm plus a personal item. Whether a checked bag is free depends on your ticket, route and MileagePlus status.' },
+      { k: 'biz', n: 'Business, First and Polaris', carry: 1, checked: 'varies', holdKg: 32, tag: 'Free', rule: '1 carry-on 56 x 35 x 23 cm plus a personal item. Checked bags up to 32 kg; the free number depends on route and status.' }
+    ], checked: 'December 2026'
+  },
+  'Middle East Airlines': {
+    carrySum: 115, carryKg: 10, varyRoute: true,
+    heavyNote: 'Checked figures come from an unofficial guide: Economy pieces of 23 kg, Business pieces of 30 kg, on the piece system.',
+    fares: [
+      { k: 'all', n: 'Economy and Business', carry: 1, checked: 'varies', tag: 'Free', rule: '1 piece of hand baggage up to 10 kg, three sides adding up to no more than 115 cm. Checked baggage depends on your route (piece or weight system).' }
+    ], checked: 'December 2026'
   }
 
 };

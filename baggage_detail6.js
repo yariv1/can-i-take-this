@@ -12,6 +12,11 @@ module.exports = {
       ["115 in", "most United accepts: length + width + height"]
     ],
     sections: [
+      { h: "🎒 Carry-on and personal item",
+        table: { head: ["Item", "Maximum size"], rows: [
+          ["Carry-on bag", "9 × 14 × 22 in (23 × 35 × 56 cm), handle and wheels included"],
+          ["Personal item", "9 × 10 × 17 in (22 × 25 × 43 cm), under the seat in front"] ] },
+        list: ["One carry-on bag and one personal item are free on most domestic and international flights, except Basic Economy, which includes only the personal item.", "A bag over the size limit, or any extra bag, must be checked, and a fee may apply."] },
       { h: "📏 Checked bag size: 62 total inches, handles and wheels included",
         p: "United's checked bag limit is one number you can measure at home: 30 x 20 x 12 in (76 x 52 x 30 cm), or 62 total inches (length + width + height) including handles and wheels. A bag over that is charged as oversized, and United will not accept anything above 115 total inches (292 cm).",
         list: ["Measure the whole bag with wheels and handles, not just the shell.",
@@ -73,6 +78,7 @@ module.exports = {
       ["Do I have to collect my bag on a connecting flight?", "Usually not: bags go to your last stop. You must re-check them after a layover, an overnight stay, a connection of more than 12 hours, or a separate ticket on a non-Star Alliance airline."]
     ],
     sources: [
+      ["https://www.united.com/en/us/fly/baggage/carry-on-bags.html", "United &mdash; Carry-on bags"],
       ["https://www.united.com/en/us/fly/baggage/checked-bags.html", "United &mdash; Checked bags"],
       ["https://www.united.com/en/us/fly/baggage/prepay-for-your-checked-bags.html", "United &mdash; Prepay for your checked bags"]
     ]
