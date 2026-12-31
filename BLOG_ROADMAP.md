@@ -20,6 +20,15 @@ Synced bullets:
 2. Promotion pack written (FlyerTalk, Reddit, videos, pins, journalist pitch, Show HN); FlyerTalk: 5 posts done, the link edit in your main reply is due now; Reddit r/travel bans AI text so that post must be in your own words.
 3. Now: find 5 reporters for the pitch, refresh the article wording for 1 Jan 2027 (local preview only), then continue the promotion plan (section 4).
 
+## 0b. FIRST ACTION IN THE NEXT SESSION (user asked for it explicitly, 2026-12-31): FLYERTALK EDIT
+After the Synced bullets, give this in ACTION FORMAT, text inline (my tools CANNOT open flyertalk.com: Cloudflare "verifying you are not a bot" page, do not retry or bypass):
+1. Open https://www.flyertalk.com/forum/travel-technology/2197966-power-bank-rules-regulations-inflight.html , last page, find your reply.
+2. Click Edit and add as last lines (if the date is already 1 Jan 2027 or later, change "takes effect tomorrow" to "took effect on 1 Jan"):
+Update 31 Dec: the 100 Wh cap takes effect tomorrow at SIA, Scoot, Qantas, Virgin Australia and JAL.
+I keep a table of 35 airlines with each airline's own source link: https://canitakethis.co/blog/power-bank-rules-by-airline-2026/
+3. Save. If it still says "not allowed to post URLs", click Reply and paste the same two lines; if also blocked, wait a few hours.
+Then continue with section 4 step 1 (reporters). The user did the FlyerTalk edit NOT yet (as of 2026-12-31).
+
 ## 1. STATE OF THE REPO / DEPLOY
 - Branch s33-integrate. Live = origin main at 2448b94341 "Refresh power-bank-by-airline article ..." (pushed). A handoff commit (docs only, memory files are outside the repo) follows it LOCALLY, NOT pushed; do not push without the word "deploy".
 - Uncommitted build side effects (NEVER commit): sitemap.xml, rates.json, 5 blog pages (is-turks-and-caicos-safe-2026, level-4-travel-advisory-countries-2026, travel-warning-by-country-2026, travel-warning-caribbean-2026, travel-warning-mexico-2026), airline/cathay-pacific, copa-airlines, gulf-air `baggage-fees/index.html`, `.tmp_*` files, `.claude/`, dup_work/mockups/MOCKUP_bag_fit_checker_lufthansa*.html, dup_work/tools/s69/r/ (not part of any task; check `git diff` before ever staging).
