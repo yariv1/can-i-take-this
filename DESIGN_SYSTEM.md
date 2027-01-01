@@ -378,6 +378,15 @@ A link to a country page is always shown ONE way everywhere on the site: the cou
 - In articles this is automatic: `guideShell` CSS applies it to any `.prose div:has(>table)` (table wrappers) and to `.prose .scroll-x`. Wrap every new table in a `<div>` directly around the `<table>`, or add class `scroll-x` to any other scroller. Never leave the browser-default white scrollbar.
 - Never ship a new scroller (table, carousel, code block, chart) without checking its scrollbar against the home page.
 
+### 8.11 Tables: sticky header + scroll arrows (HARD RULE, 2026-01-01, approved on the power-bank table)
+- One shared script, `tablenav.js`, loaded on every generated page next to `track.js`. It attaches by itself to every `<table>` that has a `<thead>`. No per-page markup, no per-article copy. Never write a second copy of this behaviour in an article or template.
+- **Sticky header:** while the table is on screen and its own header has scrolled off the top, a copy of the header stays pinned at the top of the screen (rounded bottom corners, soft shadow) and slides sideways with the table. Pages keep the normal long table (filter, typeahead and page scroll unchanged). Never put a table in a fixed-height box to get a sticky header.
+- **Arrows:** same chevron and fade as the tab row (`.tabs-arrow`), placed on the header (in its normal place and when pinned), 3px shorter than the header so they never cover the divider below it. Left arrow only after scrolling right, right arrow only while there is more to the right, each jumps 70% of the visible width. Desktop: shown on hover over the table. Touch (`hover:none`): always visible. Shown only when the table really overflows sideways.
+- **Swipe anywhere:** the pinned header and the arrow layer ignore touches (`pointer-events:none`, only the arrow buttons are clickable), so the table swipes sideways from any cell, not just from the header.
+- **Scrollbar:** unchanged, section 8.10 (DS bar under the table). No extra scrollbar above the table, ever.
+- Phone layouts that turn the table into stacked cards (header hidden) get no pinned header and no arrows: the script skips tables whose header has no height.
+- Classes `.tn-fh` (pinned header), `.tn-al` (arrow layer), `.tn-ar` (arrow); CSS is injected by `tablenav.js` itself.
+
 ## Header back button (`.back-btn`)
 - Left of the logo in every page header (all pages except the home page/app). Markup lives in a
   `.topbar-left` wrapper with `.brand`; on the older `<header>` pages it replaces the `‹` link.
